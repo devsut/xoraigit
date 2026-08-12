@@ -1,0 +1,14 @@
+{
+  "port" : 5432,
+  "uuid" : "67837ca7-e9f4-46fe-aea6-f45e8ccbd94d",
+  "label" : "PostgresMigration",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "PostgresMigration-PASSWORD-b30f4712-b08b-4739-8a0c-f7a4f84e9251",
+  "username" : "PostgresMigration-USERNAME-155f7b70-6c12-4fdd-8ab8-dc3e7ff46723",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : true,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "52.66.124.250"
+}
