@@ -1,0 +1,46 @@
+{
+  "uuid" : "686d8168-cc11-48a5-8af6-1f6711ebdbb3",
+  "label" : "positra-admin-jwt-auth",
+  "isVaultKey" : true,
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "API",
+  "authenticationMethod" : "JWT",
+  "url" : "https://service.positrarx.com/auth/v1/admin-auth/signin",
+  "method" : "POST",
+  "headers" : [ ],
+  "authHeader" : [
+    {
+      "key" : "Authorization",
+      "value" : "{{token}}",
+      "storeInVault" : false
+    }
+  ],
+  "globalHeaders" : [ ],
+  "rejectUnauthorized" : false,
+  "extendedApiProperties" : {
+    "queryParams" : [ ],
+    "payload" : [
+      {
+        "key" : "userName",
+        "value" : "jayunewal",
+        "storeInVault" : false
+      },
+      {
+        "key" : "password",
+        "value" : "Jackson@1234",
+        "storeInVault" : false
+      }
+    ],
+    "responseKeys" : [
+      {
+        "key" : "token",
+        "value" : "jwtoken",
+        "storeInVault" : false,
+        "prefix" : "Bearer "
+      }
+    ]
+  },
+  "xAuthHeader" : [ ],
+  "isMtlsEnabled" : false
+}

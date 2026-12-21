@@ -1,0 +1,13 @@
+{
+  "port" : 9042,
+  "label" : "testingapachecassandra10",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "testingapachecassandra10-PASSWORD-550f50b8-9512-48f5-ae70-73ec01bebd93",
+  "username" : "testingapachecassandra10-USERNAME-6f5a3a03-238e-4131-a2f2-c8cf27aa3837",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "CASSANDRA",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "k8s-xoraidev-cassandr-3d3275fe79-fcade5a836cea5e4.elb.ap-south-1.amazonaws.com"
+}

@@ -1,0 +1,29 @@
+{
+  "uuid" : "59cb7cb3-22df-40f7-8281-9ae31bbad56c",
+  "label" : "test_aws_Feb10",
+  "description" : "",
+  "isVaultKey" : true,
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "AWS_S3",
+  "testConnection" : false,
+  "bucketName" : {
+    "key" : "bucketName",
+    "value" : "env.XORAI_AWS3_BUCKET",
+    "storeInVault" : true
+  },
+  "region" : {
+    "key" : "region",
+    "value" : "env.XORAI_AWSS_REGION",
+    "storeInVault" : true
+  },
+  "accessKey" : {
+    "key" : "accessKey",
+    "value" : "env.XORAI_AWSS3_ACCESS_KEY",
+    "storeInVault" : true
+  },
+  "secretId" : {
+    "key" : "secretId",
+    "value" : "env.XORAI_AWSS3_SECRET_ID",
+    "storeInVault" : true
+  }
+}

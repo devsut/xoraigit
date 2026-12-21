@@ -1,0 +1,29 @@
+{
+  "label" : "aws_s3_custom_vault1",
+  "description" : "",
+  "isVaultKey" : true,
+  "vaultId" : "b9db7d41-5497-49ea-bdb3-7b97f7c602e9",
+  "vaultType" : "VAULT",
+  "sourceType" : "AWS_S3",
+  "testConnection" : true,
+  "bucketName" : {
+    "key" : "bucketName",
+    "value" : "aws-s3-bucketName-85270a91-e791-4720-bdc6-cfe94912282d",
+    "storeInVault" : true
+  },
+  "region" : {
+    "key" : "region",
+    "value" : "aws-s3-regionName-3317ec52-f4fb-4c4f-ab4e-961d57ff16f7",
+    "storeInVault" : true
+  },
+  "accessKey" : {
+    "key" : "accessKey",
+    "value" : "aws-S3-accessKey-85ede240-d742-43db-9e4e-d96199aaacad",
+    "storeInVault" : true
+  },
+  "secretId" : {
+    "key" : "secretId",
+    "value" : "aws-s3-secretId-7b17daf4-8e9d-4ea0-9e5e-b2d6d6b9849b",
+    "storeInVault" : true
+  }
+}

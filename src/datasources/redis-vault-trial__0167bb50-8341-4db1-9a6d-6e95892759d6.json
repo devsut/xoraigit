@@ -1,0 +1,14 @@
+{
+  "port" : 6379,
+  "label" : "redis-vault-trial",
+  "sslMode" : "disable",
+  "vaultId" : "03b76713-cdfa-4efb-9b88-53a2f23130d2",
+  "password" : "REDISPASSWORD",
+  "vaultType" : "VAULT",
+  "isVaultKey" : true,
+  "sourceType" : "REDIS",
+  "description" : "",
+  "databaseName" : "0",
+  "testConnection" : false,
+  "connectionEndpoint" : "env.REDISHOST"
+}

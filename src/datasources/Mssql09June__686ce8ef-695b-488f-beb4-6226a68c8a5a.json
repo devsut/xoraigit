@@ -1,0 +1,15 @@
+{
+  "port" : 1433,
+  "uuid" : "686ce8ef-695b-488f-beb4-6226a68c8a5a",
+  "label" : "Mssql09June",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "Mssql09June-PASSWORD-ce9dcf6c-b723-41df-93ff-5fa102b30399",
+  "username" : "Mssql09June-USERNAME-9909b965-8528-4210-bb5d-5bce4178a34e",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : true,
+  "sourceType" : "MSSQL",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "mssql-rds-t3-micro.c4nluiwotxne.us-east-2.rds.amazonaws.com",
+  "connectionQueryParams" : ""
+}

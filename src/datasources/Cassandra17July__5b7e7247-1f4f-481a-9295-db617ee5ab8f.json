@@ -1,0 +1,15 @@
+{
+  "port" : 9042,
+  "uuid" : "5b7e7247-1f4f-481a-9295-db617ee5ab8f",
+  "label" : "Cassandra17July",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "Cassandra17July-PASSWORD-fd321e0c-a183-445c-accf-a7cfceb0033a",
+  "username" : "Cassandra17July-USERNAME-664f6781-c302-4c86-8ae2-3187c795da4d",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : true,
+  "sourceType" : "CASSANDRA",
+  "description" : "",
+  "maxConnections" : 5,
+  "testConnection" : false,
+  "connectionEndpoint" : "k8s-xoraidev-cassandr-3d3275fe79-fcade5a836cea5e4.elb.ap-south-1.amazonaws.com"
+}

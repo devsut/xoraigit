@@ -1,0 +1,13 @@
+{
+  "label" : "Postgresconnection1",
+  "description" : "",
+  "isVaultKey" : false,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "Postgresconnection1-USERNAME-5571f718-f512-4fe5-8a3c-928007cdd064",
+  "password" : "Postgresconnection1-PASSWORD-1a02ffa6-8b3c-41cb-9d47-925df473e414",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES",
+  "databaseName" : "agentic_dev"
+}
