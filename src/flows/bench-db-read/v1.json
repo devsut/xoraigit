@@ -1,0 +1,2450 @@
+{
+  "edges" : [
+    {
+      "animated" : false,
+      "id" : "i65GxriiKXbeOB818zZvw",
+      "source" : "yHmiuyHCs6FyPsSy65UkX",
+      "sourceHandle" : "success",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "target" : "adXwPGiYiuGTVIu0kJRGO",
+      "targetHandle" : null,
+      "type" : "default"
+    },
+    {
+      "animated" : false,
+      "id" : "-o2Z78jOQxF5DPKt7BrkW",
+      "source" : "adXwPGiYiuGTVIu0kJRGO",
+      "sourceHandle" : "success",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "target" : "DDqkSmPcDZeeETpqVcrLY",
+      "targetHandle" : null,
+      "type" : "default"
+    },
+    {
+      "animated" : false,
+      "id" : "YZ6IyZGeaNjwUinBdtN_k",
+      "source" : "DDqkSmPcDZeeETpqVcrLY",
+      "sourceHandle" : "success",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "target" : "wrQrm_95ITg4weF6irh2b",
+      "targetHandle" : null,
+      "type" : "default"
+    },
+    {
+      "animated" : false,
+      "id" : "VDIj2ffOBhWva9cCuRyR3",
+      "source" : "wrQrm_95ITg4weF6irh2b",
+      "sourceHandle" : "success",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "target" : "EEGWlZG_0iqAXPi9Ku69z",
+      "targetHandle" : null,
+      "type" : "default"
+    },
+    {
+      "animated" : false,
+      "id" : "Pz2yNPe61b9beddCtM7tZ",
+      "source" : "EEGWlZG_0iqAXPi9Ku69z",
+      "sourceHandle" : "success",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "target" : "jSemvlBpjooN55ymmrYOB",
+      "targetHandle" : null,
+      "type" : "default"
+    },
+    {
+      "animated" : false,
+      "data" : {
+        "conditionId" : "read_failed",
+        "isUnassigned" : false
+      },
+      "id" : "rzpBJRqAIbyo0XQC-t6jt",
+      "label" : "1. read failed",
+      "source" : "jSemvlBpjooN55ymmrYOB",
+      "sourceHandle" : "read_failed",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "target" : "t_V7ZERDz3KftFPV7DHoD",
+      "targetHandle" : null,
+      "type" : "conditional"
+    },
+    {
+      "animated" : false,
+      "data" : {
+        "conditionId" : "else",
+        "isUnassigned" : false
+      },
+      "id" : "bb93SM7ARkaC87TiUr5Kw",
+      "label" : "ok",
+      "source" : "jSemvlBpjooN55ymmrYOB",
+      "sourceHandle" : "else",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "target" : "GCjwJ9kyfm275pxuQgrnV",
+      "targetHandle" : null,
+      "type" : "conditional"
+    }
+  ],
+  "nodes" : [
+    {
+      "data" : {
+        "error" : false,
+        "errorColumns" : [ ],
+        "errorStatement" : "",
+        "inputData" : [ ],
+        "label" : "start_1",
+        "name" : "start",
+        "nodeConfig" : {
+          "apiInfo" : {
+            "authenticationId" : "",
+            "authenticationName" : "",
+            "bodyType" : "raw",
+            "headers" : [ ],
+            "isAuthEnabled" : false,
+            "isPathUsed" : false,
+            "isPathValidating" : true,
+            "method" : "GET",
+            "originHeaders" : [ ],
+            "originMethod" : "GET",
+            "originPayload" : { },
+            "originQueryParams" : [ ],
+            "originUrl" : "bench/db-read",
+            "payload" : { },
+            "queryParams" : [ ],
+            "responseBody" : { },
+            "triggerMode" : "rest",
+            "url" : "bench/db-read"
+          },
+          "schema" : { }
+        },
+        "nodeId" : "yHmiuyHCs6FyPsSy65UkX",
+        "outputData" : [
+          {
+            "category" : "headers",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_headers",
+            "name" : "headers",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "jwtClaims",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_jwtClaims",
+            "name" : "jwtClaims",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "queryParams",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_queryParams",
+            "name" : "queryParams",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "method",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_method",
+            "name" : "method",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "string",
+            "value" : "GET"
+          },
+          {
+            "category" : "url",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_url",
+            "name" : "url",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "string",
+            "value" : "bench/db-read"
+          },
+          {
+            "category" : "payload",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_payload",
+            "name" : "payload",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          }
+        ],
+        "serialNumber" : 1,
+        "type" : "WebApiNode"
+      },
+      "id" : "yHmiuyHCs6FyPsSy65UkX",
+      "position" : {
+        "x" : 80,
+        "y" : 100
+      },
+      "type" : "WebApiNode"
+    },
+    {
+      "data" : {
+        "duplicateColumns" : [ ],
+        "error" : false,
+        "errorColumns" : [ ],
+        "errorStatement" : "",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "category" : "headers",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_headers",
+                "name" : "headers",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "category" : "jwtClaims",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_jwtClaims",
+                "name" : "jwtClaims",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "category" : "queryParams",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_queryParams",
+                "name" : "queryParams",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "category" : "method",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_method",
+                "name" : "method",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "string",
+                "value" : "GET"
+              },
+              {
+                "category" : "url",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_url",
+                "name" : "url",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "string",
+                "value" : "bench/db-read"
+              },
+              {
+                "category" : "payload",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_payload",
+                "name" : "payload",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              }
+            ],
+            "source" : {
+              "error" : false,
+              "errorColumns" : [ ],
+              "id" : "yHmiuyHCs6FyPsSy65UkX",
+              "name" : "start_1",
+              "schema" : { }
+            }
+          }
+        ],
+        "label" : "set_bench_values_1",
+        "name" : "set bench values",
+        "nodeConfig" : {
+          "columns" : [
+            {
+              "column" : "emp_id",
+              "dataType" : "string",
+              "fieldId" : "f_emp_id",
+              "operation" : "Add New Column",
+              "value" : "1"
+            },
+            {
+              "column" : "first_name",
+              "dataType" : "string",
+              "fieldId" : "f_first_name",
+              "operation" : "Add New Column",
+              "value" : "bench"
+            },
+            {
+              "column" : "last_name",
+              "dataType" : "string",
+              "fieldId" : "f_last_name",
+              "operation" : "Add New Column",
+              "value" : "user"
+            },
+            {
+              "column" : "department",
+              "dataType" : "string",
+              "fieldId" : "f_department",
+              "operation" : "Add New Column",
+              "value" : "performance"
+            },
+            {
+              "column" : "salary",
+              "dataType" : "string",
+              "fieldId" : "f_salary",
+              "operation" : "Add New Column",
+              "value" : "50000"
+            },
+            {
+              "column" : "hire_date",
+              "dataType" : "datetime",
+              "fieldId" : "f_hire_date",
+              "operation" : "Timestamp",
+              "value" : ""
+            }
+          ]
+        },
+        "nodeId" : "adXwPGiYiuGTVIu0kJRGO",
+        "outputData" : [
+          {
+            "category" : "headers",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_headers",
+            "name" : "headers",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "jwtClaims",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_jwtClaims",
+            "name" : "jwtClaims",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "queryParams",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_queryParams",
+            "name" : "queryParams",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "method",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_method",
+            "name" : "method",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "string",
+            "value" : "GET"
+          },
+          {
+            "category" : "url",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_url",
+            "name" : "url",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "string",
+            "value" : "bench/db-read"
+          },
+          {
+            "category" : "payload",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_payload",
+            "name" : "payload",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "columnName" : "emp_id",
+            "fieldId" : "f_emp_id",
+            "name" : "emp_id",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "string",
+            "value" : "1"
+          },
+          {
+            "columnName" : "first_name",
+            "fieldId" : "f_first_name",
+            "name" : "first_name",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "string",
+            "value" : "bench"
+          },
+          {
+            "columnName" : "last_name",
+            "fieldId" : "f_last_name",
+            "name" : "last_name",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "string",
+            "value" : "user"
+          },
+          {
+            "columnName" : "department",
+            "fieldId" : "f_department",
+            "name" : "department",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "string",
+            "value" : "performance"
+          },
+          {
+            "columnName" : "salary",
+            "fieldId" : "f_salary",
+            "name" : "salary",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "string",
+            "value" : "50000"
+          },
+          {
+            "columnName" : "hire_date",
+            "fieldId" : "f_hire_date",
+            "name" : "hire_date",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "datetime",
+            "value" : ""
+          }
+        ],
+        "serialNumber" : 2,
+        "type" : "AddColumnNode"
+      },
+      "id" : "adXwPGiYiuGTVIu0kJRGO",
+      "position" : {
+        "x" : 340,
+        "y" : 100
+      },
+      "type" : "AddColumnNode"
+    },
+    {
+      "data" : {
+        "duplicateColumns" : [ ],
+        "error" : false,
+        "errorColumns" : [ ],
+        "errorStatement" : "",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "category" : "headers",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_headers",
+                "name" : "headers",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "category" : "jwtClaims",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_jwtClaims",
+                "name" : "jwtClaims",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "category" : "queryParams",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_queryParams",
+                "name" : "queryParams",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "category" : "method",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_method",
+                "name" : "method",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "string",
+                "value" : "GET"
+              },
+              {
+                "category" : "url",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_url",
+                "name" : "url",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "string",
+                "value" : "bench/db-read"
+              },
+              {
+                "category" : "payload",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_payload",
+                "name" : "payload",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "columnName" : "emp_id",
+                "fieldId" : "f_emp_id",
+                "name" : "emp_id",
+                "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+                "sourceNodeName" : "set_bench_values_1",
+                "type" : "string",
+                "value" : "1"
+              },
+              {
+                "columnName" : "first_name",
+                "fieldId" : "f_first_name",
+                "name" : "first_name",
+                "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+                "sourceNodeName" : "set_bench_values_1",
+                "type" : "string",
+                "value" : "bench"
+              },
+              {
+                "columnName" : "last_name",
+                "fieldId" : "f_last_name",
+                "name" : "last_name",
+                "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+                "sourceNodeName" : "set_bench_values_1",
+                "type" : "string",
+                "value" : "user"
+              },
+              {
+                "columnName" : "department",
+                "fieldId" : "f_department",
+                "name" : "department",
+                "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+                "sourceNodeName" : "set_bench_values_1",
+                "type" : "string",
+                "value" : "performance"
+              },
+              {
+                "columnName" : "salary",
+                "fieldId" : "f_salary",
+                "name" : "salary",
+                "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+                "sourceNodeName" : "set_bench_values_1",
+                "type" : "string",
+                "value" : "50000"
+              },
+              {
+                "columnName" : "hire_date",
+                "fieldId" : "f_hire_date",
+                "name" : "hire_date",
+                "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+                "sourceNodeName" : "set_bench_values_1",
+                "type" : "datetime",
+                "value" : ""
+              }
+            ],
+            "source" : {
+              "error" : false,
+              "errorColumns" : [ ],
+              "id" : "adXwPGiYiuGTVIu0kJRGO",
+              "name" : "set_bench_values_1",
+              "schema" : { }
+            }
+          }
+        ],
+        "label" : "shape_values_1",
+        "name" : "shape values",
+        "nodeConfig" : {
+          "transformationOperations" : [
+            {
+              "alias" : "first_name",
+              "column" : "first_name",
+              "fieldId" : "f_first_name",
+              "id" : "t_first",
+              "operation" : "UpperCase",
+              "value" : ""
+            },
+            {
+              "alias" : "last_name",
+              "column" : "last_name",
+              "fieldId" : "f_last_name",
+              "id" : "t_last",
+              "operation" : "Append",
+              "value" : "-latency"
+            },
+            {
+              "alias" : "department",
+              "column" : "department",
+              "fieldId" : "f_department",
+              "id" : "t_dept",
+              "operation" : "CapFirst",
+              "value" : ""
+            }
+          ]
+        },
+        "nodeId" : "DDqkSmPcDZeeETpqVcrLY",
+        "outputData" : [
+          {
+            "category" : "headers",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_headers",
+            "name" : "headers",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "jwtClaims",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_jwtClaims",
+            "name" : "jwtClaims",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "queryParams",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_queryParams",
+            "name" : "queryParams",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "method",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_method",
+            "name" : "method",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "string",
+            "value" : "GET"
+          },
+          {
+            "category" : "url",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_url",
+            "name" : "url",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "string",
+            "value" : "bench/db-read"
+          },
+          {
+            "category" : "payload",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_payload",
+            "name" : "payload",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "columnName" : "emp_id",
+            "fieldId" : "f_emp_id",
+            "name" : "emp_id",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "string",
+            "value" : "1"
+          },
+          {
+            "columnName" : "first_name",
+            "fieldId" : "f_first_name",
+            "name" : "first_name",
+            "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+            "sourceNodeName" : "shape_values_1",
+            "type" : "string",
+            "value" : "bench"
+          },
+          {
+            "columnName" : "last_name",
+            "fieldId" : "f_last_name",
+            "name" : "last_name",
+            "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+            "sourceNodeName" : "shape_values_1",
+            "type" : "string",
+            "value" : "user"
+          },
+          {
+            "columnName" : "department",
+            "fieldId" : "f_department",
+            "name" : "department",
+            "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+            "sourceNodeName" : "shape_values_1",
+            "type" : "string",
+            "value" : "performance"
+          },
+          {
+            "columnName" : "salary",
+            "fieldId" : "f_salary",
+            "name" : "salary",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "string",
+            "value" : "50000"
+          },
+          {
+            "columnName" : "hire_date",
+            "fieldId" : "f_hire_date",
+            "name" : "hire_date",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "datetime",
+            "value" : ""
+          }
+        ],
+        "serialNumber" : 3,
+        "type" : "TransformNode"
+      },
+      "id" : "DDqkSmPcDZeeETpqVcrLY",
+      "position" : {
+        "x" : 600,
+        "y" : 100
+      },
+      "type" : "TransformNode"
+    },
+    {
+      "data" : {
+        "duplicateColumns" : [ ],
+        "error" : false,
+        "errorColumns" : [ ],
+        "errorStatement" : "",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "category" : "headers",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_headers",
+                "name" : "headers",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "category" : "jwtClaims",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_jwtClaims",
+                "name" : "jwtClaims",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "category" : "queryParams",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_queryParams",
+                "name" : "queryParams",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "category" : "method",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_method",
+                "name" : "method",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "string",
+                "value" : "GET"
+              },
+              {
+                "category" : "url",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_url",
+                "name" : "url",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "string",
+                "value" : "bench/db-read"
+              },
+              {
+                "category" : "payload",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_payload",
+                "name" : "payload",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "columnName" : "emp_id",
+                "fieldId" : "f_emp_id",
+                "name" : "emp_id",
+                "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+                "sourceNodeName" : "set_bench_values_1",
+                "type" : "string",
+                "value" : "1"
+              },
+              {
+                "columnName" : "first_name",
+                "fieldId" : "f_first_name",
+                "name" : "first_name",
+                "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+                "sourceNodeName" : "shape_values_1",
+                "type" : "string",
+                "value" : "bench"
+              },
+              {
+                "columnName" : "last_name",
+                "fieldId" : "f_last_name",
+                "name" : "last_name",
+                "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+                "sourceNodeName" : "shape_values_1",
+                "type" : "string",
+                "value" : "user"
+              },
+              {
+                "columnName" : "department",
+                "fieldId" : "f_department",
+                "name" : "department",
+                "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+                "sourceNodeName" : "shape_values_1",
+                "type" : "string",
+                "value" : "performance"
+              },
+              {
+                "columnName" : "salary",
+                "fieldId" : "f_salary",
+                "name" : "salary",
+                "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+                "sourceNodeName" : "set_bench_values_1",
+                "type" : "string",
+                "value" : "50000"
+              },
+              {
+                "columnName" : "hire_date",
+                "fieldId" : "f_hire_date",
+                "name" : "hire_date",
+                "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+                "sourceNodeName" : "set_bench_values_1",
+                "type" : "datetime",
+                "value" : ""
+              }
+            ],
+            "source" : {
+              "error" : false,
+              "errorColumns" : [ ],
+              "id" : "DDqkSmPcDZeeETpqVcrLY",
+              "name" : "shape_values_1",
+              "schema" : { }
+            }
+          }
+        ],
+        "label" : "cast_types_1",
+        "name" : "cast types",
+        "nodeConfig" : {
+          "columns" : [
+            {
+              "column" : "emp_id",
+              "error" : "",
+              "fieldId" : "f_emp_id",
+              "operation" : "ToInt",
+              "value" : ""
+            },
+            {
+              "column" : "salary",
+              "error" : "",
+              "fieldId" : "f_salary",
+              "operation" : "ToDouble",
+              "value" : ""
+            }
+          ]
+        },
+        "nodeId" : "wrQrm_95ITg4weF6irh2b",
+        "outputData" : [
+          {
+            "category" : "headers",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_headers",
+            "name" : "headers",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "jwtClaims",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_jwtClaims",
+            "name" : "jwtClaims",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "queryParams",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_queryParams",
+            "name" : "queryParams",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "method",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_method",
+            "name" : "method",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "string",
+            "value" : "GET"
+          },
+          {
+            "category" : "url",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_url",
+            "name" : "url",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "string",
+            "value" : "bench/db-read"
+          },
+          {
+            "category" : "payload",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_payload",
+            "name" : "payload",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "columnName" : "emp_id",
+            "fieldId" : "f_emp_id",
+            "name" : "emp_id",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "integer",
+            "value" : "1"
+          },
+          {
+            "columnName" : "first_name",
+            "fieldId" : "f_first_name",
+            "name" : "first_name",
+            "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+            "sourceNodeName" : "shape_values_1",
+            "type" : "string",
+            "value" : "bench"
+          },
+          {
+            "columnName" : "last_name",
+            "fieldId" : "f_last_name",
+            "name" : "last_name",
+            "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+            "sourceNodeName" : "shape_values_1",
+            "type" : "string",
+            "value" : "user"
+          },
+          {
+            "columnName" : "department",
+            "fieldId" : "f_department",
+            "name" : "department",
+            "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+            "sourceNodeName" : "shape_values_1",
+            "type" : "string",
+            "value" : "performance"
+          },
+          {
+            "columnName" : "salary",
+            "fieldId" : "f_salary",
+            "name" : "salary",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "double",
+            "value" : "50000"
+          },
+          {
+            "columnName" : "hire_date",
+            "fieldId" : "f_hire_date",
+            "name" : "hire_date",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "datetime",
+            "value" : ""
+          }
+        ],
+        "serialNumber" : 4,
+        "type" : "TypeConversionNode"
+      },
+      "id" : "wrQrm_95ITg4weF6irh2b",
+      "position" : {
+        "x" : 860,
+        "y" : 100
+      },
+      "type" : "TypeConversionNode"
+    },
+    {
+      "data" : {
+        "duplicateColumns" : [ ],
+        "error" : false,
+        "errorColumns" : [ ],
+        "errorStatement" : "",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "category" : "headers",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_headers",
+                "name" : "headers",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "category" : "jwtClaims",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_jwtClaims",
+                "name" : "jwtClaims",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "category" : "queryParams",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_queryParams",
+                "name" : "queryParams",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "category" : "method",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_method",
+                "name" : "method",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "string",
+                "value" : "GET"
+              },
+              {
+                "category" : "url",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_url",
+                "name" : "url",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "string",
+                "value" : "bench/db-read"
+              },
+              {
+                "category" : "payload",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_payload",
+                "name" : "payload",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "columnName" : "emp_id",
+                "fieldId" : "f_emp_id",
+                "name" : "emp_id",
+                "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+                "sourceNodeName" : "set_bench_values_1",
+                "type" : "integer",
+                "value" : "1"
+              },
+              {
+                "columnName" : "first_name",
+                "fieldId" : "f_first_name",
+                "name" : "first_name",
+                "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+                "sourceNodeName" : "shape_values_1",
+                "type" : "string",
+                "value" : "bench"
+              },
+              {
+                "columnName" : "last_name",
+                "fieldId" : "f_last_name",
+                "name" : "last_name",
+                "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+                "sourceNodeName" : "shape_values_1",
+                "type" : "string",
+                "value" : "user"
+              },
+              {
+                "columnName" : "department",
+                "fieldId" : "f_department",
+                "name" : "department",
+                "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+                "sourceNodeName" : "shape_values_1",
+                "type" : "string",
+                "value" : "performance"
+              },
+              {
+                "columnName" : "salary",
+                "fieldId" : "f_salary",
+                "name" : "salary",
+                "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+                "sourceNodeName" : "set_bench_values_1",
+                "type" : "double",
+                "value" : "50000"
+              },
+              {
+                "columnName" : "hire_date",
+                "fieldId" : "f_hire_date",
+                "name" : "hire_date",
+                "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+                "sourceNodeName" : "set_bench_values_1",
+                "type" : "datetime",
+                "value" : ""
+              }
+            ],
+            "source" : {
+              "error" : false,
+              "errorColumns" : [ ],
+              "id" : "wrQrm_95ITg4weF6irh2b",
+              "name" : "cast_types_1",
+              "schema" : { }
+            }
+          }
+        ],
+        "label" : "read_employee_1",
+        "name" : "read employee",
+        "nodeConfig" : {
+          "connectionId" : "1f00832f-adb0-444a-864f-30b23cdc85c0",
+          "connectionLabel" : "Postgres16Nov",
+          "databaseName" : "testdb",
+          "queryResultColumns" : [
+            {
+              "columnName" : "read_id",
+              "dataType" : "integer"
+            },
+            {
+              "columnName" : "read_first_name",
+              "dataType" : "string"
+            },
+            {
+              "columnName" : "read_last_name",
+              "dataType" : "string"
+            },
+            {
+              "columnName" : "read_department",
+              "dataType" : "string"
+            },
+            {
+              "columnName" : "read_salary",
+              "dataType" : "double"
+            }
+          ],
+          "schema" : "public",
+          "sourceType" : "POSTGRES",
+          "sqlQuery" : "SELECT id AS read_id, first_name AS read_first_name, last_name AS read_last_name, department AS read_department, salary AS read_salary FROM public.test_employees WHERE id >= {{emp_id}} ORDER BY id LIMIT 1",
+          "tableName" : "test_employees",
+          "timeout" : "10000",
+          "useSqlQuery" : true,
+          "whereConditions" : [ ]
+        },
+        "nodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+        "outputData" : [
+          {
+            "category" : "read_id",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_id",
+            "name" : "read_id",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "integer"
+          },
+          {
+            "category" : "read_first_name",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_first_name",
+            "name" : "read_first_name",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "string"
+          },
+          {
+            "category" : "read_last_name",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_last_name",
+            "name" : "read_last_name",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "string"
+          },
+          {
+            "category" : "read_department",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_department",
+            "name" : "read_department",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "string"
+          },
+          {
+            "category" : "read_salary",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_salary",
+            "name" : "read_salary",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "double"
+          },
+          {
+            "category" : "DatabaseQuery",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_dbError",
+            "name" : "dbError",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "string"
+          },
+          {
+            "category" : "headers",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_headers",
+            "name" : "headers",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "jwtClaims",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_jwtClaims",
+            "name" : "jwtClaims",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "queryParams",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_queryParams",
+            "name" : "queryParams",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "method",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_method",
+            "name" : "method",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "string",
+            "value" : "GET"
+          },
+          {
+            "category" : "url",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_url",
+            "name" : "url",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "string",
+            "value" : "bench/db-read"
+          },
+          {
+            "category" : "payload",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_payload",
+            "name" : "payload",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "columnName" : "emp_id",
+            "fieldId" : "f_emp_id",
+            "name" : "emp_id",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "integer",
+            "value" : "1"
+          },
+          {
+            "columnName" : "first_name",
+            "fieldId" : "f_first_name",
+            "name" : "first_name",
+            "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+            "sourceNodeName" : "shape_values_1",
+            "type" : "string",
+            "value" : "bench"
+          },
+          {
+            "columnName" : "last_name",
+            "fieldId" : "f_last_name",
+            "name" : "last_name",
+            "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+            "sourceNodeName" : "shape_values_1",
+            "type" : "string",
+            "value" : "user"
+          },
+          {
+            "columnName" : "department",
+            "fieldId" : "f_department",
+            "name" : "department",
+            "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+            "sourceNodeName" : "shape_values_1",
+            "type" : "string",
+            "value" : "performance"
+          },
+          {
+            "columnName" : "salary",
+            "fieldId" : "f_salary",
+            "name" : "salary",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "double",
+            "value" : "50000"
+          },
+          {
+            "columnName" : "hire_date",
+            "fieldId" : "f_hire_date",
+            "name" : "hire_date",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "datetime",
+            "value" : ""
+          }
+        ],
+        "serialNumber" : 5,
+        "type" : "DatabaseQueryNode"
+      },
+      "id" : "EEGWlZG_0iqAXPi9Ku69z",
+      "position" : {
+        "x" : 1120,
+        "y" : 100
+      },
+      "type" : "DatabaseQueryNode"
+    },
+    {
+      "data" : {
+        "duplicateColumns" : [ ],
+        "error" : false,
+        "errorColumns" : [ ],
+        "errorStatement" : "",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "category" : "read_id",
+                "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_id",
+                "name" : "read_id",
+                "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+                "sourceNodeName" : "read_employee_1",
+                "type" : "integer"
+              },
+              {
+                "category" : "read_first_name",
+                "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_first_name",
+                "name" : "read_first_name",
+                "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+                "sourceNodeName" : "read_employee_1",
+                "type" : "string"
+              },
+              {
+                "category" : "read_last_name",
+                "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_last_name",
+                "name" : "read_last_name",
+                "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+                "sourceNodeName" : "read_employee_1",
+                "type" : "string"
+              },
+              {
+                "category" : "read_department",
+                "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_department",
+                "name" : "read_department",
+                "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+                "sourceNodeName" : "read_employee_1",
+                "type" : "string"
+              },
+              {
+                "category" : "read_salary",
+                "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_salary",
+                "name" : "read_salary",
+                "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+                "sourceNodeName" : "read_employee_1",
+                "type" : "double"
+              },
+              {
+                "category" : "DatabaseQuery",
+                "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_dbError",
+                "name" : "dbError",
+                "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+                "sourceNodeName" : "read_employee_1",
+                "type" : "string"
+              },
+              {
+                "category" : "headers",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_headers",
+                "name" : "headers",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "category" : "jwtClaims",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_jwtClaims",
+                "name" : "jwtClaims",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "category" : "queryParams",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_queryParams",
+                "name" : "queryParams",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "category" : "method",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_method",
+                "name" : "method",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "string",
+                "value" : "GET"
+              },
+              {
+                "category" : "url",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_url",
+                "name" : "url",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "string",
+                "value" : "bench/db-read"
+              },
+              {
+                "category" : "payload",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_payload",
+                "name" : "payload",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "columnName" : "emp_id",
+                "fieldId" : "f_emp_id",
+                "name" : "emp_id",
+                "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+                "sourceNodeName" : "set_bench_values_1",
+                "type" : "integer",
+                "value" : "1"
+              },
+              {
+                "columnName" : "first_name",
+                "fieldId" : "f_first_name",
+                "name" : "first_name",
+                "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+                "sourceNodeName" : "shape_values_1",
+                "type" : "string",
+                "value" : "bench"
+              },
+              {
+                "columnName" : "last_name",
+                "fieldId" : "f_last_name",
+                "name" : "last_name",
+                "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+                "sourceNodeName" : "shape_values_1",
+                "type" : "string",
+                "value" : "user"
+              },
+              {
+                "columnName" : "department",
+                "fieldId" : "f_department",
+                "name" : "department",
+                "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+                "sourceNodeName" : "shape_values_1",
+                "type" : "string",
+                "value" : "performance"
+              },
+              {
+                "columnName" : "salary",
+                "fieldId" : "f_salary",
+                "name" : "salary",
+                "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+                "sourceNodeName" : "set_bench_values_1",
+                "type" : "double",
+                "value" : "50000"
+              },
+              {
+                "columnName" : "hire_date",
+                "fieldId" : "f_hire_date",
+                "name" : "hire_date",
+                "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+                "sourceNodeName" : "set_bench_values_1",
+                "type" : "datetime",
+                "value" : ""
+              }
+            ],
+            "source" : {
+              "error" : false,
+              "errorColumns" : [ ],
+              "id" : "EEGWlZG_0iqAXPi9Ku69z",
+              "name" : "read_employee_1",
+              "schema" : { }
+            }
+          }
+        ],
+        "label" : "read_failed?_1",
+        "name" : "read failed?",
+        "nodeConfig" : {
+          "conditions" : [
+            {
+              "filterQuery" : "{{dbError}} IS NOT NULL",
+              "filters" : [
+                {
+                  "column" : "{{dbError}}",
+                  "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_dbError",
+                  "groupId" : 0,
+                  "id" : 0,
+                  "logic" : "AND",
+                  "operation" : "{column} IS NOT NULL",
+                  "parentId" : null,
+                  "type" : "string",
+                  "value" : "",
+                  "valueFormat" : "fixed"
+                }
+              ],
+              "id" : "read_failed",
+              "outputName" : "read failed"
+            }
+          ],
+          "elseName" : "ok",
+          "hasElse" : true,
+          "mode" : "if-else"
+        },
+        "nodeId" : "jSemvlBpjooN55ymmrYOB",
+        "outputData" : [
+          {
+            "category" : "read_id",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_id",
+            "name" : "read_id",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "integer"
+          },
+          {
+            "category" : "read_first_name",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_first_name",
+            "name" : "read_first_name",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "string"
+          },
+          {
+            "category" : "read_last_name",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_last_name",
+            "name" : "read_last_name",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "string"
+          },
+          {
+            "category" : "read_department",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_department",
+            "name" : "read_department",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "string"
+          },
+          {
+            "category" : "read_salary",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_salary",
+            "name" : "read_salary",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "double"
+          },
+          {
+            "category" : "DatabaseQuery",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_dbError",
+            "name" : "dbError",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "string"
+          },
+          {
+            "category" : "headers",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_headers",
+            "name" : "headers",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "jwtClaims",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_jwtClaims",
+            "name" : "jwtClaims",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "queryParams",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_queryParams",
+            "name" : "queryParams",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "method",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_method",
+            "name" : "method",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "string",
+            "value" : "GET"
+          },
+          {
+            "category" : "url",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_url",
+            "name" : "url",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "string",
+            "value" : "bench/db-read"
+          },
+          {
+            "category" : "payload",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_payload",
+            "name" : "payload",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "columnName" : "emp_id",
+            "fieldId" : "f_emp_id",
+            "name" : "emp_id",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "integer",
+            "value" : "1"
+          },
+          {
+            "columnName" : "first_name",
+            "fieldId" : "f_first_name",
+            "name" : "first_name",
+            "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+            "sourceNodeName" : "shape_values_1",
+            "type" : "string",
+            "value" : "bench"
+          },
+          {
+            "columnName" : "last_name",
+            "fieldId" : "f_last_name",
+            "name" : "last_name",
+            "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+            "sourceNodeName" : "shape_values_1",
+            "type" : "string",
+            "value" : "user"
+          },
+          {
+            "columnName" : "department",
+            "fieldId" : "f_department",
+            "name" : "department",
+            "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+            "sourceNodeName" : "shape_values_1",
+            "type" : "string",
+            "value" : "performance"
+          },
+          {
+            "columnName" : "salary",
+            "fieldId" : "f_salary",
+            "name" : "salary",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "double",
+            "value" : "50000"
+          },
+          {
+            "columnName" : "hire_date",
+            "fieldId" : "f_hire_date",
+            "name" : "hire_date",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "datetime",
+            "value" : ""
+          }
+        ],
+        "serialNumber" : 6,
+        "type" : "ConditionalNode"
+      },
+      "id" : "jSemvlBpjooN55ymmrYOB",
+      "position" : {
+        "x" : 1380,
+        "y" : 100
+      },
+      "type" : "ConditionalNode"
+    },
+    {
+      "data" : {
+        "duplicateColumns" : [ ],
+        "error" : false,
+        "errorColumns" : [ ],
+        "errorStatement" : "",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "category" : "read_id",
+                "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_id",
+                "name" : "read_id",
+                "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+                "sourceNodeName" : "read_employee_1",
+                "type" : "integer"
+              },
+              {
+                "category" : "read_first_name",
+                "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_first_name",
+                "name" : "read_first_name",
+                "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+                "sourceNodeName" : "read_employee_1",
+                "type" : "string"
+              },
+              {
+                "category" : "read_last_name",
+                "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_last_name",
+                "name" : "read_last_name",
+                "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+                "sourceNodeName" : "read_employee_1",
+                "type" : "string"
+              },
+              {
+                "category" : "read_department",
+                "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_department",
+                "name" : "read_department",
+                "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+                "sourceNodeName" : "read_employee_1",
+                "type" : "string"
+              },
+              {
+                "category" : "read_salary",
+                "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_salary",
+                "name" : "read_salary",
+                "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+                "sourceNodeName" : "read_employee_1",
+                "type" : "double"
+              },
+              {
+                "category" : "DatabaseQuery",
+                "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_dbError",
+                "name" : "dbError",
+                "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+                "sourceNodeName" : "read_employee_1",
+                "type" : "string"
+              },
+              {
+                "category" : "headers",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_headers",
+                "name" : "headers",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "category" : "jwtClaims",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_jwtClaims",
+                "name" : "jwtClaims",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "category" : "queryParams",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_queryParams",
+                "name" : "queryParams",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "category" : "method",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_method",
+                "name" : "method",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "string",
+                "value" : "GET"
+              },
+              {
+                "category" : "url",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_url",
+                "name" : "url",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "string",
+                "value" : "bench/db-read"
+              },
+              {
+                "category" : "payload",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_payload",
+                "name" : "payload",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "columnName" : "emp_id",
+                "fieldId" : "f_emp_id",
+                "name" : "emp_id",
+                "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+                "sourceNodeName" : "set_bench_values_1",
+                "type" : "integer",
+                "value" : "1"
+              },
+              {
+                "columnName" : "first_name",
+                "fieldId" : "f_first_name",
+                "name" : "first_name",
+                "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+                "sourceNodeName" : "shape_values_1",
+                "type" : "string",
+                "value" : "bench"
+              },
+              {
+                "columnName" : "last_name",
+                "fieldId" : "f_last_name",
+                "name" : "last_name",
+                "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+                "sourceNodeName" : "shape_values_1",
+                "type" : "string",
+                "value" : "user"
+              },
+              {
+                "columnName" : "department",
+                "fieldId" : "f_department",
+                "name" : "department",
+                "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+                "sourceNodeName" : "shape_values_1",
+                "type" : "string",
+                "value" : "performance"
+              },
+              {
+                "columnName" : "salary",
+                "fieldId" : "f_salary",
+                "name" : "salary",
+                "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+                "sourceNodeName" : "set_bench_values_1",
+                "type" : "double",
+                "value" : "50000"
+              },
+              {
+                "columnName" : "hire_date",
+                "fieldId" : "f_hire_date",
+                "name" : "hire_date",
+                "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+                "sourceNodeName" : "set_bench_values_1",
+                "type" : "datetime",
+                "value" : ""
+              }
+            ],
+            "source" : {
+              "error" : false,
+              "errorColumns" : [ ],
+              "id" : "jSemvlBpjooN55ymmrYOB",
+              "name" : "read_failed?_1",
+              "schema" : { }
+            }
+          }
+        ],
+        "label" : "database_error_1",
+        "name" : "database error",
+        "nodeConfig" : {
+          "errorJson" : "{\"error\":\"database step failed\"}",
+          "httpStatusCode" : "500",
+          "terminateFlow" : true
+        },
+        "nodeId" : "t_V7ZERDz3KftFPV7DHoD",
+        "outputData" : [
+          {
+            "category" : "read_id",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_id",
+            "name" : "read_id",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "integer"
+          },
+          {
+            "category" : "read_first_name",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_first_name",
+            "name" : "read_first_name",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "string"
+          },
+          {
+            "category" : "read_last_name",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_last_name",
+            "name" : "read_last_name",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "string"
+          },
+          {
+            "category" : "read_department",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_department",
+            "name" : "read_department",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "string"
+          },
+          {
+            "category" : "read_salary",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_salary",
+            "name" : "read_salary",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "double"
+          },
+          {
+            "category" : "DatabaseQuery",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_dbError",
+            "name" : "dbError",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "string"
+          },
+          {
+            "category" : "headers",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_headers",
+            "name" : "headers",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "jwtClaims",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_jwtClaims",
+            "name" : "jwtClaims",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "queryParams",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_queryParams",
+            "name" : "queryParams",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "method",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_method",
+            "name" : "method",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "string",
+            "value" : "GET"
+          },
+          {
+            "category" : "url",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_url",
+            "name" : "url",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "string",
+            "value" : "bench/db-read"
+          },
+          {
+            "category" : "payload",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_payload",
+            "name" : "payload",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "columnName" : "emp_id",
+            "fieldId" : "f_emp_id",
+            "name" : "emp_id",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "integer",
+            "value" : "1"
+          },
+          {
+            "columnName" : "first_name",
+            "fieldId" : "f_first_name",
+            "name" : "first_name",
+            "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+            "sourceNodeName" : "shape_values_1",
+            "type" : "string",
+            "value" : "bench"
+          },
+          {
+            "columnName" : "last_name",
+            "fieldId" : "f_last_name",
+            "name" : "last_name",
+            "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+            "sourceNodeName" : "shape_values_1",
+            "type" : "string",
+            "value" : "user"
+          },
+          {
+            "columnName" : "department",
+            "fieldId" : "f_department",
+            "name" : "department",
+            "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+            "sourceNodeName" : "shape_values_1",
+            "type" : "string",
+            "value" : "performance"
+          },
+          {
+            "columnName" : "salary",
+            "fieldId" : "f_salary",
+            "name" : "salary",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "double",
+            "value" : "50000"
+          },
+          {
+            "columnName" : "hire_date",
+            "fieldId" : "f_hire_date",
+            "name" : "hire_date",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "datetime",
+            "value" : ""
+          },
+          {
+            "category" : "ErrorOutput",
+            "fieldId" : "t_V7ZERDz3KftFPV7DHoD_error",
+            "name" : "error",
+            "sourceNodeId" : "t_V7ZERDz3KftFPV7DHoD",
+            "sourceNodeName" : "database_error_1",
+            "type" : "object",
+            "value" : "{\"error\":\"database step failed\"}"
+          },
+          {
+            "category" : "ErrorOutput",
+            "fieldId" : "t_V7ZERDz3KftFPV7DHoD_statusCode",
+            "name" : "statusCode",
+            "sourceNodeId" : "t_V7ZERDz3KftFPV7DHoD",
+            "sourceNodeName" : "database_error_1",
+            "type" : "integer",
+            "value" : "500"
+          }
+        ],
+        "serialNumber" : 7,
+        "type" : "ErrorNode"
+      },
+      "id" : "t_V7ZERDz3KftFPV7DHoD",
+      "position" : {
+        "x" : 1640,
+        "y" : 100
+      },
+      "type" : "ErrorNode"
+    },
+    {
+      "data" : {
+        "duplicateColumns" : [ ],
+        "error" : false,
+        "errorColumns" : [ ],
+        "errorStatement" : "",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "category" : "read_id",
+                "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_id",
+                "name" : "read_id",
+                "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+                "sourceNodeName" : "read_employee_1",
+                "type" : "integer"
+              },
+              {
+                "category" : "read_first_name",
+                "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_first_name",
+                "name" : "read_first_name",
+                "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+                "sourceNodeName" : "read_employee_1",
+                "type" : "string"
+              },
+              {
+                "category" : "read_last_name",
+                "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_last_name",
+                "name" : "read_last_name",
+                "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+                "sourceNodeName" : "read_employee_1",
+                "type" : "string"
+              },
+              {
+                "category" : "read_department",
+                "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_department",
+                "name" : "read_department",
+                "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+                "sourceNodeName" : "read_employee_1",
+                "type" : "string"
+              },
+              {
+                "category" : "read_salary",
+                "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_salary",
+                "name" : "read_salary",
+                "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+                "sourceNodeName" : "read_employee_1",
+                "type" : "double"
+              },
+              {
+                "category" : "DatabaseQuery",
+                "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_dbError",
+                "name" : "dbError",
+                "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+                "sourceNodeName" : "read_employee_1",
+                "type" : "string"
+              },
+              {
+                "category" : "headers",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_headers",
+                "name" : "headers",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "category" : "jwtClaims",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_jwtClaims",
+                "name" : "jwtClaims",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "category" : "queryParams",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_queryParams",
+                "name" : "queryParams",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "category" : "method",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_method",
+                "name" : "method",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "string",
+                "value" : "GET"
+              },
+              {
+                "category" : "url",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_url",
+                "name" : "url",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "string",
+                "value" : "bench/db-read"
+              },
+              {
+                "category" : "payload",
+                "fieldId" : "yHmiuyHCs6FyPsSy65UkX_payload",
+                "name" : "payload",
+                "schema" : { },
+                "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+                "sourceNodeName" : "start_1",
+                "type" : "json"
+              },
+              {
+                "columnName" : "emp_id",
+                "fieldId" : "f_emp_id",
+                "name" : "emp_id",
+                "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+                "sourceNodeName" : "set_bench_values_1",
+                "type" : "integer",
+                "value" : "1"
+              },
+              {
+                "columnName" : "first_name",
+                "fieldId" : "f_first_name",
+                "name" : "first_name",
+                "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+                "sourceNodeName" : "shape_values_1",
+                "type" : "string",
+                "value" : "bench"
+              },
+              {
+                "columnName" : "last_name",
+                "fieldId" : "f_last_name",
+                "name" : "last_name",
+                "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+                "sourceNodeName" : "shape_values_1",
+                "type" : "string",
+                "value" : "user"
+              },
+              {
+                "columnName" : "department",
+                "fieldId" : "f_department",
+                "name" : "department",
+                "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+                "sourceNodeName" : "shape_values_1",
+                "type" : "string",
+                "value" : "performance"
+              },
+              {
+                "columnName" : "salary",
+                "fieldId" : "f_salary",
+                "name" : "salary",
+                "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+                "sourceNodeName" : "set_bench_values_1",
+                "type" : "double",
+                "value" : "50000"
+              },
+              {
+                "columnName" : "hire_date",
+                "fieldId" : "f_hire_date",
+                "name" : "hire_date",
+                "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+                "sourceNodeName" : "set_bench_values_1",
+                "type" : "datetime",
+                "value" : ""
+              }
+            ],
+            "source" : {
+              "error" : false,
+              "errorColumns" : [ ],
+              "id" : "jSemvlBpjooN55ymmrYOB",
+              "name" : "read_failed?_1",
+              "schema" : { }
+            }
+          }
+        ],
+        "label" : "end_1",
+        "name" : "end",
+        "nodeConfig" : {
+          "contentType" : "application/json",
+          "httpStatusCode" : "200",
+          "responseBody" : "{\"status\":\"ok\"}",
+          "responseBodyMode" : "editor",
+          "responseMode" : "json",
+          "sendAllRowsAsArray" : false
+        },
+        "nodeId" : "GCjwJ9kyfm275pxuQgrnV",
+        "outputData" : [
+          {
+            "category" : "read_id",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_id",
+            "name" : "read_id",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "integer"
+          },
+          {
+            "category" : "read_first_name",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_first_name",
+            "name" : "read_first_name",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "string"
+          },
+          {
+            "category" : "read_last_name",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_last_name",
+            "name" : "read_last_name",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "string"
+          },
+          {
+            "category" : "read_department",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_department",
+            "name" : "read_department",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "string"
+          },
+          {
+            "category" : "read_salary",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_read_salary",
+            "name" : "read_salary",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "double"
+          },
+          {
+            "category" : "DatabaseQuery",
+            "fieldId" : "EEGWlZG_0iqAXPi9Ku69z_dbError",
+            "name" : "dbError",
+            "sourceNodeId" : "EEGWlZG_0iqAXPi9Ku69z",
+            "sourceNodeName" : "read_employee_1",
+            "type" : "string"
+          },
+          {
+            "category" : "headers",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_headers",
+            "name" : "headers",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "jwtClaims",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_jwtClaims",
+            "name" : "jwtClaims",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "queryParams",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_queryParams",
+            "name" : "queryParams",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "category" : "method",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_method",
+            "name" : "method",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "string",
+            "value" : "GET"
+          },
+          {
+            "category" : "url",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_url",
+            "name" : "url",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "string",
+            "value" : "bench/db-read"
+          },
+          {
+            "category" : "payload",
+            "fieldId" : "yHmiuyHCs6FyPsSy65UkX_payload",
+            "name" : "payload",
+            "schema" : { },
+            "sourceNodeId" : "yHmiuyHCs6FyPsSy65UkX",
+            "sourceNodeName" : "start_1",
+            "type" : "json"
+          },
+          {
+            "columnName" : "emp_id",
+            "fieldId" : "f_emp_id",
+            "name" : "emp_id",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "integer",
+            "value" : "1"
+          },
+          {
+            "columnName" : "first_name",
+            "fieldId" : "f_first_name",
+            "name" : "first_name",
+            "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+            "sourceNodeName" : "shape_values_1",
+            "type" : "string",
+            "value" : "bench"
+          },
+          {
+            "columnName" : "last_name",
+            "fieldId" : "f_last_name",
+            "name" : "last_name",
+            "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+            "sourceNodeName" : "shape_values_1",
+            "type" : "string",
+            "value" : "user"
+          },
+          {
+            "columnName" : "department",
+            "fieldId" : "f_department",
+            "name" : "department",
+            "sourceNodeId" : "DDqkSmPcDZeeETpqVcrLY",
+            "sourceNodeName" : "shape_values_1",
+            "type" : "string",
+            "value" : "performance"
+          },
+          {
+            "columnName" : "salary",
+            "fieldId" : "f_salary",
+            "name" : "salary",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "double",
+            "value" : "50000"
+          },
+          {
+            "columnName" : "hire_date",
+            "fieldId" : "f_hire_date",
+            "name" : "hire_date",
+            "sourceNodeId" : "adXwPGiYiuGTVIu0kJRGO",
+            "sourceNodeName" : "set_bench_values_1",
+            "type" : "datetime",
+            "value" : ""
+          }
+        ],
+        "serialNumber" : 8,
+        "type" : "SuccessNode"
+      },
+      "id" : "GCjwJ9kyfm275pxuQgrnV",
+      "position" : {
+        "x" : 1640,
+        "y" : 240
+      },
+      "type" : "SuccessNode"
+    }
+  ]
+}

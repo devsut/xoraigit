@@ -1,0 +1,15 @@
+{
+  "port" : 5432,
+  "uuid" : "1f5e6140-d316-4ec5-a482-d23dce7e8525",
+  "label" : "Postgres16Nov",
+  "sslMode" : "prefer",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "Postgres16Nov-PASSWORD-5fa3edea-adda-47b9-8b0f-d91947979c9a",
+  "username" : "Postgres16Nov-USERNAME-5c2185e1-3b5c-4079-a6ab-8c2d02d79b5f",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : true,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "3.109.211.22"
+}
