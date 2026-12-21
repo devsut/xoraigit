@@ -1,0 +1,51 @@
+{
+  "label" : "api_auth_inbound_goverend",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "INBOUND",
+  "apiConfig" : null,
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "HMAC",
+  "isVaultKey" : true,
+  "credentials" : [
+    {
+      "key" : "secret",
+      "value" : "adfdafftest-secret-9b2b4a2a-c88d-4ed7-980b-45690d052876",
+      "storeInVault" : true
+    },
+    {
+      "key" : "algorithm",
+      "value" : "HMAC_SHA256",
+      "storeInVault" : false
+    },
+    {
+      "key" : "secretEncoding",
+      "value" : "PLAIN",
+      "storeInVault" : false
+    },
+    {
+      "key" : "signatureEncoding",
+      "value" : "HEX",
+      "storeInVault" : false
+    },
+    {
+      "key" : "signatureHeaderName",
+      "value" : "adsfd",
+      "storeInVault" : false
+    },
+    {
+      "key" : "signaturePrefix",
+      "value" : "adfa",
+      "storeInVault" : false
+    },
+    {
+      "key" : "signingStringTemplate",
+      "value" : "thisisnotgoodpractive",
+      "storeInVault" : false
+    },
+    {
+      "key" : "timestampFormat",
+      "value" : "EPOCH_SECONDS",
+      "storeInVault" : false
+    }
+  ]
+}

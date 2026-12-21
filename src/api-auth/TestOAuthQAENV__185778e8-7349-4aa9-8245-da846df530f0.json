@@ -1,0 +1,70 @@
+{
+  "label" : "TestOAuthQAENV",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "OUTBOUND",
+  "apiConfig" : {
+    "url" : "env.OUTBOUND_USERNAME",
+    "method" : "POST",
+    "extendedProperties" : {
+      "clientId" : {
+        "key" : "clientId",
+        "value" : "clientId-5f2a7c56-290c-48a5-8828-9562757424f5",
+        "storeInVault" : true
+      },
+      "grandType" : {
+        "key" : "grandType",
+        "value" : "Client_credentials",
+        "storeInVault" : false
+      },
+      "passphrase" : {
+        "key" : "passphrase",
+        "value" : "env.QA_ENV_POSTGRES_USERNAME",
+        "storeInVault" : false
+      },
+      "privateKey" : {
+        "key" : "privateKey",
+        "value" : "env.QA_ENV_POSTGRES_USERNAME",
+        "storeInVault" : false
+      },
+      "certificate" : {
+        "key" : "certificate",
+        "value" : "env.QA_ENV_POSTGRES_USERNAME",
+        "storeInVault" : false
+      },
+      "tokenTTLinSec" : {
+        "key" : "tokenTTLinSec",
+        "value" : "3600",
+        "storeInVault" : false
+      },
+      "enablePrivateKey" : {
+        "key" : "enablePrivateKey",
+        "value" : "true",
+        "storeInVault" : false
+      },
+      "signingAlgorithm" : {
+        "key" : "signingAlgorithm",
+        "value" : "RS256",
+        "storeInVault" : false
+      },
+      "authenticationType" : {
+        "key" : "authenticationType",
+        "value" : "Client_assertion",
+        "storeInVault" : false
+      },
+      "clientAssertionType" : {
+        "key" : "clientAssertionType",
+        "value" : "urn:ietf:params:oauth:client-assertion-type:jwt-bearer",
+        "storeInVault" : false
+      },
+      "thumbprintHashAlgorithm" : {
+        "key" : "thumbprintHashAlgorithm",
+        "value" : "SHA-256",
+        "storeInVault" : false
+      }
+    }
+  },
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "OAUTH",
+  "isVaultKey" : false,
+  "credentials" : null
+}

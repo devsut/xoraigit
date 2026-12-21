@@ -1,0 +1,23 @@
+{
+  "label" : "ENVValdiatewithVault",
+  "vaultId" : "469b01cf-ee9e-45b9-a92c-8bbbc70fe2ce",
+  "authType" : "OUTBOUND",
+  "apiConfig" : {
+    "extendedProperties" : {
+      "password" : {
+        "key" : "password",
+        "value" : "Outbound_password",
+        "storeInVault" : true
+      },
+      "username" : {
+        "key" : "username",
+        "value" : "Outbound_username",
+        "storeInVault" : true
+      }
+    }
+  },
+  "vaultType" : "VAULT",
+  "authMethod" : "BASIC",
+  "isVaultKey" : false,
+  "credentials" : null
+}
