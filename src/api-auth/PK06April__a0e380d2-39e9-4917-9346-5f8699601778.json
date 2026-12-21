@@ -1,0 +1,26 @@
+{
+  "label" : "PK06April",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "INBOUND",
+  "apiConfig" : null,
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "PUBLIC_KEY",
+  "isVaultKey" : false,
+  "credentials" : [
+    {
+      "key" : "content",
+      "value" : "env.INBOUND_PK",
+      "storeInVault" : false
+    },
+    {
+      "key" : "issuers",
+      "value" : "Test",
+      "storeInVault" : false
+    },
+    {
+      "key" : "audience",
+      "value" : "Test",
+      "storeInVault" : false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "label" : "JWT06April",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "INBOUND",
+  "apiConfig" : null,
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "JWT",
+  "isVaultKey" : false,
+  "credentials" : [
+    {
+      "key" : "content",
+      "value" : "env.INBOUND_JWT",
+      "storeInVault" : false
+    },
+    {
+      "key" : "issuers",
+      "value" : "Testr",
+      "storeInVault" : false
+    }
+  ]
+}

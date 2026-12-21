@@ -1,0 +1,50 @@
+{
+  "label" : "Basix03April",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "OUTBOUND",
+  "apiConfig" : {
+    "extendedProperties" : {
+      "headers" : [
+        {
+          "key" : "Key",
+          "value" : "env.OUTBOUND_USERNAME",
+          "storeInVault" : false
+        }
+      ],
+      "payload" : [
+        {
+          "key" : "username",
+          "value" : "env.OUTBOUND_USERNAME",
+          "storeInVault" : false
+        },
+        {
+          "key" : "password",
+          "value" : "env.OUTBOUND_PASSWORD",
+          "storeInVault" : false
+        }
+      ],
+      "password" : {
+        "key" : "password",
+        "value" : "env.OUTBOUND_PASSWORD",
+        "storeInVault" : false
+      },
+      "username" : {
+        "key" : "username",
+        "value" : "env.OUTBOUND_USERNAME",
+        "storeInVault" : false
+      },
+      "authHeaders" : [
+        {
+          "key" : "Token",
+          "value" : "auth",
+          "prefix" : null,
+          "storeInVault" : true
+        }
+      ]
+    }
+  },
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "BASIC",
+  "isVaultKey" : true,
+  "credentials" : null
+}

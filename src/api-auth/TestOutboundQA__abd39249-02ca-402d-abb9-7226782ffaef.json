@@ -1,0 +1,23 @@
+{
+  "label" : "TestOutboundQA",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "OUTBOUND",
+  "apiConfig" : {
+    "extendedProperties" : {
+      "password" : {
+        "key" : "password",
+        "value" : "password-3a350204-ce6f-453e-ac60-9c7035a25ad6",
+        "storeInVault" : true
+      },
+      "username" : {
+        "key" : "username",
+        "value" : "username-9b286b08-0fa3-4a67-af36-2dea134fa257",
+        "storeInVault" : true
+      }
+    }
+  },
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "BASIC",
+  "isVaultKey" : false,
+  "credentials" : null
+}

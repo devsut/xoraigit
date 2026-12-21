@@ -1,0 +1,30 @@
+{
+  "label" : "Basic24March",
+  "vaultId" : "fbd53420-a249-476b-9fa8-f1c335aec2b5",
+  "authType" : "OUTBOUND",
+  "apiConfig" : {
+    "extendedProperties" : {
+      "payload" : [
+        {
+          "key" : "username",
+          "value" : "Outbound_password",
+          "storeInVault" : false
+        }
+      ],
+      "password" : {
+        "key" : "password",
+        "value" : "Outbound_password",
+        "storeInVault" : true
+      },
+      "username" : {
+        "key" : "username",
+        "value" : "Outbound_username",
+        "storeInVault" : true
+      }
+    }
+  },
+  "vaultType" : "VAULT",
+  "authMethod" : "BASIC",
+  "isVaultKey" : true,
+  "credentials" : null
+}

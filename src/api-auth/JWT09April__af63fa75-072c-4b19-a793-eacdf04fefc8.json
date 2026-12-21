@@ -1,0 +1,31 @@
+{
+  "label" : "JWT09April",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "OUTBOUND",
+  "apiConfig" : {
+    "url" : "env.OUTBOUND_USERNAME",
+    "method" : "POST",
+    "extendedProperties" : {
+      "headers" : [ ],
+      "payload" : [
+        {
+          "key" : "user",
+          "value" : "env.OUTBOUND_USERNAME",
+          "storeInVault" : false
+        },
+        {
+          "key" : "pass",
+          "value" : "env.OUTBOUND_PASSWORD",
+          "storeInVault" : false
+        }
+      ],
+      "authHeaders" : [ ],
+      "queryParams" : [ ],
+      "responseKeys" : [ ]
+    }
+  },
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "JWT",
+  "isVaultKey" : true,
+  "credentials" : null
+}

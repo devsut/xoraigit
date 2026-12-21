@@ -1,0 +1,16 @@
+{
+  "label" : "revert_v2",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "INBOUND",
+  "apiConfig" : null,
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "JWT",
+  "isVaultKey" : false,
+  "credentials" : [
+    {
+      "key" : "content",
+      "value" : "revert-v2-content-53740faf-8a3e-4693-8271-2b47a176c41c",
+      "storeInVault" : true
+    }
+  ]
+}

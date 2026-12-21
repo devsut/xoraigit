@@ -1,0 +1,21 @@
+{
+  "label" : "PK08April",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "INBOUND",
+  "apiConfig" : null,
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "PUBLIC_KEY",
+  "isVaultKey" : false,
+  "credentials" : [
+    {
+      "key" : "content",
+      "value" : "PK08April-content-e44aaa44-8f29-4598-82f6-745ecf9dc02c",
+      "storeInVault" : true
+    },
+    {
+      "key" : "issuers",
+      "value" : "Test",
+      "storeInVault" : false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "label" : "pR-dupcheck",
+  "vaultId" : "ba6a2019-a9e3-43be-9c9a-78cd4582ad90",
+  "authType" : "INBOUND",
+  "apiConfig" : null,
+  "vaultType" : "VAULT",
+  "authMethod" : "PUBLIC_KEY",
+  "isVaultKey" : false,
+  "credentials" : [
+    {
+      "key" : "content",
+      "value" : "env.INBOUND_PK",
+      "storeInVault" : false
+    },
+    {
+      "key" : "issuers",
+      "value" : "oidc",
+      "storeInVault" : false
+    },
+    {
+      "key" : "audience",
+      "value" : "eifc",
+      "storeInVault" : false
+    }
+  ]
+}

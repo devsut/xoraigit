@@ -1,0 +1,45 @@
+{
+  "label" : "Basic23March",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "OUTBOUND",
+  "apiConfig" : {
+    "extendedProperties" : {
+      "headers" : [
+        {
+          "key" : "HKey",
+          "value" : "env.QA_ENV_POSTGRES_URL",
+          "storeInVault" : false
+        }
+      ],
+      "payload" : [
+        {
+          "key" : "Claims",
+          "value" : "env.QA_INBOUND_JWTTOKEN",
+          "storeInVault" : false
+        }
+      ],
+      "password" : {
+        "key" : "password",
+        "value" : "env.QA_ENV_POSTGRES_PASSWORD",
+        "storeInVault" : false
+      },
+      "username" : {
+        "key" : "username",
+        "value" : "env.QA_ENV_POSTGRES_USERNAME",
+        "storeInVault" : false
+      },
+      "authHeaders" : [
+        {
+          "key" : "HApiRequest",
+          "value" : "env.QA_INBOUND_PUBLICKEY",
+          "prefix" : null,
+          "storeInVault" : false
+        }
+      ]
+    }
+  },
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "BASIC",
+  "isVaultKey" : true,
+  "credentials" : null
+}

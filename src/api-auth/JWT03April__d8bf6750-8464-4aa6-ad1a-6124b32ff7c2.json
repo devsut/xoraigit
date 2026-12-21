@@ -1,0 +1,31 @@
+{
+  "label" : "JWT03April",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "OUTBOUND",
+  "apiConfig" : {
+    "url" : "https://agentic-mock.xorai.com/generate",
+    "method" : "POST",
+    "extendedProperties" : {
+      "headers" : [ ],
+      "payload" : [
+        {
+          "key" : "username",
+          "value" : "env.OUTBOUND_USERNAME",
+          "storeInVault" : false
+        },
+        {
+          "key" : "password",
+          "value" : "env.OUTBOUND_PASSWORD",
+          "storeInVault" : false
+        }
+      ],
+      "authHeaders" : [ ],
+      "queryParams" : [ ],
+      "responseKeys" : [ ]
+    }
+  },
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "JWT",
+  "isVaultKey" : true,
+  "credentials" : null
+}
