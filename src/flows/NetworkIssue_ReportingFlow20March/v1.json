@@ -1,0 +1,4552 @@
+{
+  "edges" : [
+    {
+      "id" : "2GSdNMsUVqX0WhE3yEwbf",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "KIuh-XPrRTf45R9c2UVTa",
+      "target" : "gCtCvmflVnR-wRz3z0uui",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "Vqa0oGYfx2MPvZDZjZ9dB",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "gCtCvmflVnR-wRz3z0uui",
+      "target" : "7HZbW4NmrpERWVGAo8zyk",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "yzbmRA5qT5vNLibM6TMe5",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "7HZbW4NmrpERWVGAo8zyk",
+      "target" : "XIAjK-uBeK0gErrQsbHD4",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "lwIXLBmacNf1VRyWVinnQ",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "XIAjK-uBeK0gErrQsbHD4",
+      "target" : "TGzoaa5kvPGVZFgYEJO7a",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "-Z_I5kojBqG66Pu8NqGmA",
+      "data" : {
+        "conditionId" : "WA2Ze32Z3oDoW9-6XtbfO",
+        "isUnassigned" : false
+      },
+      "type" : "conditional",
+      "label" : "1. issue type",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "TGzoaa5kvPGVZFgYEJO7a",
+      "target" : "kPQzlKuZuTEhOywOVEUOK",
+      "animated" : false,
+      "selected" : false,
+      "sourceHandle" : "WA2Ze32Z3oDoW9-6XtbfO",
+      "targetHandle" : null
+    },
+    {
+      "id" : "WzKsBQ06xcEvVdd3wg_yJ",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "kPQzlKuZuTEhOywOVEUOK",
+      "target" : "woX_wRkX42paeIbRxola1",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "HcHVIDHbPgZybzXjoE5-q",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "kPQzlKuZuTEhOywOVEUOK",
+      "target" : "leTw72Ya74xunHGduF-Ca",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "szMRcyY5qesMUXbr0yF78",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "woX_wRkX42paeIbRxola1",
+      "target" : "oJbGk-j2iYz5IfUARurWU",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "Gai3mHfAkBwy4iJ4Yqost",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "oJbGk-j2iYz5IfUARurWU",
+      "target" : "leTw72Ya74xunHGduF-Ca",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "mBMJwPqAkFz7TRVzK_7Wg",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "leTw72Ya74xunHGduF-Ca",
+      "target" : "vy9xgqXOKiUqm2wdBrVFd",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "EHx5y3TN8_Q8Wo6qBgmXx",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "vy9xgqXOKiUqm2wdBrVFd",
+      "target" : "TRIrVckfPtlVNy4LfUBaq",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : "http-response-input"
+    },
+    {
+      "id" : "NH8DqqZu2Vd2sUqZUuoSs",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "vy9xgqXOKiUqm2wdBrVFd",
+      "target" : "p5cXglvIfFaqowJ1G6_EP",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "9nxy0GE0oK7R_pgpU_dzl",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "p5cXglvIfFaqowJ1G6_EP",
+      "target" : "mqQWN3nlb7BDK_99l_tUN",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : "http-response-input"
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "KIuh-XPrRTf45R9c2UVTa",
+      "data" : {
+        "name" : "Web API",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "web_api_1",
+        "nodeId" : "KIuh-XPrRTf45R9c2UVTa",
+        "createdAt" : "2026-03-20T09:25:40.013Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : { },
+          "apiInfo" : {
+            "url" : "reportIssue20March",
+            "method" : "POST",
+            "headers" : [ ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "reportIssue20March",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "YPLdICJqn5giBRMJPkzJ3"
+                }
+              ],
+              "fieldId" : "CcB4551unFtIfTiTJPMHQ"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [ ],
+            "originMethod" : "POST",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : { },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "authenticationId" : "",
+            "isPathValidating" : false,
+            "originQueryParams" : [ ]
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "KIuh-XPrRTf45R9c2UVTa_headers",
+            "category" : "headers",
+            "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "KIuh-XPrRTf45R9c2UVTa_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "KIuh-XPrRTf45R9c2UVTa_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "KIuh-XPrRTf45R9c2UVTa_method",
+            "category" : "method",
+            "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "reportIssue20March",
+            "schema" : { },
+            "fieldId" : "KIuh-XPrRTf45R9c2UVTa_url",
+            "category" : "url",
+            "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "KIuh-XPrRTf45R9c2UVTa_payload",
+            "category" : "payload",
+            "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 79.48717948717947,
+        "y" : 173.07692307692307
+      },
+      "selected" : false
+    },
+    {
+      "id" : "gCtCvmflVnR-wRz3z0uui",
+      "data" : {
+        "name" : "Json Extract",
+        "note" : "",
+        "type" : "JsonExtract",
+        "error" : false,
+        "label" : "json_extract_1",
+        "nodeId" : "gCtCvmflVnR-wRz3z0uui",
+        "createdAt" : "2026-03-20T09:28:41.455Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "KIuh-XPrRTf45R9c2UVTa_headers",
+                "category" : "headers",
+                "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "KIuh-XPrRTf45R9c2UVTa_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "KIuh-XPrRTf45R9c2UVTa_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "KIuh-XPrRTf45R9c2UVTa_method",
+                "category" : "method",
+                "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "reportIssue20March",
+                "schema" : { },
+                "fieldId" : "KIuh-XPrRTf45R9c2UVTa_url",
+                "category" : "url",
+                "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "KIuh-XPrRTf45R9c2UVTa_payload",
+                "category" : "payload",
+                "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "KIuh-XPrRTf45R9c2UVTa",
+              "name" : "web_api_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "jsonExtractConfig" : [
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "user_id",
+              "outputColumn" : "User_id",
+              "columnFieldId" : "KIuh-XPrRTf45R9c2UVTa_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "issue_type",
+              "outputColumn" : "Issue_type",
+              "columnFieldId" : "KIuh-XPrRTf45R9c2UVTa_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "c7R8lleIjiogKiPegStG8",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "latitude",
+              "outputColumn" : "Latitude",
+              "columnFieldId" : "KIuh-XPrRTf45R9c2UVTa_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "longitude",
+              "outputColumn" : "Longitude",
+              "columnFieldId" : "KIuh-XPrRTf45R9c2UVTa_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "description",
+              "outputColumn" : "Description",
+              "columnFieldId" : "KIuh-XPrRTf45R9c2UVTa_payload"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "KIuh-XPrRTf45R9c2UVTa_headers",
+            "category" : "headers",
+            "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "KIuh-XPrRTf45R9c2UVTa_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "KIuh-XPrRTf45R9c2UVTa_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "KIuh-XPrRTf45R9c2UVTa_method",
+            "category" : "method",
+            "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "reportIssue20March",
+            "schema" : { },
+            "fieldId" : "KIuh-XPrRTf45R9c2UVTa_url",
+            "category" : "url",
+            "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "KIuh-XPrRTf45R9c2UVTa_payload",
+            "category" : "payload",
+            "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Issue_type",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+            "category" : "Issue_type",
+            "jsonQuery" : "issue_type",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Latitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "c7R8lleIjiogKiPegStG8",
+            "category" : "Latitude",
+            "jsonQuery" : "latitude",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Longitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+            "category" : "Longitude",
+            "jsonQuery" : "longitude",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Description",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+            "category" : "Description",
+            "jsonQuery" : "description",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : ""
+      },
+      "type" : "JsonExtract",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 136
+      },
+      "position" : {
+        "x" : 170.51282051282053,
+        "y" : 364.10256410256414
+      },
+      "selected" : false
+    },
+    {
+      "id" : "7HZbW4NmrpERWVGAo8zyk",
+      "data" : {
+        "name" : "Validation",
+        "note" : "",
+        "type" : "ValidationNode",
+        "error" : false,
+        "label" : "validation_1",
+        "nodeId" : "7HZbW4NmrpERWVGAo8zyk",
+        "createdAt" : "2026-03-20T09:30:52.799Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "KIuh-XPrRTf45R9c2UVTa_headers",
+                "category" : "headers",
+                "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "KIuh-XPrRTf45R9c2UVTa_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "KIuh-XPrRTf45R9c2UVTa_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "KIuh-XPrRTf45R9c2UVTa_method",
+                "category" : "method",
+                "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "reportIssue20March",
+                "schema" : { },
+                "fieldId" : "KIuh-XPrRTf45R9c2UVTa_url",
+                "category" : "url",
+                "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "KIuh-XPrRTf45R9c2UVTa_payload",
+                "category" : "payload",
+                "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Issue_type",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+                "category" : "Issue_type",
+                "jsonQuery" : "issue_type",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Latitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "c7R8lleIjiogKiPegStG8",
+                "category" : "Latitude",
+                "jsonQuery" : "latitude",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Longitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+                "category" : "Longitude",
+                "jsonQuery" : "longitude",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Description",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+                "category" : "Description",
+                "jsonQuery" : "description",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              }
+            ],
+            "source" : {
+              "id" : "gCtCvmflVnR-wRz3z0uui",
+              "name" : "json_extract_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "validations" : [
+            {
+              "id" : "hV5zbAUPkjRBc0ytkTuaP",
+              "type" : "string",
+              "column" : "{{User_id}}",
+              "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+              "jsonSchema" : null,
+              "operations" : "isNotEmptyString",
+              "errorSchema" : "{\n    \"error\":\"requied|numeric\"\n}",
+              "outputColumn" : "useriderror"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "KIuh-XPrRTf45R9c2UVTa_headers",
+            "category" : "headers",
+            "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "KIuh-XPrRTf45R9c2UVTa_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "KIuh-XPrRTf45R9c2UVTa_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "KIuh-XPrRTf45R9c2UVTa_method",
+            "category" : "method",
+            "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "reportIssue20March",
+            "schema" : { },
+            "fieldId" : "KIuh-XPrRTf45R9c2UVTa_url",
+            "category" : "url",
+            "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "KIuh-XPrRTf45R9c2UVTa_payload",
+            "category" : "payload",
+            "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Issue_type",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+            "category" : "Issue_type",
+            "jsonQuery" : "issue_type",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Latitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "c7R8lleIjiogKiPegStG8",
+            "category" : "Latitude",
+            "jsonQuery" : "latitude",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Longitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+            "category" : "Longitude",
+            "jsonQuery" : "longitude",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Description",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+            "category" : "Description",
+            "jsonQuery" : "description",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "useriderror",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+            "category" : "useriderror",
+            "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+            "sourceNodeName" : "validation_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : ""
+      },
+      "type" : "ValidationNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 146.15384615384616,
+        "y" : 575.6410256410256
+      },
+      "selected" : false
+    },
+    {
+      "id" : "XIAjK-uBeK0gErrQsbHD4",
+      "data" : {
+        "name" : "Filter",
+        "note" : "",
+        "type" : "FilterNode",
+        "error" : false,
+        "label" : "filter_1",
+        "nodeId" : "XIAjK-uBeK0gErrQsbHD4",
+        "createdAt" : "2026-03-20T09:33:32.419Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "KIuh-XPrRTf45R9c2UVTa_headers",
+                "category" : "headers",
+                "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "KIuh-XPrRTf45R9c2UVTa_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "KIuh-XPrRTf45R9c2UVTa_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "KIuh-XPrRTf45R9c2UVTa_method",
+                "category" : "method",
+                "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "reportIssue20March",
+                "schema" : { },
+                "fieldId" : "KIuh-XPrRTf45R9c2UVTa_url",
+                "category" : "url",
+                "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "KIuh-XPrRTf45R9c2UVTa_payload",
+                "category" : "payload",
+                "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Issue_type",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+                "category" : "Issue_type",
+                "jsonQuery" : "issue_type",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Latitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "c7R8lleIjiogKiPegStG8",
+                "category" : "Latitude",
+                "jsonQuery" : "latitude",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Longitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+                "category" : "Longitude",
+                "jsonQuery" : "longitude",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Description",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+                "category" : "Description",
+                "jsonQuery" : "description",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "useriderror",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+                "category" : "useriderror",
+                "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+                "sourceNodeName" : "validation_1"
+              }
+            ],
+            "source" : {
+              "id" : "7HZbW4NmrpERWVGAo8zyk",
+              "name" : "validation_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "rowFilters" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "filterQuery" : "",
+          "filteredData" : [
+            {
+              "name" : "User_id",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+              "category" : "User_id",
+              "jsonQuery" : "user_id",
+              "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "Issue_type",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+              "category" : "Issue_type",
+              "jsonQuery" : "issue_type",
+              "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "Latitude",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "c7R8lleIjiogKiPegStG8",
+              "category" : "Latitude",
+              "jsonQuery" : "latitude",
+              "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "Longitude",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+              "category" : "Longitude",
+              "jsonQuery" : "longitude",
+              "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "Description",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+              "category" : "Description",
+              "jsonQuery" : "description",
+              "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "useriderror",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+              "category" : "useriderror",
+              "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+              "sourceNodeName" : "validation_1"
+            }
+          ],
+          "unFilteredData" : [
+            {
+              "name" : "headers",
+              "type" : "object",
+              "schema" : { },
+              "fieldId" : "KIuh-XPrRTf45R9c2UVTa_headers",
+              "category" : "headers",
+              "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "jwtClaims",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "KIuh-XPrRTf45R9c2UVTa_jwtClaims",
+              "category" : "jwtClaims",
+              "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "queryParams",
+              "type" : "object",
+              "schema" : { },
+              "fieldId" : "KIuh-XPrRTf45R9c2UVTa_queryParams",
+              "category" : "queryParams",
+              "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "method",
+              "type" : "string",
+              "value" : "POST",
+              "schema" : { },
+              "fieldId" : "KIuh-XPrRTf45R9c2UVTa_method",
+              "category" : "method",
+              "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "url",
+              "type" : "string",
+              "value" : "reportIssue20March",
+              "schema" : { },
+              "fieldId" : "KIuh-XPrRTf45R9c2UVTa_url",
+              "category" : "url",
+              "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "payload",
+              "type" : "object",
+              "schema" : { },
+              "fieldId" : "KIuh-XPrRTf45R9c2UVTa_payload",
+              "category" : "payload",
+              "sourceNodeId" : "KIuh-XPrRTf45R9c2UVTa",
+              "sourceNodeName" : "web_api_1"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Issue_type",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+            "category" : "Issue_type",
+            "jsonQuery" : "issue_type",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Latitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "c7R8lleIjiogKiPegStG8",
+            "category" : "Latitude",
+            "jsonQuery" : "latitude",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Longitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+            "category" : "Longitude",
+            "jsonQuery" : "longitude",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Description",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+            "category" : "Description",
+            "jsonQuery" : "description",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "useriderror",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+            "category" : "useriderror",
+            "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+            "sourceNodeName" : "validation_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 4,
+        "errorStatement" : ""
+      },
+      "type" : "FilterNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 110.25641025641025,
+        "y" : 747.4358974358973
+      },
+      "selected" : false
+    },
+    {
+      "id" : "TGzoaa5kvPGVZFgYEJO7a",
+      "data" : {
+        "name" : "Conditional",
+        "note" : "",
+        "type" : "ConditionalNode",
+        "error" : false,
+        "label" : "conditional_1",
+        "nodeId" : "TGzoaa5kvPGVZFgYEJO7a",
+        "createdAt" : "2026-03-20T09:34:13.794Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Issue_type",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+                "category" : "Issue_type",
+                "jsonQuery" : "issue_type",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Latitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "c7R8lleIjiogKiPegStG8",
+                "category" : "Latitude",
+                "jsonQuery" : "latitude",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Longitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+                "category" : "Longitude",
+                "jsonQuery" : "longitude",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Description",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+                "category" : "Description",
+                "jsonQuery" : "description",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "useriderror",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+                "category" : "useriderror",
+                "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+                "sourceNodeName" : "validation_1"
+              }
+            ],
+            "source" : {
+              "id" : "XIAjK-uBeK0gErrQsbHD4",
+              "name" : "filter_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "mode" : "if-else",
+          "hasElse" : false,
+          "conditions" : [
+            {
+              "id" : "WA2Ze32Z3oDoW9-6XtbfO",
+              "filters" : [
+                {
+                  "id" : 0,
+                  "type" : "string",
+                  "logic" : "AND",
+                  "value" : "'NO_NETWORK', 'SLOW_INTERNET'",
+                  "column" : "{{Issue_type}}",
+                  "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+                  "groupId" : 0,
+                  "parentId" : null,
+                  "operation" : "{column} IN ({value})",
+                  "valueFormat" : "fixed",
+                  "valueFieldId" : ""
+                }
+              ],
+              "outputName" : "issue type",
+              "filterQuery" : "{{Issue_type}} IN ('NO_NETWORK', 'SLOW_INTERNET')"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Issue_type",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+            "category" : "Issue_type",
+            "jsonQuery" : "issue_type",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Latitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "c7R8lleIjiogKiPegStG8",
+            "category" : "Latitude",
+            "jsonQuery" : "latitude",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Longitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+            "category" : "Longitude",
+            "jsonQuery" : "longitude",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Description",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+            "category" : "Description",
+            "jsonQuery" : "description",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "useriderror",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+            "category" : "useriderror",
+            "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+            "sourceNodeName" : "validation_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 5,
+        "errorStatement" : ""
+      },
+      "type" : "ConditionalNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 88.46153846153845,
+        "y" : 911.5384615384615
+      },
+      "selected" : true
+    },
+    {
+      "id" : "kPQzlKuZuTEhOywOVEUOK",
+      "data" : {
+        "name" : "Database Insert",
+        "note" : "",
+        "type" : "DatabaseInsertNode",
+        "error" : false,
+        "label" : "database_insert_1",
+        "nodeId" : "kPQzlKuZuTEhOywOVEUOK",
+        "createdAt" : "2026-03-20T09:39:40.372Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Issue_type",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+                "category" : "Issue_type",
+                "jsonQuery" : "issue_type",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Latitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "c7R8lleIjiogKiPegStG8",
+                "category" : "Latitude",
+                "jsonQuery" : "latitude",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Longitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+                "category" : "Longitude",
+                "jsonQuery" : "longitude",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Description",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+                "category" : "Description",
+                "jsonQuery" : "description",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "useriderror",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+                "category" : "useriderror",
+                "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+                "sourceNodeName" : "validation_1"
+              }
+            ],
+            "source" : {
+              "id" : "TGzoaa5kvPGVZFgYEJO7a",
+              "name" : "conditional_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "upsert" : false,
+          "columns" : [
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "ticket_id",
+              "primaryKey" : true,
+              "valueFormat" : "fixed",
+              "autoGenerated" : true,
+              "columnDataType" : "serial",
+              "isNonUpdatable" : false,
+              "autoIncremented" : true
+            },
+            {
+              "value" : "{{User_id}}",
+              "enabled" : true,
+              "dataType" : "integer",
+              "nullable" : false,
+              "columnName" : "user_id",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "valueFieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+              "autoGenerated" : false,
+              "columnDataType" : "int4",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "value" : "{{Issue_type}}",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "issue_type",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "valueFieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "value" : "{{Latitude}}",
+              "enabled" : true,
+              "dataType" : "double",
+              "nullable" : false,
+              "columnName" : "latitude",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "valueFieldId" : "c7R8lleIjiogKiPegStG8",
+              "autoGenerated" : false,
+              "columnDataType" : "numeric",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "value" : "{{Longitude}}",
+              "enabled" : true,
+              "dataType" : "double",
+              "nullable" : false,
+              "columnName" : "longitude",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "valueFieldId" : "euxnokkcRFIZzXtXiCVuY",
+              "autoGenerated" : false,
+              "columnDataType" : "numeric",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "value" : "{{Description}}",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "description",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "valueFieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "value" : "CREATED",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "status",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : false,
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "created_at",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            }
+          ],
+          "timeout" : "10000",
+          "tableName" : "network_tickets",
+          "sourceType" : "POSTGRES",
+          "tableSchema" : [
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "ticket_id",
+              "primaryKey" : true,
+              "defaultValue" : "nextval('network_tickets_ticket_id_seq'::regclass)",
+              "autoGenerated" : true,
+              "columnDataType" : "serial",
+              "isNonUpdatable" : false,
+              "autoIncremented" : true
+            },
+            {
+              "dataType" : "integer",
+              "nullable" : false,
+              "columnName" : "user_id",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "int4",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "issue_type",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "double",
+              "nullable" : false,
+              "columnName" : "latitude",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "numeric",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "double",
+              "nullable" : false,
+              "columnName" : "longitude",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "numeric",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "description",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "status",
+              "primaryKey" : false,
+              "defaultValue" : "'CREATED'::character varying",
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "created_at",
+              "primaryKey" : false,
+              "defaultValue" : "CURRENT_TIMESTAMP",
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            }
+          ],
+          "useSqlQuery" : false,
+          "connectionId" : "f3139ecc-a443-4d4e-8494-68da2f14acf0",
+          "databaseName" : "telecom",
+          "connectionLabel" : "Postgres18March12"
+        },
+        "outputData" : [
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Issue_type",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+            "category" : "Issue_type",
+            "jsonQuery" : "issue_type",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Latitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "c7R8lleIjiogKiPegStG8",
+            "category" : "Latitude",
+            "jsonQuery" : "latitude",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Longitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+            "category" : "Longitude",
+            "jsonQuery" : "longitude",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Description",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+            "category" : "Description",
+            "jsonQuery" : "description",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "useriderror",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+            "category" : "useriderror",
+            "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "kPQzlKuZuTEhOywOVEUOK_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "ticket_id",
+            "type" : "string",
+            "fieldId" : "kPQzlKuZuTEhOywOVEUOK_ticket_id",
+            "category" : "Autoincremented",
+            "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "ticket_id",
+            "type" : "string",
+            "fieldId" : "kPQzlKuZuTEhOywOVEUOK_ticket_id",
+            "category" : "PrimaryKeyAndAutoGenerated",
+            "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+            "sourceNodeName" : "database_insert_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 6,
+        "errorStatement" : ""
+      },
+      "type" : "DatabaseInsertNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 189,
+        "height" : 202
+      },
+      "position" : {
+        "x" : 401.2820512820513,
+        "y" : 907.6923076923076
+      },
+      "selected" : false
+    },
+    {
+      "id" : "woX_wRkX42paeIbRxola1",
+      "data" : {
+        "name" : "JSON Builder",
+        "note" : "",
+        "type" : "JsonTransformerNode",
+        "error" : false,
+        "label" : "json_builder_1",
+        "nodeId" : "woX_wRkX42paeIbRxola1",
+        "createdAt" : "2026-03-20T09:44:26.167Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Issue_type",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+                "category" : "Issue_type",
+                "jsonQuery" : "issue_type",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Latitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "c7R8lleIjiogKiPegStG8",
+                "category" : "Latitude",
+                "jsonQuery" : "latitude",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Longitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+                "category" : "Longitude",
+                "jsonQuery" : "longitude",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Description",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+                "category" : "Description",
+                "jsonQuery" : "description",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "useriderror",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+                "category" : "useriderror",
+                "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "insertedRowCount",
+                "type" : "integer",
+                "fieldId" : "kPQzlKuZuTEhOywOVEUOK_insertedRowCount",
+                "category" : "DatabaseInsert",
+                "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "ticket_id",
+                "type" : "string",
+                "fieldId" : "kPQzlKuZuTEhOywOVEUOK_ticket_id",
+                "category" : "Autoincremented",
+                "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "ticket_id",
+                "type" : "string",
+                "fieldId" : "kPQzlKuZuTEhOywOVEUOK_ticket_id",
+                "category" : "PrimaryKeyAndAutoGenerated",
+                "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+                "sourceNodeName" : "database_insert_1"
+              }
+            ],
+            "source" : {
+              "id" : "kPQzlKuZuTEhOywOVEUOK",
+              "name" : "database_insert_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "json" : "{\n  \"status\": \"SUCCESS\",\n  \"message\": \"Tower status fetched successfully\",\n  \"data\": {\n    \"location\": {\n      \"latitude\": 22.3072,\n      \"longitude\": 73.1812\n    },\n    \"tower\": {\n      \"status\": \"DOWN\",\n      \"signal_strength\": \"LOW\",\n      \"nearest_tower_id\": \"TWR_4521\"\n    },\n    \"checked_at\": \"2026-03-20T19:30:00Z\"\n  }\n}",
+          "columnId" : "u5vwkuuw6rlgVAps-xo4K",
+          "columnName" : "APIResponseBuilder",
+          "removeNull" : false
+        },
+        "outputData" : [
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Issue_type",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+            "category" : "Issue_type",
+            "jsonQuery" : "issue_type",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Latitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "c7R8lleIjiogKiPegStG8",
+            "category" : "Latitude",
+            "jsonQuery" : "latitude",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Longitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+            "category" : "Longitude",
+            "jsonQuery" : "longitude",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Description",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+            "category" : "Description",
+            "jsonQuery" : "description",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "useriderror",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+            "category" : "useriderror",
+            "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "kPQzlKuZuTEhOywOVEUOK_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "ticket_id",
+            "type" : "string",
+            "fieldId" : "kPQzlKuZuTEhOywOVEUOK_ticket_id",
+            "category" : "Autoincremented",
+            "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "ticket_id",
+            "type" : "string",
+            "fieldId" : "kPQzlKuZuTEhOywOVEUOK_ticket_id",
+            "category" : "PrimaryKeyAndAutoGenerated",
+            "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "APIResponseBuilder",
+            "type" : "object",
+            "fieldId" : "u5vwkuuw6rlgVAps-xo4K",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "woX_wRkX42paeIbRxola1",
+            "sourceNodeName" : "json_builder_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 7,
+        "errorStatement" : "",
+        "previousInputHash" : "[{\"name\":\"User_id\",\"type\":\"string\"},{\"name\":\"Issue_type\",\"type\":\"string\"},{\"name\":\"Latitude\",\"type\":\"string\"},{\"name\":\"Longitude\",\"type\":\"string\"},{\"name\":\"Description\",\"type\":\"string\"},{\"name\":\"useriderror\",\"type\":\"json\"},{\"name\":\"insertedRowCount\",\"type\":\"integer\"},{\"name\":\"ticket_id\",\"type\":\"string\"},{\"name\":\"ticket_id\",\"type\":\"string\"}]"
+      },
+      "type" : "JsonTransformerNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 421.7948717948717,
+        "y" : 644.8717948717949
+      },
+      "selected" : false
+    },
+    {
+      "id" : "leTw72Ya74xunHGduF-Ca",
+      "data" : {
+        "name" : "Join",
+        "note" : "",
+        "type" : "JoinNode",
+        "error" : false,
+        "label" : "join_1",
+        "nodeId" : "leTw72Ya74xunHGduF-Ca",
+        "createdAt" : "2026-03-20T09:46:14.230Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Issue_type",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+                "category" : "Issue_type",
+                "jsonQuery" : "issue_type",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Latitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "c7R8lleIjiogKiPegStG8",
+                "category" : "Latitude",
+                "jsonQuery" : "latitude",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Longitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+                "category" : "Longitude",
+                "jsonQuery" : "longitude",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Description",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+                "category" : "Description",
+                "jsonQuery" : "description",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "useriderror",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+                "category" : "useriderror",
+                "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "insertedRowCount",
+                "type" : "integer",
+                "fieldId" : "kPQzlKuZuTEhOywOVEUOK_insertedRowCount",
+                "category" : "DatabaseInsert",
+                "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "ticket_id",
+                "type" : "string",
+                "fieldId" : "kPQzlKuZuTEhOywOVEUOK_ticket_id",
+                "category" : "Autoincremented",
+                "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "ticket_id",
+                "type" : "string",
+                "fieldId" : "kPQzlKuZuTEhOywOVEUOK_ticket_id",
+                "category" : "PrimaryKeyAndAutoGenerated",
+                "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+                "sourceNodeName" : "database_insert_1"
+              }
+            ],
+            "source" : {
+              "id" : "kPQzlKuZuTEhOywOVEUOK",
+              "name" : "database_insert_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          },
+          {
+            "data" : [
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Issue_type",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+                "category" : "Issue_type",
+                "jsonQuery" : "issue_type",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Description",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+                "category" : "Description",
+                "jsonQuery" : "description",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "useriderror",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+                "category" : "useriderror",
+                "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "insertedRowCount",
+                "type" : "integer",
+                "fieldId" : "kPQzlKuZuTEhOywOVEUOK_insertedRowCount",
+                "category" : "DatabaseInsert",
+                "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "ticket_id",
+                "type" : "string",
+                "fieldId" : "kPQzlKuZuTEhOywOVEUOK_ticket_id",
+                "category" : "Autoincremented",
+                "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "ticket_id",
+                "type" : "string",
+                "fieldId" : "kPQzlKuZuTEhOywOVEUOK_ticket_id",
+                "category" : "PrimaryKeyAndAutoGenerated",
+                "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "APIResponseBuilder",
+                "type" : "object",
+                "fieldId" : "u5vwkuuw6rlgVAps-xo4K",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "woX_wRkX42paeIbRxola1",
+                "sourceNodeName" : "json_builder_1"
+              },
+              {
+                "name" : "Status",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "jX0CWtAgE7y5xb7sCNrat",
+                "category" : "Status",
+                "jsonQuery" : "status",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Message",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "uxAqrikUDXWSwRR6vSkG3",
+                "category" : "Message",
+                "jsonQuery" : "message",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Latitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "c7R8lleIjiogKiPegStG8",
+                "category" : "Latitude",
+                "jsonQuery" : "data.location.latitude",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Checked",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "6i0tpYPWh5VIy0nY0LXBm",
+                "category" : "Checked",
+                "jsonQuery" : "checked_at",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Longitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+                "category" : "Longitude",
+                "jsonQuery" : "data.location.longitude",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Strength",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "gBf_CPj7P81YWI0aQSnoW",
+                "category" : "Strength",
+                "jsonQuery" : "data.tower.signal_strength",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "TowerId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "IeRfYTMrz5W6eVqcDCFl6",
+                "category" : "TowerId",
+                "jsonQuery" : "data.tower.nearet_tower_id",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              }
+            ],
+            "source" : {
+              "id" : "oJbGk-j2iYz5IfUARurWU",
+              "name" : "json_extract_2",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "joinQuery" : {
+            "from" : "database_insert_1",
+            "joins" : [
+              {
+                "on" : [
+                  "database_insert_1.Latitude == json_extract_2.Latitude"
+                ],
+                "type" : "FULL OUTER",
+                "table" : "json_extract_2",
+                "leftFieldId" : "c7R8lleIjiogKiPegStG8",
+                "rightFieldId" : "c7R8lleIjiogKiPegStG8",
+                "leftFieldName" : "Latitude",
+                "rightFieldName" : "Latitude"
+              }
+            ],
+            "select" : [
+              "database_insert_1.User_id",
+              "database_insert_1.Issue_type",
+              "database_insert_1.Latitude",
+              "database_insert_1.Longitude",
+              "database_insert_1.Description",
+              "database_insert_1.useriderror",
+              "database_insert_1.insertedRowCount",
+              "json_extract_2.APIResponseBuilder",
+              "json_extract_2.Status",
+              "json_extract_2.Message",
+              "json_extract_2.Checked",
+              "json_extract_2.Strength",
+              "json_extract_2.TowerId",
+              "json_extract_2.Latitude as lati",
+              "json_extract_2.Longitude as long"
+            ],
+            "condition" : ""
+          },
+          "sourceMaps" : {
+            "kPQzlKuZuTEhOywOVEUOK" : "database_insert_1",
+            "oJbGk-j2iYz5IfUARurWU" : "json_extract_2"
+          },
+          "removedColumns" : {
+            "json_builder_1" : [
+              "json_builder_1.ticket_id",
+              "json_builder_1.useriderror",
+              "json_builder_1.insertedRowCount",
+              "json_builder_1.Issue_type",
+              "json_builder_1.Latitude",
+              "json_builder_1.Longitude",
+              "json_builder_1.Description"
+            ],
+            "json_extract_2" : [
+              "json_extract_2.useriderror",
+              "json_extract_2.ticket_id",
+              "json_extract_2.insertedRowCount",
+              "json_extract_2.User_id",
+              "json_extract_2.Issue_type",
+              "json_extract_2.Description"
+            ],
+            "database_insert_1" : [
+              "database_insert_1.ticket_id"
+            ]
+          },
+          "selectedSource" : [
+            "database_insert_1",
+            "json_extract_2"
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Issue_type",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+            "category" : "Issue_type",
+            "jsonQuery" : "issue_type",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "lati",
+            "type" : "string",
+            "alias" : "lati",
+            "schema" : { },
+            "fieldId" : "c7R8lleIjiogKiPegStG8",
+            "oldName" : "Latitude",
+            "category" : "Latitude",
+            "jsonQuery" : "latitude",
+            "sourceNodeId" : "leTw72Ya74xunHGduF-Ca",
+            "sourceNodeName" : "join_1"
+          },
+          {
+            "name" : "long",
+            "type" : "string",
+            "alias" : "long",
+            "schema" : { },
+            "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+            "oldName" : "Longitude",
+            "category" : "Longitude",
+            "jsonQuery" : "longitude",
+            "sourceNodeId" : "leTw72Ya74xunHGduF-Ca",
+            "sourceNodeName" : "join_1"
+          },
+          {
+            "name" : "Description",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+            "category" : "Description",
+            "jsonQuery" : "description",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "useriderror",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+            "category" : "useriderror",
+            "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "kPQzlKuZuTEhOywOVEUOK_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "APIResponseBuilder",
+            "type" : "object",
+            "fieldId" : "u5vwkuuw6rlgVAps-xo4K",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "woX_wRkX42paeIbRxola1",
+            "sourceNodeName" : "json_builder_1"
+          },
+          {
+            "name" : "Status",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "jX0CWtAgE7y5xb7sCNrat",
+            "category" : "Status",
+            "jsonQuery" : "status",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Message",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "uxAqrikUDXWSwRR6vSkG3",
+            "category" : "Message",
+            "jsonQuery" : "message",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Latitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "c7R8lleIjiogKiPegStG8",
+            "category" : "Latitude",
+            "jsonQuery" : "data.location.latitude",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Checked",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "6i0tpYPWh5VIy0nY0LXBm",
+            "category" : "Checked",
+            "jsonQuery" : "checked_at",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Longitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+            "category" : "Longitude",
+            "jsonQuery" : "data.location.longitude",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Strength",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "gBf_CPj7P81YWI0aQSnoW",
+            "category" : "Strength",
+            "jsonQuery" : "data.tower.signal_strength",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "TowerId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "IeRfYTMrz5W6eVqcDCFl6",
+            "category" : "TowerId",
+            "jsonQuery" : "data.tower.nearet_tower_id",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 9,
+        "errorStatement" : ""
+      },
+      "type" : "JoinNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 778.2051282051282,
+        "y" : 757.6923076923076
+      },
+      "selected" : false
+    },
+    {
+      "id" : "oJbGk-j2iYz5IfUARurWU",
+      "data" : {
+        "name" : "Json Extract",
+        "note" : "",
+        "type" : "JsonExtract",
+        "error" : false,
+        "label" : "json_extract_2",
+        "nodeId" : "oJbGk-j2iYz5IfUARurWU",
+        "createdAt" : "2026-03-20T09:50:21.886Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Issue_type",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+                "category" : "Issue_type",
+                "jsonQuery" : "issue_type",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Latitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "c7R8lleIjiogKiPegStG8",
+                "category" : "Latitude",
+                "jsonQuery" : "latitude",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Longitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+                "category" : "Longitude",
+                "jsonQuery" : "longitude",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Description",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+                "category" : "Description",
+                "jsonQuery" : "description",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "useriderror",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+                "category" : "useriderror",
+                "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "insertedRowCount",
+                "type" : "integer",
+                "fieldId" : "kPQzlKuZuTEhOywOVEUOK_insertedRowCount",
+                "category" : "DatabaseInsert",
+                "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "ticket_id",
+                "type" : "string",
+                "fieldId" : "kPQzlKuZuTEhOywOVEUOK_ticket_id",
+                "category" : "Autoincremented",
+                "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "ticket_id",
+                "type" : "string",
+                "fieldId" : "kPQzlKuZuTEhOywOVEUOK_ticket_id",
+                "category" : "PrimaryKeyAndAutoGenerated",
+                "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "APIResponseBuilder",
+                "type" : "object",
+                "fieldId" : "u5vwkuuw6rlgVAps-xo4K",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "woX_wRkX42paeIbRxola1",
+                "sourceNodeName" : "json_builder_1"
+              }
+            ],
+            "source" : {
+              "id" : "woX_wRkX42paeIbRxola1",
+              "name" : "json_builder_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "jsonExtractConfig" : [
+            {
+              "value" : "",
+              "column" : "APIResponseBuilder",
+              "schema" : { },
+              "fieldId" : "jX0CWtAgE7y5xb7sCNrat",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "status",
+              "outputColumn" : "Status",
+              "columnFieldId" : "u5vwkuuw6rlgVAps-xo4K"
+            },
+            {
+              "value" : "",
+              "column" : "APIResponseBuilder",
+              "schema" : { },
+              "fieldId" : "uxAqrikUDXWSwRR6vSkG3",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "message",
+              "outputColumn" : "Message",
+              "columnFieldId" : "u5vwkuuw6rlgVAps-xo4K"
+            },
+            {
+              "value" : "",
+              "column" : "APIResponseBuilder",
+              "schema" : { },
+              "fieldId" : "c7R8lleIjiogKiPegStG8",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "data.location.latitude",
+              "outputColumn" : "Latitude",
+              "columnFieldId" : "u5vwkuuw6rlgVAps-xo4K"
+            },
+            {
+              "value" : "",
+              "column" : "APIResponseBuilder",
+              "schema" : { },
+              "fieldId" : "6i0tpYPWh5VIy0nY0LXBm",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "checked_at",
+              "outputColumn" : "Checked",
+              "columnFieldId" : "u5vwkuuw6rlgVAps-xo4K"
+            },
+            {
+              "value" : "",
+              "column" : "APIResponseBuilder",
+              "schema" : { },
+              "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "data.location.longitude",
+              "outputColumn" : "Longitude",
+              "columnFieldId" : "u5vwkuuw6rlgVAps-xo4K"
+            },
+            {
+              "value" : "",
+              "column" : "APIResponseBuilder",
+              "schema" : { },
+              "fieldId" : "gBf_CPj7P81YWI0aQSnoW",
+              "category" : "",
+              "dataType" : "integer",
+              "jsonQuery" : "data.tower.signal_strength",
+              "outputColumn" : "Strength",
+              "columnFieldId" : "u5vwkuuw6rlgVAps-xo4K"
+            },
+            {
+              "value" : "",
+              "column" : "APIResponseBuilder",
+              "schema" : { },
+              "fieldId" : "IeRfYTMrz5W6eVqcDCFl6",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "data.tower.nearet_tower_id",
+              "outputColumn" : "TowerId",
+              "columnFieldId" : "u5vwkuuw6rlgVAps-xo4K"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Issue_type",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+            "category" : "Issue_type",
+            "jsonQuery" : "issue_type",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Description",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+            "category" : "Description",
+            "jsonQuery" : "description",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "useriderror",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+            "category" : "useriderror",
+            "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "kPQzlKuZuTEhOywOVEUOK_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "ticket_id",
+            "type" : "string",
+            "fieldId" : "kPQzlKuZuTEhOywOVEUOK_ticket_id",
+            "category" : "Autoincremented",
+            "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "ticket_id",
+            "type" : "string",
+            "fieldId" : "kPQzlKuZuTEhOywOVEUOK_ticket_id",
+            "category" : "PrimaryKeyAndAutoGenerated",
+            "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "APIResponseBuilder",
+            "type" : "object",
+            "fieldId" : "u5vwkuuw6rlgVAps-xo4K",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "woX_wRkX42paeIbRxola1",
+            "sourceNodeName" : "json_builder_1"
+          },
+          {
+            "name" : "Status",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "jX0CWtAgE7y5xb7sCNrat",
+            "category" : "Status",
+            "jsonQuery" : "status",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Message",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "uxAqrikUDXWSwRR6vSkG3",
+            "category" : "Message",
+            "jsonQuery" : "message",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Latitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "c7R8lleIjiogKiPegStG8",
+            "category" : "Latitude",
+            "jsonQuery" : "data.location.latitude",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Checked",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "6i0tpYPWh5VIy0nY0LXBm",
+            "category" : "Checked",
+            "jsonQuery" : "checked_at",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Longitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+            "category" : "Longitude",
+            "jsonQuery" : "data.location.longitude",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Strength",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "gBf_CPj7P81YWI0aQSnoW",
+            "category" : "Strength",
+            "jsonQuery" : "data.tower.signal_strength",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "TowerId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "IeRfYTMrz5W6eVqcDCFl6",
+            "category" : "TowerId",
+            "jsonQuery" : "data.tower.nearet_tower_id",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 8,
+        "errorStatement" : ""
+      },
+      "type" : "JsonExtract",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 136
+      },
+      "position" : {
+        "x" : 458.974358974359,
+        "y" : 483.33333333333326
+      },
+      "selected" : false
+    },
+    {
+      "id" : "vy9xgqXOKiUqm2wdBrVFd",
+      "data" : {
+        "name" : "Database Update",
+        "note" : "",
+        "type" : "DatabaseUpdateNode",
+        "error" : false,
+        "label" : "database_update_1",
+        "nodeId" : "vy9xgqXOKiUqm2wdBrVFd",
+        "createdAt" : "2026-03-20T10:01:08.055Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Issue_type",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+                "category" : "Issue_type",
+                "jsonQuery" : "issue_type",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "lati",
+                "type" : "string",
+                "alias" : "lati",
+                "schema" : { },
+                "fieldId" : "c7R8lleIjiogKiPegStG8",
+                "oldName" : "Latitude",
+                "category" : "Latitude",
+                "jsonQuery" : "latitude",
+                "sourceNodeId" : "leTw72Ya74xunHGduF-Ca",
+                "sourceNodeName" : "join_1"
+              },
+              {
+                "name" : "long",
+                "type" : "string",
+                "alias" : "long",
+                "schema" : { },
+                "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+                "oldName" : "Longitude",
+                "category" : "Longitude",
+                "jsonQuery" : "longitude",
+                "sourceNodeId" : "leTw72Ya74xunHGduF-Ca",
+                "sourceNodeName" : "join_1"
+              },
+              {
+                "name" : "Description",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+                "category" : "Description",
+                "jsonQuery" : "description",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "useriderror",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+                "category" : "useriderror",
+                "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "insertedRowCount",
+                "type" : "integer",
+                "fieldId" : "kPQzlKuZuTEhOywOVEUOK_insertedRowCount",
+                "category" : "DatabaseInsert",
+                "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "APIResponseBuilder",
+                "type" : "object",
+                "fieldId" : "u5vwkuuw6rlgVAps-xo4K",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "woX_wRkX42paeIbRxola1",
+                "sourceNodeName" : "json_builder_1"
+              },
+              {
+                "name" : "Status",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "jX0CWtAgE7y5xb7sCNrat",
+                "category" : "Status",
+                "jsonQuery" : "status",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Message",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "uxAqrikUDXWSwRR6vSkG3",
+                "category" : "Message",
+                "jsonQuery" : "message",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Latitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "c7R8lleIjiogKiPegStG8",
+                "category" : "Latitude",
+                "jsonQuery" : "data.location.latitude",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Checked",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "6i0tpYPWh5VIy0nY0LXBm",
+                "category" : "Checked",
+                "jsonQuery" : "checked_at",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Longitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+                "category" : "Longitude",
+                "jsonQuery" : "data.location.longitude",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Strength",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "gBf_CPj7P81YWI0aQSnoW",
+                "category" : "Strength",
+                "jsonQuery" : "data.tower.signal_strength",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "TowerId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "IeRfYTMrz5W6eVqcDCFl6",
+                "category" : "TowerId",
+                "jsonQuery" : "data.tower.nearet_tower_id",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              }
+            ],
+            "source" : {
+              "id" : "leTw72Ya74xunHGduF-Ca",
+              "name" : "join_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "columns" : [
+            {
+              "value" : "{{User_id}}",
+              "enabled" : true,
+              "dataType" : "integer",
+              "nullable" : false,
+              "columnName" : "user_id",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "valueFieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+              "autoGenerated" : false,
+              "columnDataType" : "int4",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "{{Issue_type}}",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "issue_type",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "valueFieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "{{Latitude}}",
+              "enabled" : true,
+              "dataType" : "double",
+              "nullable" : false,
+              "columnName" : "latitude",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "valueFieldId" : "c7R8lleIjiogKiPegStG8",
+              "autoGenerated" : false,
+              "columnDataType" : "numeric",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "{{Longitude}}",
+              "enabled" : true,
+              "dataType" : "double",
+              "nullable" : false,
+              "columnName" : "longitude",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "valueFieldId" : "euxnokkcRFIZzXtXiCVuY",
+              "autoGenerated" : false,
+              "columnDataType" : "numeric",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "{{Description}}",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "description",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "valueFieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "IN_PROGRESS",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "status",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : false,
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "created_at",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "autoIncremented" : false
+            }
+          ],
+          "timeout" : "10000",
+          "tableName" : "network_tickets",
+          "sourceType" : "POSTGRES",
+          "tableSchema" : [
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "ticket_id",
+              "primaryKey" : true,
+              "defaultValue" : "nextval('network_tickets_ticket_id_seq'::regclass)",
+              "autoGenerated" : true,
+              "columnDataType" : "serial",
+              "isNonUpdatable" : false,
+              "autoIncremented" : true
+            },
+            {
+              "dataType" : "integer",
+              "nullable" : false,
+              "columnName" : "user_id",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "int4",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "issue_type",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "double",
+              "nullable" : false,
+              "columnName" : "latitude",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "numeric",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "double",
+              "nullable" : false,
+              "columnName" : "longitude",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "numeric",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "description",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "status",
+              "primaryKey" : false,
+              "defaultValue" : "'CREATED'::character varying",
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "created_at",
+              "primaryKey" : false,
+              "defaultValue" : "CURRENT_TIMESTAMP",
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            }
+          ],
+          "useSqlQuery" : false,
+          "connectionId" : "f3139ecc-a443-4d4e-8494-68da2f14acf0",
+          "databaseName" : "telecom",
+          "connectionLabel" : "Postgres18March12",
+          "whereConditions" : [
+            {
+              "id" : 0,
+              "type" : "integer",
+              "logic" : "",
+              "value" : "{{User_id}}",
+              "column" : "user_id",
+              "fieldId" : "user_id",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "{column} = {value}",
+              "valueFormat" : "fixed",
+              "valueFieldId" : "fXhuIhNJ-nKkTCQ7ElnY4"
+            }
+          ],
+          "whereConditionQuery" : "user_id = {{User_id}}"
+        },
+        "outputData" : [
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Issue_type",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+            "category" : "Issue_type",
+            "jsonQuery" : "issue_type",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "lati",
+            "type" : "string",
+            "alias" : "lati",
+            "schema" : { },
+            "fieldId" : "c7R8lleIjiogKiPegStG8",
+            "oldName" : "Latitude",
+            "category" : "Latitude",
+            "jsonQuery" : "latitude",
+            "sourceNodeId" : "leTw72Ya74xunHGduF-Ca",
+            "sourceNodeName" : "join_1"
+          },
+          {
+            "name" : "long",
+            "type" : "string",
+            "alias" : "long",
+            "schema" : { },
+            "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+            "oldName" : "Longitude",
+            "category" : "Longitude",
+            "jsonQuery" : "longitude",
+            "sourceNodeId" : "leTw72Ya74xunHGduF-Ca",
+            "sourceNodeName" : "join_1"
+          },
+          {
+            "name" : "Description",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+            "category" : "Description",
+            "jsonQuery" : "description",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "useriderror",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+            "category" : "useriderror",
+            "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "kPQzlKuZuTEhOywOVEUOK_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "APIResponseBuilder",
+            "type" : "object",
+            "fieldId" : "u5vwkuuw6rlgVAps-xo4K",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "woX_wRkX42paeIbRxola1",
+            "sourceNodeName" : "json_builder_1"
+          },
+          {
+            "name" : "Status",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "jX0CWtAgE7y5xb7sCNrat",
+            "category" : "Status",
+            "jsonQuery" : "status",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Message",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "uxAqrikUDXWSwRR6vSkG3",
+            "category" : "Message",
+            "jsonQuery" : "message",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Latitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "c7R8lleIjiogKiPegStG8",
+            "category" : "Latitude",
+            "jsonQuery" : "data.location.latitude",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Checked",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "6i0tpYPWh5VIy0nY0LXBm",
+            "category" : "Checked",
+            "jsonQuery" : "checked_at",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Longitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+            "category" : "Longitude",
+            "jsonQuery" : "data.location.longitude",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Strength",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "gBf_CPj7P81YWI0aQSnoW",
+            "category" : "Strength",
+            "jsonQuery" : "data.tower.signal_strength",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "TowerId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "IeRfYTMrz5W6eVqcDCFl6",
+            "category" : "TowerId",
+            "jsonQuery" : "data.tower.nearet_tower_id",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "updatedRowCount",
+            "type" : "integer",
+            "fieldId" : "vy9xgqXOKiUqm2wdBrVFd_updatedRowCount",
+            "category" : "DatabaseUpdate",
+            "sourceNodeId" : "vy9xgqXOKiUqm2wdBrVFd",
+            "sourceNodeName" : "database_update_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 10,
+        "errorStatement" : ""
+      },
+      "type" : "DatabaseUpdateNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 187,
+        "height" : 224
+      },
+      "position" : {
+        "x" : 939.7435897435896,
+        "y" : 484.6153846153845
+      },
+      "selected" : false
+    },
+    {
+      "id" : "TRIrVckfPtlVNy4LfUBaq",
+      "data" : {
+        "name" : "Notification",
+        "note" : "",
+        "type" : "NotificationNode",
+        "error" : false,
+        "label" : "notification_1",
+        "nodeId" : "TRIrVckfPtlVNy4LfUBaq",
+        "createdAt" : "2026-03-20T10:04:57.156Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Issue_type",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+                "category" : "Issue_type",
+                "jsonQuery" : "issue_type",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "lati",
+                "type" : "string",
+                "alias" : "lati",
+                "schema" : { },
+                "fieldId" : "c7R8lleIjiogKiPegStG8",
+                "oldName" : "Latitude",
+                "category" : "Latitude",
+                "jsonQuery" : "latitude",
+                "sourceNodeId" : "leTw72Ya74xunHGduF-Ca",
+                "sourceNodeName" : "join_1"
+              },
+              {
+                "name" : "long",
+                "type" : "string",
+                "alias" : "long",
+                "schema" : { },
+                "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+                "oldName" : "Longitude",
+                "category" : "Longitude",
+                "jsonQuery" : "longitude",
+                "sourceNodeId" : "leTw72Ya74xunHGduF-Ca",
+                "sourceNodeName" : "join_1"
+              },
+              {
+                "name" : "Description",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+                "category" : "Description",
+                "jsonQuery" : "description",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "useriderror",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+                "category" : "useriderror",
+                "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "insertedRowCount",
+                "type" : "integer",
+                "fieldId" : "kPQzlKuZuTEhOywOVEUOK_insertedRowCount",
+                "category" : "DatabaseInsert",
+                "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "APIResponseBuilder",
+                "type" : "object",
+                "fieldId" : "u5vwkuuw6rlgVAps-xo4K",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "woX_wRkX42paeIbRxola1",
+                "sourceNodeName" : "json_builder_1"
+              },
+              {
+                "name" : "Status",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "jX0CWtAgE7y5xb7sCNrat",
+                "category" : "Status",
+                "jsonQuery" : "status",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Message",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "uxAqrikUDXWSwRR6vSkG3",
+                "category" : "Message",
+                "jsonQuery" : "message",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Latitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "c7R8lleIjiogKiPegStG8",
+                "category" : "Latitude",
+                "jsonQuery" : "data.location.latitude",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Checked",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "6i0tpYPWh5VIy0nY0LXBm",
+                "category" : "Checked",
+                "jsonQuery" : "checked_at",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Longitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+                "category" : "Longitude",
+                "jsonQuery" : "data.location.longitude",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Strength",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "gBf_CPj7P81YWI0aQSnoW",
+                "category" : "Strength",
+                "jsonQuery" : "data.tower.signal_strength",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "TowerId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "IeRfYTMrz5W6eVqcDCFl6",
+                "category" : "TowerId",
+                "jsonQuery" : "data.tower.nearet_tower_id",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "updatedRowCount",
+                "type" : "integer",
+                "fieldId" : "vy9xgqXOKiUqm2wdBrVFd_updatedRowCount",
+                "category" : "DatabaseUpdate",
+                "sourceNodeId" : "vy9xgqXOKiUqm2wdBrVFd",
+                "sourceNodeName" : "database_update_1"
+              }
+            ],
+            "source" : {
+              "id" : "vy9xgqXOKiUqm2wdBrVFd",
+              "name" : "database_update_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "params" : {
+            "status" : "{{Status}}",
+            "ticket_id" : "{{User_id}}"
+          },
+          "channels" : [
+            {
+              "id" : "1fead86d-f52a-48e6-8000-ca91ab7514df",
+              "name" : "Xorai Email Channel",
+              "type" : "EMAIL"
+            }
+          ],
+          "recipients" : [
+            {
+              "value" : "devangs@tigmaminds.com",
+              "columnType" : "",
+              "valueFormat" : "fixed",
+              "valueFieldId" : ""
+            }
+          ],
+          "templateId" : "075337c8-96be-4e0d-a4b6-d1885e279df0",
+          "attachments" : [ ],
+          "templateName" : "Telecom Ticket Status",
+          "addAttachments" : false,
+          "variableParams" : [
+            {
+              "key" : "status",
+              "type" : "subject",
+              "value" : "{{Status}}",
+              "valueFormat" : "column",
+              "valueFieldId" : "jX0CWtAgE7y5xb7sCNrat"
+            },
+            {
+              "key" : "ticket_id",
+              "type" : "content",
+              "value" : "{{User_id}}",
+              "valueFormat" : "column",
+              "valueFieldId" : "fXhuIhNJ-nKkTCQ7ElnY4"
+            }
+          ],
+          "processPerRecord" : false,
+          "attachmentColumns" : [ ]
+        },
+        "outputData" : [
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Issue_type",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+            "category" : "Issue_type",
+            "jsonQuery" : "issue_type",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "lati",
+            "type" : "string",
+            "alias" : "lati",
+            "schema" : { },
+            "fieldId" : "c7R8lleIjiogKiPegStG8",
+            "oldName" : "Latitude",
+            "category" : "Latitude",
+            "jsonQuery" : "latitude",
+            "sourceNodeId" : "leTw72Ya74xunHGduF-Ca",
+            "sourceNodeName" : "join_1"
+          },
+          {
+            "name" : "long",
+            "type" : "string",
+            "alias" : "long",
+            "schema" : { },
+            "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+            "oldName" : "Longitude",
+            "category" : "Longitude",
+            "jsonQuery" : "longitude",
+            "sourceNodeId" : "leTw72Ya74xunHGduF-Ca",
+            "sourceNodeName" : "join_1"
+          },
+          {
+            "name" : "Description",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+            "category" : "Description",
+            "jsonQuery" : "description",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "useriderror",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+            "category" : "useriderror",
+            "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "kPQzlKuZuTEhOywOVEUOK_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "APIResponseBuilder",
+            "type" : "object",
+            "fieldId" : "u5vwkuuw6rlgVAps-xo4K",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "woX_wRkX42paeIbRxola1",
+            "sourceNodeName" : "json_builder_1"
+          },
+          {
+            "name" : "Status",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "jX0CWtAgE7y5xb7sCNrat",
+            "category" : "Status",
+            "jsonQuery" : "status",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Message",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "uxAqrikUDXWSwRR6vSkG3",
+            "category" : "Message",
+            "jsonQuery" : "message",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Latitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "c7R8lleIjiogKiPegStG8",
+            "category" : "Latitude",
+            "jsonQuery" : "data.location.latitude",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Checked",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "6i0tpYPWh5VIy0nY0LXBm",
+            "category" : "Checked",
+            "jsonQuery" : "checked_at",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Longitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+            "category" : "Longitude",
+            "jsonQuery" : "data.location.longitude",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Strength",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "gBf_CPj7P81YWI0aQSnoW",
+            "category" : "Strength",
+            "jsonQuery" : "data.tower.signal_strength",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "TowerId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "IeRfYTMrz5W6eVqcDCFl6",
+            "category" : "TowerId",
+            "jsonQuery" : "data.tower.nearet_tower_id",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "updatedRowCount",
+            "type" : "integer",
+            "fieldId" : "vy9xgqXOKiUqm2wdBrVFd_updatedRowCount",
+            "category" : "DatabaseUpdate",
+            "sourceNodeId" : "vy9xgqXOKiUqm2wdBrVFd",
+            "sourceNodeName" : "database_update_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 11,
+        "errorStatement" : ""
+      },
+      "type" : "NotificationNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 1019.2307692307693,
+        "y" : 756.4102564102565
+      },
+      "selected" : false
+    },
+    {
+      "id" : "p5cXglvIfFaqowJ1G6_EP",
+      "data" : {
+        "name" : "JSON Builder",
+        "note" : "",
+        "type" : "JsonTransformerNode",
+        "error" : false,
+        "label" : "json_builder_2",
+        "nodeId" : "p5cXglvIfFaqowJ1G6_EP",
+        "createdAt" : "2026-03-20T10:06:13.868Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Issue_type",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+                "category" : "Issue_type",
+                "jsonQuery" : "issue_type",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "lati",
+                "type" : "string",
+                "alias" : "lati",
+                "schema" : { },
+                "fieldId" : "c7R8lleIjiogKiPegStG8",
+                "oldName" : "Latitude",
+                "category" : "Latitude",
+                "jsonQuery" : "latitude",
+                "sourceNodeId" : "leTw72Ya74xunHGduF-Ca",
+                "sourceNodeName" : "join_1"
+              },
+              {
+                "name" : "long",
+                "type" : "string",
+                "alias" : "long",
+                "schema" : { },
+                "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+                "oldName" : "Longitude",
+                "category" : "Longitude",
+                "jsonQuery" : "longitude",
+                "sourceNodeId" : "leTw72Ya74xunHGduF-Ca",
+                "sourceNodeName" : "join_1"
+              },
+              {
+                "name" : "Description",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+                "category" : "Description",
+                "jsonQuery" : "description",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "useriderror",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+                "category" : "useriderror",
+                "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "insertedRowCount",
+                "type" : "integer",
+                "fieldId" : "kPQzlKuZuTEhOywOVEUOK_insertedRowCount",
+                "category" : "DatabaseInsert",
+                "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "APIResponseBuilder",
+                "type" : "object",
+                "fieldId" : "u5vwkuuw6rlgVAps-xo4K",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "woX_wRkX42paeIbRxola1",
+                "sourceNodeName" : "json_builder_1"
+              },
+              {
+                "name" : "Status",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "jX0CWtAgE7y5xb7sCNrat",
+                "category" : "Status",
+                "jsonQuery" : "status",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Message",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "uxAqrikUDXWSwRR6vSkG3",
+                "category" : "Message",
+                "jsonQuery" : "message",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Latitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "c7R8lleIjiogKiPegStG8",
+                "category" : "Latitude",
+                "jsonQuery" : "data.location.latitude",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Checked",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "6i0tpYPWh5VIy0nY0LXBm",
+                "category" : "Checked",
+                "jsonQuery" : "checked_at",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Longitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+                "category" : "Longitude",
+                "jsonQuery" : "data.location.longitude",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Strength",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "gBf_CPj7P81YWI0aQSnoW",
+                "category" : "Strength",
+                "jsonQuery" : "data.tower.signal_strength",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "TowerId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "IeRfYTMrz5W6eVqcDCFl6",
+                "category" : "TowerId",
+                "jsonQuery" : "data.tower.nearet_tower_id",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "updatedRowCount",
+                "type" : "integer",
+                "fieldId" : "vy9xgqXOKiUqm2wdBrVFd_updatedRowCount",
+                "category" : "DatabaseUpdate",
+                "sourceNodeId" : "vy9xgqXOKiUqm2wdBrVFd",
+                "sourceNodeName" : "database_update_1"
+              }
+            ],
+            "source" : {
+              "id" : "vy9xgqXOKiUqm2wdBrVFd",
+              "name" : "database_update_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "json" : "{\n    \"status\": \"SUCCESS\",\n    \"message\": \"Ticket created successfully\",\n    \"data\": {\n        \"user_id\": \"{{User_id}}\",\n        \"issue_type\": \"{{Issue_type}}\"\n    }\n}",
+          "columnId" : "C-iCwPh7fxoeArWQH2k4L",
+          "columnName" : "ActualStatus",
+          "removeNull" : false
+        },
+        "outputData" : [
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Issue_type",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+            "category" : "Issue_type",
+            "jsonQuery" : "issue_type",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "lati",
+            "type" : "string",
+            "alias" : "lati",
+            "schema" : { },
+            "fieldId" : "c7R8lleIjiogKiPegStG8",
+            "oldName" : "Latitude",
+            "category" : "Latitude",
+            "jsonQuery" : "latitude",
+            "sourceNodeId" : "leTw72Ya74xunHGduF-Ca",
+            "sourceNodeName" : "join_1"
+          },
+          {
+            "name" : "long",
+            "type" : "string",
+            "alias" : "long",
+            "schema" : { },
+            "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+            "oldName" : "Longitude",
+            "category" : "Longitude",
+            "jsonQuery" : "longitude",
+            "sourceNodeId" : "leTw72Ya74xunHGduF-Ca",
+            "sourceNodeName" : "join_1"
+          },
+          {
+            "name" : "Description",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+            "category" : "Description",
+            "jsonQuery" : "description",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "useriderror",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+            "category" : "useriderror",
+            "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "kPQzlKuZuTEhOywOVEUOK_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "APIResponseBuilder",
+            "type" : "object",
+            "fieldId" : "u5vwkuuw6rlgVAps-xo4K",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "woX_wRkX42paeIbRxola1",
+            "sourceNodeName" : "json_builder_1"
+          },
+          {
+            "name" : "Status",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "jX0CWtAgE7y5xb7sCNrat",
+            "category" : "Status",
+            "jsonQuery" : "status",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Message",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "uxAqrikUDXWSwRR6vSkG3",
+            "category" : "Message",
+            "jsonQuery" : "message",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Latitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "c7R8lleIjiogKiPegStG8",
+            "category" : "Latitude",
+            "jsonQuery" : "data.location.latitude",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Checked",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "6i0tpYPWh5VIy0nY0LXBm",
+            "category" : "Checked",
+            "jsonQuery" : "checked_at",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Longitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+            "category" : "Longitude",
+            "jsonQuery" : "data.location.longitude",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Strength",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "gBf_CPj7P81YWI0aQSnoW",
+            "category" : "Strength",
+            "jsonQuery" : "data.tower.signal_strength",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "TowerId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "IeRfYTMrz5W6eVqcDCFl6",
+            "category" : "TowerId",
+            "jsonQuery" : "data.tower.nearet_tower_id",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "updatedRowCount",
+            "type" : "integer",
+            "fieldId" : "vy9xgqXOKiUqm2wdBrVFd_updatedRowCount",
+            "category" : "DatabaseUpdate",
+            "sourceNodeId" : "vy9xgqXOKiUqm2wdBrVFd",
+            "sourceNodeName" : "database_update_1"
+          },
+          {
+            "name" : "ActualStatus",
+            "type" : "object",
+            "fieldId" : "C-iCwPh7fxoeArWQH2k4L",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "p5cXglvIfFaqowJ1G6_EP",
+            "sourceNodeName" : "json_builder_2"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 12,
+        "errorStatement" : "",
+        "previousInputHash" : "[{\"name\":\"User_id\",\"type\":\"string\"},{\"name\":\"Issue_type\",\"type\":\"string\"},{\"name\":\"lati\",\"type\":\"string\"},{\"name\":\"long\",\"type\":\"string\"},{\"name\":\"Description\",\"type\":\"string\"},{\"name\":\"useriderror\",\"type\":\"json\"},{\"name\":\"insertedRowCount\",\"type\":\"integer\"},{\"name\":\"APIResponseBuilder\",\"type\":\"object\"},{\"name\":\"Status\",\"type\":\"string\"},{\"name\":\"Message\",\"type\":\"string\"},{\"name\":\"Latitude\",\"type\":\"string\"},{\"name\":\"Checked\",\"type\":\"string\"},{\"name\":\"Longitude\",\"type\":\"string\"},{\"name\":\"Strength\",\"type\":\"integer\"},{\"name\":\"TowerId\",\"type\":\"string\"},{\"name\":\"updatedRowCount\",\"type\":\"integer\"}]"
+      },
+      "type" : "JsonTransformerNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 1196.1538461538462,
+        "y" : 392.3076923076923
+      },
+      "selected" : false
+    },
+    {
+      "id" : "mqQWN3nlb7BDK_99l_tUN",
+      "data" : {
+        "name" : "Http Response",
+        "note" : "",
+        "type" : "HttpResponseNode",
+        "error" : false,
+        "label" : "http_response_1",
+        "nodeId" : "mqQWN3nlb7BDK_99l_tUN",
+        "createdAt" : "2026-03-20T10:07:13.856Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Issue_type",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+                "category" : "Issue_type",
+                "jsonQuery" : "issue_type",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "lati",
+                "type" : "string",
+                "alias" : "lati",
+                "schema" : { },
+                "fieldId" : "c7R8lleIjiogKiPegStG8",
+                "oldName" : "Latitude",
+                "category" : "Latitude",
+                "jsonQuery" : "latitude",
+                "sourceNodeId" : "leTw72Ya74xunHGduF-Ca",
+                "sourceNodeName" : "join_1"
+              },
+              {
+                "name" : "long",
+                "type" : "string",
+                "alias" : "long",
+                "schema" : { },
+                "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+                "oldName" : "Longitude",
+                "category" : "Longitude",
+                "jsonQuery" : "longitude",
+                "sourceNodeId" : "leTw72Ya74xunHGduF-Ca",
+                "sourceNodeName" : "join_1"
+              },
+              {
+                "name" : "Description",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+                "category" : "Description",
+                "jsonQuery" : "description",
+                "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "useriderror",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+                "category" : "useriderror",
+                "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "insertedRowCount",
+                "type" : "integer",
+                "fieldId" : "kPQzlKuZuTEhOywOVEUOK_insertedRowCount",
+                "category" : "DatabaseInsert",
+                "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "APIResponseBuilder",
+                "type" : "object",
+                "fieldId" : "u5vwkuuw6rlgVAps-xo4K",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "woX_wRkX42paeIbRxola1",
+                "sourceNodeName" : "json_builder_1"
+              },
+              {
+                "name" : "Status",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "jX0CWtAgE7y5xb7sCNrat",
+                "category" : "Status",
+                "jsonQuery" : "status",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Message",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "uxAqrikUDXWSwRR6vSkG3",
+                "category" : "Message",
+                "jsonQuery" : "message",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Latitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "c7R8lleIjiogKiPegStG8",
+                "category" : "Latitude",
+                "jsonQuery" : "data.location.latitude",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Checked",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "6i0tpYPWh5VIy0nY0LXBm",
+                "category" : "Checked",
+                "jsonQuery" : "checked_at",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Longitude",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+                "category" : "Longitude",
+                "jsonQuery" : "data.location.longitude",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Strength",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "gBf_CPj7P81YWI0aQSnoW",
+                "category" : "Strength",
+                "jsonQuery" : "data.tower.signal_strength",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "TowerId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "IeRfYTMrz5W6eVqcDCFl6",
+                "category" : "TowerId",
+                "jsonQuery" : "data.tower.nearet_tower_id",
+                "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "updatedRowCount",
+                "type" : "integer",
+                "fieldId" : "vy9xgqXOKiUqm2wdBrVFd_updatedRowCount",
+                "category" : "DatabaseUpdate",
+                "sourceNodeId" : "vy9xgqXOKiUqm2wdBrVFd",
+                "sourceNodeName" : "database_update_1"
+              },
+              {
+                "name" : "ActualStatus",
+                "type" : "object",
+                "fieldId" : "C-iCwPh7fxoeArWQH2k4L",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "p5cXglvIfFaqowJ1G6_EP",
+                "sourceNodeName" : "json_builder_2"
+              }
+            ],
+            "source" : {
+              "id" : "p5cXglvIfFaqowJ1G6_EP",
+              "name" : "json_builder_2",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "errorBody" : "{\"error\": \"Internal Server Error\"}",
+          "contentType" : "application/json",
+          "isVisualMode" : false,
+          "responseBody" : "{\n  \"Response\": \"{{ActualStatus}}\"\n}",
+          "responseMode" : "successOnly",
+          "includeHeaders" : false,
+          "errorBodyFormat" : "json",
+          "errorStatusCode" : "500",
+          "responseAsArray" : false,
+          "conditionEnabled" : false,
+          "conditionFilters" : [ ],
+          "isErrorVisualMode" : false,
+          "successStatusCode" : "200",
+          "responseBodyFormat" : "column",
+          "errorBodyReferences" : [ ],
+          "useColumnNamesAsKeys" : false,
+          "responseBodyReferences" : [
+            {
+              "fieldId" : "C-iCwPh7fxoeArWQH2k4L",
+              "reference" : "ActualStatus"
+            }
+          ],
+          "conditionDefaultResponse" : "success",
+          "useColumnNamesAsKeysError" : false
+        },
+        "outputData" : [
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fXhuIhNJ-nKkTCQ7ElnY4",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Issue_type",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "fpRL6L60Nw-0xQS3yZIJ9",
+            "category" : "Issue_type",
+            "jsonQuery" : "issue_type",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "lati",
+            "type" : "string",
+            "alias" : "lati",
+            "schema" : { },
+            "fieldId" : "c7R8lleIjiogKiPegStG8",
+            "oldName" : "Latitude",
+            "category" : "Latitude",
+            "jsonQuery" : "latitude",
+            "sourceNodeId" : "leTw72Ya74xunHGduF-Ca",
+            "sourceNodeName" : "join_1"
+          },
+          {
+            "name" : "long",
+            "type" : "string",
+            "alias" : "long",
+            "schema" : { },
+            "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+            "oldName" : "Longitude",
+            "category" : "Longitude",
+            "jsonQuery" : "longitude",
+            "sourceNodeId" : "leTw72Ya74xunHGduF-Ca",
+            "sourceNodeName" : "join_1"
+          },
+          {
+            "name" : "Description",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "d-D4Gne7fxSHfu3H-iRnC",
+            "category" : "Description",
+            "jsonQuery" : "description",
+            "sourceNodeId" : "gCtCvmflVnR-wRz3z0uui",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "useriderror",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "7HZbW4NmrpERWVGAo8zyk_fXhuIhNJ-nKkTCQ7ElnY4_hV5zbAUPkjRBc0ytkTuaP",
+            "category" : "useriderror",
+            "sourceNodeId" : "7HZbW4NmrpERWVGAo8zyk",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "kPQzlKuZuTEhOywOVEUOK_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "kPQzlKuZuTEhOywOVEUOK",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "APIResponseBuilder",
+            "type" : "object",
+            "fieldId" : "u5vwkuuw6rlgVAps-xo4K",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "woX_wRkX42paeIbRxola1",
+            "sourceNodeName" : "json_builder_1"
+          },
+          {
+            "name" : "Status",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "jX0CWtAgE7y5xb7sCNrat",
+            "category" : "Status",
+            "jsonQuery" : "status",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Message",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "uxAqrikUDXWSwRR6vSkG3",
+            "category" : "Message",
+            "jsonQuery" : "message",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Latitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "c7R8lleIjiogKiPegStG8",
+            "category" : "Latitude",
+            "jsonQuery" : "data.location.latitude",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Checked",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "6i0tpYPWh5VIy0nY0LXBm",
+            "category" : "Checked",
+            "jsonQuery" : "checked_at",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Longitude",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "euxnokkcRFIZzXtXiCVuY",
+            "category" : "Longitude",
+            "jsonQuery" : "data.location.longitude",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Strength",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "gBf_CPj7P81YWI0aQSnoW",
+            "category" : "Strength",
+            "jsonQuery" : "data.tower.signal_strength",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "TowerId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "IeRfYTMrz5W6eVqcDCFl6",
+            "category" : "TowerId",
+            "jsonQuery" : "data.tower.nearet_tower_id",
+            "sourceNodeId" : "oJbGk-j2iYz5IfUARurWU",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "updatedRowCount",
+            "type" : "integer",
+            "fieldId" : "vy9xgqXOKiUqm2wdBrVFd_updatedRowCount",
+            "category" : "DatabaseUpdate",
+            "sourceNodeId" : "vy9xgqXOKiUqm2wdBrVFd",
+            "sourceNodeName" : "database_update_1"
+          },
+          {
+            "name" : "ActualStatus",
+            "type" : "object",
+            "fieldId" : "C-iCwPh7fxoeArWQH2k4L",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "p5cXglvIfFaqowJ1G6_EP",
+            "sourceNodeName" : "json_builder_2"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 13,
+        "errorStatement" : ""
+      },
+      "type" : "HttpResponseNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 1257.6923076923076,
+        "y" : 583.3333333333334
+      },
+      "selected" : false
+    }
+  ]
+}

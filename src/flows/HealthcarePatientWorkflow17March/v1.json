@@ -1,0 +1,5057 @@
+{
+  "edges" : [
+    {
+      "id" : "EvR8R8AGraMD95UpVlJ8S",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "9cUHs-6TQCVGeAQopgraj",
+      "target" : "xd8YVGCDn3QURufYmsr5z",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "DHsmgfSjgMLb1FKdLV9jl",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "xd8YVGCDn3QURufYmsr5z",
+      "target" : "5xxwVap4E40j4wTVAbiT1",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "lK_UUf7qobY93WeXakXab",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "5xxwVap4E40j4wTVAbiT1",
+      "target" : "Ou0EszmJvVosR77uMIf00",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "FQSKPnwLWD4TckQ_dIlrM",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "Ou0EszmJvVosR77uMIf00",
+      "target" : "CQ4HMyN150cxwyU_ThhpG",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "8UueJGYylV-PQX0OO9xLT",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "CQ4HMyN150cxwyU_ThhpG",
+      "target" : "5_CmaBu5B5v2bjjsDwfnU",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "j_VqYUJoaowCe3zrlT6mD",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "5_CmaBu5B5v2bjjsDwfnU",
+      "target" : "ghcl1sO_d-PfwCgMBTYt2",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "oBL25KIA7AegzCZ_nukfo",
+      "data" : {
+        "conditionId" : "else",
+        "isUnassigned" : false
+      },
+      "type" : "conditional",
+      "label" : "Else",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "ghcl1sO_d-PfwCgMBTYt2",
+      "target" : "_AaTlIfow6wBfvS-pMsIE",
+      "animated" : false,
+      "selected" : false,
+      "sourceHandle" : "else",
+      "targetHandle" : null
+    },
+    {
+      "id" : "zchQ_rsqRuj-dUDAy5V0h",
+      "data" : {
+        "conditionId" : "NdyBdqz2UGqE7fqGx-cDB",
+        "isUnassigned" : false
+      },
+      "type" : "conditional",
+      "label" : "1. Slots",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "ghcl1sO_d-PfwCgMBTYt2",
+      "target" : "wXJDBGrICpkMtIVBzoslc",
+      "animated" : false,
+      "sourceHandle" : "NdyBdqz2UGqE7fqGx-cDB",
+      "targetHandle" : null
+    },
+    {
+      "id" : "QnaQcl-AV5nkj10HstXyS",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "wXJDBGrICpkMtIVBzoslc",
+      "target" : "cDnGL5wc3aoZdzwuUIqpC",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : "http-response-input"
+    },
+    {
+      "id" : "YZoXXZEJmGG75VLEqQobr",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "wXJDBGrICpkMtIVBzoslc",
+      "target" : "IiG8C_sN2eWfCQMvEk__l",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "T9Vi6v6epCEFx6ULUHFe7",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "IiG8C_sN2eWfCQMvEk__l",
+      "target" : "EMHJo24dMFxgYg2GfXkZH",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : "http-response-input"
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "9cUHs-6TQCVGeAQopgraj",
+      "data" : {
+        "name" : "Web API",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "web_api_1",
+        "nodeId" : "9cUHs-6TQCVGeAQopgraj",
+        "createdAt" : "2026-03-17T08:41:30.783Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : { },
+          "apiInfo" : {
+            "url" : "HealthcarePatientWorkflow17March",
+            "method" : "POST",
+            "headers" : [
+              {
+                "name" : "path",
+                "type" : "string",
+                "fieldId" : "8h48XLsujzQ1tuLGQpzD-",
+                "defaultValue" : "Path"
+              }
+            ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "registerPatient17March",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "bBu3pE8IWI58b2fAqI2I_"
+                }
+              ],
+              "fieldId" : "wmqWqtWsZWwVWwI8hlWkD"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [ ],
+            "originMethod" : "POST",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [
+              {
+                "name" : "path",
+                "type" : "string",
+                "fieldId" : "8h48XLsujzQ1tuLGQpzD-",
+                "defaultValue" : "Path"
+              }
+            ],
+            "originPayload" : { },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "authenticationId" : "",
+            "isPathValidating" : false,
+            "originQueryParams" : [ ]
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : {
+              "path" : "string"
+            },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+            "category" : "headers",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_method",
+            "category" : "method",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "HealthcarePatientWorkflow17March",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_url",
+            "category" : "url",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+            "category" : "payload",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 50,
+        "y" : 165.52378806254572
+      },
+      "selected" : false
+    },
+    {
+      "id" : "xd8YVGCDn3QURufYmsr5z",
+      "data" : {
+        "name" : "Json Extract",
+        "note" : "",
+        "type" : "JsonExtract",
+        "error" : false,
+        "label" : "json_extract_1",
+        "nodeId" : "xd8YVGCDn3QURufYmsr5z",
+        "createdAt" : "2026-03-17T08:43:59.981Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : {
+                  "path" : "string"
+                },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+                "category" : "headers",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_method",
+                "category" : "method",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "HealthcarePatientWorkflow17March",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_url",
+                "category" : "url",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+                "category" : "payload",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "9cUHs-6TQCVGeAQopgraj",
+              "name" : "web_api_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "jsonExtractConfig" : [
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "patientName",
+              "outputColumn" : "PatientName",
+              "columnFieldId" : "9cUHs-6TQCVGeAQopgraj_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+              "category" : "",
+              "dataType" : "integer",
+              "jsonQuery" : "age",
+              "outputColumn" : "Age",
+              "columnFieldId" : "9cUHs-6TQCVGeAQopgraj_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "gender",
+              "outputColumn" : "Gender",
+              "columnFieldId" : "9cUHs-6TQCVGeAQopgraj_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "phone",
+              "outputColumn" : "PhoneNumer",
+              "columnFieldId" : "9cUHs-6TQCVGeAQopgraj_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "email",
+              "outputColumn" : "Email",
+              "columnFieldId" : "9cUHs-6TQCVGeAQopgraj_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "doctorId",
+              "outputColumn" : "DoctorId",
+              "columnFieldId" : "9cUHs-6TQCVGeAQopgraj_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "appointmentDate",
+              "outputColumn" : "AppointmentDate",
+              "columnFieldId" : "9cUHs-6TQCVGeAQopgraj_payload"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : {
+              "path" : "string"
+            },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+            "category" : "headers",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_method",
+            "category" : "method",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "HealthcarePatientWorkflow17March",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_url",
+            "category" : "url",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+            "category" : "payload",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "PatientName",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+            "category" : "PatientName",
+            "jsonQuery" : "patientName",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Age",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+            "category" : "Age",
+            "jsonQuery" : "age",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Gender",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+            "category" : "Gender",
+            "jsonQuery" : "gender",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "PhoneNumer",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+            "category" : "PhoneNumer",
+            "jsonQuery" : "phone",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Email",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+            "category" : "Email",
+            "jsonQuery" : "email",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "DoctorId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+            "category" : "DoctorId",
+            "jsonQuery" : "doctorId",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "AppointmentDate",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+            "category" : "AppointmentDate",
+            "jsonQuery" : "appointmentDate",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : ""
+      },
+      "type" : "JsonExtract",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 136
+      },
+      "position" : {
+        "x" : 51.83814335517934,
+        "y" : 359.5970917524131
+      },
+      "selected" : false
+    },
+    {
+      "id" : "5xxwVap4E40j4wTVAbiT1",
+      "data" : {
+        "name" : "Filter",
+        "note" : "",
+        "type" : "FilterNode",
+        "error" : false,
+        "label" : "filter_1",
+        "nodeId" : "5xxwVap4E40j4wTVAbiT1",
+        "createdAt" : "2026-03-17T08:47:11.520Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : {
+                  "path" : "string"
+                },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+                "category" : "headers",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_method",
+                "category" : "method",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "HealthcarePatientWorkflow17March",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_url",
+                "category" : "url",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+                "category" : "payload",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "PatientName",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+                "category" : "PatientName",
+                "jsonQuery" : "patientName",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Age",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+                "category" : "Age",
+                "jsonQuery" : "age",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Gender",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+                "category" : "Gender",
+                "jsonQuery" : "gender",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "PhoneNumer",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+                "category" : "PhoneNumer",
+                "jsonQuery" : "phone",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Email",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+                "category" : "Email",
+                "jsonQuery" : "email",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "DoctorId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+                "category" : "DoctorId",
+                "jsonQuery" : "doctorId",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "AppointmentDate",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+                "category" : "AppointmentDate",
+                "jsonQuery" : "appointmentDate",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              }
+            ],
+            "source" : {
+              "id" : "xd8YVGCDn3QURufYmsr5z",
+              "name" : "json_extract_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "rowFilters" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "filterQuery" : "",
+          "filteredData" : [
+            {
+              "name" : "PatientName",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+              "category" : "PatientName",
+              "jsonQuery" : "patientName",
+              "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "Age",
+              "type" : "integer",
+              "schema" : { },
+              "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+              "category" : "Age",
+              "jsonQuery" : "age",
+              "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "Gender",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+              "category" : "Gender",
+              "jsonQuery" : "gender",
+              "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "PhoneNumer",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+              "category" : "PhoneNumer",
+              "jsonQuery" : "phone",
+              "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "Email",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+              "category" : "Email",
+              "jsonQuery" : "email",
+              "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "DoctorId",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+              "category" : "DoctorId",
+              "jsonQuery" : "doctorId",
+              "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "AppointmentDate",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+              "category" : "AppointmentDate",
+              "jsonQuery" : "appointmentDate",
+              "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "headers",
+              "type" : "object",
+              "schema" : {
+                "path" : "string"
+              },
+              "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+              "category" : "headers",
+              "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "queryParams",
+              "type" : "object",
+              "schema" : { },
+              "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+              "category" : "queryParams",
+              "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "payload",
+              "type" : "object",
+              "schema" : { },
+              "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+              "category" : "payload",
+              "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+              "sourceNodeName" : "web_api_1"
+            }
+          ],
+          "unFilteredData" : [
+            {
+              "name" : "jwtClaims",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "9cUHs-6TQCVGeAQopgraj_jwtClaims",
+              "category" : "jwtClaims",
+              "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "method",
+              "type" : "string",
+              "value" : "POST",
+              "schema" : { },
+              "fieldId" : "9cUHs-6TQCVGeAQopgraj_method",
+              "category" : "method",
+              "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "url",
+              "type" : "string",
+              "value" : "HealthcarePatientWorkflow17March",
+              "schema" : { },
+              "fieldId" : "9cUHs-6TQCVGeAQopgraj_url",
+              "category" : "url",
+              "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+              "sourceNodeName" : "web_api_1"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : {
+              "path" : "string"
+            },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+            "category" : "headers",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+            "category" : "payload",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "PatientName",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+            "category" : "PatientName",
+            "jsonQuery" : "patientName",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Age",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+            "category" : "Age",
+            "jsonQuery" : "age",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Gender",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+            "category" : "Gender",
+            "jsonQuery" : "gender",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "PhoneNumer",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+            "category" : "PhoneNumer",
+            "jsonQuery" : "phone",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Email",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+            "category" : "Email",
+            "jsonQuery" : "email",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "DoctorId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+            "category" : "DoctorId",
+            "jsonQuery" : "doctorId",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "AppointmentDate",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+            "category" : "AppointmentDate",
+            "jsonQuery" : "appointmentDate",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : ""
+      },
+      "type" : "FilterNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 51.83814335517937,
+        "y" : 552.9741918930439
+      },
+      "selected" : false
+    },
+    {
+      "id" : "Ou0EszmJvVosR77uMIf00",
+      "data" : {
+        "name" : "Validation",
+        "note" : "",
+        "type" : "ValidationNode",
+        "error" : false,
+        "label" : "validation_1",
+        "nodeId" : "Ou0EszmJvVosR77uMIf00",
+        "createdAt" : "2026-03-17T08:47:39.679Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : {
+                  "path" : "string"
+                },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+                "category" : "headers",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+                "category" : "payload",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "PatientName",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+                "category" : "PatientName",
+                "jsonQuery" : "patientName",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Age",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+                "category" : "Age",
+                "jsonQuery" : "age",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Gender",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+                "category" : "Gender",
+                "jsonQuery" : "gender",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "PhoneNumer",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+                "category" : "PhoneNumer",
+                "jsonQuery" : "phone",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Email",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+                "category" : "Email",
+                "jsonQuery" : "email",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "DoctorId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+                "category" : "DoctorId",
+                "jsonQuery" : "doctorId",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "AppointmentDate",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+                "category" : "AppointmentDate",
+                "jsonQuery" : "appointmentDate",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              }
+            ],
+            "source" : {
+              "id" : "5xxwVap4E40j4wTVAbiT1",
+              "name" : "filter_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "validations" : [
+            {
+              "id" : "c2dMcBC8FMFQz1HuXdZBV",
+              "column" : "{{PatientName}}",
+              "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+              "jsonSchema" : null,
+              "operations" : "isNotEmptyString",
+              "errorSchema" : "{\n    \"error\":\"Name is empty\"\n}",
+              "outputColumn" : "patientName"
+            },
+            {
+              "id" : "kFbg4Hpp1__pak6AmgwBp",
+              "column" : "{{PhoneNumer}}",
+              "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+              "jsonSchema" : null,
+              "operations" : "isPhoneNumber",
+              "errorSchema" : "{\n    \"error\":\"Not a valid format\"\n}",
+              "outputColumn" : "phoneNumber"
+            },
+            {
+              "id" : "0I7uA_QSRMDOWsvtZOLLy",
+              "column" : "{{Email}}",
+              "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+              "jsonSchema" : null,
+              "operations" : "isEmail",
+              "errorSchema" : "{\n    \"error\": \"Invalid Email Format {{Email}}\"\n}",
+              "outputColumn" : "email"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : {
+              "path" : "string"
+            },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+            "category" : "headers",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+            "category" : "payload",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "PatientName",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+            "category" : "PatientName",
+            "jsonQuery" : "patientName",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Age",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+            "category" : "Age",
+            "jsonQuery" : "age",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Gender",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+            "category" : "Gender",
+            "jsonQuery" : "gender",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "PhoneNumer",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+            "category" : "PhoneNumer",
+            "jsonQuery" : "phone",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Email",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+            "category" : "Email",
+            "jsonQuery" : "email",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "DoctorId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+            "category" : "DoctorId",
+            "jsonQuery" : "doctorId",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "AppointmentDate",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+            "category" : "AppointmentDate",
+            "jsonQuery" : "appointmentDate",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "patientName",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_SgNXBfMp9sgbBTiyt_Hco_c2dMcBC8FMFQz1HuXdZBV",
+            "category" : "patientName",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "phoneNumber",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_Qui5MGD3L0XEXH9ZtYXRw_kFbg4Hpp1__pak6AmgwBp",
+            "category" : "phoneNumber",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "email",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_LWOJfpqXAk2iwKid8YZTA_0I7uA_QSRMDOWsvtZOLLy",
+            "category" : "email",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 4,
+        "errorStatement" : ""
+      },
+      "type" : "ValidationNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 54.41650469038774,
+        "y" : 743.7729306984663
+      },
+      "selected" : true
+    },
+    {
+      "id" : "CQ4HMyN150cxwyU_ThhpG",
+      "data" : {
+        "name" : "Database Insert",
+        "note" : "",
+        "type" : "DatabaseInsertNode",
+        "error" : false,
+        "label" : "database_insert_1",
+        "nodeId" : "CQ4HMyN150cxwyU_ThhpG",
+        "createdAt" : "2026-03-17T09:03:15.736Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : {
+                  "path" : "string"
+                },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+                "category" : "headers",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+                "category" : "payload",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "PatientName",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+                "category" : "PatientName",
+                "jsonQuery" : "patientName",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Age",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+                "category" : "Age",
+                "jsonQuery" : "age",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Gender",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+                "category" : "Gender",
+                "jsonQuery" : "gender",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "PhoneNumer",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+                "category" : "PhoneNumer",
+                "jsonQuery" : "phone",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Email",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+                "category" : "Email",
+                "jsonQuery" : "email",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "DoctorId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+                "category" : "DoctorId",
+                "jsonQuery" : "doctorId",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "AppointmentDate",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+                "category" : "AppointmentDate",
+                "jsonQuery" : "appointmentDate",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "patientName",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_SgNXBfMp9sgbBTiyt_Hco_c2dMcBC8FMFQz1HuXdZBV",
+                "category" : "patientName",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "phoneNumber",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_Qui5MGD3L0XEXH9ZtYXRw_kFbg4Hpp1__pak6AmgwBp",
+                "category" : "phoneNumber",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "email",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_LWOJfpqXAk2iwKid8YZTA_0I7uA_QSRMDOWsvtZOLLy",
+                "category" : "email",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              }
+            ],
+            "source" : {
+              "id" : "Ou0EszmJvVosR77uMIf00",
+              "name" : "validation_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "upsert" : false,
+          "columns" : [
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "patient_id",
+              "primaryKey" : true,
+              "valueFormat" : "fixed",
+              "autoGenerated" : true,
+              "columnDataType" : "bigserial",
+              "isNonUpdatable" : false,
+              "autoIncremented" : true
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "name",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "integer",
+              "nullable" : false,
+              "columnName" : "age",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "autoGenerated" : false,
+              "columnDataType" : "int4",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "gender",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "phone",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "email",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "created_at",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            }
+          ],
+          "timeout" : "10000",
+          "sqlQuery" : "INSERT INTO patients (name, age, gender, phone, email, created_at)\nVALUES ({{PatientName}}, {{Age}}, {{Gender}}, {{PhoneNumer}}, {{Email}}, NOW())\nRETURNING patient_id;",
+          "tableName" : "patients",
+          "sourceType" : "POSTGRES",
+          "tableSchema" : [
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "patient_id",
+              "primaryKey" : true,
+              "defaultValue" : "nextval('patients_patient_id_seq'::regclass)",
+              "autoGenerated" : true,
+              "columnDataType" : "bigserial",
+              "isNonUpdatable" : false,
+              "autoIncremented" : true
+            },
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "name",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "integer",
+              "nullable" : false,
+              "columnName" : "age",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "int4",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "gender",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "phone",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "email",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "created_at",
+              "primaryKey" : false,
+              "defaultValue" : "CURRENT_TIMESTAMP",
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            }
+          ],
+          "useSqlQuery" : true,
+          "connectionId" : "405e0633-4d2b-44f3-9670-db0064f95b24",
+          "databaseName" : "hospital",
+          "connectionLabel" : "Postgres17March"
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : {
+              "path" : "string"
+            },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+            "category" : "headers",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+            "category" : "payload",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "PatientName",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+            "category" : "PatientName",
+            "jsonQuery" : "patientName",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Age",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+            "category" : "Age",
+            "jsonQuery" : "age",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Gender",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+            "category" : "Gender",
+            "jsonQuery" : "gender",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "PhoneNumer",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+            "category" : "PhoneNumer",
+            "jsonQuery" : "phone",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Email",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+            "category" : "Email",
+            "jsonQuery" : "email",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "DoctorId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+            "category" : "DoctorId",
+            "jsonQuery" : "doctorId",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "AppointmentDate",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+            "category" : "AppointmentDate",
+            "jsonQuery" : "appointmentDate",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "patientName",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_SgNXBfMp9sgbBTiyt_Hco_c2dMcBC8FMFQz1HuXdZBV",
+            "category" : "patientName",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "phoneNumber",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_Qui5MGD3L0XEXH9ZtYXRw_kFbg4Hpp1__pak6AmgwBp",
+            "category" : "phoneNumber",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "email",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_LWOJfpqXAk2iwKid8YZTA_0I7uA_QSRMDOWsvtZOLLy",
+            "category" : "email",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "patient_id",
+            "type" : "string",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+            "category" : "Autoincremented",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "patient_id",
+            "type" : "string",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+            "category" : "PrimaryKeyAndAutoGenerated",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 5,
+        "errorStatement" : ""
+      },
+      "type" : "DatabaseInsertNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 202
+      },
+      "position" : {
+        "x" : 340.17259099424007,
+        "y" : 187.94233143364994
+      },
+      "selected" : false
+    },
+    {
+      "id" : "EMHJo24dMFxgYg2GfXkZH",
+      "data" : {
+        "name" : "Http Response",
+        "note" : "",
+        "type" : "HttpResponseNode",
+        "error" : false,
+        "label" : "http_response_1",
+        "nodeId" : "EMHJo24dMFxgYg2GfXkZH",
+        "createdAt" : "2026-03-17T09:34:31.271Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "doctor_id",
+                "type" : "string",
+                "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_doctor_id",
+                "category" : "doctor_id",
+                "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "available_slots",
+                "type" : "integer",
+                "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_available_slots",
+                "category" : "available_slots",
+                "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : {
+                  "path" : "string"
+                },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+                "category" : "headers",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+                "category" : "payload",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "PatientName",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+                "category" : "PatientName",
+                "jsonQuery" : "patientName",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Age",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+                "category" : "Age",
+                "jsonQuery" : "age",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Gender",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+                "category" : "Gender",
+                "jsonQuery" : "gender",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "PhoneNumer",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+                "category" : "PhoneNumer",
+                "jsonQuery" : "phone",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Email",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+                "category" : "Email",
+                "jsonQuery" : "email",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "DoctorId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+                "category" : "DoctorId",
+                "jsonQuery" : "doctorId",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "AppointmentDate",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+                "category" : "AppointmentDate",
+                "jsonQuery" : "appointmentDate",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "patientName",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_SgNXBfMp9sgbBTiyt_Hco_c2dMcBC8FMFQz1HuXdZBV",
+                "category" : "patientName",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "phoneNumber",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_Qui5MGD3L0XEXH9ZtYXRw_kFbg4Hpp1__pak6AmgwBp",
+                "category" : "phoneNumber",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "email",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_LWOJfpqXAk2iwKid8YZTA_0I7uA_QSRMDOWsvtZOLLy",
+                "category" : "email",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "insertedRowCount",
+                "type" : "integer",
+                "fieldId" : "CQ4HMyN150cxwyU_ThhpG_insertedRowCount",
+                "category" : "DatabaseInsert",
+                "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "patient_id",
+                "type" : "string",
+                "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+                "category" : "Autoincremented",
+                "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "patient_id",
+                "type" : "string",
+                "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+                "category" : "PrimaryKeyAndAutoGenerated",
+                "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "insertedRowCount",
+                "type" : "integer",
+                "fieldId" : "wXJDBGrICpkMtIVBzoslc_insertedRowCount",
+                "category" : "DatabaseInsert",
+                "sourceNodeId" : "wXJDBGrICpkMtIVBzoslc",
+                "sourceNodeName" : "database_insert_2"
+              },
+              {
+                "name" : "appointment_id",
+                "type" : "string",
+                "fieldId" : "wXJDBGrICpkMtIVBzoslc_appointment_id",
+                "category" : "Autoincremented",
+                "sourceNodeId" : "wXJDBGrICpkMtIVBzoslc",
+                "sourceNodeName" : "database_insert_2"
+              },
+              {
+                "name" : "appointment_id",
+                "type" : "string",
+                "fieldId" : "wXJDBGrICpkMtIVBzoslc_appointment_id",
+                "category" : "PrimaryKeyAndAutoGenerated",
+                "sourceNodeId" : "wXJDBGrICpkMtIVBzoslc",
+                "sourceNodeName" : "database_insert_2"
+              },
+              {
+                "name" : "JSBuild",
+                "type" : "object",
+                "fieldId" : "pwSvhwxIVVhyG-0e5xKuW",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "IiG8C_sN2eWfCQMvEk__l",
+                "sourceNodeName" : "json_builder_1"
+              }
+            ],
+            "source" : {
+              "id" : "IiG8C_sN2eWfCQMvEk__l",
+              "name" : "json_builder_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "errorBody" : "{\"error\": \"Internal Server Error\"}",
+          "contentType" : "application/json",
+          "isVisualMode" : false,
+          "responseBody" : "{\n  \"Pid\": \"{{patient_id}}\",\n  \"Did\": \"{{doctor_id}}\",\n  \"JSBuild\": \"{{JSBuild}}\"\n}",
+          "responseMode" : "successOnly",
+          "includeHeaders" : false,
+          "errorBodyFormat" : "json",
+          "errorStatusCode" : "500",
+          "responseAsArray" : false,
+          "conditionEnabled" : false,
+          "conditionFilters" : [ ],
+          "isErrorVisualMode" : false,
+          "successStatusCode" : "200",
+          "responseBodyFormat" : "column",
+          "errorBodyReferences" : [ ],
+          "useColumnNamesAsKeys" : false,
+          "responseBodyReferences" : [
+            {
+              "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+              "reference" : "patient_id"
+            },
+            {
+              "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_doctor_id",
+              "reference" : "doctor_id"
+            },
+            {
+              "fieldId" : "pwSvhwxIVVhyG-0e5xKuW",
+              "reference" : "JSBuild"
+            }
+          ],
+          "conditionDefaultResponse" : "success",
+          "useColumnNamesAsKeysError" : false
+        },
+        "outputData" : [
+          {
+            "name" : "doctor_id",
+            "type" : "string",
+            "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_doctor_id",
+            "category" : "doctor_id",
+            "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "available_slots",
+            "type" : "integer",
+            "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_available_slots",
+            "category" : "available_slots",
+            "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : {
+              "path" : "string"
+            },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+            "category" : "headers",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+            "category" : "payload",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "PatientName",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+            "category" : "PatientName",
+            "jsonQuery" : "patientName",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Age",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+            "category" : "Age",
+            "jsonQuery" : "age",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Gender",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+            "category" : "Gender",
+            "jsonQuery" : "gender",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "PhoneNumer",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+            "category" : "PhoneNumer",
+            "jsonQuery" : "phone",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Email",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+            "category" : "Email",
+            "jsonQuery" : "email",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "DoctorId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+            "category" : "DoctorId",
+            "jsonQuery" : "doctorId",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "AppointmentDate",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+            "category" : "AppointmentDate",
+            "jsonQuery" : "appointmentDate",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "patientName",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_SgNXBfMp9sgbBTiyt_Hco_c2dMcBC8FMFQz1HuXdZBV",
+            "category" : "patientName",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "phoneNumber",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_Qui5MGD3L0XEXH9ZtYXRw_kFbg4Hpp1__pak6AmgwBp",
+            "category" : "phoneNumber",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "email",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_LWOJfpqXAk2iwKid8YZTA_0I7uA_QSRMDOWsvtZOLLy",
+            "category" : "email",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "patient_id",
+            "type" : "string",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+            "category" : "Autoincremented",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "patient_id",
+            "type" : "string",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+            "category" : "PrimaryKeyAndAutoGenerated",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "wXJDBGrICpkMtIVBzoslc_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "wXJDBGrICpkMtIVBzoslc",
+            "sourceNodeName" : "database_insert_2"
+          },
+          {
+            "name" : "appointment_id",
+            "type" : "string",
+            "fieldId" : "wXJDBGrICpkMtIVBzoslc_appointment_id",
+            "category" : "Autoincremented",
+            "sourceNodeId" : "wXJDBGrICpkMtIVBzoslc",
+            "sourceNodeName" : "database_insert_2"
+          },
+          {
+            "name" : "appointment_id",
+            "type" : "string",
+            "fieldId" : "wXJDBGrICpkMtIVBzoslc_appointment_id",
+            "category" : "PrimaryKeyAndAutoGenerated",
+            "sourceNodeId" : "wXJDBGrICpkMtIVBzoslc",
+            "sourceNodeName" : "database_insert_2"
+          },
+          {
+            "name" : "JSBuild",
+            "type" : "object",
+            "fieldId" : "pwSvhwxIVVhyG-0e5xKuW",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "IiG8C_sN2eWfCQMvEk__l",
+            "sourceNodeName" : "json_builder_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 12,
+        "errorStatement" : ""
+      },
+      "type" : "HttpResponseNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 1093.054100875096,
+        "y" : 510.2374983347014
+      },
+      "selected" : false
+    },
+    {
+      "id" : "5_CmaBu5B5v2bjjsDwfnU",
+      "data" : {
+        "name" : "Database Query",
+        "note" : "",
+        "type" : "DatabaseQueryNode",
+        "error" : false,
+        "label" : "database_query_1",
+        "nodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+        "createdAt" : "2026-03-17T09:41:36.147Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : {
+                  "path" : "string"
+                },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+                "category" : "headers",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+                "category" : "payload",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "PatientName",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+                "category" : "PatientName",
+                "jsonQuery" : "patientName",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Age",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+                "category" : "Age",
+                "jsonQuery" : "age",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Gender",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+                "category" : "Gender",
+                "jsonQuery" : "gender",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "PhoneNumer",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+                "category" : "PhoneNumer",
+                "jsonQuery" : "phone",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Email",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+                "category" : "Email",
+                "jsonQuery" : "email",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "DoctorId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+                "category" : "DoctorId",
+                "jsonQuery" : "doctorId",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "AppointmentDate",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+                "category" : "AppointmentDate",
+                "jsonQuery" : "appointmentDate",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "patientName",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_SgNXBfMp9sgbBTiyt_Hco_c2dMcBC8FMFQz1HuXdZBV",
+                "category" : "patientName",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "phoneNumber",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_Qui5MGD3L0XEXH9ZtYXRw_kFbg4Hpp1__pak6AmgwBp",
+                "category" : "phoneNumber",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "email",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_LWOJfpqXAk2iwKid8YZTA_0I7uA_QSRMDOWsvtZOLLy",
+                "category" : "email",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "insertedRowCount",
+                "type" : "integer",
+                "fieldId" : "CQ4HMyN150cxwyU_ThhpG_insertedRowCount",
+                "category" : "DatabaseInsert",
+                "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "patient_id",
+                "type" : "string",
+                "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+                "category" : "Autoincremented",
+                "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "patient_id",
+                "type" : "string",
+                "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+                "category" : "PrimaryKeyAndAutoGenerated",
+                "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+                "sourceNodeName" : "database_insert_1"
+              }
+            ],
+            "source" : {
+              "id" : "CQ4HMyN150cxwyU_ThhpG",
+              "name" : "database_insert_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "columns" : [
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "doctor_id",
+              "valueFormat" : "fixed",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : false,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "doctor_name",
+              "valueFormat" : "fixed",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : false,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "specialization",
+              "valueFormat" : "fixed",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "integer",
+              "nullable" : false,
+              "columnName" : "available_slots",
+              "valueFormat" : "fixed",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : false,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "status",
+              "valueFormat" : "fixed",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : false,
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "created_at",
+              "valueFormat" : "fixed",
+              "autoIncremented" : false
+            }
+          ],
+          "timeout" : "10000",
+          "tableName" : "doctors",
+          "sourceType" : "POSTGRES",
+          "tableSchema" : [
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "doctor_id",
+              "primaryKey" : true,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "doctor_name",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "specialization",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "integer",
+              "nullable" : false,
+              "columnName" : "available_slots",
+              "primaryKey" : false,
+              "defaultValue" : "0",
+              "autoGenerated" : false,
+              "columnDataType" : "int4",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "status",
+              "primaryKey" : false,
+              "defaultValue" : "'ACTIVE'::character varying",
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "created_at",
+              "primaryKey" : false,
+              "defaultValue" : "CURRENT_TIMESTAMP",
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            }
+          ],
+          "useSqlQuery" : false,
+          "connectionId" : "405e0633-4d2b-44f3-9670-db0064f95b24",
+          "databaseName" : "hospital",
+          "connectionLabel" : "Postgres17March",
+          "whereConditions" : [
+            {
+              "id" : 0,
+              "type" : "string",
+              "logic" : "",
+              "value" : "{{DoctorId}}",
+              "column" : "doctor_id",
+              "fieldId" : "doctor_id",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "{column} = '{value}'",
+              "valueFormat" : "fixed",
+              "valueFieldId" : "UnE4dmwr7MCyzsl8yT0oQ"
+            }
+          ],
+          "whereConditionQuery" : "doctor_id = {{DoctorId}}"
+        },
+        "outputData" : [
+          {
+            "name" : "doctor_id",
+            "type" : "string",
+            "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_doctor_id",
+            "category" : "doctor_id",
+            "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "available_slots",
+            "type" : "integer",
+            "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_available_slots",
+            "category" : "available_slots",
+            "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : {
+              "path" : "string"
+            },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+            "category" : "headers",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+            "category" : "payload",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "PatientName",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+            "category" : "PatientName",
+            "jsonQuery" : "patientName",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Age",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+            "category" : "Age",
+            "jsonQuery" : "age",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Gender",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+            "category" : "Gender",
+            "jsonQuery" : "gender",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "PhoneNumer",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+            "category" : "PhoneNumer",
+            "jsonQuery" : "phone",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Email",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+            "category" : "Email",
+            "jsonQuery" : "email",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "DoctorId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+            "category" : "DoctorId",
+            "jsonQuery" : "doctorId",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "AppointmentDate",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+            "category" : "AppointmentDate",
+            "jsonQuery" : "appointmentDate",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "patientName",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_SgNXBfMp9sgbBTiyt_Hco_c2dMcBC8FMFQz1HuXdZBV",
+            "category" : "patientName",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "phoneNumber",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_Qui5MGD3L0XEXH9ZtYXRw_kFbg4Hpp1__pak6AmgwBp",
+            "category" : "phoneNumber",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "email",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_LWOJfpqXAk2iwKid8YZTA_0I7uA_QSRMDOWsvtZOLLy",
+            "category" : "email",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "patient_id",
+            "type" : "string",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+            "category" : "Autoincremented",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "patient_id",
+            "type" : "string",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+            "category" : "PrimaryKeyAndAutoGenerated",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 6,
+        "errorStatement" : ""
+      },
+      "type" : "DatabaseQueryNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 178
+      },
+      "position" : {
+        "x" : 347.90767499986526,
+        "y" : 447.06764562209526
+      },
+      "selected" : false
+    },
+    {
+      "id" : "ghcl1sO_d-PfwCgMBTYt2",
+      "data" : {
+        "name" : "Conditional",
+        "note" : "",
+        "type" : "ConditionalNode",
+        "error" : false,
+        "label" : "conditional_1",
+        "nodeId" : "ghcl1sO_d-PfwCgMBTYt2",
+        "createdAt" : "2026-03-17T09:43:11.847Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "doctor_id",
+                "type" : "string",
+                "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_doctor_id",
+                "category" : "doctor_id",
+                "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "available_slots",
+                "type" : "integer",
+                "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_available_slots",
+                "category" : "available_slots",
+                "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : {
+                  "path" : "string"
+                },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+                "category" : "headers",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+                "category" : "payload",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "PatientName",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+                "category" : "PatientName",
+                "jsonQuery" : "patientName",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Age",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+                "category" : "Age",
+                "jsonQuery" : "age",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Gender",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+                "category" : "Gender",
+                "jsonQuery" : "gender",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "PhoneNumer",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+                "category" : "PhoneNumer",
+                "jsonQuery" : "phone",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Email",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+                "category" : "Email",
+                "jsonQuery" : "email",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "DoctorId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+                "category" : "DoctorId",
+                "jsonQuery" : "doctorId",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "AppointmentDate",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+                "category" : "AppointmentDate",
+                "jsonQuery" : "appointmentDate",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "patientName",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_SgNXBfMp9sgbBTiyt_Hco_c2dMcBC8FMFQz1HuXdZBV",
+                "category" : "patientName",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "phoneNumber",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_Qui5MGD3L0XEXH9ZtYXRw_kFbg4Hpp1__pak6AmgwBp",
+                "category" : "phoneNumber",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "email",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_LWOJfpqXAk2iwKid8YZTA_0I7uA_QSRMDOWsvtZOLLy",
+                "category" : "email",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "insertedRowCount",
+                "type" : "integer",
+                "fieldId" : "CQ4HMyN150cxwyU_ThhpG_insertedRowCount",
+                "category" : "DatabaseInsert",
+                "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "patient_id",
+                "type" : "string",
+                "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+                "category" : "Autoincremented",
+                "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "patient_id",
+                "type" : "string",
+                "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+                "category" : "PrimaryKeyAndAutoGenerated",
+                "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+                "sourceNodeName" : "database_insert_1"
+              }
+            ],
+            "source" : {
+              "id" : "5_CmaBu5B5v2bjjsDwfnU",
+              "name" : "database_query_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "mode" : "if-else",
+          "hasElse" : true,
+          "conditions" : [
+            {
+              "id" : "NdyBdqz2UGqE7fqGx-cDB",
+              "filters" : [
+                {
+                  "id" : 0,
+                  "type" : "integer",
+                  "logic" : "AND",
+                  "value" : "0",
+                  "column" : "{{available_slots}}",
+                  "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_available_slots",
+                  "groupId" : 0,
+                  "parentId" : null,
+                  "operation" : "{column} >= {value}",
+                  "valueFormat" : "fixed",
+                  "valueFieldId" : ""
+                }
+              ],
+              "outputName" : "Slots",
+              "filterQuery" : "{{available_slots}} >= 0"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "doctor_id",
+            "type" : "string",
+            "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_doctor_id",
+            "category" : "doctor_id",
+            "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "available_slots",
+            "type" : "integer",
+            "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_available_slots",
+            "category" : "available_slots",
+            "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : {
+              "path" : "string"
+            },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+            "category" : "headers",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+            "category" : "payload",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "PatientName",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+            "category" : "PatientName",
+            "jsonQuery" : "patientName",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Age",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+            "category" : "Age",
+            "jsonQuery" : "age",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Gender",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+            "category" : "Gender",
+            "jsonQuery" : "gender",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "PhoneNumer",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+            "category" : "PhoneNumer",
+            "jsonQuery" : "phone",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Email",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+            "category" : "Email",
+            "jsonQuery" : "email",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "DoctorId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+            "category" : "DoctorId",
+            "jsonQuery" : "doctorId",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "AppointmentDate",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+            "category" : "AppointmentDate",
+            "jsonQuery" : "appointmentDate",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "patientName",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_SgNXBfMp9sgbBTiyt_Hco_c2dMcBC8FMFQz1HuXdZBV",
+            "category" : "patientName",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "phoneNumber",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_Qui5MGD3L0XEXH9ZtYXRw_kFbg4Hpp1__pak6AmgwBp",
+            "category" : "phoneNumber",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "email",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_LWOJfpqXAk2iwKid8YZTA_0I7uA_QSRMDOWsvtZOLLy",
+            "category" : "email",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "patient_id",
+            "type" : "string",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+            "category" : "Autoincremented",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "patient_id",
+            "type" : "string",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+            "category" : "PrimaryKeyAndAutoGenerated",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 7,
+        "errorStatement" : ""
+      },
+      "type" : "ConditionalNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 604.4546278531021,
+        "y" : 481.87552364740884
+      },
+      "selected" : false
+    },
+    {
+      "id" : "_AaTlIfow6wBfvS-pMsIE",
+      "data" : {
+        "name" : "Error",
+        "note" : "",
+        "type" : "ErrorNode",
+        "error" : false,
+        "label" : "error_1",
+        "nodeId" : "_AaTlIfow6wBfvS-pMsIE",
+        "createdAt" : "2026-03-17T09:43:53.039Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "doctor_id",
+                "type" : "string",
+                "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_doctor_id",
+                "category" : "doctor_id",
+                "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "available_slots",
+                "type" : "integer",
+                "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_available_slots",
+                "category" : "available_slots",
+                "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : {
+                  "path" : "string"
+                },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+                "category" : "headers",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+                "category" : "payload",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "PatientName",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+                "category" : "PatientName",
+                "jsonQuery" : "patientName",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Age",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+                "category" : "Age",
+                "jsonQuery" : "age",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Gender",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+                "category" : "Gender",
+                "jsonQuery" : "gender",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "PhoneNumer",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+                "category" : "PhoneNumer",
+                "jsonQuery" : "phone",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Email",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+                "category" : "Email",
+                "jsonQuery" : "email",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "DoctorId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+                "category" : "DoctorId",
+                "jsonQuery" : "doctorId",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "AppointmentDate",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+                "category" : "AppointmentDate",
+                "jsonQuery" : "appointmentDate",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "patientName",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_SgNXBfMp9sgbBTiyt_Hco_c2dMcBC8FMFQz1HuXdZBV",
+                "category" : "patientName",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "phoneNumber",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_Qui5MGD3L0XEXH9ZtYXRw_kFbg4Hpp1__pak6AmgwBp",
+                "category" : "phoneNumber",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "email",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_LWOJfpqXAk2iwKid8YZTA_0I7uA_QSRMDOWsvtZOLLy",
+                "category" : "email",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "insertedRowCount",
+                "type" : "integer",
+                "fieldId" : "CQ4HMyN150cxwyU_ThhpG_insertedRowCount",
+                "category" : "DatabaseInsert",
+                "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "patient_id",
+                "type" : "string",
+                "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+                "category" : "Autoincremented",
+                "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "patient_id",
+                "type" : "string",
+                "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+                "category" : "PrimaryKeyAndAutoGenerated",
+                "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+                "sourceNodeName" : "database_insert_1"
+              }
+            ],
+            "source" : {
+              "id" : "ghcl1sO_d-PfwCgMBTYt2",
+              "name" : "conditional_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "errorJson" : "{{available_slots}}",
+          "terminateFlow" : true,
+          "httpStatusCode" : "500",
+          "errorColumnName" : "error",
+          "customJsonValueFieldId" : "5_CmaBu5B5v2bjjsDwfnU_available_slots"
+        },
+        "outputData" : [
+          {
+            "name" : "doctor_id",
+            "type" : "string",
+            "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_doctor_id",
+            "category" : "doctor_id",
+            "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "available_slots",
+            "type" : "integer",
+            "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_available_slots",
+            "category" : "available_slots",
+            "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : {
+              "path" : "string"
+            },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+            "category" : "headers",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+            "category" : "payload",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "PatientName",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+            "category" : "PatientName",
+            "jsonQuery" : "patientName",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Age",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+            "category" : "Age",
+            "jsonQuery" : "age",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Gender",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+            "category" : "Gender",
+            "jsonQuery" : "gender",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "PhoneNumer",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+            "category" : "PhoneNumer",
+            "jsonQuery" : "phone",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Email",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+            "category" : "Email",
+            "jsonQuery" : "email",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "DoctorId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+            "category" : "DoctorId",
+            "jsonQuery" : "doctorId",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "AppointmentDate",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+            "category" : "AppointmentDate",
+            "jsonQuery" : "appointmentDate",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "patientName",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_SgNXBfMp9sgbBTiyt_Hco_c2dMcBC8FMFQz1HuXdZBV",
+            "category" : "patientName",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "phoneNumber",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_Qui5MGD3L0XEXH9ZtYXRw_kFbg4Hpp1__pak6AmgwBp",
+            "category" : "phoneNumber",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "email",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_LWOJfpqXAk2iwKid8YZTA_0I7uA_QSRMDOWsvtZOLLy",
+            "category" : "email",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "patient_id",
+            "type" : "string",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+            "category" : "Autoincremented",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "patient_id",
+            "type" : "string",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+            "category" : "PrimaryKeyAndAutoGenerated",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "error",
+            "type" : "object",
+            "value" : "{{available_slots}}",
+            "fieldId" : "_AaTlIfow6wBfvS-pMsIE_error",
+            "category" : "ErrorOutput",
+            "sourceNodeId" : "_AaTlIfow6wBfvS-pMsIE",
+            "sourceNodeName" : "error_1"
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "value" : "500",
+            "fieldId" : "_AaTlIfow6wBfvS-pMsIE_statusCode",
+            "category" : "ErrorOutput",
+            "sourceNodeId" : "_AaTlIfow6wBfvS-pMsIE",
+            "sourceNodeName" : "error_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 8,
+        "errorStatement" : ""
+      },
+      "type" : "ErrorNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 632.8166025403946,
+        "y" : 722.9523084893951
+      },
+      "selected" : false
+    },
+    {
+      "id" : "wXJDBGrICpkMtIVBzoslc",
+      "data" : {
+        "name" : "Database Insert",
+        "note" : "",
+        "type" : "DatabaseInsertNode",
+        "error" : false,
+        "label" : "database_insert_2",
+        "nodeId" : "wXJDBGrICpkMtIVBzoslc",
+        "createdAt" : "2026-03-17T09:44:26.858Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "doctor_id",
+                "type" : "string",
+                "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_doctor_id",
+                "category" : "doctor_id",
+                "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "available_slots",
+                "type" : "integer",
+                "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_available_slots",
+                "category" : "available_slots",
+                "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : {
+                  "path" : "string"
+                },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+                "category" : "headers",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+                "category" : "payload",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "PatientName",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+                "category" : "PatientName",
+                "jsonQuery" : "patientName",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Age",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+                "category" : "Age",
+                "jsonQuery" : "age",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Gender",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+                "category" : "Gender",
+                "jsonQuery" : "gender",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "PhoneNumer",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+                "category" : "PhoneNumer",
+                "jsonQuery" : "phone",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Email",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+                "category" : "Email",
+                "jsonQuery" : "email",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "DoctorId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+                "category" : "DoctorId",
+                "jsonQuery" : "doctorId",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "AppointmentDate",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+                "category" : "AppointmentDate",
+                "jsonQuery" : "appointmentDate",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "patientName",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_SgNXBfMp9sgbBTiyt_Hco_c2dMcBC8FMFQz1HuXdZBV",
+                "category" : "patientName",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "phoneNumber",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_Qui5MGD3L0XEXH9ZtYXRw_kFbg4Hpp1__pak6AmgwBp",
+                "category" : "phoneNumber",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "email",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_LWOJfpqXAk2iwKid8YZTA_0I7uA_QSRMDOWsvtZOLLy",
+                "category" : "email",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "insertedRowCount",
+                "type" : "integer",
+                "fieldId" : "CQ4HMyN150cxwyU_ThhpG_insertedRowCount",
+                "category" : "DatabaseInsert",
+                "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "patient_id",
+                "type" : "string",
+                "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+                "category" : "Autoincremented",
+                "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "patient_id",
+                "type" : "string",
+                "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+                "category" : "PrimaryKeyAndAutoGenerated",
+                "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+                "sourceNodeName" : "database_insert_1"
+              }
+            ],
+            "source" : {
+              "id" : "ghcl1sO_d-PfwCgMBTYt2",
+              "name" : "conditional_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "upsert" : false,
+          "columns" : [
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "appointment_id",
+              "primaryKey" : true,
+              "valueFormat" : "fixed",
+              "autoGenerated" : true,
+              "columnDataType" : "bigserial",
+              "isNonUpdatable" : false,
+              "autoIncremented" : true
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "integer",
+              "nullable" : false,
+              "columnName" : "patient_id",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "autoGenerated" : false,
+              "columnDataType" : "int8",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "doctor_id",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "datetime",
+              "nullable" : false,
+              "columnName" : "appointment_date",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "autoGenerated" : false,
+              "columnDataType" : "date",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "status",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "created_at",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            }
+          ],
+          "timeout" : "10000",
+          "sqlQuery" : "INSERT INTO appointments (\n    patient_id,\n    doctor_id,\n    appointment_date,\n    status,\n    created_at\n)\nVALUES (\n    {{patient_id}},\n    {{DoctorId}},\n    {{AppointmentDate}},\n    'BOOKED',\n    NOW()\n)\nRETURNING appointment_id;",
+          "tableName" : "appointments",
+          "sourceType" : "POSTGRES",
+          "tableSchema" : [
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "appointment_id",
+              "primaryKey" : true,
+              "defaultValue" : "nextval('appointments_appointment_id_seq'::regclass)",
+              "autoGenerated" : true,
+              "columnDataType" : "bigserial",
+              "isNonUpdatable" : false,
+              "autoIncremented" : true
+            },
+            {
+              "dataType" : "integer",
+              "nullable" : false,
+              "columnName" : "patient_id",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "int8",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "doctor_id",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "datetime",
+              "nullable" : false,
+              "columnName" : "appointment_date",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "date",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "status",
+              "primaryKey" : false,
+              "defaultValue" : "'BOOKED'::character varying",
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "created_at",
+              "primaryKey" : false,
+              "defaultValue" : "CURRENT_TIMESTAMP",
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            }
+          ],
+          "useSqlQuery" : true,
+          "connectionId" : "405e0633-4d2b-44f3-9670-db0064f95b24",
+          "databaseName" : "hospital",
+          "connectionLabel" : "Postgres17March"
+        },
+        "outputData" : [
+          {
+            "name" : "doctor_id",
+            "type" : "string",
+            "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_doctor_id",
+            "category" : "doctor_id",
+            "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "available_slots",
+            "type" : "integer",
+            "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_available_slots",
+            "category" : "available_slots",
+            "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : {
+              "path" : "string"
+            },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+            "category" : "headers",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+            "category" : "payload",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "PatientName",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+            "category" : "PatientName",
+            "jsonQuery" : "patientName",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Age",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+            "category" : "Age",
+            "jsonQuery" : "age",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Gender",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+            "category" : "Gender",
+            "jsonQuery" : "gender",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "PhoneNumer",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+            "category" : "PhoneNumer",
+            "jsonQuery" : "phone",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Email",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+            "category" : "Email",
+            "jsonQuery" : "email",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "DoctorId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+            "category" : "DoctorId",
+            "jsonQuery" : "doctorId",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "AppointmentDate",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+            "category" : "AppointmentDate",
+            "jsonQuery" : "appointmentDate",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "patientName",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_SgNXBfMp9sgbBTiyt_Hco_c2dMcBC8FMFQz1HuXdZBV",
+            "category" : "patientName",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "phoneNumber",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_Qui5MGD3L0XEXH9ZtYXRw_kFbg4Hpp1__pak6AmgwBp",
+            "category" : "phoneNumber",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "email",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_LWOJfpqXAk2iwKid8YZTA_0I7uA_QSRMDOWsvtZOLLy",
+            "category" : "email",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "patient_id",
+            "type" : "string",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+            "category" : "Autoincremented",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "patient_id",
+            "type" : "string",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+            "category" : "PrimaryKeyAndAutoGenerated",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "wXJDBGrICpkMtIVBzoslc_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "wXJDBGrICpkMtIVBzoslc",
+            "sourceNodeName" : "database_insert_2"
+          },
+          {
+            "name" : "appointment_id",
+            "type" : "string",
+            "fieldId" : "wXJDBGrICpkMtIVBzoslc_appointment_id",
+            "category" : "Autoincremented",
+            "sourceNodeId" : "wXJDBGrICpkMtIVBzoslc",
+            "sourceNodeName" : "database_insert_2"
+          },
+          {
+            "name" : "appointment_id",
+            "type" : "string",
+            "fieldId" : "wXJDBGrICpkMtIVBzoslc_appointment_id",
+            "category" : "PrimaryKeyAndAutoGenerated",
+            "sourceNodeId" : "wXJDBGrICpkMtIVBzoslc",
+            "sourceNodeName" : "database_insert_2"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 9,
+        "errorStatement" : ""
+      },
+      "type" : "DatabaseInsertNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 173,
+        "height" : 202
+      },
+      "position" : {
+        "x" : 864.8691227091516,
+        "y" : 194.38823477167097
+      },
+      "selected" : false
+    },
+    {
+      "id" : "cDnGL5wc3aoZdzwuUIqpC",
+      "data" : {
+        "name" : "Notification",
+        "note" : "",
+        "type" : "NotificationNode",
+        "error" : false,
+        "label" : "notification_1",
+        "nodeId" : "cDnGL5wc3aoZdzwuUIqpC",
+        "createdAt" : "2026-03-17T09:49:23.785Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "doctor_id",
+                "type" : "string",
+                "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_doctor_id",
+                "category" : "doctor_id",
+                "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "available_slots",
+                "type" : "integer",
+                "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_available_slots",
+                "category" : "available_slots",
+                "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : {
+                  "path" : "string"
+                },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+                "category" : "headers",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+                "category" : "payload",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "PatientName",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+                "category" : "PatientName",
+                "jsonQuery" : "patientName",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Age",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+                "category" : "Age",
+                "jsonQuery" : "age",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Gender",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+                "category" : "Gender",
+                "jsonQuery" : "gender",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "PhoneNumer",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+                "category" : "PhoneNumer",
+                "jsonQuery" : "phone",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Email",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+                "category" : "Email",
+                "jsonQuery" : "email",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "DoctorId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+                "category" : "DoctorId",
+                "jsonQuery" : "doctorId",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "AppointmentDate",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+                "category" : "AppointmentDate",
+                "jsonQuery" : "appointmentDate",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "patientName",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_SgNXBfMp9sgbBTiyt_Hco_c2dMcBC8FMFQz1HuXdZBV",
+                "category" : "patientName",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "phoneNumber",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_Qui5MGD3L0XEXH9ZtYXRw_kFbg4Hpp1__pak6AmgwBp",
+                "category" : "phoneNumber",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "email",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_LWOJfpqXAk2iwKid8YZTA_0I7uA_QSRMDOWsvtZOLLy",
+                "category" : "email",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "insertedRowCount",
+                "type" : "integer",
+                "fieldId" : "CQ4HMyN150cxwyU_ThhpG_insertedRowCount",
+                "category" : "DatabaseInsert",
+                "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "patient_id",
+                "type" : "string",
+                "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+                "category" : "Autoincremented",
+                "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "patient_id",
+                "type" : "string",
+                "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+                "category" : "PrimaryKeyAndAutoGenerated",
+                "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "insertedRowCount",
+                "type" : "integer",
+                "fieldId" : "wXJDBGrICpkMtIVBzoslc_insertedRowCount",
+                "category" : "DatabaseInsert",
+                "sourceNodeId" : "wXJDBGrICpkMtIVBzoslc",
+                "sourceNodeName" : "database_insert_2"
+              },
+              {
+                "name" : "appointment_id",
+                "type" : "string",
+                "fieldId" : "wXJDBGrICpkMtIVBzoslc_appointment_id",
+                "category" : "Autoincremented",
+                "sourceNodeId" : "wXJDBGrICpkMtIVBzoslc",
+                "sourceNodeName" : "database_insert_2"
+              },
+              {
+                "name" : "appointment_id",
+                "type" : "string",
+                "fieldId" : "wXJDBGrICpkMtIVBzoslc_appointment_id",
+                "category" : "PrimaryKeyAndAutoGenerated",
+                "sourceNodeId" : "wXJDBGrICpkMtIVBzoslc",
+                "sourceNodeName" : "database_insert_2"
+              }
+            ],
+            "source" : {
+              "id" : "wXJDBGrICpkMtIVBzoslc",
+              "name" : "database_insert_2",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "params" : {
+            "date" : "20 March 2026",
+            "doctorId" : "{{doctor_id}}",
+            "patientName" : "{{PatientName}}"
+          },
+          "channels" : [
+            {
+              "id" : "1fead86d-f52a-48e6-8000-ca91ab7514df",
+              "name" : "Xorai Email Channel",
+              "type" : "EMAIL"
+            }
+          ],
+          "recipients" : [
+            {
+              "value" : "devangs@tigmaminds.com",
+              "columnType" : "",
+              "valueFormat" : "fixed",
+              "valueFieldId" : ""
+            }
+          ],
+          "templateId" : "4a1832e4-8983-4d1e-932e-7840a52df36d",
+          "attachments" : [ ],
+          "templateName" : "Appointment",
+          "addAttachments" : false,
+          "variableParams" : [
+            {
+              "key" : "patientName",
+              "type" : "content",
+              "value" : "{{PatientName}}",
+              "valueFormat" : "column",
+              "valueFieldId" : "SgNXBfMp9sgbBTiyt_Hco"
+            },
+            {
+              "key" : "doctorId",
+              "type" : "content",
+              "value" : "{{doctor_id}}",
+              "valueFormat" : "column",
+              "valueFieldId" : "5_CmaBu5B5v2bjjsDwfnU_doctor_id"
+            },
+            {
+              "key" : "date",
+              "type" : "content",
+              "value" : "20 March 2026",
+              "valueFormat" : "fixed",
+              "valueFieldId" : ""
+            }
+          ],
+          "processPerRecord" : false,
+          "attachmentColumns" : [ ]
+        },
+        "outputData" : [
+          {
+            "name" : "doctor_id",
+            "type" : "string",
+            "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_doctor_id",
+            "category" : "doctor_id",
+            "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "available_slots",
+            "type" : "integer",
+            "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_available_slots",
+            "category" : "available_slots",
+            "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : {
+              "path" : "string"
+            },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+            "category" : "headers",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+            "category" : "payload",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "PatientName",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+            "category" : "PatientName",
+            "jsonQuery" : "patientName",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Age",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+            "category" : "Age",
+            "jsonQuery" : "age",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Gender",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+            "category" : "Gender",
+            "jsonQuery" : "gender",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "PhoneNumer",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+            "category" : "PhoneNumer",
+            "jsonQuery" : "phone",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Email",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+            "category" : "Email",
+            "jsonQuery" : "email",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "DoctorId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+            "category" : "DoctorId",
+            "jsonQuery" : "doctorId",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "AppointmentDate",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+            "category" : "AppointmentDate",
+            "jsonQuery" : "appointmentDate",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "patientName",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_SgNXBfMp9sgbBTiyt_Hco_c2dMcBC8FMFQz1HuXdZBV",
+            "category" : "patientName",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "phoneNumber",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_Qui5MGD3L0XEXH9ZtYXRw_kFbg4Hpp1__pak6AmgwBp",
+            "category" : "phoneNumber",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "email",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_LWOJfpqXAk2iwKid8YZTA_0I7uA_QSRMDOWsvtZOLLy",
+            "category" : "email",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "patient_id",
+            "type" : "string",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+            "category" : "Autoincremented",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "patient_id",
+            "type" : "string",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+            "category" : "PrimaryKeyAndAutoGenerated",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "wXJDBGrICpkMtIVBzoslc_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "wXJDBGrICpkMtIVBzoslc",
+            "sourceNodeName" : "database_insert_2"
+          },
+          {
+            "name" : "appointment_id",
+            "type" : "string",
+            "fieldId" : "wXJDBGrICpkMtIVBzoslc_appointment_id",
+            "category" : "Autoincremented",
+            "sourceNodeId" : "wXJDBGrICpkMtIVBzoslc",
+            "sourceNodeName" : "database_insert_2"
+          },
+          {
+            "name" : "appointment_id",
+            "type" : "string",
+            "fieldId" : "wXJDBGrICpkMtIVBzoslc_appointment_id",
+            "category" : "PrimaryKeyAndAutoGenerated",
+            "sourceNodeId" : "wXJDBGrICpkMtIVBzoslc",
+            "sourceNodeName" : "database_insert_2"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 11,
+        "errorStatement" : ""
+      },
+      "type" : "NotificationNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 1142.0429662440558,
+        "y" : 50
+      },
+      "selected" : false
+    },
+    {
+      "id" : "IiG8C_sN2eWfCQMvEk__l",
+      "data" : {
+        "name" : "JSON Builder",
+        "note" : "",
+        "type" : "JsonTransformerNode",
+        "error" : false,
+        "label" : "json_builder_1",
+        "nodeId" : "IiG8C_sN2eWfCQMvEk__l",
+        "createdAt" : "2026-03-17T09:50:52.336Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "doctor_id",
+                "type" : "string",
+                "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_doctor_id",
+                "category" : "doctor_id",
+                "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "available_slots",
+                "type" : "integer",
+                "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_available_slots",
+                "category" : "available_slots",
+                "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : {
+                  "path" : "string"
+                },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+                "category" : "headers",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+                "category" : "payload",
+                "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "PatientName",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+                "category" : "PatientName",
+                "jsonQuery" : "patientName",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Age",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+                "category" : "Age",
+                "jsonQuery" : "age",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Gender",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+                "category" : "Gender",
+                "jsonQuery" : "gender",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "PhoneNumer",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+                "category" : "PhoneNumer",
+                "jsonQuery" : "phone",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Email",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+                "category" : "Email",
+                "jsonQuery" : "email",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "DoctorId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+                "category" : "DoctorId",
+                "jsonQuery" : "doctorId",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "AppointmentDate",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+                "category" : "AppointmentDate",
+                "jsonQuery" : "appointmentDate",
+                "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "patientName",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_SgNXBfMp9sgbBTiyt_Hco_c2dMcBC8FMFQz1HuXdZBV",
+                "category" : "patientName",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "phoneNumber",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_Qui5MGD3L0XEXH9ZtYXRw_kFbg4Hpp1__pak6AmgwBp",
+                "category" : "phoneNumber",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "email",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Ou0EszmJvVosR77uMIf00_LWOJfpqXAk2iwKid8YZTA_0I7uA_QSRMDOWsvtZOLLy",
+                "category" : "email",
+                "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "insertedRowCount",
+                "type" : "integer",
+                "fieldId" : "CQ4HMyN150cxwyU_ThhpG_insertedRowCount",
+                "category" : "DatabaseInsert",
+                "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "patient_id",
+                "type" : "string",
+                "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+                "category" : "Autoincremented",
+                "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "patient_id",
+                "type" : "string",
+                "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+                "category" : "PrimaryKeyAndAutoGenerated",
+                "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "insertedRowCount",
+                "type" : "integer",
+                "fieldId" : "wXJDBGrICpkMtIVBzoslc_insertedRowCount",
+                "category" : "DatabaseInsert",
+                "sourceNodeId" : "wXJDBGrICpkMtIVBzoslc",
+                "sourceNodeName" : "database_insert_2"
+              },
+              {
+                "name" : "appointment_id",
+                "type" : "string",
+                "fieldId" : "wXJDBGrICpkMtIVBzoslc_appointment_id",
+                "category" : "Autoincremented",
+                "sourceNodeId" : "wXJDBGrICpkMtIVBzoslc",
+                "sourceNodeName" : "database_insert_2"
+              },
+              {
+                "name" : "appointment_id",
+                "type" : "string",
+                "fieldId" : "wXJDBGrICpkMtIVBzoslc_appointment_id",
+                "category" : "PrimaryKeyAndAutoGenerated",
+                "sourceNodeId" : "wXJDBGrICpkMtIVBzoslc",
+                "sourceNodeName" : "database_insert_2"
+              }
+            ],
+            "source" : {
+              "id" : "wXJDBGrICpkMtIVBzoslc",
+              "name" : "database_insert_2",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "json" : "{\n  \"status\": \"SUCCESS\",\n  \"patientId\": \"{{patient_id}}\",\n  \"appointmentId\": \"{{appointment_id}}\",\n  \"message\": \"Appointment booked successfully\"\n}",
+          "columnId" : "pwSvhwxIVVhyG-0e5xKuW",
+          "columnName" : "JSBuild",
+          "removeNull" : false
+        },
+        "outputData" : [
+          {
+            "name" : "doctor_id",
+            "type" : "string",
+            "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_doctor_id",
+            "category" : "doctor_id",
+            "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "available_slots",
+            "type" : "integer",
+            "fieldId" : "5_CmaBu5B5v2bjjsDwfnU_available_slots",
+            "category" : "available_slots",
+            "sourceNodeId" : "5_CmaBu5B5v2bjjsDwfnU",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : {
+              "path" : "string"
+            },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_headers",
+            "category" : "headers",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "9cUHs-6TQCVGeAQopgraj_payload",
+            "category" : "payload",
+            "sourceNodeId" : "9cUHs-6TQCVGeAQopgraj",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "PatientName",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "SgNXBfMp9sgbBTiyt_Hco",
+            "category" : "PatientName",
+            "jsonQuery" : "patientName",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Age",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "VmiuWLrkufNkrqqHrnA03",
+            "category" : "Age",
+            "jsonQuery" : "age",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Gender",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "q7YrcDY-s-PMVH39h8Tay",
+            "category" : "Gender",
+            "jsonQuery" : "gender",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "PhoneNumer",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "Qui5MGD3L0XEXH9ZtYXRw",
+            "category" : "PhoneNumer",
+            "jsonQuery" : "phone",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Email",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LWOJfpqXAk2iwKid8YZTA",
+            "category" : "Email",
+            "jsonQuery" : "email",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "DoctorId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UnE4dmwr7MCyzsl8yT0oQ",
+            "category" : "DoctorId",
+            "jsonQuery" : "doctorId",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "AppointmentDate",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LkV0B31YkBaNR8nIfhZsY",
+            "category" : "AppointmentDate",
+            "jsonQuery" : "appointmentDate",
+            "sourceNodeId" : "xd8YVGCDn3QURufYmsr5z",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "patientName",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_SgNXBfMp9sgbBTiyt_Hco_c2dMcBC8FMFQz1HuXdZBV",
+            "category" : "patientName",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "phoneNumber",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_Qui5MGD3L0XEXH9ZtYXRw_kFbg4Hpp1__pak6AmgwBp",
+            "category" : "phoneNumber",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "email",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Ou0EszmJvVosR77uMIf00_LWOJfpqXAk2iwKid8YZTA_0I7uA_QSRMDOWsvtZOLLy",
+            "category" : "email",
+            "sourceNodeId" : "Ou0EszmJvVosR77uMIf00",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "patient_id",
+            "type" : "string",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+            "category" : "Autoincremented",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "patient_id",
+            "type" : "string",
+            "fieldId" : "CQ4HMyN150cxwyU_ThhpG_patient_id",
+            "category" : "PrimaryKeyAndAutoGenerated",
+            "sourceNodeId" : "CQ4HMyN150cxwyU_ThhpG",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "wXJDBGrICpkMtIVBzoslc_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "wXJDBGrICpkMtIVBzoslc",
+            "sourceNodeName" : "database_insert_2"
+          },
+          {
+            "name" : "appointment_id",
+            "type" : "string",
+            "fieldId" : "wXJDBGrICpkMtIVBzoslc_appointment_id",
+            "category" : "Autoincremented",
+            "sourceNodeId" : "wXJDBGrICpkMtIVBzoslc",
+            "sourceNodeName" : "database_insert_2"
+          },
+          {
+            "name" : "appointment_id",
+            "type" : "string",
+            "fieldId" : "wXJDBGrICpkMtIVBzoslc_appointment_id",
+            "category" : "PrimaryKeyAndAutoGenerated",
+            "sourceNodeId" : "wXJDBGrICpkMtIVBzoslc",
+            "sourceNodeName" : "database_insert_2"
+          },
+          {
+            "name" : "JSBuild",
+            "type" : "object",
+            "fieldId" : "pwSvhwxIVVhyG-0e5xKuW",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "IiG8C_sN2eWfCQMvEk__l",
+            "sourceNodeName" : "json_builder_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 10,
+        "errorStatement" : "",
+        "previousInputHash" : "[{\"name\":\"doctor_id\",\"type\":\"string\"},{\"name\":\"available_slots\",\"type\":\"integer\"},{\"name\":\"PatientName\",\"type\":\"string\"},{\"name\":\"Age\",\"type\":\"integer\"},{\"name\":\"Gender\",\"type\":\"string\"},{\"name\":\"PhoneNumer\",\"type\":\"string\"},{\"name\":\"Email\",\"type\":\"string\"},{\"name\":\"DoctorId\",\"type\":\"string\"},{\"name\":\"AppointmentDate\",\"type\":\"string\"},{\"name\":\"patientName\",\"type\":\"json\"},{\"name\":\"phoneNumber\",\"type\":\"json\"},{\"name\":\"email\",\"type\":\"json\"},{\"name\":\"insertedRowCount\",\"type\":\"integer\"},{\"name\":\"patient_id\",\"type\":\"string\"},{\"name\":\"patient_id\",\"type\":\"string\"},{\"name\":\"insertedRowCount\",\"type\":\"integer\"},{\"name\":\"appointment_id\",\"type\":\"string\"},{\"name\":\"appointment_id\",\"type\":\"string\"}]"
+      },
+      "type" : "JsonTransformerNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 1127.8619789004094,
+        "y" : 298.81186884761166
+      },
+      "selected" : false
+    }
+  ]
+}

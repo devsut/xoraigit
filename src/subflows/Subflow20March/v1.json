@@ -1,0 +1,116 @@
+{
+  "edges" : [
+    {
+      "id" : "4L98F1TR4zZqmqQ020Woj",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "Sm8hf0FrHjb4CJZjSXiC4",
+      "target" : "5EUnxckG6t3BtYJLm1I1b",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "Sm8hf0FrHjb4CJZjSXiC4",
+      "data" : {
+        "name" : "Subflow Start",
+        "note" : "",
+        "type" : "Subflow_Start_Node",
+        "error" : false,
+        "label" : "subflow_start_1",
+        "nodeId" : "Sm8hf0FrHjb4CJZjSXiC4",
+        "createdAt" : "2026-03-23T09:06:12.961Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "inputData" : [
+            {
+              "name" : "id",
+              "type" : "string",
+              "fieldId" : "DzUnaA3HiIYlctSOhQtdW",
+              "required" : true,
+              "defaultValue" : "1"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "DzUnaA3HiIYlctSOhQtdW",
+            "required" : true,
+            "defaultValue" : "1",
+            "sourceNodeId" : "Sm8hf0FrHjb4CJZjSXiC4",
+            "sourceNodeName" : "subflow_start_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "Subflow_Start_Node",
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 50,
+        "y" : 50
+      },
+      "selected" : false
+    },
+    {
+      "id" : "5EUnxckG6t3BtYJLm1I1b",
+      "data" : {
+        "name" : "Subflow End",
+        "type" : "Subflow_End_Node",
+        "error" : false,
+        "label" : "subflow_end_1",
+        "nodeId" : "5EUnxckG6t3BtYJLm1I1b",
+        "createdAt" : "2026-03-23T09:06:14.718Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "DzUnaA3HiIYlctSOhQtdW",
+                "required" : true,
+                "defaultValue" : "1",
+                "sourceNodeId" : "Sm8hf0FrHjb4CJZjSXiC4",
+                "sourceNodeName" : "subflow_start_1"
+              }
+            ],
+            "source" : {
+              "id" : "Sm8hf0FrHjb4CJZjSXiC4",
+              "name" : "subflow_start_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : { },
+        "outputData" : [ ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "Subflow_End_Node",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 382.2191474769798,
+        "y" : 83.73612565067484
+      },
+      "selected" : true
+    }
+  ]
+}

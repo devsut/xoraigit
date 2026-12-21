@@ -1,0 +1,2731 @@
+{
+  "edges" : [
+    {
+      "id" : "8494lT8b7JQYDuWKtxt0O",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "ufEj1aAggyTQ_54g4Sb2O",
+      "target" : "etmUdOip52ymmQ0m_-e_S",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "YeWV4as37slmWBKCCdOY4",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "etmUdOip52ymmQ0m_-e_S",
+      "target" : "ABNeVr2u_TvS22nv56qgN",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "rmr5YbDXKLVvMQpvO2ABy",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "ABNeVr2u_TvS22nv56qgN",
+      "target" : "Q8yOsNGi95K6Zs0eM145C",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "eNM81EEz1QchKXCN9Mv5X",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "Q8yOsNGi95K6Zs0eM145C",
+      "target" : "ABNeVr2u_TvS22nv56qgN-1774345907573",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "jdLOg1AmxF-md8vwotXpc",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "ABNeVr2u_TvS22nv56qgN-1774345907573",
+      "target" : "uYmLuSqD8XITHziiWQ4da",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "nf1UiFgyC68bFcOSsSeXh",
+      "data" : {
+        "conditionId" : "pJEHKyaQI3qaGwgVu1xgc",
+        "isUnassigned" : false
+      },
+      "type" : "conditional",
+      "label" : "1. Check Condition Count",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "uYmLuSqD8XITHziiWQ4da",
+      "target" : "Z_e4dVNNtyqwtMKcmJUrB",
+      "animated" : false,
+      "selected" : false,
+      "sourceHandle" : "pJEHKyaQI3qaGwgVu1xgc",
+      "targetHandle" : null
+    },
+    {
+      "id" : "qeQP6FYahxXx9qKgT16Pf",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "Z_e4dVNNtyqwtMKcmJUrB",
+      "target" : "pKCCHjCjb7iWd3dadefuC",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "T95ZKZQe30piQ_3ljWd8N",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "ABNeVr2u_TvS22nv56qgN-1774345907573",
+      "target" : "pKCCHjCjb7iWd3dadefuC",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "2x_utk9LgH-cbbjAgd5R0",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "pKCCHjCjb7iWd3dadefuC",
+      "target" : "HaSg3KB3v8Pe7Re9SNnYl",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "ZIgN0snwAHhnpg6W_sNs9",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "HaSg3KB3v8Pe7Re9SNnYl",
+      "target" : "DoL5zDKyUWndUrmMeLB96",
+      "animated" : false,
+      "sourceHandle" : null,
+      "targetHandle" : null
+    },
+    {
+      "id" : "2V0Wb1IykCEhkOVTOZpgs",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "DoL5zDKyUWndUrmMeLB96",
+      "target" : "z6QrHiqe7eApUIWJv03EN",
+      "animated" : false,
+      "sourceHandle" : null,
+      "targetHandle" : "http-response-input"
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "ufEj1aAggyTQ_54g4Sb2O",
+      "data" : {
+        "name" : "Web API",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "web_api_1",
+        "nodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+        "createdAt" : "2026-03-24T09:39:23.495Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : { },
+          "apiInfo" : {
+            "url" : "generate-report-24-march",
+            "method" : "POST",
+            "headers" : [ ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "generate-report-24-march",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "hWSKmQIv5KJn0jQ07Tw2I"
+                }
+              ],
+              "fieldId" : "1WeSP4Q_KpDJiYdxo03Lj"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [ ],
+            "originMethod" : "POST",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : { },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "authenticationId" : "",
+            "isPathValidating" : false,
+            "originQueryParams" : [ ]
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_headers",
+            "category" : "headers",
+            "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_method",
+            "category" : "method",
+            "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "generate-report-24-march",
+            "schema" : { },
+            "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_url",
+            "category" : "url",
+            "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_payload",
+            "category" : "payload",
+            "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 193.58974358974353,
+        "y" : 50
+      },
+      "selected" : false
+    },
+    {
+      "id" : "etmUdOip52ymmQ0m_-e_S",
+      "data" : {
+        "name" : "Json Extract",
+        "note" : "",
+        "type" : "JsonExtract",
+        "error" : false,
+        "label" : "json_extract_1",
+        "nodeId" : "etmUdOip52ymmQ0m_-e_S",
+        "createdAt" : "2026-03-24T09:42:05.137Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_headers",
+                "category" : "headers",
+                "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_method",
+                "category" : "method",
+                "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "generate-report-24-march",
+                "schema" : { },
+                "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_url",
+                "category" : "url",
+                "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_payload",
+                "category" : "payload",
+                "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "ufEj1aAggyTQ_54g4Sb2O",
+              "name" : "web_api_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "jsonExtractConfig" : [
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "XJFd0ut77tvmWW-XMFrld",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "report_type",
+              "outputColumn" : "Report_Type",
+              "columnFieldId" : "ufEj1aAggyTQ_54g4Sb2O_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "Fbrao09FM4YD1p9nsQUms",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "start_date",
+              "outputColumn" : "Start_Date",
+              "columnFieldId" : "ufEj1aAggyTQ_54g4Sb2O_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "muVHXOGs7yBjqWAX3EK8C",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "end_date",
+              "outputColumn" : "End_Date",
+              "columnFieldId" : "ufEj1aAggyTQ_54g4Sb2O_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "mOmtRefpFb_LYNz4oMTJb",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "user_id",
+              "outputColumn" : "User_Id",
+              "columnFieldId" : "ufEj1aAggyTQ_54g4Sb2O_payload"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_headers",
+            "category" : "headers",
+            "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_method",
+            "category" : "method",
+            "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "generate-report-24-march",
+            "schema" : { },
+            "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_url",
+            "category" : "url",
+            "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_payload",
+            "category" : "payload",
+            "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "Report_Type",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "XJFd0ut77tvmWW-XMFrld",
+            "category" : "Report_Type",
+            "jsonQuery" : "report_type",
+            "sourceNodeId" : "etmUdOip52ymmQ0m_-e_S",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Start_Date",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "Fbrao09FM4YD1p9nsQUms",
+            "category" : "Start_Date",
+            "jsonQuery" : "start_date",
+            "sourceNodeId" : "etmUdOip52ymmQ0m_-e_S",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "End_Date",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "muVHXOGs7yBjqWAX3EK8C",
+            "category" : "End_Date",
+            "jsonQuery" : "end_date",
+            "sourceNodeId" : "etmUdOip52ymmQ0m_-e_S",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "User_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "mOmtRefpFb_LYNz4oMTJb",
+            "category" : "User_Id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "etmUdOip52ymmQ0m_-e_S",
+            "sourceNodeName" : "json_extract_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "JsonExtract",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 136
+      },
+      "position" : {
+        "x" : 173.07692307692298,
+        "y" : 407.6923076923076
+      },
+      "selected" : false
+    },
+    {
+      "id" : "ABNeVr2u_TvS22nv56qgN",
+      "data" : {
+        "name" : "Database Query",
+        "note" : "",
+        "type" : "DatabaseQueryNode",
+        "error" : false,
+        "label" : "database_query_1",
+        "nodeId" : "ABNeVr2u_TvS22nv56qgN",
+        "createdAt" : "2026-03-24T09:45:53.922Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_headers",
+                "category" : "headers",
+                "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_method",
+                "category" : "method",
+                "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "generate-report-24-march",
+                "schema" : { },
+                "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_url",
+                "category" : "url",
+                "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_payload",
+                "category" : "payload",
+                "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "Report_Type",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "XJFd0ut77tvmWW-XMFrld",
+                "category" : "Report_Type",
+                "jsonQuery" : "report_type",
+                "sourceNodeId" : "etmUdOip52ymmQ0m_-e_S",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Start_Date",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "Fbrao09FM4YD1p9nsQUms",
+                "category" : "Start_Date",
+                "jsonQuery" : "start_date",
+                "sourceNodeId" : "etmUdOip52ymmQ0m_-e_S",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "End_Date",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "muVHXOGs7yBjqWAX3EK8C",
+                "category" : "End_Date",
+                "jsonQuery" : "end_date",
+                "sourceNodeId" : "etmUdOip52ymmQ0m_-e_S",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "User_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "mOmtRefpFb_LYNz4oMTJb",
+                "category" : "User_Id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "etmUdOip52ymmQ0m_-e_S",
+                "sourceNodeName" : "json_extract_1"
+              }
+            ],
+            "source" : {
+              "id" : "etmUdOip52ymmQ0m_-e_S",
+              "name" : "json_extract_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "query" : "SELECT \n  order_id,\n  user_id,\n  total_price,\n  status,\n  created_at\nFROM report_shipments\nWHERE created_at BETWEEN {{Start_Date}} AND {{End_Date}};",
+          "timeout" : "10000",
+          "sqlQuery" : "SELECT \n  order_id,\n  user_id,\n  total_price,\n  status,\n  created_at\nFROM report_shipments\nWHERE created_at BETWEEN {{Start_Date}} AND {{End_Date}};",
+          "tableName" : "report_shipments",
+          "sourceType" : "POSTGRES",
+          "useSqlQuery" : true,
+          "connectionId" : "f3139ecc-a443-4d4e-8494-68da2f14acf0",
+          "databaseName" : "ecommerce",
+          "connectionLabel" : "Postgres18March12",
+          "whereConditions" : [
+            {
+              "id" : 0,
+              "type" : "datetime",
+              "logic" : "",
+              "value" : "",
+              "column" : "created_at",
+              "fieldId" : "created_at",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "queryResultColumns" : [
+            {
+              "dataType" : "string",
+              "columnName" : "order_id"
+            },
+            {
+              "dataType" : "string",
+              "columnName" : "user_id"
+            },
+            {
+              "dataType" : "double",
+              "columnName" : "total_price"
+            },
+            {
+              "dataType" : "string",
+              "columnName" : "status"
+            },
+            {
+              "dataType" : "datetime",
+              "columnName" : "created_at"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "order_id",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_order_id",
+            "category" : "order_id",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "user_id",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_user_id",
+            "category" : "user_id",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "total_price",
+            "type" : "double",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_total_price",
+            "category" : "total_price",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "status",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_status",
+            "category" : "status",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "created_at",
+            "type" : "datetime",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_created_at",
+            "category" : "created_at",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_headers",
+            "category" : "headers",
+            "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_method",
+            "category" : "method",
+            "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "generate-report-24-march",
+            "schema" : { },
+            "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_url",
+            "category" : "url",
+            "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_payload",
+            "category" : "payload",
+            "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "Report_Type",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "XJFd0ut77tvmWW-XMFrld",
+            "category" : "Report_Type",
+            "jsonQuery" : "report_type",
+            "sourceNodeId" : "etmUdOip52ymmQ0m_-e_S",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Start_Date",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "Fbrao09FM4YD1p9nsQUms",
+            "category" : "Start_Date",
+            "jsonQuery" : "start_date",
+            "sourceNodeId" : "etmUdOip52ymmQ0m_-e_S",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "End_Date",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "muVHXOGs7yBjqWAX3EK8C",
+            "category" : "End_Date",
+            "jsonQuery" : "end_date",
+            "sourceNodeId" : "etmUdOip52ymmQ0m_-e_S",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "User_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "mOmtRefpFb_LYNz4oMTJb",
+            "category" : "User_Id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "etmUdOip52ymmQ0m_-e_S",
+            "sourceNodeName" : "json_extract_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "DatabaseQueryNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 199,
+        "height" : 228
+      },
+      "position" : {
+        "x" : 50,
+        "y" : 835.897435897436
+      },
+      "selected" : false
+    },
+    {
+      "id" : "Q8yOsNGi95K6Zs0eM145C",
+      "data" : {
+        "name" : "Filter",
+        "note" : "",
+        "type" : "FilterNode",
+        "error" : false,
+        "label" : "filter_1",
+        "nodeId" : "Q8yOsNGi95K6Zs0eM145C",
+        "createdAt" : "2026-03-24T09:49:46.278Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "order_id",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_order_id",
+                "category" : "order_id",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "user_id",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_user_id",
+                "category" : "user_id",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "total_price",
+                "type" : "double",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_total_price",
+                "category" : "total_price",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "status",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_status",
+                "category" : "status",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "created_at",
+                "type" : "datetime",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_created_at",
+                "category" : "created_at",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_headers",
+                "category" : "headers",
+                "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_method",
+                "category" : "method",
+                "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "generate-report-24-march",
+                "schema" : { },
+                "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_url",
+                "category" : "url",
+                "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_payload",
+                "category" : "payload",
+                "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "Report_Type",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "XJFd0ut77tvmWW-XMFrld",
+                "category" : "Report_Type",
+                "jsonQuery" : "report_type",
+                "sourceNodeId" : "etmUdOip52ymmQ0m_-e_S",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Start_Date",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "Fbrao09FM4YD1p9nsQUms",
+                "category" : "Start_Date",
+                "jsonQuery" : "start_date",
+                "sourceNodeId" : "etmUdOip52ymmQ0m_-e_S",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "End_Date",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "muVHXOGs7yBjqWAX3EK8C",
+                "category" : "End_Date",
+                "jsonQuery" : "end_date",
+                "sourceNodeId" : "etmUdOip52ymmQ0m_-e_S",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "User_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "mOmtRefpFb_LYNz4oMTJb",
+                "category" : "User_Id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "etmUdOip52ymmQ0m_-e_S",
+                "sourceNodeName" : "json_extract_1"
+              }
+            ],
+            "source" : {
+              "id" : "ABNeVr2u_TvS22nv56qgN",
+              "name" : "database_query_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "rowFilters" : [
+            {
+              "id" : 0,
+              "type" : "string",
+              "logic" : "",
+              "value" : "DELIVERED",
+              "column" : "{{status}}",
+              "fieldId" : "ABNeVr2u_TvS22nv56qgN_status",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "{column} = '{value}'",
+              "valueFormat" : "fixed",
+              "valueFieldId" : ""
+            }
+          ],
+          "filterQuery" : "{{status}} = 'DELIVERED'",
+          "filteredData" : [
+            {
+              "name" : "order_id",
+              "type" : "string",
+              "fieldId" : "ABNeVr2u_TvS22nv56qgN_order_id",
+              "category" : "order_id",
+              "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+              "sourceNodeName" : "database_query_1"
+            },
+            {
+              "name" : "user_id",
+              "type" : "string",
+              "fieldId" : "ABNeVr2u_TvS22nv56qgN_user_id",
+              "category" : "user_id",
+              "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+              "sourceNodeName" : "database_query_1"
+            },
+            {
+              "name" : "total_price",
+              "type" : "double",
+              "fieldId" : "ABNeVr2u_TvS22nv56qgN_total_price",
+              "category" : "total_price",
+              "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+              "sourceNodeName" : "database_query_1"
+            },
+            {
+              "name" : "status",
+              "type" : "string",
+              "fieldId" : "ABNeVr2u_TvS22nv56qgN_status",
+              "category" : "status",
+              "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+              "sourceNodeName" : "database_query_1"
+            },
+            {
+              "name" : "created_at",
+              "type" : "datetime",
+              "fieldId" : "ABNeVr2u_TvS22nv56qgN_created_at",
+              "category" : "created_at",
+              "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+              "sourceNodeName" : "database_query_1"
+            }
+          ],
+          "unFilteredData" : [
+            {
+              "name" : "headers",
+              "type" : "object",
+              "schema" : { },
+              "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_headers",
+              "category" : "headers",
+              "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "jwtClaims",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_jwtClaims",
+              "category" : "jwtClaims",
+              "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "queryParams",
+              "type" : "object",
+              "schema" : { },
+              "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_queryParams",
+              "category" : "queryParams",
+              "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "method",
+              "type" : "string",
+              "value" : "POST",
+              "schema" : { },
+              "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_method",
+              "category" : "method",
+              "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "url",
+              "type" : "string",
+              "value" : "generate-report-24-march",
+              "schema" : { },
+              "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_url",
+              "category" : "url",
+              "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "payload",
+              "type" : "object",
+              "schema" : { },
+              "fieldId" : "ufEj1aAggyTQ_54g4Sb2O_payload",
+              "category" : "payload",
+              "sourceNodeId" : "ufEj1aAggyTQ_54g4Sb2O",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "Report_Type",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "XJFd0ut77tvmWW-XMFrld",
+              "category" : "Report_Type",
+              "jsonQuery" : "report_type",
+              "sourceNodeId" : "etmUdOip52ymmQ0m_-e_S",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "Start_Date",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "Fbrao09FM4YD1p9nsQUms",
+              "category" : "Start_Date",
+              "jsonQuery" : "start_date",
+              "sourceNodeId" : "etmUdOip52ymmQ0m_-e_S",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "End_Date",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "muVHXOGs7yBjqWAX3EK8C",
+              "category" : "End_Date",
+              "jsonQuery" : "end_date",
+              "sourceNodeId" : "etmUdOip52ymmQ0m_-e_S",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "User_Id",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "mOmtRefpFb_LYNz4oMTJb",
+              "category" : "User_Id",
+              "jsonQuery" : "user_id",
+              "sourceNodeId" : "etmUdOip52ymmQ0m_-e_S",
+              "sourceNodeName" : "json_extract_1"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "order_id",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_order_id",
+            "category" : "order_id",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "user_id",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_user_id",
+            "category" : "user_id",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "total_price",
+            "type" : "double",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_total_price",
+            "category" : "total_price",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "status",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_status",
+            "category" : "status",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "created_at",
+            "type" : "datetime",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_created_at",
+            "category" : "created_at",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 4,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "FilterNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 326.92307692307696,
+        "y" : 714.1025641025641
+      },
+      "selected" : false
+    },
+    {
+      "id" : "ABNeVr2u_TvS22nv56qgN-1774345907573",
+      "data" : {
+        "name" : "Database Query",
+        "note" : "",
+        "type" : "DatabaseQueryNode",
+        "error" : false,
+        "label" : "database_query_1",
+        "nodeId" : "ABNeVr2u_TvS22nv56qgN",
+        "createdAt" : "2026-03-24T09:45:53.922Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "order_id",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_order_id",
+                "category" : "order_id",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "user_id",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_user_id",
+                "category" : "user_id",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "total_price",
+                "type" : "double",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_total_price",
+                "category" : "total_price",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "status",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_status",
+                "category" : "status",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "created_at",
+                "type" : "datetime",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_created_at",
+                "category" : "created_at",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              }
+            ],
+            "source" : {
+              "id" : "Q8yOsNGi95K6Zs0eM145C",
+              "name" : "filter_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "query" : "SELECT \n  count(*)\nFROM report_shipments\nWHERE created_at BETWEEN {{Start_Date}} AND {{End_Date}};",
+          "timeout" : "10000",
+          "sqlQuery" : "SELECT \n  count(*)\nFROM report_shipments\nWHERE created_at BETWEEN {{Start_Date}} AND {{End_Date}};",
+          "tableName" : "report_shipments",
+          "sourceType" : "POSTGRES",
+          "tableSchema" : [
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "id",
+              "primaryKey" : true,
+              "defaultValue" : "nextval('report_shipments_id_seq'::regclass)",
+              "autoGenerated" : true,
+              "columnDataType" : "bigserial",
+              "isNonUpdatable" : false,
+              "autoIncremented" : true
+            },
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "order_id",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "user_id",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "double",
+              "nullable" : false,
+              "columnName" : "total_price",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "numeric",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "status",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "datetime",
+              "nullable" : false,
+              "columnName" : "created_at",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            }
+          ],
+          "useSqlQuery" : true,
+          "connectionId" : "f3139ecc-a443-4d4e-8494-68da2f14acf0",
+          "databaseName" : "ecommerce",
+          "connectionLabel" : "Postgres18March12",
+          "whereConditions" : [
+            {
+              "id" : 0,
+              "type" : "datetime",
+              "logic" : "",
+              "value" : "",
+              "column" : "created_at",
+              "fieldId" : "created_at",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "queryResultColumns" : [
+            {
+              "dataType" : "integer",
+              "columnName" : "count"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "count",
+            "type" : "integer",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN-1774345907573_count",
+            "category" : "count",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN-1774345907573",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "order_id",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_order_id",
+            "category" : "order_id",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "user_id",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_user_id",
+            "category" : "user_id",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "total_price",
+            "type" : "double",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_total_price",
+            "category" : "total_price",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "status",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_status",
+            "category" : "status",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "created_at",
+            "type" : "datetime",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_created_at",
+            "category" : "created_at",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 5,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "DatabaseQueryNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 199,
+        "height" : 228
+      },
+      "position" : {
+        "x" : 461.5384615384615,
+        "y" : 405.1282051282049
+      },
+      "selected" : false
+    },
+    {
+      "id" : "uYmLuSqD8XITHziiWQ4da",
+      "data" : {
+        "name" : "Conditional",
+        "note" : "",
+        "type" : "ConditionalNode",
+        "error" : false,
+        "label" : "conditional_1",
+        "nodeId" : "uYmLuSqD8XITHziiWQ4da",
+        "createdAt" : "2026-03-24T09:52:14.426Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "count",
+                "type" : "integer",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN-1774345907573_count",
+                "category" : "count",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN-1774345907573",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "order_id",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_order_id",
+                "category" : "order_id",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "user_id",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_user_id",
+                "category" : "user_id",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "total_price",
+                "type" : "double",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_total_price",
+                "category" : "total_price",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "status",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_status",
+                "category" : "status",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "created_at",
+                "type" : "datetime",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_created_at",
+                "category" : "created_at",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              }
+            ],
+            "source" : {
+              "id" : "ABNeVr2u_TvS22nv56qgN-1774345907573",
+              "name" : "database_query_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "mode" : "if-else",
+          "hasElse" : false,
+          "conditions" : [
+            {
+              "id" : "pJEHKyaQI3qaGwgVu1xgc",
+              "filters" : [
+                {
+                  "id" : 0,
+                  "type" : "integer",
+                  "logic" : "AND",
+                  "value" : "0",
+                  "column" : "{{count}}",
+                  "fieldId" : "ABNeVr2u_TvS22nv56qgN-1774345907573_count",
+                  "groupId" : 0,
+                  "parentId" : null,
+                  "operation" : "{column} > {value}",
+                  "valueFormat" : "fixed",
+                  "valueFieldId" : ""
+                }
+              ],
+              "outputName" : "Check Condition Count",
+              "filterQuery" : "{{count}} > 0"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "count",
+            "type" : "integer",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN-1774345907573_count",
+            "category" : "count",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN-1774345907573",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "order_id",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_order_id",
+            "category" : "order_id",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "user_id",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_user_id",
+            "category" : "user_id",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "total_price",
+            "type" : "double",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_total_price",
+            "category" : "total_price",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "status",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_status",
+            "category" : "status",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "created_at",
+            "type" : "datetime",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_created_at",
+            "category" : "created_at",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 6,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "ConditionalNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 519.2307692307692,
+        "y" : 228.20512820512818
+      },
+      "selected" : false
+    },
+    {
+      "id" : "Z_e4dVNNtyqwtMKcmJUrB",
+      "data" : {
+        "name" : "Aggregate",
+        "note" : "",
+        "type" : "AggregateNode",
+        "error" : false,
+        "label" : "aggregate_1",
+        "nodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+        "createdAt" : "2026-03-24T10:13:36.835Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "count",
+                "type" : "integer",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN-1774345907573_count",
+                "category" : "count",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN-1774345907573",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "order_id",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_order_id",
+                "category" : "order_id",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "user_id",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_user_id",
+                "category" : "user_id",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "total_price",
+                "type" : "double",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_total_price",
+                "category" : "total_price",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "status",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_status",
+                "category" : "status",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "created_at",
+                "type" : "datetime",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_created_at",
+                "category" : "created_at",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              }
+            ],
+            "source" : {
+              "id" : "uYmLuSqD8XITHziiWQ4da",
+              "name" : "conditional_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "groupBy" : "",
+          "groupByById" : [ ],
+          "aggregateOperations" : [
+            {
+              "id" : "xRrNqRZJHMI2zSpHfGFAu",
+              "alias" : "total_orders",
+              "column" : "order_id",
+              "fieldId" : "ABNeVr2u_TvS22nv56qgN_order_id",
+              "operation" : "Count"
+            },
+            {
+              "id" : "Mm4qaV2vSnFmjNS-nHa8_",
+              "alias" : "total_revenue",
+              "column" : "total_price",
+              "fieldId" : "ABNeVr2u_TvS22nv56qgN_total_price",
+              "operation" : "Sum"
+            },
+            {
+              "id" : "d0EikJSBjZ_l2c5R3nlRc",
+              "alias" : "unique_order_id",
+              "column" : "order_id",
+              "fieldId" : "ABNeVr2u_TvS22nv56qgN_order_id",
+              "operation" : "Distinct"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "total_orders",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "xRrNqRZJHMI2zSpHfGFAu",
+            "category" : "order_id",
+            "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+            "sourceNodeName" : "aggregate_1"
+          },
+          {
+            "name" : "total_revenue",
+            "type" : "float",
+            "schema" : { },
+            "fieldId" : "Mm4qaV2vSnFmjNS-nHa8_",
+            "category" : "total_price",
+            "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+            "sourceNodeName" : "aggregate_1"
+          },
+          {
+            "name" : "unique_order_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "d0EikJSBjZ_l2c5R3nlRc",
+            "category" : "order_id",
+            "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+            "sourceNodeName" : "aggregate_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 7,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "AggregateNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 110
+      },
+      "position" : {
+        "x" : 705.1282051282051,
+        "y" : 67.94871794871796
+      },
+      "selected" : false
+    },
+    {
+      "id" : "pKCCHjCjb7iWd3dadefuC",
+      "data" : {
+        "name" : "Join",
+        "note" : "",
+        "type" : "JoinNode",
+        "error" : false,
+        "label" : "join_1",
+        "nodeId" : "pKCCHjCjb7iWd3dadefuC",
+        "createdAt" : "2026-03-24T10:14:58.129Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "total_orders",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "xRrNqRZJHMI2zSpHfGFAu",
+                "category" : "order_id",
+                "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+                "sourceNodeName" : "aggregate_1"
+              },
+              {
+                "name" : "total_revenue",
+                "type" : "float",
+                "schema" : { },
+                "fieldId" : "Mm4qaV2vSnFmjNS-nHa8_",
+                "category" : "total_price",
+                "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+                "sourceNodeName" : "aggregate_1"
+              },
+              {
+                "name" : "unique_order_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "d0EikJSBjZ_l2c5R3nlRc",
+                "category" : "order_id",
+                "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+                "sourceNodeName" : "aggregate_1"
+              }
+            ],
+            "source" : {
+              "id" : "Z_e4dVNNtyqwtMKcmJUrB",
+              "name" : "aggregate_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          },
+          {
+            "data" : [
+              {
+                "name" : "count",
+                "type" : "integer",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN-1774345907573_count",
+                "category" : "count",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN-1774345907573",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "order_id",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_order_id",
+                "category" : "order_id",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "user_id",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_user_id",
+                "category" : "user_id",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "total_price",
+                "type" : "double",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_total_price",
+                "category" : "total_price",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "status",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_status",
+                "category" : "status",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "created_at",
+                "type" : "datetime",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_created_at",
+                "category" : "created_at",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              }
+            ],
+            "source" : {
+              "id" : "ABNeVr2u_TvS22nv56qgN-1774345907573",
+              "name" : "database_query_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "joinQuery" : {
+            "from" : "aggregate_1",
+            "joins" : [
+              {
+                "on" : [
+                  "aggregate_1.unique_order_id == database_query_1.order_id"
+                ],
+                "type" : "FULL OUTER",
+                "table" : "database_query_1",
+                "leftFieldId" : "d0EikJSBjZ_l2c5R3nlRc",
+                "rightFieldId" : "ABNeVr2u_TvS22nv56qgN_order_id",
+                "leftFieldName" : "unique_order_id",
+                "rightFieldName" : "order_id"
+              }
+            ],
+            "select" : [
+              "aggregate_1.total_orders",
+              "aggregate_1.total_revenue",
+              "aggregate_1.unique_order_id",
+              "database_query_1.count",
+              "database_query_1.order_id",
+              "database_query_1.user_id",
+              "database_query_1.total_price",
+              "database_query_1.status",
+              "database_query_1.created_at"
+            ],
+            "condition" : "where aggregate_1.status = 'DELIVERED'"
+          },
+          "sourceMaps" : {
+            "Z_e4dVNNtyqwtMKcmJUrB" : "aggregate_1",
+            "ABNeVr2u_TvS22nv56qgN-1774345907573" : "database_query_1"
+          },
+          "removedColumns" : { },
+          "selectedSource" : [
+            "aggregate_1",
+            "database_query_1"
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "total_orders",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "xRrNqRZJHMI2zSpHfGFAu",
+            "category" : "order_id",
+            "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+            "sourceNodeName" : "aggregate_1"
+          },
+          {
+            "name" : "total_revenue",
+            "type" : "float",
+            "schema" : { },
+            "fieldId" : "Mm4qaV2vSnFmjNS-nHa8_",
+            "category" : "total_price",
+            "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+            "sourceNodeName" : "aggregate_1"
+          },
+          {
+            "name" : "unique_order_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "d0EikJSBjZ_l2c5R3nlRc",
+            "category" : "order_id",
+            "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+            "sourceNodeName" : "aggregate_1"
+          },
+          {
+            "name" : "count",
+            "type" : "integer",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN-1774345907573_count",
+            "category" : "count",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN-1774345907573",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "order_id",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_order_id",
+            "category" : "order_id",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "user_id",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_user_id",
+            "category" : "user_id",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "total_price",
+            "type" : "double",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_total_price",
+            "category" : "total_price",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "status",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_status",
+            "category" : "status",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "created_at",
+            "type" : "datetime",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_created_at",
+            "category" : "created_at",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 8,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "JoinNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 842.3076923076923,
+        "y" : 297.43589743589746
+      },
+      "selected" : true
+    },
+    {
+      "id" : "HaSg3KB3v8Pe7Re9SNnYl",
+      "data" : {
+        "name" : "File Transform",
+        "note" : "",
+        "type" : "FileTransformNode",
+        "error" : false,
+        "label" : "file_transform_1",
+        "nodeId" : "HaSg3KB3v8Pe7Re9SNnYl",
+        "createdAt" : "2026-03-24T10:18:25.643Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "total_orders",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "xRrNqRZJHMI2zSpHfGFAu",
+                "category" : "order_id",
+                "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+                "sourceNodeName" : "aggregate_1"
+              },
+              {
+                "name" : "total_revenue",
+                "type" : "float",
+                "schema" : { },
+                "fieldId" : "Mm4qaV2vSnFmjNS-nHa8_",
+                "category" : "total_price",
+                "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+                "sourceNodeName" : "aggregate_1"
+              },
+              {
+                "name" : "unique_order_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "d0EikJSBjZ_l2c5R3nlRc",
+                "category" : "order_id",
+                "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+                "sourceNodeName" : "aggregate_1"
+              },
+              {
+                "name" : "count",
+                "type" : "integer",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN-1774345907573_count",
+                "category" : "count",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN-1774345907573",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "order_id",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_order_id",
+                "category" : "order_id",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "user_id",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_user_id",
+                "category" : "user_id",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "total_price",
+                "type" : "double",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_total_price",
+                "category" : "total_price",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "status",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_status",
+                "category" : "status",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "created_at",
+                "type" : "datetime",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_created_at",
+                "category" : "created_at",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              }
+            ],
+            "source" : {
+              "id" : "pKCCHjCjb7iWd3dadefuC",
+              "name" : "join_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "field" : [
+            {
+              "name" : "unique_order_id",
+              "type" : "string",
+              "unit" : "",
+              "fieldId" : "d0EikJSBjZ_l2c5R3nlRc",
+              "isSelected" : false
+            },
+            {
+              "name" : "user_id",
+              "type" : "string",
+              "fieldId" : "ABNeVr2u_TvS22nv56qgN_user_id",
+              "isSelected" : false
+            },
+            {
+              "name" : "total_price",
+              "type" : "double",
+              "fieldId" : "ABNeVr2u_TvS22nv56qgN_total_price",
+              "isSelected" : false
+            },
+            {
+              "name" : "status",
+              "type" : "string",
+              "fieldId" : "ABNeVr2u_TvS22nv56qgN_status",
+              "isSelected" : false
+            },
+            {
+              "name" : "created_at",
+              "type" : "datetime",
+              "fieldId" : "ABNeVr2u_TvS22nv56qgN_created_at",
+              "isSelected" : false
+            },
+            {
+              "name" : "total_orders",
+              "type" : "integer",
+              "fieldId" : "xRrNqRZJHMI2zSpHfGFAu",
+              "isSelected" : false
+            },
+            {
+              "name" : "total_revenue",
+              "type" : "float",
+              "fieldId" : "Mm4qaV2vSnFmjNS-nHa8_",
+              "isSelected" : false
+            }
+          ],
+          "timeout" : "10000",
+          "fileType" : "JSON",
+          "operations" : "createFile",
+          "inputColumn" : {
+            "name" : "",
+            "fieldId" : ""
+          },
+          "newFileName" : "ReportFile"
+        },
+        "outputData" : [
+          {
+            "name" : "total_orders",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "xRrNqRZJHMI2zSpHfGFAu",
+            "category" : "order_id",
+            "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+            "sourceNodeName" : "aggregate_1"
+          },
+          {
+            "name" : "total_revenue",
+            "type" : "float",
+            "schema" : { },
+            "fieldId" : "Mm4qaV2vSnFmjNS-nHa8_",
+            "category" : "total_price",
+            "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+            "sourceNodeName" : "aggregate_1"
+          },
+          {
+            "name" : "unique_order_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "d0EikJSBjZ_l2c5R3nlRc",
+            "category" : "order_id",
+            "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+            "sourceNodeName" : "aggregate_1"
+          },
+          {
+            "name" : "count",
+            "type" : "integer",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN-1774345907573_count",
+            "category" : "count",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN-1774345907573",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "order_id",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_order_id",
+            "category" : "order_id",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "user_id",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_user_id",
+            "category" : "user_id",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "total_price",
+            "type" : "double",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_total_price",
+            "category" : "total_price",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "status",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_status",
+            "category" : "status",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "created_at",
+            "type" : "datetime",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_created_at",
+            "category" : "created_at",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "ReportFile",
+            "type" : "file",
+            "fieldId" : "HaSg3KB3v8Pe7Re9SNnYl_fileTransform",
+            "category" : "fileTransformNode",
+            "sourceNodeId" : "HaSg3KB3v8Pe7Re9SNnYl",
+            "sourceNodeName" : "file_transform_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 9,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "FileTransformNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 844.8717948717947,
+        "y" : 511.53846153846155
+      },
+      "selected" : false
+    },
+    {
+      "id" : "DoL5zDKyUWndUrmMeLB96",
+      "data" : {
+        "name" : "Upload",
+        "note" : "",
+        "type" : "FileUploadNode",
+        "error" : false,
+        "label" : "upload_1",
+        "nodeId" : "DoL5zDKyUWndUrmMeLB96",
+        "createdAt" : "2026-03-24T10:19:23.982Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "total_orders",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "xRrNqRZJHMI2zSpHfGFAu",
+                "category" : "order_id",
+                "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+                "sourceNodeName" : "aggregate_1"
+              },
+              {
+                "name" : "total_revenue",
+                "type" : "float",
+                "schema" : { },
+                "fieldId" : "Mm4qaV2vSnFmjNS-nHa8_",
+                "category" : "total_price",
+                "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+                "sourceNodeName" : "aggregate_1"
+              },
+              {
+                "name" : "unique_order_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "d0EikJSBjZ_l2c5R3nlRc",
+                "category" : "order_id",
+                "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+                "sourceNodeName" : "aggregate_1"
+              },
+              {
+                "name" : "count",
+                "type" : "integer",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN-1774345907573_count",
+                "category" : "count",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN-1774345907573",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "order_id",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_order_id",
+                "category" : "order_id",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "user_id",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_user_id",
+                "category" : "user_id",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "total_price",
+                "type" : "double",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_total_price",
+                "category" : "total_price",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "status",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_status",
+                "category" : "status",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "created_at",
+                "type" : "datetime",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_created_at",
+                "category" : "created_at",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "ReportFile",
+                "type" : "file",
+                "fieldId" : "HaSg3KB3v8Pe7Re9SNnYl_fileTransform",
+                "category" : "fileTransformNode",
+                "sourceNodeId" : "HaSg3KB3v8Pe7Re9SNnYl",
+                "sourceNodeName" : "file_transform_1"
+              }
+            ],
+            "source" : {
+              "id" : "HaSg3KB3v8Pe7Re9SNnYl",
+              "name" : "file_transform_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "label" : "upload_1",
+          "timeout" : "30000",
+          "filePath" : "Invoices_Devang",
+          "hasAffix" : false,
+          "affixType" : "",
+          "affixValue" : "prefix",
+          "sourceType" : "AWS_S3",
+          "connectionId" : "09a5fdd0-ea85-4e6b-931c-9817414b1520",
+          "outputColumn" : {
+            "name" : "{{ReportFile}}",
+            "fieldId" : "HaSg3KB3v8Pe7Re9SNnYl_fileTransform"
+          },
+          "connectionLabel" : "test_bucket",
+          "uploadedFilePath" : "Invoices_Devang"
+        },
+        "outputData" : [
+          {
+            "name" : "total_orders",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "xRrNqRZJHMI2zSpHfGFAu",
+            "category" : "order_id",
+            "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+            "sourceNodeName" : "aggregate_1"
+          },
+          {
+            "name" : "total_revenue",
+            "type" : "float",
+            "schema" : { },
+            "fieldId" : "Mm4qaV2vSnFmjNS-nHa8_",
+            "category" : "total_price",
+            "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+            "sourceNodeName" : "aggregate_1"
+          },
+          {
+            "name" : "unique_order_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "d0EikJSBjZ_l2c5R3nlRc",
+            "category" : "order_id",
+            "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+            "sourceNodeName" : "aggregate_1"
+          },
+          {
+            "name" : "count",
+            "type" : "integer",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN-1774345907573_count",
+            "category" : "count",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN-1774345907573",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "order_id",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_order_id",
+            "category" : "order_id",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "user_id",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_user_id",
+            "category" : "user_id",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "total_price",
+            "type" : "double",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_total_price",
+            "category" : "total_price",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "status",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_status",
+            "category" : "status",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "created_at",
+            "type" : "datetime",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_created_at",
+            "category" : "created_at",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "ReportFile",
+            "type" : "file",
+            "fieldId" : "HaSg3KB3v8Pe7Re9SNnYl_fileTransform",
+            "category" : "fileTransformNode",
+            "sourceNodeId" : "HaSg3KB3v8Pe7Re9SNnYl",
+            "sourceNodeName" : "file_transform_1"
+          },
+          {
+            "name" : "Invoices_Devang",
+            "type" : "string",
+            "fieldId" : "DoL5zDKyUWndUrmMeLB96_fileUpload",
+            "category" : "fileUploadNode",
+            "sourceNodeId" : "DoL5zDKyUWndUrmMeLB96",
+            "sourceNodeName" : "upload_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 10,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "FileUploadNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 764.102564102564,
+        "y" : 694.8717948717948
+      },
+      "selected" : false
+    },
+    {
+      "id" : "z6QrHiqe7eApUIWJv03EN",
+      "data" : {
+        "name" : "Http Response",
+        "note" : "",
+        "type" : "HttpResponseNode",
+        "error" : false,
+        "label" : "http_response_1",
+        "nodeId" : "z6QrHiqe7eApUIWJv03EN",
+        "createdAt" : "2026-03-24T10:22:44.499Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "total_orders",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "xRrNqRZJHMI2zSpHfGFAu",
+                "category" : "order_id",
+                "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+                "sourceNodeName" : "aggregate_1"
+              },
+              {
+                "name" : "total_revenue",
+                "type" : "float",
+                "schema" : { },
+                "fieldId" : "Mm4qaV2vSnFmjNS-nHa8_",
+                "category" : "total_price",
+                "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+                "sourceNodeName" : "aggregate_1"
+              },
+              {
+                "name" : "unique_order_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "d0EikJSBjZ_l2c5R3nlRc",
+                "category" : "order_id",
+                "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+                "sourceNodeName" : "aggregate_1"
+              },
+              {
+                "name" : "count",
+                "type" : "integer",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN-1774345907573_count",
+                "category" : "count",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN-1774345907573",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "order_id",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_order_id",
+                "category" : "order_id",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "user_id",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_user_id",
+                "category" : "user_id",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "total_price",
+                "type" : "double",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_total_price",
+                "category" : "total_price",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "status",
+                "type" : "string",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_status",
+                "category" : "status",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "created_at",
+                "type" : "datetime",
+                "fieldId" : "ABNeVr2u_TvS22nv56qgN_created_at",
+                "category" : "created_at",
+                "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "ReportFile",
+                "type" : "file",
+                "fieldId" : "HaSg3KB3v8Pe7Re9SNnYl_fileTransform",
+                "category" : "fileTransformNode",
+                "sourceNodeId" : "HaSg3KB3v8Pe7Re9SNnYl",
+                "sourceNodeName" : "file_transform_1"
+              },
+              {
+                "name" : "Invoices_Devang",
+                "type" : "string",
+                "fieldId" : "DoL5zDKyUWndUrmMeLB96_fileUpload",
+                "category" : "fileUploadNode",
+                "sourceNodeId" : "DoL5zDKyUWndUrmMeLB96",
+                "sourceNodeName" : "upload_1"
+              }
+            ],
+            "source" : {
+              "id" : "DoL5zDKyUWndUrmMeLB96",
+              "name" : "upload_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "errorBody" : "{\"error\": \"Internal Server Error\"}",
+          "contentType" : "file",
+          "isVisualMode" : false,
+          "responseBody" : "{{ReportFile}}",
+          "responseMode" : "successOnly",
+          "includeHeaders" : false,
+          "errorBodyFormat" : "json",
+          "errorStatusCode" : "500",
+          "rawResponseBody" : "ReportFile",
+          "responseAsArray" : false,
+          "conditionEnabled" : false,
+          "conditionFilters" : [ ],
+          "isErrorVisualMode" : false,
+          "successStatusCode" : "200",
+          "responseBodyFormat" : "column",
+          "errorBodyReferences" : [ ],
+          "responseBodyFieldId" : "HaSg3KB3v8Pe7Re9SNnYl_fileTransform",
+          "useColumnNamesAsKeys" : true,
+          "responseBodyReferences" : [
+            {
+              "fieldId" : "HaSg3KB3v8Pe7Re9SNnYl_fileTransform",
+              "reference" : "ReportFile"
+            }
+          ],
+          "conditionDefaultResponse" : "success",
+          "useColumnNamesAsKeysError" : false
+        },
+        "outputData" : [
+          {
+            "name" : "total_orders",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "xRrNqRZJHMI2zSpHfGFAu",
+            "category" : "order_id",
+            "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+            "sourceNodeName" : "aggregate_1"
+          },
+          {
+            "name" : "total_revenue",
+            "type" : "float",
+            "schema" : { },
+            "fieldId" : "Mm4qaV2vSnFmjNS-nHa8_",
+            "category" : "total_price",
+            "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+            "sourceNodeName" : "aggregate_1"
+          },
+          {
+            "name" : "unique_order_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "d0EikJSBjZ_l2c5R3nlRc",
+            "category" : "order_id",
+            "sourceNodeId" : "Z_e4dVNNtyqwtMKcmJUrB",
+            "sourceNodeName" : "aggregate_1"
+          },
+          {
+            "name" : "count",
+            "type" : "integer",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN-1774345907573_count",
+            "category" : "count",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN-1774345907573",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "order_id",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_order_id",
+            "category" : "order_id",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "user_id",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_user_id",
+            "category" : "user_id",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "total_price",
+            "type" : "double",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_total_price",
+            "category" : "total_price",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "status",
+            "type" : "string",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_status",
+            "category" : "status",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "created_at",
+            "type" : "datetime",
+            "fieldId" : "ABNeVr2u_TvS22nv56qgN_created_at",
+            "category" : "created_at",
+            "sourceNodeId" : "ABNeVr2u_TvS22nv56qgN",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "ReportFile",
+            "type" : "file",
+            "fieldId" : "HaSg3KB3v8Pe7Re9SNnYl_fileTransform",
+            "category" : "fileTransformNode",
+            "sourceNodeId" : "HaSg3KB3v8Pe7Re9SNnYl",
+            "sourceNodeName" : "file_transform_1"
+          },
+          {
+            "name" : "Invoices_Devang",
+            "type" : "string",
+            "fieldId" : "DoL5zDKyUWndUrmMeLB96_fileUpload",
+            "category" : "fileUploadNode",
+            "sourceNodeId" : "DoL5zDKyUWndUrmMeLB96",
+            "sourceNodeName" : "upload_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 11,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "HttpResponseNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 1147.4358974358975,
+        "y" : 693.5897435897436
+      },
+      "selected" : false
+    }
+  ]
+}

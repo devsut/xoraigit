@@ -1,0 +1,10 @@
+{
+  "name" : "qa_grpc_vault_req",
+  "host" : "demo.connectrpc.com",
+  "port" : 443,
+  "protoText" : "syntax = \"proto3\"; package up.v1; service Up { rpc Hi (R) returns (R); } message R { string v = 1; }",
+  "securityMode" : "TLS",
+  "tlsConfig" : [ ],
+  "vaultType" : "VAULT",
+  "vaultId" : "7264f533-8dbd-41a9-9017-f0eaa3f1a286"
+}

@@ -1,0 +1,313 @@
+{
+  "edges" : [
+    {
+      "id" : "TTjJgNfcUp9WtDlTFNALy",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "nhEyNMbj1d-uc-ft2vGca",
+      "target" : "SZa1szMnpvgQGW0bEy7uv",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : "http-response-input"
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "nhEyNMbj1d-uc-ft2vGca",
+      "data" : {
+        "name" : "Web API",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "web_api_1",
+        "nodeId" : "nhEyNMbj1d-uc-ft2vGca",
+        "createdAt" : "2026-03-19T08:53:35.688Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : { },
+          "apiInfo" : {
+            "url" : "testFlow",
+            "method" : "GET",
+            "headers" : [ ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "testFlow",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "penKA28s4Hm8iTGkCOEZO"
+                }
+              ],
+              "fieldId" : "0SNtFxLn_dbGHU9go6bov"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [ ],
+            "originMethod" : "GET",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : { },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "authenticationId" : "",
+            "isPathValidating" : false,
+            "originQueryParams" : [ ]
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "nhEyNMbj1d-uc-ft2vGca_headers",
+            "category" : "headers",
+            "sourceNodeId" : "nhEyNMbj1d-uc-ft2vGca",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "nhEyNMbj1d-uc-ft2vGca_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "nhEyNMbj1d-uc-ft2vGca",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "nhEyNMbj1d-uc-ft2vGca_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "nhEyNMbj1d-uc-ft2vGca",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "nhEyNMbj1d-uc-ft2vGca_method",
+            "category" : "method",
+            "sourceNodeId" : "nhEyNMbj1d-uc-ft2vGca",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "testFlow",
+            "schema" : { },
+            "fieldId" : "nhEyNMbj1d-uc-ft2vGca_url",
+            "category" : "url",
+            "sourceNodeId" : "nhEyNMbj1d-uc-ft2vGca",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "nhEyNMbj1d-uc-ft2vGca_payload",
+            "category" : "payload",
+            "sourceNodeId" : "nhEyNMbj1d-uc-ft2vGca",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 180.76923076923077,
+        "y" : 202.56410256410257
+      },
+      "selected" : false
+    },
+    {
+      "id" : "SZa1szMnpvgQGW0bEy7uv",
+      "data" : {
+        "name" : "Http Response",
+        "note" : "",
+        "type" : "HttpResponseNode",
+        "error" : false,
+        "label" : "http_response_1",
+        "nodeId" : "SZa1szMnpvgQGW0bEy7uv",
+        "createdAt" : "2026-03-19T08:53:44.045Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "nhEyNMbj1d-uc-ft2vGca_headers",
+                "category" : "headers",
+                "sourceNodeId" : "nhEyNMbj1d-uc-ft2vGca",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "nhEyNMbj1d-uc-ft2vGca_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "nhEyNMbj1d-uc-ft2vGca",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "nhEyNMbj1d-uc-ft2vGca_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "nhEyNMbj1d-uc-ft2vGca",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "nhEyNMbj1d-uc-ft2vGca_method",
+                "category" : "method",
+                "sourceNodeId" : "nhEyNMbj1d-uc-ft2vGca",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "testFlow",
+                "schema" : { },
+                "fieldId" : "nhEyNMbj1d-uc-ft2vGca_url",
+                "category" : "url",
+                "sourceNodeId" : "nhEyNMbj1d-uc-ft2vGca",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "nhEyNMbj1d-uc-ft2vGca_payload",
+                "category" : "payload",
+                "sourceNodeId" : "nhEyNMbj1d-uc-ft2vGca",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "nhEyNMbj1d-uc-ft2vGca",
+              "name" : "web_api_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "errorBody" : "{\"error\": \"Internal Server Error\"}",
+          "contentType" : "application/json",
+          "isVisualMode" : false,
+          "responseBody" : "{\"message\": \"Success\"}",
+          "responseMode" : "successOnly",
+          "includeHeaders" : false,
+          "errorBodyFormat" : "json",
+          "errorStatusCode" : "500",
+          "responseAsArray" : false,
+          "conditionEnabled" : false,
+          "isErrorVisualMode" : false,
+          "successStatusCode" : "200",
+          "responseBodyFormat" : "json",
+          "useColumnNamesAsKeys" : false,
+          "responseBodyReferences" : [ ],
+          "conditionDefaultResponse" : "success",
+          "useColumnNamesAsKeysError" : false
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "nhEyNMbj1d-uc-ft2vGca_headers",
+            "category" : "headers",
+            "sourceNodeId" : "nhEyNMbj1d-uc-ft2vGca",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "nhEyNMbj1d-uc-ft2vGca_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "nhEyNMbj1d-uc-ft2vGca",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "nhEyNMbj1d-uc-ft2vGca_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "nhEyNMbj1d-uc-ft2vGca",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "nhEyNMbj1d-uc-ft2vGca_method",
+            "category" : "method",
+            "sourceNodeId" : "nhEyNMbj1d-uc-ft2vGca",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "testFlow",
+            "schema" : { },
+            "fieldId" : "nhEyNMbj1d-uc-ft2vGca_url",
+            "category" : "url",
+            "sourceNodeId" : "nhEyNMbj1d-uc-ft2vGca",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "nhEyNMbj1d-uc-ft2vGca_payload",
+            "category" : "payload",
+            "sourceNodeId" : "nhEyNMbj1d-uc-ft2vGca",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : ""
+      },
+      "type" : "HttpResponseNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 455.1282051282051,
+        "y" : 221.79487179487182
+      },
+      "selected" : true
+    }
+  ]
+}

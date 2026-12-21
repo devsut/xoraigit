@@ -1,0 +1,1949 @@
+{
+  "edges" : [
+    {
+      "id" : "XlrhdBi3FS5gwP_rLHqqq",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "DSF3AarpWRjQQPDATduBW",
+      "target" : "2wNjtLnsQEBl7ZxP9_hRs",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "Gw79B3HH4_2YPH3nyks3e",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "2wNjtLnsQEBl7ZxP9_hRs",
+      "target" : "to0LK19c4fUD1KjUlQstn",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "jKF8SM7iWUatN1svZS8C8",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "to0LK19c4fUD1KjUlQstn",
+      "target" : "DXbfJIp8qYJCTZ7jsIzGS",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "dNVf4i3AP-bWAmSkl-UF0",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "DXbfJIp8qYJCTZ7jsIzGS",
+      "target" : "X04JJpTs5OhjBrionPktz",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "ODZdpV1ucsLHyMSpYQuIK",
+      "data" : {
+        "conditionId" : "LwR3WGmxeADWCJ92_YReY",
+        "isUnassigned" : false
+      },
+      "type" : "conditional",
+      "label" : "1. Status",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "X04JJpTs5OhjBrionPktz",
+      "target" : "GvItlnRMdmOVNxwdiE4WK",
+      "animated" : false,
+      "selected" : false,
+      "sourceHandle" : "LwR3WGmxeADWCJ92_YReY",
+      "targetHandle" : null
+    },
+    {
+      "id" : "L1FK-tlQQ_cJjD0QLjoGS",
+      "data" : {
+        "conditionId" : "else",
+        "isUnassigned" : false
+      },
+      "type" : "conditional",
+      "label" : "Else",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "X04JJpTs5OhjBrionPktz",
+      "target" : "JWj4_cLJwkLhqwce_Mjqd",
+      "animated" : false,
+      "selected" : false,
+      "sourceHandle" : "else",
+      "targetHandle" : null
+    },
+    {
+      "id" : "-sQ5C3-Q_iaWihz24e0C0",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "GvItlnRMdmOVNxwdiE4WK",
+      "target" : "0p2chbzpncojXPEkiX1zK",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "6JrcCBpu-lTm2qraQR33A",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "0p2chbzpncojXPEkiX1zK",
+      "target" : "fYhvnJ-y190oJ34pS8zWa",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : "http-response-input"
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "DSF3AarpWRjQQPDATduBW",
+      "data" : {
+        "name" : "Web API",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "web_api_1",
+        "nodeId" : "DSF3AarpWRjQQPDATduBW",
+        "createdAt" : "2026-03-18T05:12:20.013Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : { },
+          "apiInfo" : {
+            "url" : "trackShipment",
+            "method" : "POST",
+            "headers" : [ ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "trackShipment",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "kmmPgUT8jj5gL0pjSH6ll"
+                }
+              ],
+              "fieldId" : "z8ajdMlD6VIY0EYOlwR6E"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [ ],
+            "originMethod" : "POST",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : { },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "authenticationId" : "",
+            "isPathValidating" : false,
+            "originQueryParams" : [ ]
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_headers",
+            "category" : "headers",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_method",
+            "category" : "method",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "trackShipment",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_url",
+            "category" : "url",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_payload",
+            "category" : "payload",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 50,
+        "y" : 50
+      },
+      "selected" : false
+    },
+    {
+      "id" : "2wNjtLnsQEBl7ZxP9_hRs",
+      "data" : {
+        "name" : "Json Extract",
+        "note" : "",
+        "type" : "JsonExtract",
+        "error" : false,
+        "label" : "json_extract_1",
+        "nodeId" : "2wNjtLnsQEBl7ZxP9_hRs",
+        "createdAt" : "2026-03-18T05:15:28.167Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_headers",
+                "category" : "headers",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_method",
+                "category" : "method",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "trackShipment",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_url",
+                "category" : "url",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_payload",
+                "category" : "payload",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "DSF3AarpWRjQQPDATduBW",
+              "name" : "web_api_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "jsonExtractConfig" : [
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "3Xbma739GV0WVzxBvwtPv",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "trackingId",
+              "outputColumn" : "TrackingId",
+              "columnFieldId" : "DSF3AarpWRjQQPDATduBW_payload"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_headers",
+            "category" : "headers",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_method",
+            "category" : "method",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "trackShipment",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_url",
+            "category" : "url",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_payload",
+            "category" : "payload",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "TrackingId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "3Xbma739GV0WVzxBvwtPv",
+            "category" : "TrackingId",
+            "jsonQuery" : "trackingId",
+            "sourceNodeId" : "2wNjtLnsQEBl7ZxP9_hRs",
+            "sourceNodeName" : "json_extract_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : ""
+      },
+      "type" : "JsonExtract",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 136
+      },
+      "position" : {
+        "x" : 53.84615384615381,
+        "y" : 311.53846153846155
+      },
+      "selected" : false
+    },
+    {
+      "id" : "to0LK19c4fUD1KjUlQstn",
+      "data" : {
+        "name" : "Validation",
+        "note" : "",
+        "type" : "ValidationNode",
+        "error" : false,
+        "label" : "validation_1",
+        "nodeId" : "to0LK19c4fUD1KjUlQstn",
+        "createdAt" : "2026-03-18T05:17:00.891Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_headers",
+                "category" : "headers",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_method",
+                "category" : "method",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "trackShipment",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_url",
+                "category" : "url",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_payload",
+                "category" : "payload",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "TrackingId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "3Xbma739GV0WVzxBvwtPv",
+                "category" : "TrackingId",
+                "jsonQuery" : "trackingId",
+                "sourceNodeId" : "2wNjtLnsQEBl7ZxP9_hRs",
+                "sourceNodeName" : "json_extract_1"
+              }
+            ],
+            "source" : {
+              "id" : "2wNjtLnsQEBl7ZxP9_hRs",
+              "name" : "json_extract_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "validations" : [
+            {
+              "id" : "7z_zfApIuGna6IwQQBx7J",
+              "column" : "{{TrackingId}}",
+              "fieldId" : "3Xbma739GV0WVzxBvwtPv",
+              "jsonSchema" : null,
+              "operations" : "isNotNullOrUndefined",
+              "errorSchema" : "{\n    \"error\":\"TrackingId is null {{TrackingId}}\"\n}",
+              "outputColumn" : "trackingIdError"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_headers",
+            "category" : "headers",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_method",
+            "category" : "method",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "trackShipment",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_url",
+            "category" : "url",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_payload",
+            "category" : "payload",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "TrackingId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "3Xbma739GV0WVzxBvwtPv",
+            "category" : "TrackingId",
+            "jsonQuery" : "trackingId",
+            "sourceNodeId" : "2wNjtLnsQEBl7ZxP9_hRs",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "trackingIdError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "to0LK19c4fUD1KjUlQstn_3Xbma739GV0WVzxBvwtPv_7z_zfApIuGna6IwQQBx7J",
+            "category" : "trackingIdError",
+            "sourceNodeId" : "to0LK19c4fUD1KjUlQstn",
+            "sourceNodeName" : "validation_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : ""
+      },
+      "type" : "ValidationNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 64.10256410256406,
+        "y" : 514.1025641025642
+      },
+      "selected" : false
+    },
+    {
+      "id" : "DXbfJIp8qYJCTZ7jsIzGS",
+      "data" : {
+        "name" : "Database Query",
+        "note" : "",
+        "type" : "DatabaseQueryNode",
+        "error" : false,
+        "label" : "database_query_1",
+        "nodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+        "createdAt" : "2026-03-18T05:30:09.952Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_headers",
+                "category" : "headers",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_method",
+                "category" : "method",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "trackShipment",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_url",
+                "category" : "url",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_payload",
+                "category" : "payload",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "TrackingId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "3Xbma739GV0WVzxBvwtPv",
+                "category" : "TrackingId",
+                "jsonQuery" : "trackingId",
+                "sourceNodeId" : "2wNjtLnsQEBl7ZxP9_hRs",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "trackingIdError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "to0LK19c4fUD1KjUlQstn_3Xbma739GV0WVzxBvwtPv_7z_zfApIuGna6IwQQBx7J",
+                "category" : "trackingIdError",
+                "sourceNodeId" : "to0LK19c4fUD1KjUlQstn",
+                "sourceNodeName" : "validation_1"
+              }
+            ],
+            "source" : {
+              "id" : "to0LK19c4fUD1KjUlQstn",
+              "name" : "validation_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "columns" : [
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "id",
+              "valueFormat" : "fixed",
+              "autoIncremented" : true
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "tracking_id",
+              "valueFormat" : "fixed",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "status",
+              "valueFormat" : "fixed",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "location",
+              "valueFormat" : "fixed",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "datetime",
+              "nullable" : false,
+              "columnName" : "event_time",
+              "valueFormat" : "fixed",
+              "autoIncremented" : false
+            }
+          ],
+          "timeout" : "10000",
+          "tableName" : "shipment_events",
+          "sourceType" : "POSTGRES",
+          "tableSchema" : [
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "id",
+              "primaryKey" : true,
+              "defaultValue" : "nextval('shipment_events_id_seq'::regclass)",
+              "autoGenerated" : true,
+              "columnDataType" : "bigserial",
+              "isNonUpdatable" : false,
+              "autoIncremented" : true
+            },
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "tracking_id",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "status",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "location",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "datetime",
+              "nullable" : false,
+              "columnName" : "event_time",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            }
+          ],
+          "useSqlQuery" : false,
+          "connectionId" : "5cfc4615-7cc7-4350-b22c-7513c836e673",
+          "databaseName" : "shipment",
+          "connectionLabel" : "Postgres17MarchVault",
+          "whereConditions" : [
+            {
+              "id" : 0,
+              "type" : "string",
+              "logic" : "",
+              "value" : "{{TrackingId}}",
+              "column" : "tracking_id",
+              "fieldId" : "tracking_id",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "{column} = '{value}'",
+              "valueFormat" : "fixed",
+              "valueFieldId" : "3Xbma739GV0WVzxBvwtPv"
+            },
+            {
+              "id" : 1,
+              "type" : "datetime",
+              "logic" : "AND",
+              "value" : "2026-03-17 12:00:00.000",
+              "column" : "event_time",
+              "fieldId" : "event_time",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "{column} = '{value}'",
+              "valueFormat" : "fixed",
+              "valueFieldId" : ""
+            }
+          ],
+          "whereConditionQuery" : "tracking_id = {{TrackingId}} AND event_time = '2026-03-17 12:00:00.000'"
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_id",
+            "category" : "id",
+            "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "tracking_id",
+            "type" : "string",
+            "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_tracking_id",
+            "category" : "tracking_id",
+            "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "status",
+            "type" : "string",
+            "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_status",
+            "category" : "status",
+            "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "location",
+            "type" : "string",
+            "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_location",
+            "category" : "location",
+            "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "event_time",
+            "type" : "datetime",
+            "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_event_time",
+            "category" : "event_time",
+            "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_headers",
+            "category" : "headers",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_method",
+            "category" : "method",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "trackShipment",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_url",
+            "category" : "url",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_payload",
+            "category" : "payload",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "TrackingId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "3Xbma739GV0WVzxBvwtPv",
+            "category" : "TrackingId",
+            "jsonQuery" : "trackingId",
+            "sourceNodeId" : "2wNjtLnsQEBl7ZxP9_hRs",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "trackingIdError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "to0LK19c4fUD1KjUlQstn_3Xbma739GV0WVzxBvwtPv_7z_zfApIuGna6IwQQBx7J",
+            "category" : "trackingIdError",
+            "sourceNodeId" : "to0LK19c4fUD1KjUlQstn",
+            "sourceNodeName" : "validation_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 4,
+        "errorStatement" : ""
+      },
+      "type" : "DatabaseQueryNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 178
+      },
+      "position" : {
+        "x" : 296.1538461538461,
+        "y" : 519.2307692307693
+      },
+      "selected" : false
+    },
+    {
+      "id" : "X04JJpTs5OhjBrionPktz",
+      "data" : {
+        "name" : "Conditional",
+        "note" : "",
+        "type" : "ConditionalNode",
+        "error" : false,
+        "label" : "conditional_1",
+        "nodeId" : "X04JJpTs5OhjBrionPktz",
+        "createdAt" : "2026-03-18T06:20:50.114Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_id",
+                "category" : "id",
+                "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "tracking_id",
+                "type" : "string",
+                "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_tracking_id",
+                "category" : "tracking_id",
+                "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "status",
+                "type" : "string",
+                "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_status",
+                "category" : "status",
+                "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "location",
+                "type" : "string",
+                "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_location",
+                "category" : "location",
+                "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "event_time",
+                "type" : "datetime",
+                "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_event_time",
+                "category" : "event_time",
+                "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_headers",
+                "category" : "headers",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_method",
+                "category" : "method",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "trackShipment",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_url",
+                "category" : "url",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_payload",
+                "category" : "payload",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "TrackingId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "3Xbma739GV0WVzxBvwtPv",
+                "category" : "TrackingId",
+                "jsonQuery" : "trackingId",
+                "sourceNodeId" : "2wNjtLnsQEBl7ZxP9_hRs",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "trackingIdError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "to0LK19c4fUD1KjUlQstn_3Xbma739GV0WVzxBvwtPv_7z_zfApIuGna6IwQQBx7J",
+                "category" : "trackingIdError",
+                "sourceNodeId" : "to0LK19c4fUD1KjUlQstn",
+                "sourceNodeName" : "validation_1"
+              }
+            ],
+            "source" : {
+              "id" : "DXbfJIp8qYJCTZ7jsIzGS",
+              "name" : "database_query_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "mode" : "if-else",
+          "hasElse" : true,
+          "conditions" : [
+            {
+              "id" : "LwR3WGmxeADWCJ92_YReY",
+              "filters" : [
+                {
+                  "id" : 0,
+                  "type" : "string",
+                  "logic" : "AND",
+                  "value" : "DELIVERED",
+                  "column" : "{{status}}",
+                  "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_status",
+                  "groupId" : 0,
+                  "parentId" : null,
+                  "operation" : "{column} = '{value}'",
+                  "valueFormat" : "fixed",
+                  "valueFieldId" : ""
+                },
+                {
+                  "id" : 1,
+                  "type" : "datetime",
+                  "logic" : "AND",
+                  "value" : "2026-03-17 12:00:00.000",
+                  "column" : "{{event_time}}",
+                  "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_event_time",
+                  "groupId" : 0,
+                  "parentId" : null,
+                  "operation" : "{column} = '{value}'",
+                  "valueFormat" : "fixed",
+                  "valueFieldId" : ""
+                }
+              ],
+              "outputName" : "Status",
+              "filterQuery" : "{{status}} = 'DELIVERED' AND {{event_time}} = '2026-03-17 12:00:00.000'"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_id",
+            "category" : "id",
+            "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "tracking_id",
+            "type" : "string",
+            "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_tracking_id",
+            "category" : "tracking_id",
+            "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "status",
+            "type" : "string",
+            "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_status",
+            "category" : "status",
+            "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "location",
+            "type" : "string",
+            "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_location",
+            "category" : "location",
+            "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "event_time",
+            "type" : "datetime",
+            "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_event_time",
+            "category" : "event_time",
+            "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_headers",
+            "category" : "headers",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_method",
+            "category" : "method",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "trackShipment",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_url",
+            "category" : "url",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_payload",
+            "category" : "payload",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "TrackingId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "3Xbma739GV0WVzxBvwtPv",
+            "category" : "TrackingId",
+            "jsonQuery" : "trackingId",
+            "sourceNodeId" : "2wNjtLnsQEBl7ZxP9_hRs",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "trackingIdError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "to0LK19c4fUD1KjUlQstn_3Xbma739GV0WVzxBvwtPv_7z_zfApIuGna6IwQQBx7J",
+            "category" : "trackingIdError",
+            "sourceNodeId" : "to0LK19c4fUD1KjUlQstn",
+            "sourceNodeName" : "validation_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 5,
+        "errorStatement" : ""
+      },
+      "type" : "ConditionalNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 546.1538461538462,
+        "y" : 482.051282051282
+      },
+      "selected" : true
+    },
+    {
+      "id" : "GvItlnRMdmOVNxwdiE4WK",
+      "data" : {
+        "name" : "Aggregate",
+        "note" : "",
+        "type" : "AggregateNode",
+        "error" : false,
+        "label" : "aggregate_1",
+        "nodeId" : "GvItlnRMdmOVNxwdiE4WK",
+        "createdAt" : "2026-03-18T06:21:41.228Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_id",
+                "category" : "id",
+                "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "tracking_id",
+                "type" : "string",
+                "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_tracking_id",
+                "category" : "tracking_id",
+                "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "status",
+                "type" : "string",
+                "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_status",
+                "category" : "status",
+                "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "location",
+                "type" : "string",
+                "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_location",
+                "category" : "location",
+                "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "event_time",
+                "type" : "datetime",
+                "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_event_time",
+                "category" : "event_time",
+                "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_headers",
+                "category" : "headers",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_method",
+                "category" : "method",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "trackShipment",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_url",
+                "category" : "url",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_payload",
+                "category" : "payload",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "TrackingId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "3Xbma739GV0WVzxBvwtPv",
+                "category" : "TrackingId",
+                "jsonQuery" : "trackingId",
+                "sourceNodeId" : "2wNjtLnsQEBl7ZxP9_hRs",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "trackingIdError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "to0LK19c4fUD1KjUlQstn_3Xbma739GV0WVzxBvwtPv_7z_zfApIuGna6IwQQBx7J",
+                "category" : "trackingIdError",
+                "sourceNodeId" : "to0LK19c4fUD1KjUlQstn",
+                "sourceNodeName" : "validation_1"
+              }
+            ],
+            "source" : {
+              "id" : "X04JJpTs5OhjBrionPktz",
+              "name" : "conditional_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "groupBy" : "",
+          "groupByById" : [ ],
+          "aggregateOperations" : [
+            {
+              "id" : "1sBEpc9r0lX0VPHRvSpPS",
+              "alias" : "TotalEvent",
+              "column" : "status",
+              "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_status",
+              "operation" : "Count"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "TotalEvent",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "1sBEpc9r0lX0VPHRvSpPS",
+            "category" : "status",
+            "sourceNodeId" : "GvItlnRMdmOVNxwdiE4WK",
+            "sourceNodeName" : "aggregate_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 6,
+        "errorStatement" : ""
+      },
+      "type" : "AggregateNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 110
+      },
+      "position" : {
+        "x" : 916.6666666666666,
+        "y" : 326.9230769230771
+      },
+      "selected" : false
+    },
+    {
+      "id" : "JWj4_cLJwkLhqwce_Mjqd",
+      "data" : {
+        "name" : "Error",
+        "note" : "",
+        "type" : "ErrorNode",
+        "error" : false,
+        "label" : "error_1",
+        "nodeId" : "JWj4_cLJwkLhqwce_Mjqd",
+        "createdAt" : "2026-03-18T06:23:02.388Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_id",
+                "category" : "id",
+                "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "tracking_id",
+                "type" : "string",
+                "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_tracking_id",
+                "category" : "tracking_id",
+                "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "status",
+                "type" : "string",
+                "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_status",
+                "category" : "status",
+                "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "location",
+                "type" : "string",
+                "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_location",
+                "category" : "location",
+                "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "event_time",
+                "type" : "datetime",
+                "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_event_time",
+                "category" : "event_time",
+                "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_headers",
+                "category" : "headers",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_method",
+                "category" : "method",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "trackShipment",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_url",
+                "category" : "url",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "DSF3AarpWRjQQPDATduBW_payload",
+                "category" : "payload",
+                "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "TrackingId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "3Xbma739GV0WVzxBvwtPv",
+                "category" : "TrackingId",
+                "jsonQuery" : "trackingId",
+                "sourceNodeId" : "2wNjtLnsQEBl7ZxP9_hRs",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "trackingIdError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "to0LK19c4fUD1KjUlQstn_3Xbma739GV0WVzxBvwtPv_7z_zfApIuGna6IwQQBx7J",
+                "category" : "trackingIdError",
+                "sourceNodeId" : "to0LK19c4fUD1KjUlQstn",
+                "sourceNodeName" : "validation_1"
+              }
+            ],
+            "source" : {
+              "id" : "X04JJpTs5OhjBrionPktz",
+              "name" : "conditional_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "errorJson" : "{\n    \"error\": \"Tracking Id in not delivered status, {{status}}\"\n}",
+          "terminateFlow" : true,
+          "httpStatusCode" : "500",
+          "errorColumnName" : "error",
+          "customJsonValueFieldId" : "DXbfJIp8qYJCTZ7jsIzGS_status"
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_id",
+            "category" : "id",
+            "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "tracking_id",
+            "type" : "string",
+            "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_tracking_id",
+            "category" : "tracking_id",
+            "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "status",
+            "type" : "string",
+            "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_status",
+            "category" : "status",
+            "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "location",
+            "type" : "string",
+            "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_location",
+            "category" : "location",
+            "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "event_time",
+            "type" : "datetime",
+            "fieldId" : "DXbfJIp8qYJCTZ7jsIzGS_event_time",
+            "category" : "event_time",
+            "sourceNodeId" : "DXbfJIp8qYJCTZ7jsIzGS",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_headers",
+            "category" : "headers",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_method",
+            "category" : "method",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "trackShipment",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_url",
+            "category" : "url",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "DSF3AarpWRjQQPDATduBW_payload",
+            "category" : "payload",
+            "sourceNodeId" : "DSF3AarpWRjQQPDATduBW",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "TrackingId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "3Xbma739GV0WVzxBvwtPv",
+            "category" : "TrackingId",
+            "jsonQuery" : "trackingId",
+            "sourceNodeId" : "2wNjtLnsQEBl7ZxP9_hRs",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "trackingIdError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "to0LK19c4fUD1KjUlQstn_3Xbma739GV0WVzxBvwtPv_7z_zfApIuGna6IwQQBx7J",
+            "category" : "trackingIdError",
+            "sourceNodeId" : "to0LK19c4fUD1KjUlQstn",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "error",
+            "type" : "object",
+            "value" : "{\n    \"error\": \"Tracking Id in not delivered status, {{status}}\"\n}",
+            "fieldId" : "JWj4_cLJwkLhqwce_Mjqd_error",
+            "category" : "ErrorOutput",
+            "sourceNodeId" : "JWj4_cLJwkLhqwce_Mjqd",
+            "sourceNodeName" : "error_1"
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "value" : "500",
+            "fieldId" : "JWj4_cLJwkLhqwce_Mjqd_statusCode",
+            "category" : "ErrorOutput",
+            "sourceNodeId" : "JWj4_cLJwkLhqwce_Mjqd",
+            "sourceNodeName" : "error_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 7,
+        "errorStatement" : ""
+      },
+      "type" : "ErrorNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 765.3846153846154,
+        "y" : 624.3589743589743
+      },
+      "selected" : false
+    },
+    {
+      "id" : "0p2chbzpncojXPEkiX1zK",
+      "data" : {
+        "name" : "JSON Builder",
+        "note" : "",
+        "type" : "JsonTransformerNode",
+        "error" : false,
+        "label" : "json_builder_1",
+        "nodeId" : "0p2chbzpncojXPEkiX1zK",
+        "createdAt" : "2026-03-18T06:24:17.272Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "TotalEvent",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "1sBEpc9r0lX0VPHRvSpPS",
+                "category" : "status",
+                "sourceNodeId" : "GvItlnRMdmOVNxwdiE4WK",
+                "sourceNodeName" : "aggregate_1"
+              }
+            ],
+            "source" : {
+              "id" : "GvItlnRMdmOVNxwdiE4WK",
+              "name" : "aggregate_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "json" : "{\n  \"status\": \"SUCCESS\",\n  \"trackingId\": \"TRK123456\",\n  \"currentStatus\": \"OUT_FOR_DELIVERY\",\n  \"currentLocation\": \"Vadodara\",\n  \"lastUpdated\": \"2026-03-17T08:00:00Z\",\n  \"totalEvents\": \"{{TotalEvent}}\"\n}",
+          "columnId" : "tqqMP1gu0_oGpBrJp5cUc",
+          "columnName" : "Builder_Response",
+          "removeNull" : false
+        },
+        "outputData" : [
+          {
+            "name" : "TotalEvent",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "1sBEpc9r0lX0VPHRvSpPS",
+            "category" : "status",
+            "sourceNodeId" : "GvItlnRMdmOVNxwdiE4WK",
+            "sourceNodeName" : "aggregate_1"
+          },
+          {
+            "name" : "Builder_Response",
+            "type" : "object",
+            "fieldId" : "tqqMP1gu0_oGpBrJp5cUc",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "0p2chbzpncojXPEkiX1zK",
+            "sourceNodeName" : "json_builder_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 8,
+        "errorStatement" : "",
+        "previousInputHash" : "[{\"name\":\"TotalEvent\",\"type\":\"integer\"}]"
+      },
+      "type" : "JsonTransformerNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 1041.025641025641,
+        "y" : 161.5384615384616
+      },
+      "selected" : false
+    },
+    {
+      "id" : "fYhvnJ-y190oJ34pS8zWa",
+      "data" : {
+        "name" : "Http Response",
+        "note" : "",
+        "type" : "HttpResponseNode",
+        "error" : false,
+        "label" : "http_response_1",
+        "nodeId" : "fYhvnJ-y190oJ34pS8zWa",
+        "createdAt" : "2026-03-18T06:25:25.102Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "TotalEvent",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "1sBEpc9r0lX0VPHRvSpPS",
+                "category" : "status",
+                "sourceNodeId" : "GvItlnRMdmOVNxwdiE4WK",
+                "sourceNodeName" : "aggregate_1"
+              },
+              {
+                "name" : "Builder_Response",
+                "type" : "object",
+                "fieldId" : "tqqMP1gu0_oGpBrJp5cUc",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "0p2chbzpncojXPEkiX1zK",
+                "sourceNodeName" : "json_builder_1"
+              }
+            ],
+            "source" : {
+              "id" : "0p2chbzpncojXPEkiX1zK",
+              "name" : "json_builder_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "errorBody" : "{\"error\": \"Internal Server Error\"}",
+          "contentType" : "application/json",
+          "isVisualMode" : false,
+          "responseBody" : "{\n  \"Builder_Response\": \"{{Builder_Response}}\"\n}",
+          "responseMode" : "successOnly",
+          "includeHeaders" : false,
+          "errorBodyFormat" : "json",
+          "errorStatusCode" : "500",
+          "responseAsArray" : false,
+          "conditionEnabled" : false,
+          "conditionFilters" : [ ],
+          "isErrorVisualMode" : false,
+          "successStatusCode" : "200",
+          "responseBodyFormat" : "column",
+          "errorBodyReferences" : [ ],
+          "useColumnNamesAsKeys" : false,
+          "responseBodyReferences" : [
+            {
+              "fieldId" : "tqqMP1gu0_oGpBrJp5cUc",
+              "reference" : "Builder_Response"
+            }
+          ],
+          "conditionDefaultResponse" : "success",
+          "useColumnNamesAsKeysError" : false
+        },
+        "outputData" : [
+          {
+            "name" : "TotalEvent",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "1sBEpc9r0lX0VPHRvSpPS",
+            "category" : "status",
+            "sourceNodeId" : "GvItlnRMdmOVNxwdiE4WK",
+            "sourceNodeName" : "aggregate_1"
+          },
+          {
+            "name" : "Builder_Response",
+            "type" : "object",
+            "fieldId" : "tqqMP1gu0_oGpBrJp5cUc",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "0p2chbzpncojXPEkiX1zK",
+            "sourceNodeName" : "json_builder_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 9,
+        "errorStatement" : ""
+      },
+      "type" : "HttpResponseNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 1239.7435897435898,
+        "y" : 361.53846153846155
+      },
+      "selected" : false
+    }
+  ]
+}

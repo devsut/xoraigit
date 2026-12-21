@@ -1,0 +1,590 @@
+{
+  "edges" : [
+    {
+      "id" : "0dqSeEiJwss_IBLUlfS2y",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "hFwyTNkXg8NiFdSQmbfBw",
+      "target" : "eoorNr9cIbrSwynJhzzZW",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "nZAE1qzQ7G4E2VSD6YvsD",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "eoorNr9cIbrSwynJhzzZW",
+      "target" : "7V5I6uwjEbRZtxyLAb3rg",
+      "animated" : false,
+      "sourceHandle" : null,
+      "targetHandle" : "http-response-input"
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "hFwyTNkXg8NiFdSQmbfBw",
+      "data" : {
+        "name" : "Web API",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "web_api_1",
+        "nodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+        "createdAt" : "2026-03-05T10:44:43.196Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : { },
+          "apiInfo" : {
+            "url" : "FileNodeValidate05marchv1",
+            "method" : "POST",
+            "headers" : [ ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "FileNodeValidate05marchv1",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "FWpNrP2rHsNBBs-1eIiA7"
+                }
+              ],
+              "fieldId" : "PoNeQdOMe3cz0rdmGZn1M"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [ ],
+            "originMethod" : "POST",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : { },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "authenticationId" : "",
+            "isPathValidating" : false,
+            "originQueryParams" : [ ]
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_headers",
+            "category" : "headers",
+            "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_method",
+            "category" : "method",
+            "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "FileNodeValidate05marchv1",
+            "schema" : { },
+            "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_url",
+            "category" : "url",
+            "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_payload",
+            "category" : "payload",
+            "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 50,
+        "y" : 50
+      },
+      "selected" : false
+    },
+    {
+      "id" : "7V5I6uwjEbRZtxyLAb3rg",
+      "data" : {
+        "name" : "Http Response",
+        "note" : "",
+        "type" : "HttpResponseNode",
+        "error" : false,
+        "label" : "http_response_1",
+        "nodeId" : "7V5I6uwjEbRZtxyLAb3rg",
+        "createdAt" : "2026-03-05T10:56:29.182Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_headers",
+                "category" : "headers",
+                "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_method",
+                "category" : "method",
+                "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "FileNodeValidate05marchv1",
+                "schema" : { },
+                "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_url",
+                "category" : "url",
+                "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_payload",
+                "category" : "payload",
+                "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "DownloadFile",
+                "type" : "file",
+                "schema" : {
+                  "key" : "",
+                  "type" : "csv",
+                  "column" : [
+                    {
+                      "name" : "id",
+                      "type" : "integer",
+                      "fieldId" : "rX8y2iWbTmNSzPB5EhheQ"
+                    },
+                    {
+                      "name" : "name",
+                      "type" : "string",
+                      "fieldId" : "mUPqL3t-6b7G2HxpGmSYO"
+                    }
+                  ],
+                  "fieldId" : "epkuMpjhGusYpEW2OXWCF"
+                },
+                "fieldId" : "eoorNr9cIbrSwynJhzzZW_fileDownload",
+                "category" : "fileDownloadNode",
+                "sourceNodeId" : "eoorNr9cIbrSwynJhzzZW",
+                "sourceNodeName" : "download_1"
+              }
+            ],
+            "source" : {
+              "id" : "eoorNr9cIbrSwynJhzzZW",
+              "name" : "download_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "errorBody" : "{\"error\": \"Internal Server Error\"}",
+          "contentType" : "file",
+          "isVisualMode" : false,
+          "responseBody" : "{{DownloadFile}}",
+          "responseMode" : "successOnly",
+          "includeHeaders" : false,
+          "errorBodyFormat" : "json",
+          "errorStatusCode" : "500",
+          "rawResponseBody" : "DownloadFile",
+          "responseAsArray" : false,
+          "conditionEnabled" : false,
+          "isErrorVisualMode" : false,
+          "successStatusCode" : "200",
+          "responseBodyFormat" : "column",
+          "responseBodyFieldId" : "eoorNr9cIbrSwynJhzzZW_fileDownload",
+          "useColumnNamesAsKeys" : true,
+          "responseBodyReferences" : [
+            {
+              "fieldId" : "eoorNr9cIbrSwynJhzzZW_fileDownload",
+              "reference" : "DownloadFile"
+            }
+          ],
+          "conditionDefaultResponse" : "success",
+          "useColumnNamesAsKeysError" : false
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_headers",
+            "category" : "headers",
+            "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_method",
+            "category" : "method",
+            "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "FileNodeValidate05marchv1",
+            "schema" : { },
+            "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_url",
+            "category" : "url",
+            "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_payload",
+            "category" : "payload",
+            "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "DownloadFile",
+            "type" : "file",
+            "schema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "id",
+                  "type" : "integer",
+                  "fieldId" : "rX8y2iWbTmNSzPB5EhheQ"
+                },
+                {
+                  "name" : "name",
+                  "type" : "string",
+                  "fieldId" : "mUPqL3t-6b7G2HxpGmSYO"
+                }
+              ],
+              "fieldId" : "epkuMpjhGusYpEW2OXWCF"
+            },
+            "fieldId" : "eoorNr9cIbrSwynJhzzZW_fileDownload",
+            "category" : "fileDownloadNode",
+            "sourceNodeId" : "eoorNr9cIbrSwynJhzzZW",
+            "sourceNodeName" : "download_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : "Column \"Dev_05_March\" used in response body was deleted."
+      },
+      "type" : "HttpResponseNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 691.025641025641,
+        "y" : 357.6923076923076
+      },
+      "selected" : true
+    },
+    {
+      "id" : "eoorNr9cIbrSwynJhzzZW",
+      "data" : {
+        "name" : "Download",
+        "note" : "",
+        "type" : "FileDownloadNode",
+        "error" : false,
+        "label" : "download_1",
+        "nodeId" : "eoorNr9cIbrSwynJhzzZW",
+        "createdAt" : "2026-03-05T11:18:05.020Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_headers",
+                "category" : "headers",
+                "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_method",
+                "category" : "method",
+                "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "FileNodeValidate05marchv1",
+                "schema" : { },
+                "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_url",
+                "category" : "url",
+                "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_payload",
+                "category" : "payload",
+                "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "hFwyTNkXg8NiFdSQmbfBw",
+              "name" : "web_api_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "label" : "download_1",
+          "timeout" : "30000",
+          "filePath" : {
+            "name" : "Dev_05_March/CSVFile05march.csv",
+            "fieldId" : null
+          },
+          "fileSchema" : {
+            "key" : "",
+            "type" : "csv",
+            "column" : [
+              {
+                "name" : "id",
+                "type" : "integer",
+                "fieldId" : "rX8y2iWbTmNSzPB5EhheQ"
+              },
+              {
+                "name" : "name",
+                "type" : "string",
+                "fieldId" : "mUPqL3t-6b7G2HxpGmSYO"
+              }
+            ],
+            "fieldId" : "epkuMpjhGusYpEW2OXWCF"
+          },
+          "sourceType" : "AWS_S3",
+          "inputColumn" : "DownloadFile",
+          "connectionId" : "09a5fdd0-ea85-4e6b-931c-9817414b1520",
+          "connectionLabel" : "test_bucket"
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_headers",
+            "category" : "headers",
+            "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_method",
+            "category" : "method",
+            "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "FileNodeValidate05marchv1",
+            "schema" : { },
+            "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_url",
+            "category" : "url",
+            "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "hFwyTNkXg8NiFdSQmbfBw_payload",
+            "category" : "payload",
+            "sourceNodeId" : "hFwyTNkXg8NiFdSQmbfBw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "DownloadFile",
+            "type" : "file",
+            "schema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "id",
+                  "type" : "integer",
+                  "fieldId" : "rX8y2iWbTmNSzPB5EhheQ"
+                },
+                {
+                  "name" : "name",
+                  "type" : "string",
+                  "fieldId" : "mUPqL3t-6b7G2HxpGmSYO"
+                }
+              ],
+              "fieldId" : "epkuMpjhGusYpEW2OXWCF"
+            },
+            "fieldId" : "eoorNr9cIbrSwynJhzzZW_fileDownload",
+            "category" : "fileDownloadNode",
+            "sourceNodeId" : "eoorNr9cIbrSwynJhzzZW",
+            "sourceNodeName" : "download_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : ""
+      },
+      "type" : "FileDownloadNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 242.30769230769226,
+        "y" : 221.79487179487182
+      },
+      "selected" : false
+    }
+  ]
+}

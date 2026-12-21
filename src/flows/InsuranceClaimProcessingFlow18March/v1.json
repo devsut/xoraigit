@@ -1,0 +1,2826 @@
+{
+  "edges" : [
+    {
+      "id" : "8HF93x1sOV8rIFXTgdf09",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "CR_6EIfik69Iu11fC6jGX",
+      "target" : "tmvkiXc6FCfgXubeY7pfv",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "z_HeMiWYdlOHOHL0AWs28",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "tmvkiXc6FCfgXubeY7pfv",
+      "target" : "SYSNL586ZBA9D9Lc4pil4",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "Ff6WxhvFWCAZMC4ZMqmrz",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "SYSNL586ZBA9D9Lc4pil4",
+      "target" : "UWsBDnYO-b0-qXXOmHTmp",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "tk0a-liVvuQLEiLNmYvJV",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "UWsBDnYO-b0-qXXOmHTmp",
+      "target" : "oPwEIbKTy_khUf5KtQi2Y",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "_BG3b1ZXfwXI3FGbIL4CL",
+      "data" : {
+        "conditionId" : "else",
+        "isUnassigned" : false
+      },
+      "type" : "conditional",
+      "label" : "Else",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "oPwEIbKTy_khUf5KtQi2Y",
+      "target" : "TsrMVc7fy6u87HONCUYOT",
+      "animated" : false,
+      "selected" : false,
+      "sourceHandle" : "else",
+      "targetHandle" : null
+    },
+    {
+      "id" : "pX7s8ySVqrwLYvNqRJXBx",
+      "data" : {
+        "conditionId" : "MbOq8v4db8wMSuqqQkXTo",
+        "isUnassigned" : false
+      },
+      "type" : "conditional",
+      "label" : "1. Bill Check",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "oPwEIbKTy_khUf5KtQi2Y",
+      "target" : "PwSXfK939n4YtkMI2gKNm",
+      "animated" : false,
+      "selected" : false,
+      "sourceHandle" : "MbOq8v4db8wMSuqqQkXTo",
+      "targetHandle" : null
+    },
+    {
+      "id" : "QDTlxsNPCaw9Zowxd2ihE",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "PwSXfK939n4YtkMI2gKNm",
+      "target" : "5sSv9l2KdIgcukGWr94FY",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "5JjPRJ4hEJXGtuycZp-hz",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "5sSv9l2KdIgcukGWr94FY",
+      "target" : "5lyWorqf-l7YuqzKDFHZ8",
+      "animated" : false,
+      "sourceHandle" : null,
+      "targetHandle" : "http-response-input"
+    },
+    {
+      "id" : "jPOfByijIH0fN-TOCADVf",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "5sSv9l2KdIgcukGWr94FY",
+      "target" : "qp1I5KE60P5M6-K8GR6jZ",
+      "animated" : false,
+      "sourceHandle" : null,
+      "targetHandle" : "http-response-input"
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "CR_6EIfik69Iu11fC6jGX",
+      "data" : {
+        "name" : "Web API",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "web_api_1",
+        "nodeId" : "CR_6EIfik69Iu11fC6jGX",
+        "createdAt" : "2026-03-18T08:02:32.464Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : { },
+          "apiInfo" : {
+            "url" : "claim",
+            "method" : "POST",
+            "headers" : [ ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "claim",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "rGSWG4IZi2jCdP7fInyDo"
+                }
+              ],
+              "fieldId" : "TATfvtme9SIcWV9eaD1fl"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [ ],
+            "originMethod" : "POST",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : { },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "authenticationId" : "",
+            "isPathValidating" : false,
+            "originQueryParams" : [ ]
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "CR_6EIfik69Iu11fC6jGX_headers",
+            "category" : "headers",
+            "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "CR_6EIfik69Iu11fC6jGX_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "CR_6EIfik69Iu11fC6jGX_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "CR_6EIfik69Iu11fC6jGX_method",
+            "category" : "method",
+            "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "claim",
+            "schema" : { },
+            "fieldId" : "CR_6EIfik69Iu11fC6jGX_url",
+            "category" : "url",
+            "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "CR_6EIfik69Iu11fC6jGX_payload",
+            "category" : "payload",
+            "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 50,
+        "y" : 50
+      },
+      "selected" : false
+    },
+    {
+      "id" : "tmvkiXc6FCfgXubeY7pfv",
+      "data" : {
+        "name" : "Json Extract",
+        "note" : "",
+        "type" : "JsonExtract",
+        "error" : false,
+        "label" : "json_extract_1",
+        "nodeId" : "tmvkiXc6FCfgXubeY7pfv",
+        "createdAt" : "2026-03-18T08:14:13.360Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "CR_6EIfik69Iu11fC6jGX_headers",
+                "category" : "headers",
+                "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "CR_6EIfik69Iu11fC6jGX_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "CR_6EIfik69Iu11fC6jGX_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "CR_6EIfik69Iu11fC6jGX_method",
+                "category" : "method",
+                "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "claim",
+                "schema" : { },
+                "fieldId" : "CR_6EIfik69Iu11fC6jGX_url",
+                "category" : "url",
+                "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "CR_6EIfik69Iu11fC6jGX_payload",
+                "category" : "payload",
+                "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "CR_6EIfik69Iu11fC6jGX",
+              "name" : "web_api_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "jsonExtractConfig" : [
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "lhFOqSqMoRqu0Rnww2VY6",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "claim_id",
+              "outputColumn" : "claimId",
+              "columnFieldId" : "CR_6EIfik69Iu11fC6jGX_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "HqQsyeqtYe_Dj8IAeGpMd",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "policy_number",
+              "outputColumn" : "policynumber",
+              "columnFieldId" : "CR_6EIfik69Iu11fC6jGX_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "JcbJFINEj_dTzd6V7-DbZ",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "customer_email",
+              "outputColumn" : "customeremail",
+              "columnFieldId" : "CR_6EIfik69Iu11fC6jGX_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "PIIprVf2qXMt0t-ok_9oR",
+              "category" : "",
+              "dataType" : "integer",
+              "jsonQuery" : "hospital_bill",
+              "outputColumn" : "hospitalbill",
+              "columnFieldId" : "CR_6EIfik69Iu11fC6jGX_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "I5F3aUWhSTiuESKqN8rWo",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "customer_name",
+              "outputColumn" : "customername",
+              "columnFieldId" : "CR_6EIfik69Iu11fC6jGX_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "nT7VNpC6e4FA_oBp7SNm8",
+              "category" : "",
+              "dataType" : "integer",
+              "jsonQuery" : "claim_amount",
+              "outputColumn" : "claimamount",
+              "columnFieldId" : "CR_6EIfik69Iu11fC6jGX_payload"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "CR_6EIfik69Iu11fC6jGX_headers",
+            "category" : "headers",
+            "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "CR_6EIfik69Iu11fC6jGX_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "CR_6EIfik69Iu11fC6jGX_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "CR_6EIfik69Iu11fC6jGX_method",
+            "category" : "method",
+            "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "claim",
+            "schema" : { },
+            "fieldId" : "CR_6EIfik69Iu11fC6jGX_url",
+            "category" : "url",
+            "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "CR_6EIfik69Iu11fC6jGX_payload",
+            "category" : "payload",
+            "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "claimId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "lhFOqSqMoRqu0Rnww2VY6",
+            "category" : "claimId",
+            "jsonQuery" : "claim_id",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "policynumber",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "HqQsyeqtYe_Dj8IAeGpMd",
+            "category" : "policynumber",
+            "jsonQuery" : "policy_number",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "customeremail",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "JcbJFINEj_dTzd6V7-DbZ",
+            "category" : "customeremail",
+            "jsonQuery" : "customer_email",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "hospitalbill",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "PIIprVf2qXMt0t-ok_9oR",
+            "category" : "hospitalbill",
+            "jsonQuery" : "hospital_bill",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "customername",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "I5F3aUWhSTiuESKqN8rWo",
+            "category" : "customername",
+            "jsonQuery" : "customer_name",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "claimamount",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "nT7VNpC6e4FA_oBp7SNm8",
+            "category" : "claimamount",
+            "jsonQuery" : "claim_amount",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : ""
+      },
+      "type" : "JsonExtract",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 136
+      },
+      "position" : {
+        "x" : 60.25641025641025,
+        "y" : 248.71794871794873
+      },
+      "selected" : false
+    },
+    {
+      "id" : "SYSNL586ZBA9D9Lc4pil4",
+      "data" : {
+        "name" : "Filter",
+        "note" : "",
+        "type" : "FilterNode",
+        "error" : false,
+        "label" : "filter_1",
+        "nodeId" : "SYSNL586ZBA9D9Lc4pil4",
+        "createdAt" : "2026-03-18T08:16:04.059Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "CR_6EIfik69Iu11fC6jGX_headers",
+                "category" : "headers",
+                "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "CR_6EIfik69Iu11fC6jGX_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "CR_6EIfik69Iu11fC6jGX_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "CR_6EIfik69Iu11fC6jGX_method",
+                "category" : "method",
+                "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "claim",
+                "schema" : { },
+                "fieldId" : "CR_6EIfik69Iu11fC6jGX_url",
+                "category" : "url",
+                "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "CR_6EIfik69Iu11fC6jGX_payload",
+                "category" : "payload",
+                "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "claimId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "lhFOqSqMoRqu0Rnww2VY6",
+                "category" : "claimId",
+                "jsonQuery" : "claim_id",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "policynumber",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "HqQsyeqtYe_Dj8IAeGpMd",
+                "category" : "policynumber",
+                "jsonQuery" : "policy_number",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "customeremail",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "JcbJFINEj_dTzd6V7-DbZ",
+                "category" : "customeremail",
+                "jsonQuery" : "customer_email",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "hospitalbill",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "PIIprVf2qXMt0t-ok_9oR",
+                "category" : "hospitalbill",
+                "jsonQuery" : "hospital_bill",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "customername",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "I5F3aUWhSTiuESKqN8rWo",
+                "category" : "customername",
+                "jsonQuery" : "customer_name",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "claimamount",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "nT7VNpC6e4FA_oBp7SNm8",
+                "category" : "claimamount",
+                "jsonQuery" : "claim_amount",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              }
+            ],
+            "source" : {
+              "id" : "tmvkiXc6FCfgXubeY7pfv",
+              "name" : "json_extract_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "rowFilters" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "filterQuery" : "",
+          "filteredData" : [
+            {
+              "name" : "claimId",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "lhFOqSqMoRqu0Rnww2VY6",
+              "category" : "claimId",
+              "jsonQuery" : "claim_id",
+              "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "policynumber",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "HqQsyeqtYe_Dj8IAeGpMd",
+              "category" : "policynumber",
+              "jsonQuery" : "policy_number",
+              "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "customeremail",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "JcbJFINEj_dTzd6V7-DbZ",
+              "category" : "customeremail",
+              "jsonQuery" : "customer_email",
+              "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "hospitalbill",
+              "type" : "integer",
+              "schema" : { },
+              "fieldId" : "PIIprVf2qXMt0t-ok_9oR",
+              "category" : "hospitalbill",
+              "jsonQuery" : "hospital_bill",
+              "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "customername",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "I5F3aUWhSTiuESKqN8rWo",
+              "category" : "customername",
+              "jsonQuery" : "customer_name",
+              "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "claimamount",
+              "type" : "integer",
+              "schema" : { },
+              "fieldId" : "nT7VNpC6e4FA_oBp7SNm8",
+              "category" : "claimamount",
+              "jsonQuery" : "claim_amount",
+              "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+              "sourceNodeName" : "json_extract_1"
+            }
+          ],
+          "unFilteredData" : [
+            {
+              "name" : "headers",
+              "type" : "object",
+              "schema" : { },
+              "fieldId" : "CR_6EIfik69Iu11fC6jGX_headers",
+              "category" : "headers",
+              "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "jwtClaims",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "CR_6EIfik69Iu11fC6jGX_jwtClaims",
+              "category" : "jwtClaims",
+              "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "queryParams",
+              "type" : "object",
+              "schema" : { },
+              "fieldId" : "CR_6EIfik69Iu11fC6jGX_queryParams",
+              "category" : "queryParams",
+              "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "method",
+              "type" : "string",
+              "value" : "POST",
+              "schema" : { },
+              "fieldId" : "CR_6EIfik69Iu11fC6jGX_method",
+              "category" : "method",
+              "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "url",
+              "type" : "string",
+              "value" : "claim",
+              "schema" : { },
+              "fieldId" : "CR_6EIfik69Iu11fC6jGX_url",
+              "category" : "url",
+              "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "payload",
+              "type" : "object",
+              "schema" : { },
+              "fieldId" : "CR_6EIfik69Iu11fC6jGX_payload",
+              "category" : "payload",
+              "sourceNodeId" : "CR_6EIfik69Iu11fC6jGX",
+              "sourceNodeName" : "web_api_1"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "claimId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "lhFOqSqMoRqu0Rnww2VY6",
+            "category" : "claimId",
+            "jsonQuery" : "claim_id",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "policynumber",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "HqQsyeqtYe_Dj8IAeGpMd",
+            "category" : "policynumber",
+            "jsonQuery" : "policy_number",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "customeremail",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "JcbJFINEj_dTzd6V7-DbZ",
+            "category" : "customeremail",
+            "jsonQuery" : "customer_email",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "hospitalbill",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "PIIprVf2qXMt0t-ok_9oR",
+            "category" : "hospitalbill",
+            "jsonQuery" : "hospital_bill",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "customername",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "I5F3aUWhSTiuESKqN8rWo",
+            "category" : "customername",
+            "jsonQuery" : "customer_name",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "claimamount",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "nT7VNpC6e4FA_oBp7SNm8",
+            "category" : "claimamount",
+            "jsonQuery" : "claim_amount",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : ""
+      },
+      "type" : "FilterNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 64.10256410256412,
+        "y" : 442.30769230769226
+      },
+      "selected" : false
+    },
+    {
+      "id" : "UWsBDnYO-b0-qXXOmHTmp",
+      "data" : {
+        "name" : "Validation",
+        "note" : "",
+        "type" : "ValidationNode",
+        "error" : false,
+        "label" : "validation_1",
+        "nodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+        "createdAt" : "2026-03-18T08:17:42.060Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "claimId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "lhFOqSqMoRqu0Rnww2VY6",
+                "category" : "claimId",
+                "jsonQuery" : "claim_id",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "policynumber",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "HqQsyeqtYe_Dj8IAeGpMd",
+                "category" : "policynumber",
+                "jsonQuery" : "policy_number",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "customeremail",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "JcbJFINEj_dTzd6V7-DbZ",
+                "category" : "customeremail",
+                "jsonQuery" : "customer_email",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "hospitalbill",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "PIIprVf2qXMt0t-ok_9oR",
+                "category" : "hospitalbill",
+                "jsonQuery" : "hospital_bill",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "customername",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "I5F3aUWhSTiuESKqN8rWo",
+                "category" : "customername",
+                "jsonQuery" : "customer_name",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "claimamount",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "nT7VNpC6e4FA_oBp7SNm8",
+                "category" : "claimamount",
+                "jsonQuery" : "claim_amount",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              }
+            ],
+            "source" : {
+              "id" : "SYSNL586ZBA9D9Lc4pil4",
+              "name" : "filter_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "validations" : [
+            {
+              "id" : "bRQwdImGhU3HD859eCSJP",
+              "column" : "{{claimId}}",
+              "fieldId" : "lhFOqSqMoRqu0Rnww2VY6",
+              "jsonSchema" : null,
+              "operations" : "isNotEmptyString",
+              "errorSchema" : "{\n    \"error\":\"Claim Id is required\"\n}",
+              "outputColumn" : "claimIdError"
+            },
+            {
+              "id" : "tmRyceCZcqXgXDZrgh52c",
+              "column" : "{{policynumber}}",
+              "fieldId" : "HqQsyeqtYe_Dj8IAeGpMd",
+              "jsonSchema" : null,
+              "operations" : "isNotEmptyString",
+              "errorSchema" : "{\n    \"error\":\"Policy number is required\"\n}",
+              "outputColumn" : "policynumberError"
+            },
+            {
+              "id" : "-pd7jaKeSih514nJTSZBb",
+              "column" : "{{customeremail}}",
+              "fieldId" : "JcbJFINEj_dTzd6V7-DbZ",
+              "jsonSchema" : null,
+              "operations" : "isNotEmptyString",
+              "errorSchema" : "{\n    \"error\":\"customeremail is required\"\n}",
+              "outputColumn" : "customeremailError"
+            },
+            {
+              "id" : "yUyb8HHY-uIFU0RTyHE_R",
+              "column" : "{{hospitalbill}}",
+              "fieldId" : "PIIprVf2qXMt0t-ok_9oR",
+              "jsonSchema" : null,
+              "operations" : "isNotEmptyString",
+              "errorSchema" : "{\n    \"error\":\"hospitalbill is required\"\n}",
+              "outputColumn" : "hospitalbillError"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "claimId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "lhFOqSqMoRqu0Rnww2VY6",
+            "category" : "claimId",
+            "jsonQuery" : "claim_id",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "policynumber",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "HqQsyeqtYe_Dj8IAeGpMd",
+            "category" : "policynumber",
+            "jsonQuery" : "policy_number",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "customeremail",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "JcbJFINEj_dTzd6V7-DbZ",
+            "category" : "customeremail",
+            "jsonQuery" : "customer_email",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "hospitalbill",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "PIIprVf2qXMt0t-ok_9oR",
+            "category" : "hospitalbill",
+            "jsonQuery" : "hospital_bill",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "customername",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "I5F3aUWhSTiuESKqN8rWo",
+            "category" : "customername",
+            "jsonQuery" : "customer_name",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "claimamount",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "nT7VNpC6e4FA_oBp7SNm8",
+            "category" : "claimamount",
+            "jsonQuery" : "claim_amount",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "claimIdError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_lhFOqSqMoRqu0Rnww2VY6_bRQwdImGhU3HD859eCSJP",
+            "category" : "claimIdError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "policynumberError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_HqQsyeqtYe_Dj8IAeGpMd_tmRyceCZcqXgXDZrgh52c",
+            "category" : "policynumberError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "customeremailError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_JcbJFINEj_dTzd6V7-DbZ_-pd7jaKeSih514nJTSZBb",
+            "category" : "customeremailError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "hospitalbillError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_PIIprVf2qXMt0t-ok_9oR_yUyb8HHY-uIFU0RTyHE_R",
+            "category" : "hospitalbillError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 4,
+        "errorStatement" : ""
+      },
+      "type" : "ValidationNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 75.64102564102564,
+        "y" : 633.3333333333334
+      },
+      "selected" : false
+    },
+    {
+      "id" : "oPwEIbKTy_khUf5KtQi2Y",
+      "data" : {
+        "name" : "Conditional",
+        "note" : "",
+        "type" : "ConditionalNode",
+        "error" : false,
+        "label" : "conditional_1",
+        "nodeId" : "oPwEIbKTy_khUf5KtQi2Y",
+        "createdAt" : "2026-03-18T08:53:40.115Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "claimId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "lhFOqSqMoRqu0Rnww2VY6",
+                "category" : "claimId",
+                "jsonQuery" : "claim_id",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "policynumber",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "HqQsyeqtYe_Dj8IAeGpMd",
+                "category" : "policynumber",
+                "jsonQuery" : "policy_number",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "customeremail",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "JcbJFINEj_dTzd6V7-DbZ",
+                "category" : "customeremail",
+                "jsonQuery" : "customer_email",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "hospitalbill",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "PIIprVf2qXMt0t-ok_9oR",
+                "category" : "hospitalbill",
+                "jsonQuery" : "hospital_bill",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "customername",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "I5F3aUWhSTiuESKqN8rWo",
+                "category" : "customername",
+                "jsonQuery" : "customer_name",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "claimamount",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "nT7VNpC6e4FA_oBp7SNm8",
+                "category" : "claimamount",
+                "jsonQuery" : "claim_amount",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "claimIdError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_lhFOqSqMoRqu0Rnww2VY6_bRQwdImGhU3HD859eCSJP",
+                "category" : "claimIdError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "policynumberError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_HqQsyeqtYe_Dj8IAeGpMd_tmRyceCZcqXgXDZrgh52c",
+                "category" : "policynumberError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "customeremailError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_JcbJFINEj_dTzd6V7-DbZ_-pd7jaKeSih514nJTSZBb",
+                "category" : "customeremailError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "hospitalbillError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_PIIprVf2qXMt0t-ok_9oR_yUyb8HHY-uIFU0RTyHE_R",
+                "category" : "hospitalbillError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              }
+            ],
+            "source" : {
+              "id" : "UWsBDnYO-b0-qXXOmHTmp",
+              "name" : "validation_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "mode" : "if-else",
+          "hasElse" : true,
+          "conditions" : [
+            {
+              "id" : "MbOq8v4db8wMSuqqQkXTo",
+              "filters" : [
+                {
+                  "id" : 0,
+                  "type" : "integer",
+                  "logic" : "AND",
+                  "value" : "40000",
+                  "column" : "{{hospitalbill}}",
+                  "fieldId" : "PIIprVf2qXMt0t-ok_9oR",
+                  "groupId" : 0,
+                  "parentId" : null,
+                  "operation" : "{column} <= {value}",
+                  "valueFormat" : "fixed",
+                  "valueFieldId" : ""
+                }
+              ],
+              "outputName" : "Bill Check",
+              "filterQuery" : "{{hospitalbill}} <= 40000"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "claimId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "lhFOqSqMoRqu0Rnww2VY6",
+            "category" : "claimId",
+            "jsonQuery" : "claim_id",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "policynumber",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "HqQsyeqtYe_Dj8IAeGpMd",
+            "category" : "policynumber",
+            "jsonQuery" : "policy_number",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "customeremail",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "JcbJFINEj_dTzd6V7-DbZ",
+            "category" : "customeremail",
+            "jsonQuery" : "customer_email",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "hospitalbill",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "PIIprVf2qXMt0t-ok_9oR",
+            "category" : "hospitalbill",
+            "jsonQuery" : "hospital_bill",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "customername",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "I5F3aUWhSTiuESKqN8rWo",
+            "category" : "customername",
+            "jsonQuery" : "customer_name",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "claimamount",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "nT7VNpC6e4FA_oBp7SNm8",
+            "category" : "claimamount",
+            "jsonQuery" : "claim_amount",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "claimIdError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_lhFOqSqMoRqu0Rnww2VY6_bRQwdImGhU3HD859eCSJP",
+            "category" : "claimIdError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "policynumberError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_HqQsyeqtYe_Dj8IAeGpMd_tmRyceCZcqXgXDZrgh52c",
+            "category" : "policynumberError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "customeremailError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_JcbJFINEj_dTzd6V7-DbZ_-pd7jaKeSih514nJTSZBb",
+            "category" : "customeremailError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "hospitalbillError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_PIIprVf2qXMt0t-ok_9oR_yUyb8HHY-uIFU0RTyHE_R",
+            "category" : "hospitalbillError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 5,
+        "errorStatement" : ""
+      },
+      "type" : "ConditionalNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 358.9743589743589,
+        "y" : 492.30769230769215
+      },
+      "selected" : false
+    },
+    {
+      "id" : "TsrMVc7fy6u87HONCUYOT",
+      "data" : {
+        "name" : "Error",
+        "note" : "",
+        "type" : "ErrorNode",
+        "error" : false,
+        "label" : "error_1",
+        "nodeId" : "TsrMVc7fy6u87HONCUYOT",
+        "createdAt" : "2026-03-18T08:56:14.054Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "claimId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "lhFOqSqMoRqu0Rnww2VY6",
+                "category" : "claimId",
+                "jsonQuery" : "claim_id",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "policynumber",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "HqQsyeqtYe_Dj8IAeGpMd",
+                "category" : "policynumber",
+                "jsonQuery" : "policy_number",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "customeremail",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "JcbJFINEj_dTzd6V7-DbZ",
+                "category" : "customeremail",
+                "jsonQuery" : "customer_email",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "hospitalbill",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "PIIprVf2qXMt0t-ok_9oR",
+                "category" : "hospitalbill",
+                "jsonQuery" : "hospital_bill",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "customername",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "I5F3aUWhSTiuESKqN8rWo",
+                "category" : "customername",
+                "jsonQuery" : "customer_name",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "claimamount",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "nT7VNpC6e4FA_oBp7SNm8",
+                "category" : "claimamount",
+                "jsonQuery" : "claim_amount",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "claimIdError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_lhFOqSqMoRqu0Rnww2VY6_bRQwdImGhU3HD859eCSJP",
+                "category" : "claimIdError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "policynumberError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_HqQsyeqtYe_Dj8IAeGpMd_tmRyceCZcqXgXDZrgh52c",
+                "category" : "policynumberError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "customeremailError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_JcbJFINEj_dTzd6V7-DbZ_-pd7jaKeSih514nJTSZBb",
+                "category" : "customeremailError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "hospitalbillError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_PIIprVf2qXMt0t-ok_9oR_yUyb8HHY-uIFU0RTyHE_R",
+                "category" : "hospitalbillError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              }
+            ],
+            "source" : {
+              "id" : "oPwEIbKTy_khUf5KtQi2Y",
+              "name" : "conditional_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "errorJson" : "{\n    \"error\": \"Claim Rejected Due to Approved amount 0\"\n}",
+          "terminateFlow" : true,
+          "httpStatusCode" : "500",
+          "errorColumnName" : "Rejected"
+        },
+        "outputData" : [
+          {
+            "name" : "claimId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "lhFOqSqMoRqu0Rnww2VY6",
+            "category" : "claimId",
+            "jsonQuery" : "claim_id",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "policynumber",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "HqQsyeqtYe_Dj8IAeGpMd",
+            "category" : "policynumber",
+            "jsonQuery" : "policy_number",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "customeremail",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "JcbJFINEj_dTzd6V7-DbZ",
+            "category" : "customeremail",
+            "jsonQuery" : "customer_email",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "hospitalbill",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "PIIprVf2qXMt0t-ok_9oR",
+            "category" : "hospitalbill",
+            "jsonQuery" : "hospital_bill",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "customername",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "I5F3aUWhSTiuESKqN8rWo",
+            "category" : "customername",
+            "jsonQuery" : "customer_name",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "claimamount",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "nT7VNpC6e4FA_oBp7SNm8",
+            "category" : "claimamount",
+            "jsonQuery" : "claim_amount",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "claimIdError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_lhFOqSqMoRqu0Rnww2VY6_bRQwdImGhU3HD859eCSJP",
+            "category" : "claimIdError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "policynumberError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_HqQsyeqtYe_Dj8IAeGpMd_tmRyceCZcqXgXDZrgh52c",
+            "category" : "policynumberError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "customeremailError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_JcbJFINEj_dTzd6V7-DbZ_-pd7jaKeSih514nJTSZBb",
+            "category" : "customeremailError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "hospitalbillError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_PIIprVf2qXMt0t-ok_9oR_yUyb8HHY-uIFU0RTyHE_R",
+            "category" : "hospitalbillError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "Rejected",
+            "type" : "object",
+            "value" : "{\n    \"error\": \"Claim Rejected Due to Approved amount 0\"\n}",
+            "fieldId" : "TsrMVc7fy6u87HONCUYOT_error",
+            "category" : "ErrorOutput",
+            "sourceNodeId" : "TsrMVc7fy6u87HONCUYOT",
+            "sourceNodeName" : "error_1"
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "value" : "500",
+            "fieldId" : "TsrMVc7fy6u87HONCUYOT_statusCode",
+            "category" : "ErrorOutput",
+            "sourceNodeId" : "TsrMVc7fy6u87HONCUYOT",
+            "sourceNodeName" : "error_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 7,
+        "errorStatement" : ""
+      },
+      "type" : "ErrorNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 579.4871794871794,
+        "y" : 671.7948717948718
+      },
+      "selected" : false
+    },
+    {
+      "id" : "PwSXfK939n4YtkMI2gKNm",
+      "data" : {
+        "name" : "JSON Builder",
+        "note" : "",
+        "type" : "JsonTransformerNode",
+        "error" : false,
+        "label" : "json_builder_1",
+        "nodeId" : "PwSXfK939n4YtkMI2gKNm",
+        "createdAt" : "2026-03-18T08:57:06.975Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "claimId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "lhFOqSqMoRqu0Rnww2VY6",
+                "category" : "claimId",
+                "jsonQuery" : "claim_id",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "policynumber",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "HqQsyeqtYe_Dj8IAeGpMd",
+                "category" : "policynumber",
+                "jsonQuery" : "policy_number",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "customeremail",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "JcbJFINEj_dTzd6V7-DbZ",
+                "category" : "customeremail",
+                "jsonQuery" : "customer_email",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "hospitalbill",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "PIIprVf2qXMt0t-ok_9oR",
+                "category" : "hospitalbill",
+                "jsonQuery" : "hospital_bill",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "customername",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "I5F3aUWhSTiuESKqN8rWo",
+                "category" : "customername",
+                "jsonQuery" : "customer_name",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "claimamount",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "nT7VNpC6e4FA_oBp7SNm8",
+                "category" : "claimamount",
+                "jsonQuery" : "claim_amount",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "claimIdError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_lhFOqSqMoRqu0Rnww2VY6_bRQwdImGhU3HD859eCSJP",
+                "category" : "claimIdError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "policynumberError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_HqQsyeqtYe_Dj8IAeGpMd_tmRyceCZcqXgXDZrgh52c",
+                "category" : "policynumberError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "customeremailError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_JcbJFINEj_dTzd6V7-DbZ_-pd7jaKeSih514nJTSZBb",
+                "category" : "customeremailError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "hospitalbillError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_PIIprVf2qXMt0t-ok_9oR_yUyb8HHY-uIFU0RTyHE_R",
+                "category" : "hospitalbillError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              }
+            ],
+            "source" : {
+              "id" : "oPwEIbKTy_khUf5KtQi2Y",
+              "name" : "conditional_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "json" : "{\n  \"claim_id\": \"{{claimId}}\",\n  \"policy_number\": \"{{policynumber}}\",\n  \"customer_name\": \"{{customername}}\",\n  \"customer_email\": \"{{customeremail}}\",\n  \"claim_amount\": \"{{claimamount}}\",\n  \"approved_amount\": \"{{hospitalbill}}\"\n}",
+          "columnId" : "a-uYRlqgKZzEmK3_cvETs",
+          "columnName" : "ApprovedResponse",
+          "removeNull" : false
+        },
+        "outputData" : [
+          {
+            "name" : "claimId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "lhFOqSqMoRqu0Rnww2VY6",
+            "category" : "claimId",
+            "jsonQuery" : "claim_id",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "policynumber",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "HqQsyeqtYe_Dj8IAeGpMd",
+            "category" : "policynumber",
+            "jsonQuery" : "policy_number",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "customeremail",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "JcbJFINEj_dTzd6V7-DbZ",
+            "category" : "customeremail",
+            "jsonQuery" : "customer_email",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "hospitalbill",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "PIIprVf2qXMt0t-ok_9oR",
+            "category" : "hospitalbill",
+            "jsonQuery" : "hospital_bill",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "customername",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "I5F3aUWhSTiuESKqN8rWo",
+            "category" : "customername",
+            "jsonQuery" : "customer_name",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "claimamount",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "nT7VNpC6e4FA_oBp7SNm8",
+            "category" : "claimamount",
+            "jsonQuery" : "claim_amount",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "claimIdError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_lhFOqSqMoRqu0Rnww2VY6_bRQwdImGhU3HD859eCSJP",
+            "category" : "claimIdError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "policynumberError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_HqQsyeqtYe_Dj8IAeGpMd_tmRyceCZcqXgXDZrgh52c",
+            "category" : "policynumberError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "customeremailError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_JcbJFINEj_dTzd6V7-DbZ_-pd7jaKeSih514nJTSZBb",
+            "category" : "customeremailError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "hospitalbillError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_PIIprVf2qXMt0t-ok_9oR_yUyb8HHY-uIFU0RTyHE_R",
+            "category" : "hospitalbillError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "ApprovedResponse",
+            "type" : "object",
+            "fieldId" : "a-uYRlqgKZzEmK3_cvETs",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "PwSXfK939n4YtkMI2gKNm",
+            "sourceNodeName" : "json_builder_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 6,
+        "errorStatement" : "",
+        "previousInputHash" : "[{\"name\":\"claimId\",\"type\":\"string\"},{\"name\":\"policynumber\",\"type\":\"string\"},{\"name\":\"customeremail\",\"type\":\"string\"},{\"name\":\"hospitalbill\",\"type\":\"integer\"},{\"name\":\"customername\",\"type\":\"string\"},{\"name\":\"claimamount\",\"type\":\"integer\"},{\"name\":\"claimIdError\",\"type\":\"json\"},{\"name\":\"policynumberError\",\"type\":\"json\"},{\"name\":\"customeremailError\",\"type\":\"json\"},{\"name\":\"hospitalbillError\",\"type\":\"json\"}]"
+      },
+      "type" : "JsonTransformerNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 532.0512820512819,
+        "y" : 219.23076923076928
+      },
+      "selected" : false
+    },
+    {
+      "id" : "qp1I5KE60P5M6-K8GR6jZ",
+      "data" : {
+        "name" : "Http Response",
+        "note" : "",
+        "type" : "HttpResponseNode",
+        "error" : false,
+        "label" : "http_response_1",
+        "nodeId" : "qp1I5KE60P5M6-K8GR6jZ",
+        "createdAt" : "2026-03-18T09:00:18.763Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "claimId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "lhFOqSqMoRqu0Rnww2VY6",
+                "category" : "claimId",
+                "jsonQuery" : "claim_id",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "policynumber",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "HqQsyeqtYe_Dj8IAeGpMd",
+                "category" : "policynumber",
+                "jsonQuery" : "policy_number",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "customeremail",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "JcbJFINEj_dTzd6V7-DbZ",
+                "category" : "customeremail",
+                "jsonQuery" : "customer_email",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "hospitalbill",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "PIIprVf2qXMt0t-ok_9oR",
+                "category" : "hospitalbill",
+                "jsonQuery" : "hospital_bill",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "customername",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "I5F3aUWhSTiuESKqN8rWo",
+                "category" : "customername",
+                "jsonQuery" : "customer_name",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "claimamount",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "nT7VNpC6e4FA_oBp7SNm8",
+                "category" : "claimamount",
+                "jsonQuery" : "claim_amount",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "claimIdError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_lhFOqSqMoRqu0Rnww2VY6_bRQwdImGhU3HD859eCSJP",
+                "category" : "claimIdError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "policynumberError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_HqQsyeqtYe_Dj8IAeGpMd_tmRyceCZcqXgXDZrgh52c",
+                "category" : "policynumberError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "customeremailError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_JcbJFINEj_dTzd6V7-DbZ_-pd7jaKeSih514nJTSZBb",
+                "category" : "customeremailError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "hospitalbillError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_PIIprVf2qXMt0t-ok_9oR_yUyb8HHY-uIFU0RTyHE_R",
+                "category" : "hospitalbillError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "ApprovedResponse",
+                "type" : "object",
+                "fieldId" : "a-uYRlqgKZzEmK3_cvETs",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "PwSXfK939n4YtkMI2gKNm",
+                "sourceNodeName" : "json_builder_1"
+              },
+              {
+                "name" : "ClaimApprovedFile",
+                "type" : "file",
+                "fieldId" : "5sSv9l2KdIgcukGWr94FY_fileTransform",
+                "category" : "fileTransformNode",
+                "sourceNodeId" : "5sSv9l2KdIgcukGWr94FY",
+                "sourceNodeName" : "file_transform_1"
+              }
+            ],
+            "source" : {
+              "id" : "5sSv9l2KdIgcukGWr94FY",
+              "name" : "file_transform_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "errorBody" : "{\"error\": \"Internal Server Error\"}",
+          "contentType" : "application/json",
+          "isVisualMode" : false,
+          "responseBody" : "{\n  \"ApprovedResponse\": \"{{ApprovedResponse}}\"\n}",
+          "responseMode" : "successOnly",
+          "includeHeaders" : false,
+          "errorBodyFormat" : "json",
+          "errorStatusCode" : "500",
+          "responseAsArray" : false,
+          "conditionEnabled" : false,
+          "isErrorVisualMode" : false,
+          "successStatusCode" : "200",
+          "responseBodyFormat" : "column",
+          "useColumnNamesAsKeys" : false,
+          "responseBodyReferences" : [
+            {
+              "fieldId" : "a-uYRlqgKZzEmK3_cvETs",
+              "reference" : "ApprovedResponse"
+            }
+          ],
+          "conditionDefaultResponse" : "success",
+          "useColumnNamesAsKeysError" : false
+        },
+        "outputData" : [
+          {
+            "name" : "claimId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "lhFOqSqMoRqu0Rnww2VY6",
+            "category" : "claimId",
+            "jsonQuery" : "claim_id",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "policynumber",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "HqQsyeqtYe_Dj8IAeGpMd",
+            "category" : "policynumber",
+            "jsonQuery" : "policy_number",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "customeremail",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "JcbJFINEj_dTzd6V7-DbZ",
+            "category" : "customeremail",
+            "jsonQuery" : "customer_email",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "hospitalbill",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "PIIprVf2qXMt0t-ok_9oR",
+            "category" : "hospitalbill",
+            "jsonQuery" : "hospital_bill",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "customername",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "I5F3aUWhSTiuESKqN8rWo",
+            "category" : "customername",
+            "jsonQuery" : "customer_name",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "claimamount",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "nT7VNpC6e4FA_oBp7SNm8",
+            "category" : "claimamount",
+            "jsonQuery" : "claim_amount",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "claimIdError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_lhFOqSqMoRqu0Rnww2VY6_bRQwdImGhU3HD859eCSJP",
+            "category" : "claimIdError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "policynumberError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_HqQsyeqtYe_Dj8IAeGpMd_tmRyceCZcqXgXDZrgh52c",
+            "category" : "policynumberError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "customeremailError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_JcbJFINEj_dTzd6V7-DbZ_-pd7jaKeSih514nJTSZBb",
+            "category" : "customeremailError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "hospitalbillError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_PIIprVf2qXMt0t-ok_9oR_yUyb8HHY-uIFU0RTyHE_R",
+            "category" : "hospitalbillError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "ApprovedResponse",
+            "type" : "object",
+            "fieldId" : "a-uYRlqgKZzEmK3_cvETs",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "PwSXfK939n4YtkMI2gKNm",
+            "sourceNodeName" : "json_builder_1"
+          },
+          {
+            "name" : "ClaimApprovedFile",
+            "type" : "file",
+            "fieldId" : "5sSv9l2KdIgcukGWr94FY_fileTransform",
+            "category" : "fileTransformNode",
+            "sourceNodeId" : "5sSv9l2KdIgcukGWr94FY",
+            "sourceNodeName" : "file_transform_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 10,
+        "errorStatement" : ""
+      },
+      "type" : "HttpResponseNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 1144.871794871795,
+        "y" : 244.87179487179486
+      },
+      "selected" : false
+    },
+    {
+      "id" : "5lyWorqf-l7YuqzKDFHZ8",
+      "data" : {
+        "name" : "Notification",
+        "note" : "",
+        "type" : "NotificationNode",
+        "error" : false,
+        "label" : "notification_1",
+        "nodeId" : "5lyWorqf-l7YuqzKDFHZ8",
+        "createdAt" : "2026-03-18T09:02:28.340Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "claimId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "lhFOqSqMoRqu0Rnww2VY6",
+                "category" : "claimId",
+                "jsonQuery" : "claim_id",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "policynumber",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "HqQsyeqtYe_Dj8IAeGpMd",
+                "category" : "policynumber",
+                "jsonQuery" : "policy_number",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "customeremail",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "JcbJFINEj_dTzd6V7-DbZ",
+                "category" : "customeremail",
+                "jsonQuery" : "customer_email",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "hospitalbill",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "PIIprVf2qXMt0t-ok_9oR",
+                "category" : "hospitalbill",
+                "jsonQuery" : "hospital_bill",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "customername",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "I5F3aUWhSTiuESKqN8rWo",
+                "category" : "customername",
+                "jsonQuery" : "customer_name",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "claimamount",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "nT7VNpC6e4FA_oBp7SNm8",
+                "category" : "claimamount",
+                "jsonQuery" : "claim_amount",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "claimIdError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_lhFOqSqMoRqu0Rnww2VY6_bRQwdImGhU3HD859eCSJP",
+                "category" : "claimIdError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "policynumberError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_HqQsyeqtYe_Dj8IAeGpMd_tmRyceCZcqXgXDZrgh52c",
+                "category" : "policynumberError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "customeremailError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_JcbJFINEj_dTzd6V7-DbZ_-pd7jaKeSih514nJTSZBb",
+                "category" : "customeremailError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "hospitalbillError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_PIIprVf2qXMt0t-ok_9oR_yUyb8HHY-uIFU0RTyHE_R",
+                "category" : "hospitalbillError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "ApprovedResponse",
+                "type" : "object",
+                "fieldId" : "a-uYRlqgKZzEmK3_cvETs",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "PwSXfK939n4YtkMI2gKNm",
+                "sourceNodeName" : "json_builder_1"
+              },
+              {
+                "name" : "ClaimApprovedFile",
+                "type" : "file",
+                "fieldId" : "5sSv9l2KdIgcukGWr94FY_fileTransform",
+                "category" : "fileTransformNode",
+                "sourceNodeId" : "5sSv9l2KdIgcukGWr94FY",
+                "sourceNodeName" : "file_transform_1"
+              }
+            ],
+            "source" : {
+              "id" : "5sSv9l2KdIgcukGWr94FY",
+              "name" : "file_transform_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "params" : {
+            "status" : "Approved",
+            "claimid" : "{{claimId}}",
+            "customername" : "{{customername}}",
+            "hospitalbill" : "{{hospitalbill}}"
+          },
+          "channels" : [
+            {
+              "id" : "1fead86d-f52a-48e6-8000-ca91ab7514df",
+              "name" : "Xorai Email Channel",
+              "type" : "EMAIL"
+            }
+          ],
+          "recipients" : [
+            {
+              "value" : "devangs@tigmaminds.com",
+              "columnType" : "",
+              "valueFormat" : "fixed",
+              "valueFieldId" : ""
+            }
+          ],
+          "templateId" : "a4263e11-a919-4428-9367-8789e85a71d8",
+          "attachments" : [
+            "{{ClaimApprovedFile}}"
+          ],
+          "templateName" : "Claim Approved Template",
+          "addAttachments" : true,
+          "variableParams" : [
+            {
+              "key" : "customername",
+              "type" : "content",
+              "value" : "{{customername}}",
+              "valueFormat" : "column",
+              "valueFieldId" : "I5F3aUWhSTiuESKqN8rWo"
+            },
+            {
+              "key" : "claimid",
+              "type" : "content",
+              "value" : "{{claimId}}",
+              "valueFormat" : "column",
+              "valueFieldId" : "lhFOqSqMoRqu0Rnww2VY6"
+            },
+            {
+              "key" : "status",
+              "type" : "content",
+              "value" : "Approved",
+              "valueFormat" : "fixed",
+              "valueFieldId" : ""
+            },
+            {
+              "key" : "hospitalbill",
+              "type" : "content",
+              "value" : "{{hospitalbill}}",
+              "valueFormat" : "column",
+              "valueFieldId" : "PIIprVf2qXMt0t-ok_9oR"
+            }
+          ],
+          "processPerRecord" : false,
+          "attachmentColumns" : [
+            {
+              "value" : "{{ClaimApprovedFile}}",
+              "valueFieldId" : "5sSv9l2KdIgcukGWr94FY_fileTransform"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "claimId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "lhFOqSqMoRqu0Rnww2VY6",
+            "category" : "claimId",
+            "jsonQuery" : "claim_id",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "policynumber",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "HqQsyeqtYe_Dj8IAeGpMd",
+            "category" : "policynumber",
+            "jsonQuery" : "policy_number",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "customeremail",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "JcbJFINEj_dTzd6V7-DbZ",
+            "category" : "customeremail",
+            "jsonQuery" : "customer_email",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "hospitalbill",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "PIIprVf2qXMt0t-ok_9oR",
+            "category" : "hospitalbill",
+            "jsonQuery" : "hospital_bill",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "customername",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "I5F3aUWhSTiuESKqN8rWo",
+            "category" : "customername",
+            "jsonQuery" : "customer_name",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "claimamount",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "nT7VNpC6e4FA_oBp7SNm8",
+            "category" : "claimamount",
+            "jsonQuery" : "claim_amount",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "claimIdError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_lhFOqSqMoRqu0Rnww2VY6_bRQwdImGhU3HD859eCSJP",
+            "category" : "claimIdError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "policynumberError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_HqQsyeqtYe_Dj8IAeGpMd_tmRyceCZcqXgXDZrgh52c",
+            "category" : "policynumberError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "customeremailError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_JcbJFINEj_dTzd6V7-DbZ_-pd7jaKeSih514nJTSZBb",
+            "category" : "customeremailError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "hospitalbillError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_PIIprVf2qXMt0t-ok_9oR_yUyb8HHY-uIFU0RTyHE_R",
+            "category" : "hospitalbillError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "ApprovedResponse",
+            "type" : "object",
+            "fieldId" : "a-uYRlqgKZzEmK3_cvETs",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "PwSXfK939n4YtkMI2gKNm",
+            "sourceNodeName" : "json_builder_1"
+          },
+          {
+            "name" : "ClaimApprovedFile",
+            "type" : "file",
+            "fieldId" : "5sSv9l2KdIgcukGWr94FY_fileTransform",
+            "category" : "fileTransformNode",
+            "sourceNodeId" : "5sSv9l2KdIgcukGWr94FY",
+            "sourceNodeName" : "file_transform_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 9,
+        "errorStatement" : ""
+      },
+      "type" : "NotificationNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 815.3846153846154,
+        "y" : 421.79487179487165
+      },
+      "selected" : true
+    },
+    {
+      "id" : "5sSv9l2KdIgcukGWr94FY",
+      "data" : {
+        "name" : "File Transform",
+        "note" : "",
+        "type" : "FileTransformNode",
+        "error" : false,
+        "label" : "file_transform_1",
+        "nodeId" : "5sSv9l2KdIgcukGWr94FY",
+        "createdAt" : "2026-03-18T11:24:08.914Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "claimId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "lhFOqSqMoRqu0Rnww2VY6",
+                "category" : "claimId",
+                "jsonQuery" : "claim_id",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "policynumber",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "HqQsyeqtYe_Dj8IAeGpMd",
+                "category" : "policynumber",
+                "jsonQuery" : "policy_number",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "customeremail",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "JcbJFINEj_dTzd6V7-DbZ",
+                "category" : "customeremail",
+                "jsonQuery" : "customer_email",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "hospitalbill",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "PIIprVf2qXMt0t-ok_9oR",
+                "category" : "hospitalbill",
+                "jsonQuery" : "hospital_bill",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "customername",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "I5F3aUWhSTiuESKqN8rWo",
+                "category" : "customername",
+                "jsonQuery" : "customer_name",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "claimamount",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "nT7VNpC6e4FA_oBp7SNm8",
+                "category" : "claimamount",
+                "jsonQuery" : "claim_amount",
+                "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "claimIdError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_lhFOqSqMoRqu0Rnww2VY6_bRQwdImGhU3HD859eCSJP",
+                "category" : "claimIdError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "policynumberError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_HqQsyeqtYe_Dj8IAeGpMd_tmRyceCZcqXgXDZrgh52c",
+                "category" : "policynumberError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "customeremailError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_JcbJFINEj_dTzd6V7-DbZ_-pd7jaKeSih514nJTSZBb",
+                "category" : "customeremailError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "hospitalbillError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_PIIprVf2qXMt0t-ok_9oR_yUyb8HHY-uIFU0RTyHE_R",
+                "category" : "hospitalbillError",
+                "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+                "sourceNodeName" : "validation_1"
+              },
+              {
+                "name" : "ApprovedResponse",
+                "type" : "object",
+                "fieldId" : "a-uYRlqgKZzEmK3_cvETs",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "PwSXfK939n4YtkMI2gKNm",
+                "sourceNodeName" : "json_builder_1"
+              }
+            ],
+            "source" : {
+              "id" : "PwSXfK939n4YtkMI2gKNm",
+              "name" : "json_builder_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "field" : [
+            {
+              "name" : "claimId",
+              "type" : "string",
+              "unit" : "",
+              "fieldId" : "lhFOqSqMoRqu0Rnww2VY6",
+              "isSelected" : false
+            },
+            {
+              "name" : "policynumber",
+              "type" : "string",
+              "fieldId" : "HqQsyeqtYe_Dj8IAeGpMd",
+              "isSelected" : false
+            },
+            {
+              "name" : "customeremail",
+              "type" : "string",
+              "fieldId" : "JcbJFINEj_dTzd6V7-DbZ",
+              "isSelected" : false
+            },
+            {
+              "name" : "hospitalbill",
+              "type" : "integer",
+              "fieldId" : "PIIprVf2qXMt0t-ok_9oR",
+              "isSelected" : false
+            },
+            {
+              "name" : "customername",
+              "type" : "string",
+              "fieldId" : "I5F3aUWhSTiuESKqN8rWo",
+              "isSelected" : false
+            },
+            {
+              "name" : "claimamount",
+              "type" : "integer",
+              "fieldId" : "nT7VNpC6e4FA_oBp7SNm8",
+              "isSelected" : false
+            },
+            {
+              "name" : "ApprovedResponse",
+              "type" : "object",
+              "fieldId" : "a-uYRlqgKZzEmK3_cvETs",
+              "isSelected" : false
+            }
+          ],
+          "timeout" : "10000",
+          "fileType" : "CSV",
+          "operations" : "createFile",
+          "inputColumn" : {
+            "name" : "",
+            "fieldId" : ""
+          },
+          "newFileName" : "ClaimApprovedFile"
+        },
+        "outputData" : [
+          {
+            "name" : "claimId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "lhFOqSqMoRqu0Rnww2VY6",
+            "category" : "claimId",
+            "jsonQuery" : "claim_id",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "policynumber",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "HqQsyeqtYe_Dj8IAeGpMd",
+            "category" : "policynumber",
+            "jsonQuery" : "policy_number",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "customeremail",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "JcbJFINEj_dTzd6V7-DbZ",
+            "category" : "customeremail",
+            "jsonQuery" : "customer_email",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "hospitalbill",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "PIIprVf2qXMt0t-ok_9oR",
+            "category" : "hospitalbill",
+            "jsonQuery" : "hospital_bill",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "customername",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "I5F3aUWhSTiuESKqN8rWo",
+            "category" : "customername",
+            "jsonQuery" : "customer_name",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "claimamount",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "nT7VNpC6e4FA_oBp7SNm8",
+            "category" : "claimamount",
+            "jsonQuery" : "claim_amount",
+            "sourceNodeId" : "tmvkiXc6FCfgXubeY7pfv",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "claimIdError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_lhFOqSqMoRqu0Rnww2VY6_bRQwdImGhU3HD859eCSJP",
+            "category" : "claimIdError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "policynumberError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_HqQsyeqtYe_Dj8IAeGpMd_tmRyceCZcqXgXDZrgh52c",
+            "category" : "policynumberError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "customeremailError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_JcbJFINEj_dTzd6V7-DbZ_-pd7jaKeSih514nJTSZBb",
+            "category" : "customeremailError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "hospitalbillError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "UWsBDnYO-b0-qXXOmHTmp_PIIprVf2qXMt0t-ok_9oR_yUyb8HHY-uIFU0RTyHE_R",
+            "category" : "hospitalbillError",
+            "sourceNodeId" : "UWsBDnYO-b0-qXXOmHTmp",
+            "sourceNodeName" : "validation_1"
+          },
+          {
+            "name" : "ApprovedResponse",
+            "type" : "object",
+            "fieldId" : "a-uYRlqgKZzEmK3_cvETs",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "PwSXfK939n4YtkMI2gKNm",
+            "sourceNodeName" : "json_builder_1"
+          },
+          {
+            "name" : "ClaimApprovedFile",
+            "type" : "file",
+            "fieldId" : "5sSv9l2KdIgcukGWr94FY_fileTransform",
+            "category" : "fileTransformNode",
+            "sourceNodeId" : "5sSv9l2KdIgcukGWr94FY",
+            "sourceNodeName" : "file_transform_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 8,
+        "errorStatement" : ""
+      },
+      "type" : "FileTransformNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 721.7948717948717,
+        "y" : 96.15384615384616
+      },
+      "selected" : false
+    }
+  ]
+}

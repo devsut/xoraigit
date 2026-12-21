@@ -1,0 +1,3623 @@
+{
+  "edges" : [
+    {
+      "id" : "4jivWVYe_1-_JRjTzSpPK",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "70XyaGwIk7VYKYkioY3LS",
+      "target" : "3ZqtsH9wns-7Xee2FUFu-",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "uwO9dR0Bv2A3CS3KdMOTR",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "3ZqtsH9wns-7Xee2FUFu-",
+      "target" : "pzJdYrcYTGbzuhI3kdzk5",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "mQp1gulOy0jP0CsQg0DWY",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "pzJdYrcYTGbzuhI3kdzk5",
+      "target" : "IYujjF1QSG7gXv3YsEJwy",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "g5oL3xAqafcqvRxTZ53Sq",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "IYujjF1QSG7gXv3YsEJwy",
+      "target" : "mq-kKhNk1uRlVAB8y-avg",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "Pbq5MTlIqLoXrnwso9QvQ",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "mq-kKhNk1uRlVAB8y-avg",
+      "target" : "iakxo-Gw-TTJGk4Hc7_IW",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "4xBdR-ZQF26osD1heBBWC",
+      "data" : {
+        "conditionId" : "GiTFh3MYQHP1KHfzd78Vw",
+        "isUnassigned" : false
+      },
+      "type" : "conditional",
+      "label" : "1. Stock Check",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "iakxo-Gw-TTJGk4Hc7_IW",
+      "target" : "tvMpHyle2iHG5l_BmR6s6",
+      "animated" : false,
+      "selected" : false,
+      "sourceHandle" : "GiTFh3MYQHP1KHfzd78Vw",
+      "targetHandle" : null
+    },
+    {
+      "id" : "cCsx9e-IewrPNn6-0EjM0",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "tvMpHyle2iHG5l_BmR6s6",
+      "target" : "2L7mHMIZPyjYC3LuwBSES",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "5BUqE6tbsPEjicbnWhmw0",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "2L7mHMIZPyjYC3LuwBSES",
+      "target" : "KR5PW0kIEszFH14NcwrOi",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "MJXxjSl5d87paOMocQHk6",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "KR5PW0kIEszFH14NcwrOi",
+      "target" : "6L_WgCnjprucNCCLDylRn",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "_6_8verNdHWqQwN3i9MX4",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "6L_WgCnjprucNCCLDylRn",
+      "target" : "NDWFJRGsNWlnykU273X4l",
+      "animated" : false,
+      "sourceHandle" : null,
+      "targetHandle" : null
+    },
+    {
+      "id" : "2_1egVk0HvmULZLXNj45U",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "NDWFJRGsNWlnykU273X4l",
+      "target" : "yCf_YyY43eusB8uNhMiVI",
+      "animated" : false,
+      "sourceHandle" : null,
+      "targetHandle" : null
+    },
+    {
+      "id" : "aeVkCBEA9eIqusu8lCRkg",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "yCf_YyY43eusB8uNhMiVI",
+      "target" : "cvHtdEzBh751vaxUrUXyy",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : "http-response-input"
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "70XyaGwIk7VYKYkioY3LS",
+      "data" : {
+        "name" : "Web API",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "web_api_1",
+        "nodeId" : "70XyaGwIk7VYKYkioY3LS",
+        "createdAt" : "2026-03-23T10:16:48.564Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : { },
+          "apiInfo" : {
+            "url" : "Warehouse/Process",
+            "method" : "POST",
+            "headers" : [ ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "Warehouse/Process",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "yqAm0trR9kBKqspqtS4ry"
+                }
+              ],
+              "fieldId" : "u5Bs6t91QQL8IX_BwccLf"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [ ],
+            "originMethod" : "POST",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : { },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "authenticationId" : "",
+            "isPathValidating" : false,
+            "originQueryParams" : [ ]
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "70XyaGwIk7VYKYkioY3LS_headers",
+            "category" : "headers",
+            "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "70XyaGwIk7VYKYkioY3LS_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "70XyaGwIk7VYKYkioY3LS_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "70XyaGwIk7VYKYkioY3LS_method",
+            "category" : "method",
+            "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "Warehouse/Process",
+            "schema" : { },
+            "fieldId" : "70XyaGwIk7VYKYkioY3LS_url",
+            "category" : "url",
+            "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "70XyaGwIk7VYKYkioY3LS_payload",
+            "category" : "payload",
+            "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 106.41025641025641,
+        "y" : 141.025641025641
+      },
+      "selected" : false
+    },
+    {
+      "id" : "3ZqtsH9wns-7Xee2FUFu-",
+      "data" : {
+        "name" : "Json Extract",
+        "note" : "",
+        "type" : "JsonExtract",
+        "error" : false,
+        "label" : "extract_data",
+        "nodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+        "createdAt" : "2026-03-23T10:18:14.404Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "70XyaGwIk7VYKYkioY3LS_headers",
+                "category" : "headers",
+                "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "70XyaGwIk7VYKYkioY3LS_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "70XyaGwIk7VYKYkioY3LS_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "70XyaGwIk7VYKYkioY3LS_method",
+                "category" : "method",
+                "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "Warehouse/Process",
+                "schema" : { },
+                "fieldId" : "70XyaGwIk7VYKYkioY3LS_url",
+                "category" : "url",
+                "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "70XyaGwIk7VYKYkioY3LS_payload",
+                "category" : "payload",
+                "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "70XyaGwIk7VYKYkioY3LS",
+              "name" : "web_api_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "jsonExtractConfig" : [
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "order_id",
+              "outputColumn" : "Order_Id",
+              "columnFieldId" : "70XyaGwIk7VYKYkioY3LS_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "user_id",
+              "outputColumn" : "User_Id",
+              "columnFieldId" : "70XyaGwIk7VYKYkioY3LS_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "device_id",
+              "outputColumn" : "Device_Id",
+              "columnFieldId" : "70XyaGwIk7VYKYkioY3LS_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+              "category" : "",
+              "dataType" : "integer",
+              "jsonQuery" : "quantity",
+              "outputColumn" : "Quantity",
+              "columnFieldId" : "70XyaGwIk7VYKYkioY3LS_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "address",
+              "outputColumn" : "Address",
+              "columnFieldId" : "70XyaGwIk7VYKYkioY3LS_payload"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "70XyaGwIk7VYKYkioY3LS_headers",
+            "category" : "headers",
+            "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "70XyaGwIk7VYKYkioY3LS_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "70XyaGwIk7VYKYkioY3LS_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "70XyaGwIk7VYKYkioY3LS_method",
+            "category" : "method",
+            "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "Warehouse/Process",
+            "schema" : { },
+            "fieldId" : "70XyaGwIk7VYKYkioY3LS_url",
+            "category" : "url",
+            "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "70XyaGwIk7VYKYkioY3LS_payload",
+            "category" : "payload",
+            "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "Order_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+            "category" : "Order_Id",
+            "jsonQuery" : "order_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "User_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+            "category" : "User_Id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Device_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+            "category" : "Device_Id",
+            "jsonQuery" : "device_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Quantity",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+            "category" : "Quantity",
+            "jsonQuery" : "quantity",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Address",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+            "category" : "Address",
+            "jsonQuery" : "address",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "JsonExtract",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 136
+      },
+      "position" : {
+        "x" : 83.33333333333331,
+        "y" : 338.46153846153857
+      },
+      "selected" : false
+    },
+    {
+      "id" : "pzJdYrcYTGbzuhI3kdzk5",
+      "data" : {
+        "name" : "Filter",
+        "note" : "",
+        "type" : "FilterNode",
+        "error" : false,
+        "label" : "filter_1",
+        "nodeId" : "pzJdYrcYTGbzuhI3kdzk5",
+        "createdAt" : "2026-03-23T10:20:42.700Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "70XyaGwIk7VYKYkioY3LS_headers",
+                "category" : "headers",
+                "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "70XyaGwIk7VYKYkioY3LS_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "70XyaGwIk7VYKYkioY3LS_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "70XyaGwIk7VYKYkioY3LS_method",
+                "category" : "method",
+                "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "Warehouse/Process",
+                "schema" : { },
+                "fieldId" : "70XyaGwIk7VYKYkioY3LS_url",
+                "category" : "url",
+                "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "70XyaGwIk7VYKYkioY3LS_payload",
+                "category" : "payload",
+                "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "Order_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+                "category" : "Order_Id",
+                "jsonQuery" : "order_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "User_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+                "category" : "User_Id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Device_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+                "category" : "Device_Id",
+                "jsonQuery" : "device_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Quantity",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+                "category" : "Quantity",
+                "jsonQuery" : "quantity",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Address",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+                "category" : "Address",
+                "jsonQuery" : "address",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              }
+            ],
+            "source" : {
+              "id" : "3ZqtsH9wns-7Xee2FUFu-",
+              "name" : "extract_data",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "rowFilters" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "filterQuery" : "",
+          "filteredData" : [
+            {
+              "name" : "Order_Id",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+              "category" : "Order_Id",
+              "jsonQuery" : "order_id",
+              "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+              "sourceNodeName" : "extract_data"
+            },
+            {
+              "name" : "User_Id",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+              "category" : "User_Id",
+              "jsonQuery" : "user_id",
+              "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+              "sourceNodeName" : "extract_data"
+            },
+            {
+              "name" : "Device_Id",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+              "category" : "Device_Id",
+              "jsonQuery" : "device_id",
+              "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+              "sourceNodeName" : "extract_data"
+            },
+            {
+              "name" : "Quantity",
+              "type" : "integer",
+              "schema" : { },
+              "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+              "category" : "Quantity",
+              "jsonQuery" : "quantity",
+              "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+              "sourceNodeName" : "extract_data"
+            },
+            {
+              "name" : "Address",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+              "category" : "Address",
+              "jsonQuery" : "address",
+              "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+              "sourceNodeName" : "extract_data"
+            }
+          ],
+          "unFilteredData" : [
+            {
+              "name" : "headers",
+              "type" : "object",
+              "schema" : { },
+              "fieldId" : "70XyaGwIk7VYKYkioY3LS_headers",
+              "category" : "headers",
+              "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "jwtClaims",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "70XyaGwIk7VYKYkioY3LS_jwtClaims",
+              "category" : "jwtClaims",
+              "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "queryParams",
+              "type" : "object",
+              "schema" : { },
+              "fieldId" : "70XyaGwIk7VYKYkioY3LS_queryParams",
+              "category" : "queryParams",
+              "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "method",
+              "type" : "string",
+              "value" : "POST",
+              "schema" : { },
+              "fieldId" : "70XyaGwIk7VYKYkioY3LS_method",
+              "category" : "method",
+              "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "url",
+              "type" : "string",
+              "value" : "Warehouse/Process",
+              "schema" : { },
+              "fieldId" : "70XyaGwIk7VYKYkioY3LS_url",
+              "category" : "url",
+              "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "payload",
+              "type" : "object",
+              "schema" : { },
+              "fieldId" : "70XyaGwIk7VYKYkioY3LS_payload",
+              "category" : "payload",
+              "sourceNodeId" : "70XyaGwIk7VYKYkioY3LS",
+              "sourceNodeName" : "web_api_1"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "Order_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+            "category" : "Order_Id",
+            "jsonQuery" : "order_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "User_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+            "category" : "User_Id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Device_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+            "category" : "Device_Id",
+            "jsonQuery" : "device_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Quantity",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+            "category" : "Quantity",
+            "jsonQuery" : "quantity",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Address",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+            "category" : "Address",
+            "jsonQuery" : "address",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "FilterNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 78.2051282051282,
+        "y" : 528.2051282051284
+      },
+      "selected" : false
+    },
+    {
+      "id" : "IYujjF1QSG7gXv3YsEJwy",
+      "data" : {
+        "name" : "Database Query",
+        "note" : "",
+        "type" : "DatabaseQueryNode",
+        "error" : false,
+        "label" : "Stock_Check",
+        "nodeId" : "IYujjF1QSG7gXv3YsEJwy",
+        "createdAt" : "2026-03-23T10:22:02.560Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "Order_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+                "category" : "Order_Id",
+                "jsonQuery" : "order_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "User_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+                "category" : "User_Id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Device_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+                "category" : "Device_Id",
+                "jsonQuery" : "device_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Quantity",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+                "category" : "Quantity",
+                "jsonQuery" : "quantity",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Address",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+                "category" : "Address",
+                "jsonQuery" : "address",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              }
+            ],
+            "source" : {
+              "id" : "pzJdYrcYTGbzuhI3kdzk5",
+              "name" : "filter_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "query" : "SELECT device_id, stock, price\nFROM devices\nWHERE device_id = {{device_id}};",
+          "timeout" : "10000",
+          "sqlQuery" : "SELECT device_id, stock, price\nFROM devices\nWHERE device_id = {{device_id}};",
+          "tableName" : "devices",
+          "sourceType" : "POSTGRES",
+          "tableSchema" : [
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "device_id",
+              "primaryKey" : true,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "integer",
+              "nullable" : false,
+              "columnName" : "stock",
+              "primaryKey" : false,
+              "defaultValue" : "0",
+              "autoGenerated" : false,
+              "columnDataType" : "int4",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "double",
+              "nullable" : false,
+              "columnName" : "price",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "numeric",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "created_at",
+              "primaryKey" : false,
+              "defaultValue" : "CURRENT_TIMESTAMP",
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            }
+          ],
+          "useSqlQuery" : true,
+          "connectionId" : "f3139ecc-a443-4d4e-8494-68da2f14acf0",
+          "databaseName" : "telecom",
+          "connectionLabel" : "Postgres18March12",
+          "whereConditions" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "queryResultColumns" : [
+            {
+              "dataType" : "string",
+              "columnName" : "device_id"
+            },
+            {
+              "dataType" : "integer",
+              "columnName" : "stock"
+            },
+            {
+              "dataType" : "double",
+              "columnName" : "price"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "device_id",
+            "type" : "string",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_device_id",
+            "category" : "device_id",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "stock",
+            "type" : "integer",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+            "category" : "stock",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "price",
+            "type" : "double",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+            "category" : "price",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "Order_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+            "category" : "Order_Id",
+            "jsonQuery" : "order_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "User_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+            "category" : "User_Id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Device_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+            "category" : "Device_Id",
+            "jsonQuery" : "device_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Quantity",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+            "category" : "Quantity",
+            "jsonQuery" : "quantity",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Address",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+            "category" : "Address",
+            "jsonQuery" : "address",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 4,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "DatabaseQueryNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 228
+      },
+      "position" : {
+        "x" : 101.2820512820513,
+        "y" : 749.9999999999999
+      },
+      "selected" : false
+    },
+    {
+      "id" : "mq-kKhNk1uRlVAB8y-avg",
+      "data" : {
+        "name" : "Filter",
+        "note" : "",
+        "type" : "FilterNode",
+        "error" : false,
+        "label" : "filter_2",
+        "nodeId" : "mq-kKhNk1uRlVAB8y-avg",
+        "createdAt" : "2026-03-23T10:22:46.953Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "device_id",
+                "type" : "string",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_device_id",
+                "category" : "device_id",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "stock",
+                "type" : "integer",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+                "category" : "stock",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "price",
+                "type" : "double",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+                "category" : "price",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "Order_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+                "category" : "Order_Id",
+                "jsonQuery" : "order_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "User_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+                "category" : "User_Id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Device_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+                "category" : "Device_Id",
+                "jsonQuery" : "device_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Quantity",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+                "category" : "Quantity",
+                "jsonQuery" : "quantity",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Address",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+                "category" : "Address",
+                "jsonQuery" : "address",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              }
+            ],
+            "source" : {
+              "id" : "IYujjF1QSG7gXv3YsEJwy",
+              "name" : "Stock_Check",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "rowFilters" : [
+            {
+              "id" : 0,
+              "type" : "integer",
+              "logic" : "",
+              "value" : "0",
+              "column" : "{{stock}}",
+              "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "{column} > {value}",
+              "valueFormat" : "fixed",
+              "valueFieldId" : ""
+            }
+          ],
+          "filterQuery" : "{{stock}} > 0",
+          "filteredData" : [
+            {
+              "name" : "Order_Id",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+              "category" : "Order_Id",
+              "jsonQuery" : "order_id",
+              "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+              "sourceNodeName" : "extract_data"
+            },
+            {
+              "name" : "device_id",
+              "type" : "string",
+              "fieldId" : "IYujjF1QSG7gXv3YsEJwy_device_id",
+              "category" : "device_id",
+              "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+              "sourceNodeName" : "Stock_Check"
+            },
+            {
+              "name" : "stock",
+              "type" : "integer",
+              "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+              "category" : "stock",
+              "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+              "sourceNodeName" : "Stock_Check"
+            },
+            {
+              "name" : "price",
+              "type" : "double",
+              "fieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+              "category" : "price",
+              "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+              "sourceNodeName" : "Stock_Check"
+            },
+            {
+              "name" : "User_Id",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+              "category" : "User_Id",
+              "jsonQuery" : "user_id",
+              "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+              "sourceNodeName" : "extract_data"
+            },
+            {
+              "name" : "Device_Id",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+              "category" : "Device_Id",
+              "jsonQuery" : "device_id",
+              "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+              "sourceNodeName" : "extract_data"
+            },
+            {
+              "name" : "Quantity",
+              "type" : "integer",
+              "schema" : { },
+              "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+              "category" : "Quantity",
+              "jsonQuery" : "quantity",
+              "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+              "sourceNodeName" : "extract_data"
+            },
+            {
+              "name" : "Address",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+              "category" : "Address",
+              "jsonQuery" : "address",
+              "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+              "sourceNodeName" : "extract_data"
+            }
+          ],
+          "unFilteredData" : [ ]
+        },
+        "outputData" : [
+          {
+            "name" : "device_id",
+            "type" : "string",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_device_id",
+            "category" : "device_id",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "stock",
+            "type" : "integer",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+            "category" : "stock",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "price",
+            "type" : "double",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+            "category" : "price",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "Order_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+            "category" : "Order_Id",
+            "jsonQuery" : "order_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "User_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+            "category" : "User_Id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Device_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+            "category" : "Device_Id",
+            "jsonQuery" : "device_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Quantity",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+            "category" : "Quantity",
+            "jsonQuery" : "quantity",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Address",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+            "category" : "Address",
+            "jsonQuery" : "address",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 5,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "FilterNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 144.87179487179486,
+        "y" : 1032.0512820512822
+      },
+      "selected" : false
+    },
+    {
+      "id" : "iakxo-Gw-TTJGk4Hc7_IW",
+      "data" : {
+        "name" : "Conditional",
+        "note" : "",
+        "type" : "ConditionalNode",
+        "error" : false,
+        "label" : "conditional_1",
+        "nodeId" : "iakxo-Gw-TTJGk4Hc7_IW",
+        "createdAt" : "2026-03-23T10:23:23.399Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "device_id",
+                "type" : "string",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_device_id",
+                "category" : "device_id",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "stock",
+                "type" : "integer",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+                "category" : "stock",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "price",
+                "type" : "double",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+                "category" : "price",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "Order_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+                "category" : "Order_Id",
+                "jsonQuery" : "order_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "User_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+                "category" : "User_Id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Device_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+                "category" : "Device_Id",
+                "jsonQuery" : "device_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Quantity",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+                "category" : "Quantity",
+                "jsonQuery" : "quantity",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Address",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+                "category" : "Address",
+                "jsonQuery" : "address",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              }
+            ],
+            "source" : {
+              "id" : "mq-kKhNk1uRlVAB8y-avg",
+              "name" : "filter_2",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "mode" : "if-else",
+          "hasElse" : false,
+          "conditions" : [
+            {
+              "id" : "GiTFh3MYQHP1KHfzd78Vw",
+              "filters" : [
+                {
+                  "id" : 0,
+                  "type" : "integer",
+                  "logic" : "AND",
+                  "value" : "{{Quantity}}",
+                  "column" : "{{stock}}",
+                  "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+                  "groupId" : 0,
+                  "parentId" : null,
+                  "operation" : "{column} >= {value}",
+                  "valueFormat" : "fixed",
+                  "valueFieldId" : "dItplpEC-4lXYpdIFWlVc"
+                }
+              ],
+              "outputName" : "Stock Check",
+              "filterQuery" : "{{stock}} >= {{Quantity}}"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "device_id",
+            "type" : "string",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_device_id",
+            "category" : "device_id",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "stock",
+            "type" : "integer",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+            "category" : "stock",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "price",
+            "type" : "double",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+            "category" : "price",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "Order_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+            "category" : "Order_Id",
+            "jsonQuery" : "order_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "User_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+            "category" : "User_Id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Device_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+            "category" : "Device_Id",
+            "jsonQuery" : "device_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Quantity",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+            "category" : "Quantity",
+            "jsonQuery" : "quantity",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Address",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+            "category" : "Address",
+            "jsonQuery" : "address",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 6,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "ConditionalNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 346.15384615384613,
+        "y" : 985.8974358974359
+      },
+      "selected" : false
+    },
+    {
+      "id" : "tvMpHyle2iHG5l_BmR6s6",
+      "data" : {
+        "name" : "Transform",
+        "note" : "",
+        "type" : "TransformNode",
+        "error" : false,
+        "label" : "transform_1",
+        "nodeId" : "tvMpHyle2iHG5l_BmR6s6",
+        "createdAt" : "2026-03-23T10:24:00.089Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "device_id",
+                "type" : "string",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_device_id",
+                "category" : "device_id",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "stock",
+                "type" : "integer",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+                "category" : "stock",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "price",
+                "type" : "double",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+                "category" : "price",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "Order_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+                "category" : "Order_Id",
+                "jsonQuery" : "order_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "User_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+                "category" : "User_Id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Device_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+                "category" : "Device_Id",
+                "jsonQuery" : "device_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Quantity",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+                "category" : "Quantity",
+                "jsonQuery" : "quantity",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Address",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+                "category" : "Address",
+                "jsonQuery" : "address",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              }
+            ],
+            "source" : {
+              "id" : "iakxo-Gw-TTJGk4Hc7_IW",
+              "name" : "conditional_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "transformationOperations" : [
+            {
+              "id" : "3EEL3mXOKsmj2dCq-9EcE",
+              "value" : "{{Quantity}}",
+              "column" : "price",
+              "fieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+              "operation" : "Multiply",
+              "valueFieldId" : "dItplpEC-4lXYpdIFWlVc"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "device_id",
+            "type" : "string",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_device_id",
+            "category" : "device_id",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "stock",
+            "type" : "integer",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+            "category" : "stock",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "price",
+            "type" : "double",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+            "category" : "price",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "Order_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+            "category" : "Order_Id",
+            "jsonQuery" : "order_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "User_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+            "category" : "User_Id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Device_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+            "category" : "Device_Id",
+            "jsonQuery" : "device_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Quantity",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+            "category" : "Quantity",
+            "jsonQuery" : "quantity",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Address",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+            "category" : "Address",
+            "jsonQuery" : "address",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 7,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "TransformNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 361.53846153846155,
+        "y" : 730.7692307692308
+      },
+      "selected" : false
+    },
+    {
+      "id" : "2L7mHMIZPyjYC3LuwBSES",
+      "data" : {
+        "name" : "Transform",
+        "note" : "",
+        "type" : "TransformNode",
+        "error" : false,
+        "label" : "transform_2",
+        "nodeId" : "2L7mHMIZPyjYC3LuwBSES",
+        "createdAt" : "2026-03-23T10:25:14.723Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "device_id",
+                "type" : "string",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_device_id",
+                "category" : "device_id",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "stock",
+                "type" : "integer",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+                "category" : "stock",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "price",
+                "type" : "double",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+                "category" : "price",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "Order_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+                "category" : "Order_Id",
+                "jsonQuery" : "order_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "User_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+                "category" : "User_Id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Device_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+                "category" : "Device_Id",
+                "jsonQuery" : "device_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Quantity",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+                "category" : "Quantity",
+                "jsonQuery" : "quantity",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Address",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+                "category" : "Address",
+                "jsonQuery" : "address",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              }
+            ],
+            "source" : {
+              "id" : "tvMpHyle2iHG5l_BmR6s6",
+              "name" : "transform_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "transformationOperations" : [
+            {
+              "id" : "NWW6-o7etqcu_1xok-pAl",
+              "value" : "{{Quantity}}",
+              "column" : "stock",
+              "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+              "operation" : "Subtract",
+              "valueFieldId" : "dItplpEC-4lXYpdIFWlVc"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "device_id",
+            "type" : "string",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_device_id",
+            "category" : "device_id",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "stock",
+            "type" : "integer",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+            "category" : "stock",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "price",
+            "type" : "double",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+            "category" : "price",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "Order_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+            "category" : "Order_Id",
+            "jsonQuery" : "order_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "User_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+            "category" : "User_Id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Device_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+            "category" : "Device_Id",
+            "jsonQuery" : "device_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Quantity",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+            "category" : "Quantity",
+            "jsonQuery" : "quantity",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Address",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+            "category" : "Address",
+            "jsonQuery" : "address",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 8,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "TransformNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 365.3846153846154,
+        "y" : 548.7179487179486
+      },
+      "selected" : false
+    },
+    {
+      "id" : "KR5PW0kIEszFH14NcwrOi",
+      "data" : {
+        "name" : "Database Insert",
+        "note" : "",
+        "type" : "DatabaseInsertNode",
+        "error" : false,
+        "label" : "database_insert_1",
+        "nodeId" : "KR5PW0kIEszFH14NcwrOi",
+        "createdAt" : "2026-03-23T10:28:07.769Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "device_id",
+                "type" : "string",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_device_id",
+                "category" : "device_id",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "stock",
+                "type" : "integer",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+                "category" : "stock",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "price",
+                "type" : "double",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+                "category" : "price",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "Order_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+                "category" : "Order_Id",
+                "jsonQuery" : "order_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "User_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+                "category" : "User_Id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Device_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+                "category" : "Device_Id",
+                "jsonQuery" : "device_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Quantity",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+                "category" : "Quantity",
+                "jsonQuery" : "quantity",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Address",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+                "category" : "Address",
+                "jsonQuery" : "address",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              }
+            ],
+            "source" : {
+              "id" : "2L7mHMIZPyjYC3LuwBSES",
+              "name" : "transform_2",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "upsert" : false,
+          "columns" : [
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "id",
+              "primaryKey" : true,
+              "valueFormat" : "fixed",
+              "autoGenerated" : true,
+              "columnDataType" : "bigserial",
+              "isNonUpdatable" : false,
+              "autoIncremented" : true
+            },
+            {
+              "value" : "{{Order_Id}}",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "order_id",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "valueFieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "value" : "{{User_Id}}",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "user_id",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "valueFieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "value" : "{{Device_Id}}",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "device_id",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "valueFieldId" : "D3ruiLKq22OVzAZFl2wfc",
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "value" : "{{Quantity}}",
+              "enabled" : true,
+              "dataType" : "integer",
+              "nullable" : false,
+              "columnName" : "quantity",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "valueFieldId" : "dItplpEC-4lXYpdIFWlVc",
+              "autoGenerated" : false,
+              "columnDataType" : "int4",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "value" : "{{price}}",
+              "enabled" : true,
+              "dataType" : "double",
+              "nullable" : false,
+              "columnName" : "total_price",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "valueFieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+              "autoGenerated" : false,
+              "columnDataType" : "numeric",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "value" : "PROCESSING",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "status",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "value" : "fun.TimeStamp",
+              "enabled" : true,
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "created_at",
+              "primaryKey" : false,
+              "valueFormat" : "fixed",
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            }
+          ],
+          "timeout" : "10000",
+          "tableName" : "shipments",
+          "sourceType" : "POSTGRES",
+          "tableSchema" : [
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "id",
+              "primaryKey" : true,
+              "defaultValue" : "nextval('shipments_id_seq'::regclass)",
+              "autoGenerated" : true,
+              "columnDataType" : "bigserial",
+              "isNonUpdatable" : false,
+              "autoIncremented" : true
+            },
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "order_id",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "user_id",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "device_id",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "integer",
+              "nullable" : false,
+              "columnName" : "quantity",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "int4",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "double",
+              "nullable" : false,
+              "columnName" : "total_price",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "numeric",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "status",
+              "primaryKey" : false,
+              "defaultValue" : "'PROCESSING'::character varying",
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "created_at",
+              "primaryKey" : false,
+              "defaultValue" : "CURRENT_TIMESTAMP",
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            }
+          ],
+          "useSqlQuery" : false,
+          "connectionId" : "f3139ecc-a443-4d4e-8494-68da2f14acf0",
+          "databaseName" : "telecom",
+          "connectionLabel" : "Postgres18March12"
+        },
+        "outputData" : [
+          {
+            "name" : "device_id",
+            "type" : "string",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_device_id",
+            "category" : "device_id",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "stock",
+            "type" : "integer",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+            "category" : "stock",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "price",
+            "type" : "double",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+            "category" : "price",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "Order_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+            "category" : "Order_Id",
+            "jsonQuery" : "order_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "User_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+            "category" : "User_Id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Device_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+            "category" : "Device_Id",
+            "jsonQuery" : "device_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Quantity",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+            "category" : "Quantity",
+            "jsonQuery" : "quantity",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Address",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+            "category" : "Address",
+            "jsonQuery" : "address",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "KR5PW0kIEszFH14NcwrOi_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "KR5PW0kIEszFH14NcwrOi_id",
+            "category" : "Autoincremented",
+            "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "KR5PW0kIEszFH14NcwrOi_id",
+            "category" : "PrimaryKeyAndAutoGenerated",
+            "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+            "sourceNodeName" : "database_insert_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 9,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "DatabaseInsertNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 202
+      },
+      "position" : {
+        "x" : 583.3333333333334,
+        "y" : 460.2564102564102
+      },
+      "selected" : false
+    },
+    {
+      "id" : "6L_WgCnjprucNCCLDylRn",
+      "data" : {
+        "name" : "File Transform",
+        "note" : "",
+        "type" : "FileTransformNode",
+        "error" : false,
+        "label" : "file_transform_1",
+        "nodeId" : "6L_WgCnjprucNCCLDylRn",
+        "createdAt" : "2026-03-23T10:29:40.822Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "device_id",
+                "type" : "string",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_device_id",
+                "category" : "device_id",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "stock",
+                "type" : "integer",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+                "category" : "stock",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "price",
+                "type" : "double",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+                "category" : "price",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "Order_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+                "category" : "Order_Id",
+                "jsonQuery" : "order_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "User_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+                "category" : "User_Id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Device_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+                "category" : "Device_Id",
+                "jsonQuery" : "device_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Quantity",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+                "category" : "Quantity",
+                "jsonQuery" : "quantity",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Address",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+                "category" : "Address",
+                "jsonQuery" : "address",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "insertedRowCount",
+                "type" : "integer",
+                "fieldId" : "KR5PW0kIEszFH14NcwrOi_insertedRowCount",
+                "category" : "DatabaseInsert",
+                "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "KR5PW0kIEszFH14NcwrOi_id",
+                "category" : "Autoincremented",
+                "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "KR5PW0kIEszFH14NcwrOi_id",
+                "category" : "PrimaryKeyAndAutoGenerated",
+                "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+                "sourceNodeName" : "database_insert_1"
+              }
+            ],
+            "source" : {
+              "id" : "KR5PW0kIEszFH14NcwrOi",
+              "name" : "database_insert_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "field" : [
+            {
+              "name" : "Order_Id",
+              "type" : "string",
+              "unit" : "",
+              "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+              "isSelected" : false
+            },
+            {
+              "name" : "User_Id",
+              "type" : "string",
+              "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+              "isSelected" : false
+            },
+            {
+              "name" : "Device_Id",
+              "type" : "string",
+              "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+              "isSelected" : false
+            },
+            {
+              "name" : "Quantity",
+              "type" : "integer",
+              "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+              "isSelected" : false
+            },
+            {
+              "name" : "Address",
+              "type" : "string",
+              "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+              "isSelected" : false
+            },
+            {
+              "name" : "price",
+              "type" : "double",
+              "fieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+              "isSelected" : false
+            }
+          ],
+          "timeout" : "10000",
+          "fileType" : "CSV",
+          "operations" : "createFile",
+          "inputColumn" : {
+            "name" : "",
+            "fieldId" : ""
+          },
+          "newFileName" : "Invoice23March"
+        },
+        "outputData" : [
+          {
+            "name" : "device_id",
+            "type" : "string",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_device_id",
+            "category" : "device_id",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "stock",
+            "type" : "integer",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+            "category" : "stock",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "price",
+            "type" : "double",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+            "category" : "price",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "Order_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+            "category" : "Order_Id",
+            "jsonQuery" : "order_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "User_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+            "category" : "User_Id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Device_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+            "category" : "Device_Id",
+            "jsonQuery" : "device_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Quantity",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+            "category" : "Quantity",
+            "jsonQuery" : "quantity",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Address",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+            "category" : "Address",
+            "jsonQuery" : "address",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "KR5PW0kIEszFH14NcwrOi_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "KR5PW0kIEszFH14NcwrOi_id",
+            "category" : "Autoincremented",
+            "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "KR5PW0kIEszFH14NcwrOi_id",
+            "category" : "PrimaryKeyAndAutoGenerated",
+            "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "Invoice23March",
+            "type" : "file",
+            "fieldId" : "6L_WgCnjprucNCCLDylRn_fileTransform",
+            "category" : "fileTransformNode",
+            "sourceNodeId" : "6L_WgCnjprucNCCLDylRn",
+            "sourceNodeName" : "file_transform_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 10,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "FileTransformNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 651.2820512820513,
+        "y" : 751.2820512820513
+      },
+      "selected" : false
+    },
+    {
+      "id" : "NDWFJRGsNWlnykU273X4l",
+      "data" : {
+        "name" : "Upload",
+        "note" : "",
+        "type" : "FileUploadNode",
+        "error" : false,
+        "label" : "upload_1",
+        "nodeId" : "NDWFJRGsNWlnykU273X4l",
+        "createdAt" : "2026-03-23T10:31:03.147Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "device_id",
+                "type" : "string",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_device_id",
+                "category" : "device_id",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "stock",
+                "type" : "integer",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+                "category" : "stock",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "price",
+                "type" : "double",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+                "category" : "price",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "Order_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+                "category" : "Order_Id",
+                "jsonQuery" : "order_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "User_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+                "category" : "User_Id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Device_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+                "category" : "Device_Id",
+                "jsonQuery" : "device_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Quantity",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+                "category" : "Quantity",
+                "jsonQuery" : "quantity",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Address",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+                "category" : "Address",
+                "jsonQuery" : "address",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "insertedRowCount",
+                "type" : "integer",
+                "fieldId" : "KR5PW0kIEszFH14NcwrOi_insertedRowCount",
+                "category" : "DatabaseInsert",
+                "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "KR5PW0kIEszFH14NcwrOi_id",
+                "category" : "Autoincremented",
+                "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "KR5PW0kIEszFH14NcwrOi_id",
+                "category" : "PrimaryKeyAndAutoGenerated",
+                "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "Invoice23March",
+                "type" : "file",
+                "fieldId" : "6L_WgCnjprucNCCLDylRn_fileTransform",
+                "category" : "fileTransformNode",
+                "sourceNodeId" : "6L_WgCnjprucNCCLDylRn",
+                "sourceNodeName" : "file_transform_1"
+              }
+            ],
+            "source" : {
+              "id" : "6L_WgCnjprucNCCLDylRn",
+              "name" : "file_transform_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "label" : "upload_1",
+          "timeout" : "30000",
+          "filePath" : "Invoices_Devang",
+          "hasAffix" : false,
+          "affixType" : "",
+          "affixValue" : "prefix",
+          "sourceType" : "AWS_S3",
+          "connectionId" : "09a5fdd0-ea85-4e6b-931c-9817414b1520",
+          "outputColumn" : {
+            "name" : "{{Invoice23March}}",
+            "fieldId" : "6L_WgCnjprucNCCLDylRn_fileTransform"
+          },
+          "connectionLabel" : "test_bucket",
+          "uploadedFilePath" : "Invoices_Devang"
+        },
+        "outputData" : [
+          {
+            "name" : "device_id",
+            "type" : "string",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_device_id",
+            "category" : "device_id",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "stock",
+            "type" : "integer",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+            "category" : "stock",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "price",
+            "type" : "double",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+            "category" : "price",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "Order_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+            "category" : "Order_Id",
+            "jsonQuery" : "order_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "User_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+            "category" : "User_Id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Device_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+            "category" : "Device_Id",
+            "jsonQuery" : "device_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Quantity",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+            "category" : "Quantity",
+            "jsonQuery" : "quantity",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Address",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+            "category" : "Address",
+            "jsonQuery" : "address",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "KR5PW0kIEszFH14NcwrOi_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "KR5PW0kIEszFH14NcwrOi_id",
+            "category" : "Autoincremented",
+            "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "KR5PW0kIEszFH14NcwrOi_id",
+            "category" : "PrimaryKeyAndAutoGenerated",
+            "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "Invoice23March",
+            "type" : "file",
+            "fieldId" : "6L_WgCnjprucNCCLDylRn_fileTransform",
+            "category" : "fileTransformNode",
+            "sourceNodeId" : "6L_WgCnjprucNCCLDylRn",
+            "sourceNodeName" : "file_transform_1"
+          },
+          {
+            "name" : "Invoices_Devang",
+            "type" : "string",
+            "fieldId" : "NDWFJRGsNWlnykU273X4l_fileUpload",
+            "category" : "fileUploadNode",
+            "sourceNodeId" : "NDWFJRGsNWlnykU273X4l",
+            "sourceNodeName" : "upload_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 11,
+        "errorStatement" : "Column \"Unknown\" used here was deleted from input.",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "FileUploadNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 838.4615384615385,
+        "y" : 598.7179487179488
+      },
+      "selected" : false
+    },
+    {
+      "id" : "yCf_YyY43eusB8uNhMiVI",
+      "data" : {
+        "name" : "JSON Builder",
+        "note" : "",
+        "type" : "JsonTransformerNode",
+        "error" : false,
+        "label" : "json_builder_1",
+        "nodeId" : "yCf_YyY43eusB8uNhMiVI",
+        "createdAt" : "2026-03-23T10:34:03.524Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "device_id",
+                "type" : "string",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_device_id",
+                "category" : "device_id",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "stock",
+                "type" : "integer",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+                "category" : "stock",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "price",
+                "type" : "double",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+                "category" : "price",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "Order_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+                "category" : "Order_Id",
+                "jsonQuery" : "order_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "User_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+                "category" : "User_Id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Device_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+                "category" : "Device_Id",
+                "jsonQuery" : "device_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Quantity",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+                "category" : "Quantity",
+                "jsonQuery" : "quantity",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Address",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+                "category" : "Address",
+                "jsonQuery" : "address",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "insertedRowCount",
+                "type" : "integer",
+                "fieldId" : "KR5PW0kIEszFH14NcwrOi_insertedRowCount",
+                "category" : "DatabaseInsert",
+                "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "KR5PW0kIEszFH14NcwrOi_id",
+                "category" : "Autoincremented",
+                "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "KR5PW0kIEszFH14NcwrOi_id",
+                "category" : "PrimaryKeyAndAutoGenerated",
+                "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "Invoice23March",
+                "type" : "file",
+                "fieldId" : "6L_WgCnjprucNCCLDylRn_fileTransform",
+                "category" : "fileTransformNode",
+                "sourceNodeId" : "6L_WgCnjprucNCCLDylRn",
+                "sourceNodeName" : "file_transform_1"
+              },
+              {
+                "name" : "Invoices_Devang",
+                "type" : "string",
+                "fieldId" : "NDWFJRGsNWlnykU273X4l_fileUpload",
+                "category" : "fileUploadNode",
+                "sourceNodeId" : "NDWFJRGsNWlnykU273X4l",
+                "sourceNodeName" : "upload_1"
+              }
+            ],
+            "source" : {
+              "id" : "NDWFJRGsNWlnykU273X4l",
+              "name" : "upload_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "json" : "{\n  \"status\": \"SUCCESS\",\n  \"message\": \"Shipment processed successfully\",\n  \"data\": {\n    \"order_id\": \"{{order_id}}\",\n    \"device_id\": \"{{device_id}}\",\n    \"quantity\": \"{{quantity}}\",\n    \"total_price\": \"{{price}}\",\n    \"shipment_status\": \"PROCESSING\"\n  }\n}",
+          "columnId" : "A4MG67T31Dy4rogL56twe",
+          "columnName" : "FinalResponse",
+          "removeNull" : false
+        },
+        "outputData" : [
+          {
+            "name" : "device_id",
+            "type" : "string",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_device_id",
+            "category" : "device_id",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "stock",
+            "type" : "integer",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+            "category" : "stock",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "price",
+            "type" : "double",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+            "category" : "price",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "Order_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+            "category" : "Order_Id",
+            "jsonQuery" : "order_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "User_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+            "category" : "User_Id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Device_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+            "category" : "Device_Id",
+            "jsonQuery" : "device_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Quantity",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+            "category" : "Quantity",
+            "jsonQuery" : "quantity",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Address",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+            "category" : "Address",
+            "jsonQuery" : "address",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "KR5PW0kIEszFH14NcwrOi_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "KR5PW0kIEszFH14NcwrOi_id",
+            "category" : "Autoincremented",
+            "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "KR5PW0kIEszFH14NcwrOi_id",
+            "category" : "PrimaryKeyAndAutoGenerated",
+            "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "Invoice23March",
+            "type" : "file",
+            "fieldId" : "6L_WgCnjprucNCCLDylRn_fileTransform",
+            "category" : "fileTransformNode",
+            "sourceNodeId" : "6L_WgCnjprucNCCLDylRn",
+            "sourceNodeName" : "file_transform_1"
+          },
+          {
+            "name" : "Invoices_Devang",
+            "type" : "string",
+            "fieldId" : "NDWFJRGsNWlnykU273X4l_fileUpload",
+            "category" : "fileUploadNode",
+            "sourceNodeId" : "NDWFJRGsNWlnykU273X4l",
+            "sourceNodeName" : "upload_1"
+          },
+          {
+            "name" : "FinalResponse",
+            "type" : "object",
+            "fieldId" : "A4MG67T31Dy4rogL56twe",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "yCf_YyY43eusB8uNhMiVI",
+            "sourceNodeName" : "json_builder_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 12,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ],
+        "previousInputHash" : "[{\"name\":\"device_id\",\"type\":\"string\"},{\"name\":\"stock\",\"type\":\"integer\"},{\"name\":\"price\",\"type\":\"double\"},{\"name\":\"Order_Id\",\"type\":\"string\"},{\"name\":\"User_Id\",\"type\":\"string\"},{\"name\":\"Device_Id\",\"type\":\"string\"},{\"name\":\"Quantity\",\"type\":\"integer\"},{\"name\":\"Address\",\"type\":\"string\"},{\"name\":\"insertedRowCount\",\"type\":\"integer\"},{\"name\":\"id\",\"type\":\"string\"},{\"name\":\"id\",\"type\":\"string\"},{\"name\":\"Invoice23March\",\"type\":\"file\"},{\"name\":\"Invoices_Devang\",\"type\":\"string\"}]"
+      },
+      "type" : "JsonTransformerNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 965.3846153846155,
+        "y" : 464.10256410256403
+      },
+      "selected" : false
+    },
+    {
+      "id" : "cvHtdEzBh751vaxUrUXyy",
+      "data" : {
+        "name" : "Http Response",
+        "note" : "",
+        "type" : "HttpResponseNode",
+        "error" : false,
+        "label" : "http_response_1",
+        "nodeId" : "cvHtdEzBh751vaxUrUXyy",
+        "createdAt" : "2026-03-23T10:34:35.519Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "device_id",
+                "type" : "string",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_device_id",
+                "category" : "device_id",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "stock",
+                "type" : "integer",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+                "category" : "stock",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "price",
+                "type" : "double",
+                "fieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+                "category" : "price",
+                "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+                "sourceNodeName" : "Stock_Check"
+              },
+              {
+                "name" : "Order_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+                "category" : "Order_Id",
+                "jsonQuery" : "order_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "User_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+                "category" : "User_Id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Device_Id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+                "category" : "Device_Id",
+                "jsonQuery" : "device_id",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Quantity",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+                "category" : "Quantity",
+                "jsonQuery" : "quantity",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "Address",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+                "category" : "Address",
+                "jsonQuery" : "address",
+                "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+                "sourceNodeName" : "extract_data"
+              },
+              {
+                "name" : "insertedRowCount",
+                "type" : "integer",
+                "fieldId" : "KR5PW0kIEszFH14NcwrOi_insertedRowCount",
+                "category" : "DatabaseInsert",
+                "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "KR5PW0kIEszFH14NcwrOi_id",
+                "category" : "Autoincremented",
+                "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "KR5PW0kIEszFH14NcwrOi_id",
+                "category" : "PrimaryKeyAndAutoGenerated",
+                "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+                "sourceNodeName" : "database_insert_1"
+              },
+              {
+                "name" : "Invoice23March",
+                "type" : "file",
+                "fieldId" : "6L_WgCnjprucNCCLDylRn_fileTransform",
+                "category" : "fileTransformNode",
+                "sourceNodeId" : "6L_WgCnjprucNCCLDylRn",
+                "sourceNodeName" : "file_transform_1"
+              },
+              {
+                "name" : "Invoices_Devang",
+                "type" : "string",
+                "fieldId" : "NDWFJRGsNWlnykU273X4l_fileUpload",
+                "category" : "fileUploadNode",
+                "sourceNodeId" : "NDWFJRGsNWlnykU273X4l",
+                "sourceNodeName" : "upload_1"
+              },
+              {
+                "name" : "FinalResponse",
+                "type" : "object",
+                "fieldId" : "A4MG67T31Dy4rogL56twe",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "yCf_YyY43eusB8uNhMiVI",
+                "sourceNodeName" : "json_builder_1"
+              }
+            ],
+            "source" : {
+              "id" : "yCf_YyY43eusB8uNhMiVI",
+              "name" : "json_builder_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "errorBody" : "{\"error\": \"Internal Server Error\"}",
+          "contentType" : "application/json",
+          "isVisualMode" : false,
+          "responseBody" : "{\n  \"FinalResponse\": \"{{FinalResponse}}\"\n}",
+          "responseMode" : "successOnly",
+          "includeHeaders" : false,
+          "errorBodyFormat" : "json",
+          "errorStatusCode" : "500",
+          "responseAsArray" : false,
+          "conditionEnabled" : false,
+          "isErrorVisualMode" : false,
+          "successStatusCode" : "200",
+          "responseBodyFormat" : "column",
+          "useColumnNamesAsKeys" : false,
+          "responseBodyReferences" : [
+            {
+              "fieldId" : "A4MG67T31Dy4rogL56twe",
+              "reference" : "FinalResponse"
+            }
+          ],
+          "conditionDefaultResponse" : "success",
+          "useColumnNamesAsKeysError" : false
+        },
+        "outputData" : [
+          {
+            "name" : "device_id",
+            "type" : "string",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_device_id",
+            "category" : "device_id",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "stock",
+            "type" : "integer",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_stock",
+            "category" : "stock",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "price",
+            "type" : "double",
+            "fieldId" : "IYujjF1QSG7gXv3YsEJwy_price",
+            "category" : "price",
+            "sourceNodeId" : "IYujjF1QSG7gXv3YsEJwy",
+            "sourceNodeName" : "Stock_Check"
+          },
+          {
+            "name" : "Order_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QiHaBoTMU5q3XnVi4Y8Bn",
+            "category" : "Order_Id",
+            "jsonQuery" : "order_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "User_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "uQ4LBdhhGjsX4ausQmHzP",
+            "category" : "User_Id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Device_Id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "D3ruiLKq22OVzAZFl2wfc",
+            "category" : "Device_Id",
+            "jsonQuery" : "device_id",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Quantity",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "dItplpEC-4lXYpdIFWlVc",
+            "category" : "Quantity",
+            "jsonQuery" : "quantity",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "Address",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "lBgaZYR1IExGJ4HWVZ0mO",
+            "category" : "Address",
+            "jsonQuery" : "address",
+            "sourceNodeId" : "3ZqtsH9wns-7Xee2FUFu-",
+            "sourceNodeName" : "extract_data"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "KR5PW0kIEszFH14NcwrOi_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "KR5PW0kIEszFH14NcwrOi_id",
+            "category" : "Autoincremented",
+            "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "KR5PW0kIEszFH14NcwrOi_id",
+            "category" : "PrimaryKeyAndAutoGenerated",
+            "sourceNodeId" : "KR5PW0kIEszFH14NcwrOi",
+            "sourceNodeName" : "database_insert_1"
+          },
+          {
+            "name" : "Invoice23March",
+            "type" : "file",
+            "fieldId" : "6L_WgCnjprucNCCLDylRn_fileTransform",
+            "category" : "fileTransformNode",
+            "sourceNodeId" : "6L_WgCnjprucNCCLDylRn",
+            "sourceNodeName" : "file_transform_1"
+          },
+          {
+            "name" : "Invoices_Devang",
+            "type" : "string",
+            "fieldId" : "NDWFJRGsNWlnykU273X4l_fileUpload",
+            "category" : "fileUploadNode",
+            "sourceNodeId" : "NDWFJRGsNWlnykU273X4l",
+            "sourceNodeName" : "upload_1"
+          },
+          {
+            "name" : "FinalResponse",
+            "type" : "object",
+            "fieldId" : "A4MG67T31Dy4rogL56twe",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "yCf_YyY43eusB8uNhMiVI",
+            "sourceNodeName" : "json_builder_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 13,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "HttpResponseNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 1187.1794871794873,
+        "y" : 505.1282051282051
+      },
+      "selected" : true
+    }
+  ]
+}

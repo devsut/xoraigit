@@ -1,0 +1,5402 @@
+{
+  "edges" : [
+    {
+      "id" : "6OpivC1mTNLO9imPN2Waf",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "m431HZQFwDKSarxawks3Q",
+      "target" : "CyQykBmeJiXlAlpvIQdJ3",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "mmgjr9HY4m4nX9HRo0SHG",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "CyQykBmeJiXlAlpvIQdJ3",
+      "target" : "E1h1fGz11VU35e-uBPiiP",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "bRUZtA7o3PT_XeeSmdOEJ",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "E1h1fGz11VU35e-uBPiiP",
+      "target" : "knz-T7EUX5yU07A3ETls7",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "Qb0hkdS18pQF0pEt1f2EU",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "knz-T7EUX5yU07A3ETls7",
+      "target" : "sPk4-MOtmrPsM5BG-LeAm",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "mKMsoaj4Oau_ap3cWedB3",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "sPk4-MOtmrPsM5BG-LeAm",
+      "target" : "a2jRM6Y5iUjC0LDFDSEzr",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "HMXQFPHIandI8RUhDYB3E",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "a2jRM6Y5iUjC0LDFDSEzr",
+      "target" : "nRmeQcXs3-lxlL80Ryc7X",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "g30vu3Qk8OFf3aLFbh8nL",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "nRmeQcXs3-lxlL80Ryc7X",
+      "target" : "kyGg7Kg4bOjKgkGP-j2Uf",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "8f4kXWu8CabDKAocE6Pag",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "kyGg7Kg4bOjKgkGP-j2Uf",
+      "target" : "qoCjwDd4D3QzZ5QSarUqE",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "ZeUgBG9VFxLFOx3LKf17S",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "qoCjwDd4D3QzZ5QSarUqE",
+      "target" : "Uw8JT-El9aqv2FGZapqzX",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "Ifks-MY6Fs33G4VqSeTyz",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "Uw8JT-El9aqv2FGZapqzX",
+      "target" : "IQz_zdYEz8R4pSF483ltR",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "YNuQaZdfZ9sKes30eC3l2",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "qoCjwDd4D3QzZ5QSarUqE",
+      "target" : "IQz_zdYEz8R4pSF483ltR",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "0Qi5C2oDIkH3cKgYEHG8B",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "IQz_zdYEz8R4pSF483ltR",
+      "target" : "CjhFz_xHNVnSbenX_2gE3",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "PoNanVJ5Ahqsqg0IpnxEa",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "CjhFz_xHNVnSbenX_2gE3",
+      "target" : "l7hymLWh7xC1-m5G5BHzq",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "jDHJq0mEOjCAj2QXJby03",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "l7hymLWh7xC1-m5G5BHzq",
+      "target" : "Bh_zLBoHlTmQ_05T7ETCi",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "qG9rTr5JwK9bbx2-lAMw1",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "Bh_zLBoHlTmQ_05T7ETCi",
+      "target" : "bV2mE6nrmJwMG2iRhEh13",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "3PtDG-4SBukI-_40NCSnX",
+      "type" : "conditional",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "bV2mE6nrmJwMG2iRhEh13",
+      "target" : "HhgRMJoTy37fEs6br_xRJ",
+      "animated" : false,
+      "sourceHandle" : "else",
+      "targetHandle" : null
+    },
+    {
+      "id" : "F0qjVFic0J23iuk5cfARQ",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "Bh_zLBoHlTmQ_05T7ETCi",
+      "target" : "ikzeXM4fHH6AhGcc2tQXB",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "SSjUfRJNJtswBWBkHIX1j",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "l7hymLWh7xC1-m5G5BHzq",
+      "target" : "ikzeXM4fHH6AhGcc2tQXB",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "qJzZFZDbGzhnQHEY0peGs",
+      "data" : {
+        "conditionId" : "SF8Ppv8K_viZZ1TpN_ZeL",
+        "isUnassigned" : false
+      },
+      "type" : "conditional",
+      "label" : "1. Check Fare",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "bV2mE6nrmJwMG2iRhEh13",
+      "target" : "zeaVONtf-decqWRKkoNHE",
+      "animated" : false,
+      "selected" : false,
+      "sourceHandle" : "SF8Ppv8K_viZZ1TpN_ZeL",
+      "targetHandle" : null
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "m431HZQFwDKSarxawks3Q",
+      "data" : {
+        "name" : "Web API",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "web_api_1",
+        "nodeId" : "m431HZQFwDKSarxawks3Q",
+        "createdAt" : "2026-03-20T08:16:54.210Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : { },
+          "apiInfo" : {
+            "url" : "book-flight",
+            "method" : "POST",
+            "headers" : [ ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "book-flight",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "hfxBQDyBIBEcGKb1S2JvJ"
+                }
+              ],
+              "fieldId" : "85FM_zABrefYgI_ERA4be"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [ ],
+            "originMethod" : "POST",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : { },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "authenticationId" : "",
+            "isPathValidating" : false,
+            "originQueryParams" : [ ]
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_headers",
+            "category" : "headers",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_method",
+            "category" : "method",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "book-flight",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_url",
+            "category" : "url",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_payload",
+            "category" : "payload",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 60.256410256410305,
+        "y" : 52.5641025641026
+      },
+      "selected" : false
+    },
+    {
+      "id" : "CyQykBmeJiXlAlpvIQdJ3",
+      "data" : {
+        "name" : "Json Extract",
+        "note" : "",
+        "type" : "JsonExtract",
+        "error" : false,
+        "label" : "json_extract_1",
+        "nodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+        "createdAt" : "2026-03-20T08:18:09.690Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_headers",
+                "category" : "headers",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_method",
+                "category" : "method",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "book-flight",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_url",
+                "category" : "url",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_payload",
+                "category" : "payload",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "m431HZQFwDKSarxawks3Q",
+              "name" : "web_api_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "jsonExtractConfig" : [
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "user_id",
+              "outputColumn" : "User_id",
+              "columnFieldId" : "m431HZQFwDKSarxawks3Q_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "_bU720QP7MRSqxbigz3II",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "flight_id",
+              "outputColumn" : "Flight_id",
+              "columnFieldId" : "m431HZQFwDKSarxawks3Q_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "source",
+              "outputColumn" : "Source",
+              "columnFieldId" : "m431HZQFwDKSarxawks3Q_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "541I57dySy2CBVVVpRwHZ",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "destination",
+              "outputColumn" : "Destination",
+              "columnFieldId" : "m431HZQFwDKSarxawks3Q_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+              "category" : "",
+              "dataType" : "array",
+              "jsonQuery" : "passengers[]",
+              "outputColumn" : "Passengers",
+              "columnFieldId" : "m431HZQFwDKSarxawks3Q_payload"
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : { },
+              "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "journey_date",
+              "outputColumn" : "Journey_date",
+              "columnFieldId" : "m431HZQFwDKSarxawks3Q_payload"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_headers",
+            "category" : "headers",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_method",
+            "category" : "method",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "book-flight",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_url",
+            "category" : "url",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_payload",
+            "category" : "payload",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Flight_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "_bU720QP7MRSqxbigz3II",
+            "category" : "Flight_id",
+            "jsonQuery" : "flight_id",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Source",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+            "category" : "Source",
+            "jsonQuery" : "source",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Destination",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "541I57dySy2CBVVVpRwHZ",
+            "category" : "Destination",
+            "jsonQuery" : "destination",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Passengers",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+            "category" : "Passengers",
+            "jsonQuery" : "passengers[]",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Journey_date",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+            "category" : "Journey_date",
+            "jsonQuery" : "journey_date",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : ""
+      },
+      "type" : "JsonExtract",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 136
+      },
+      "position" : {
+        "x" : 62.820512820512874,
+        "y" : 267.9487179487179
+      },
+      "selected" : false
+    },
+    {
+      "id" : "E1h1fGz11VU35e-uBPiiP",
+      "data" : {
+        "name" : "Transform",
+        "note" : "",
+        "type" : "TransformNode",
+        "error" : false,
+        "label" : "transform_1",
+        "nodeId" : "E1h1fGz11VU35e-uBPiiP",
+        "createdAt" : "2026-03-20T08:51:09.229Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_headers",
+                "category" : "headers",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_method",
+                "category" : "method",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "book-flight",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_url",
+                "category" : "url",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_payload",
+                "category" : "payload",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Flight_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "_bU720QP7MRSqxbigz3II",
+                "category" : "Flight_id",
+                "jsonQuery" : "flight_id",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Source",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+                "category" : "Source",
+                "jsonQuery" : "source",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Destination",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "541I57dySy2CBVVVpRwHZ",
+                "category" : "Destination",
+                "jsonQuery" : "destination",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Passengers",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+                "category" : "Passengers",
+                "jsonQuery" : "passengers[]",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Journey_date",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+                "category" : "Journey_date",
+                "jsonQuery" : "journey_date",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              }
+            ],
+            "source" : {
+              "id" : "CyQykBmeJiXlAlpvIQdJ3",
+              "name" : "json_extract_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "transformationOperations" : [
+            {
+              "id" : "d97E_vxEbQ3XMVg9yPFaw",
+              "value" : "array",
+              "column" : "Passengers",
+              "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+              "operation" : "Explode"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_headers",
+            "category" : "headers",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_method",
+            "category" : "method",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "book-flight",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_url",
+            "category" : "url",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_payload",
+            "category" : "payload",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Flight_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "_bU720QP7MRSqxbigz3II",
+            "category" : "Flight_id",
+            "jsonQuery" : "flight_id",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Source",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+            "category" : "Source",
+            "jsonQuery" : "source",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Destination",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "541I57dySy2CBVVVpRwHZ",
+            "category" : "Destination",
+            "jsonQuery" : "destination",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Passengers",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+            "category" : "Passengers",
+            "jsonQuery" : "passengers[]",
+            "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+            "sourceNodeName" : "transform_1"
+          },
+          {
+            "name" : "Journey_date",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+            "category" : "Journey_date",
+            "jsonQuery" : "journey_date",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : ""
+      },
+      "type" : "TransformNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 82.0512820512821,
+        "y" : 450
+      },
+      "selected" : false
+    },
+    {
+      "id" : "knz-T7EUX5yU07A3ETls7",
+      "data" : {
+        "name" : "Json Extract",
+        "note" : "",
+        "type" : "JsonExtract",
+        "error" : false,
+        "label" : "json_extract_2",
+        "nodeId" : "knz-T7EUX5yU07A3ETls7",
+        "createdAt" : "2026-03-20T08:51:44.082Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_headers",
+                "category" : "headers",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_method",
+                "category" : "method",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "book-flight",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_url",
+                "category" : "url",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_payload",
+                "category" : "payload",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Flight_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "_bU720QP7MRSqxbigz3II",
+                "category" : "Flight_id",
+                "jsonQuery" : "flight_id",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Source",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+                "category" : "Source",
+                "jsonQuery" : "source",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Destination",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "541I57dySy2CBVVVpRwHZ",
+                "category" : "Destination",
+                "jsonQuery" : "destination",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Passengers",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+                "category" : "Passengers",
+                "jsonQuery" : "passengers[]",
+                "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+                "sourceNodeName" : "transform_1"
+              },
+              {
+                "name" : "Journey_date",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+                "category" : "Journey_date",
+                "jsonQuery" : "journey_date",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              }
+            ],
+            "source" : {
+              "id" : "E1h1fGz11VU35e-uBPiiP",
+              "name" : "transform_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "jsonExtractConfig" : [
+            {
+              "value" : "",
+              "column" : "Passengers",
+              "schema" : { },
+              "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "name",
+              "outputColumn" : "Name",
+              "columnFieldId" : "uzZIo4KsoO-p2FOzPCKZO"
+            },
+            {
+              "value" : "",
+              "column" : "Passengers",
+              "schema" : { },
+              "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "age",
+              "outputColumn" : "Age",
+              "columnFieldId" : "uzZIo4KsoO-p2FOzPCKZO"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_headers",
+            "category" : "headers",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_method",
+            "category" : "method",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "book-flight",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_url",
+            "category" : "url",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "m431HZQFwDKSarxawks3Q_payload",
+            "category" : "payload",
+            "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Flight_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "_bU720QP7MRSqxbigz3II",
+            "category" : "Flight_id",
+            "jsonQuery" : "flight_id",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Source",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+            "category" : "Source",
+            "jsonQuery" : "source",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Destination",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "541I57dySy2CBVVVpRwHZ",
+            "category" : "Destination",
+            "jsonQuery" : "destination",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Passengers",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+            "category" : "Passengers",
+            "jsonQuery" : "passengers[]",
+            "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+            "sourceNodeName" : "transform_1"
+          },
+          {
+            "name" : "Journey_date",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+            "category" : "Journey_date",
+            "jsonQuery" : "journey_date",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Name",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+            "category" : "Name",
+            "jsonQuery" : "name",
+            "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Age",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+            "category" : "Age",
+            "jsonQuery" : "age",
+            "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+            "sourceNodeName" : "json_extract_2"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 4,
+        "errorStatement" : ""
+      },
+      "type" : "JsonExtract",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 136
+      },
+      "position" : {
+        "x" : 60.25641025641028,
+        "y" : 632.0512820512821
+      },
+      "selected" : false
+    },
+    {
+      "id" : "sPk4-MOtmrPsM5BG-LeAm",
+      "data" : {
+        "name" : "Filter",
+        "note" : "",
+        "type" : "FilterNode",
+        "error" : false,
+        "label" : "filter_1",
+        "nodeId" : "sPk4-MOtmrPsM5BG-LeAm",
+        "createdAt" : "2026-03-20T08:52:18.251Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_headers",
+                "category" : "headers",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_method",
+                "category" : "method",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "book-flight",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_url",
+                "category" : "url",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "m431HZQFwDKSarxawks3Q_payload",
+                "category" : "payload",
+                "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Flight_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "_bU720QP7MRSqxbigz3II",
+                "category" : "Flight_id",
+                "jsonQuery" : "flight_id",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Source",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+                "category" : "Source",
+                "jsonQuery" : "source",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Destination",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "541I57dySy2CBVVVpRwHZ",
+                "category" : "Destination",
+                "jsonQuery" : "destination",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Passengers",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+                "category" : "Passengers",
+                "jsonQuery" : "passengers[]",
+                "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+                "sourceNodeName" : "transform_1"
+              },
+              {
+                "name" : "Journey_date",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+                "category" : "Journey_date",
+                "jsonQuery" : "journey_date",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Name",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+                "category" : "Name",
+                "jsonQuery" : "name",
+                "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Age",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+                "category" : "Age",
+                "jsonQuery" : "age",
+                "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+                "sourceNodeName" : "json_extract_2"
+              }
+            ],
+            "source" : {
+              "id" : "knz-T7EUX5yU07A3ETls7",
+              "name" : "json_extract_2",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "rowFilters" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "filterQuery" : "",
+          "filteredData" : [
+            {
+              "name" : "User_id",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+              "category" : "User_id",
+              "jsonQuery" : "user_id",
+              "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "Source",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+              "category" : "Source",
+              "jsonQuery" : "source",
+              "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "Destination",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "541I57dySy2CBVVVpRwHZ",
+              "category" : "Destination",
+              "jsonQuery" : "destination",
+              "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "Flight_id",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "_bU720QP7MRSqxbigz3II",
+              "category" : "Flight_id",
+              "jsonQuery" : "flight_id",
+              "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "Passengers",
+              "type" : "array",
+              "schema" : { },
+              "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+              "category" : "Passengers",
+              "jsonQuery" : "passengers[]",
+              "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+              "sourceNodeName" : "transform_1"
+            },
+            {
+              "name" : "Journey_date",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+              "category" : "Journey_date",
+              "jsonQuery" : "journey_date",
+              "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "Name",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+              "category" : "Name",
+              "jsonQuery" : "name",
+              "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+              "sourceNodeName" : "json_extract_2"
+            },
+            {
+              "name" : "Age",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+              "category" : "Age",
+              "jsonQuery" : "age",
+              "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+              "sourceNodeName" : "json_extract_2"
+            }
+          ],
+          "unFilteredData" : [
+            {
+              "name" : "headers",
+              "type" : "object",
+              "schema" : { },
+              "fieldId" : "m431HZQFwDKSarxawks3Q_headers",
+              "category" : "headers",
+              "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "jwtClaims",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "m431HZQFwDKSarxawks3Q_jwtClaims",
+              "category" : "jwtClaims",
+              "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "queryParams",
+              "type" : "object",
+              "schema" : { },
+              "fieldId" : "m431HZQFwDKSarxawks3Q_queryParams",
+              "category" : "queryParams",
+              "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "method",
+              "type" : "string",
+              "value" : "POST",
+              "schema" : { },
+              "fieldId" : "m431HZQFwDKSarxawks3Q_method",
+              "category" : "method",
+              "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "url",
+              "type" : "string",
+              "value" : "book-flight",
+              "schema" : { },
+              "fieldId" : "m431HZQFwDKSarxawks3Q_url",
+              "category" : "url",
+              "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "payload",
+              "type" : "object",
+              "schema" : { },
+              "fieldId" : "m431HZQFwDKSarxawks3Q_payload",
+              "category" : "payload",
+              "sourceNodeId" : "m431HZQFwDKSarxawks3Q",
+              "sourceNodeName" : "web_api_1"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Flight_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "_bU720QP7MRSqxbigz3II",
+            "category" : "Flight_id",
+            "jsonQuery" : "flight_id",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Source",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+            "category" : "Source",
+            "jsonQuery" : "source",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Destination",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "541I57dySy2CBVVVpRwHZ",
+            "category" : "Destination",
+            "jsonQuery" : "destination",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Passengers",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+            "category" : "Passengers",
+            "jsonQuery" : "passengers[]",
+            "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+            "sourceNodeName" : "transform_1"
+          },
+          {
+            "name" : "Journey_date",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+            "category" : "Journey_date",
+            "jsonQuery" : "journey_date",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Name",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+            "category" : "Name",
+            "jsonQuery" : "name",
+            "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Age",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+            "category" : "Age",
+            "jsonQuery" : "age",
+            "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+            "sourceNodeName" : "json_extract_2"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 5,
+        "errorStatement" : ""
+      },
+      "type" : "FilterNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 50,
+        "y" : 826.9230769230769
+      },
+      "selected" : false
+    },
+    {
+      "id" : "a2jRM6Y5iUjC0LDFDSEzr",
+      "data" : {
+        "name" : "JSON Builder",
+        "note" : "",
+        "type" : "JsonTransformerNode",
+        "error" : false,
+        "label" : "json_builder_1",
+        "nodeId" : "a2jRM6Y5iUjC0LDFDSEzr",
+        "createdAt" : "2026-03-20T08:54:41.147Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Flight_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "_bU720QP7MRSqxbigz3II",
+                "category" : "Flight_id",
+                "jsonQuery" : "flight_id",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Source",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+                "category" : "Source",
+                "jsonQuery" : "source",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Destination",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "541I57dySy2CBVVVpRwHZ",
+                "category" : "Destination",
+                "jsonQuery" : "destination",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Passengers",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+                "category" : "Passengers",
+                "jsonQuery" : "passengers[]",
+                "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+                "sourceNodeName" : "transform_1"
+              },
+              {
+                "name" : "Journey_date",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+                "category" : "Journey_date",
+                "jsonQuery" : "journey_date",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Name",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+                "category" : "Name",
+                "jsonQuery" : "name",
+                "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Age",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+                "category" : "Age",
+                "jsonQuery" : "age",
+                "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+                "sourceNodeName" : "json_extract_2"
+              }
+            ],
+            "source" : {
+              "id" : "sPk4-MOtmrPsM5BG-LeAm",
+              "name" : "filter_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "json" : "{\n  \"flight_id\": \"AI202\",\n  \"pricing\": {\n    \"basePrice\": 5000,\n    \"demandFactor\": 1.5,\n    \"tax\": 500,\n    \"dynamicPrice\": 7500,\n    \"finalPrice\": 8000\n  },\n  \"currency\": \"INR\",\n  \"priceType\": \"DYNAMIC\"\n}",
+          "columnId" : "kx80JazfwSUkuMlnYAdPa",
+          "columnName" : "RequestBuild",
+          "removeNull" : false
+        },
+        "outputData" : [
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Flight_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "_bU720QP7MRSqxbigz3II",
+            "category" : "Flight_id",
+            "jsonQuery" : "flight_id",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Source",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+            "category" : "Source",
+            "jsonQuery" : "source",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Destination",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "541I57dySy2CBVVVpRwHZ",
+            "category" : "Destination",
+            "jsonQuery" : "destination",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Passengers",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+            "category" : "Passengers",
+            "jsonQuery" : "passengers[]",
+            "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+            "sourceNodeName" : "transform_1"
+          },
+          {
+            "name" : "Journey_date",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+            "category" : "Journey_date",
+            "jsonQuery" : "journey_date",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Name",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+            "category" : "Name",
+            "jsonQuery" : "name",
+            "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Age",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+            "category" : "Age",
+            "jsonQuery" : "age",
+            "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "RequestBuild",
+            "type" : "object",
+            "fieldId" : "kx80JazfwSUkuMlnYAdPa",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "a2jRM6Y5iUjC0LDFDSEzr",
+            "sourceNodeName" : "json_builder_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 6,
+        "errorStatement" : "",
+        "previousInputHash" : "[{\"name\":\"User_id\",\"type\":\"string\"},{\"name\":\"Flight_id\",\"type\":\"string\"},{\"name\":\"Source\",\"type\":\"string\"},{\"name\":\"Destination\",\"type\":\"string\"},{\"name\":\"Passengers\",\"type\":\"array\"},{\"name\":\"Journey_date\",\"type\":\"string\"},{\"name\":\"Name\",\"type\":\"string\"},{\"name\":\"Age\",\"type\":\"string\"}]"
+      },
+      "type" : "JsonTransformerNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 346.15384615384613,
+        "y" : 851.2820512820513
+      },
+      "selected" : false
+    },
+    {
+      "id" : "nRmeQcXs3-lxlL80Ryc7X",
+      "data" : {
+        "name" : "Json Extract",
+        "note" : "",
+        "type" : "JsonExtract",
+        "error" : false,
+        "label" : "json_extract_3",
+        "nodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+        "createdAt" : "2026-03-20T08:56:44.006Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Flight_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "_bU720QP7MRSqxbigz3II",
+                "category" : "Flight_id",
+                "jsonQuery" : "flight_id",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Source",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+                "category" : "Source",
+                "jsonQuery" : "source",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Destination",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "541I57dySy2CBVVVpRwHZ",
+                "category" : "Destination",
+                "jsonQuery" : "destination",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Passengers",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+                "category" : "Passengers",
+                "jsonQuery" : "passengers[]",
+                "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+                "sourceNodeName" : "transform_1"
+              },
+              {
+                "name" : "Journey_date",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+                "category" : "Journey_date",
+                "jsonQuery" : "journey_date",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Name",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+                "category" : "Name",
+                "jsonQuery" : "name",
+                "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Age",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+                "category" : "Age",
+                "jsonQuery" : "age",
+                "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "RequestBuild",
+                "type" : "object",
+                "fieldId" : "kx80JazfwSUkuMlnYAdPa",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "a2jRM6Y5iUjC0LDFDSEzr",
+                "sourceNodeName" : "json_builder_1"
+              }
+            ],
+            "source" : {
+              "id" : "a2jRM6Y5iUjC0LDFDSEzr",
+              "name" : "json_builder_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "jsonExtractConfig" : [
+            {
+              "value" : "",
+              "column" : "RequestBuild",
+              "schema" : { },
+              "fieldId" : "vtF6PqRZdbJPrXMc_LWPX",
+              "category" : "",
+              "dataType" : "array",
+              "jsonQuery" : "pricing[]",
+              "outputColumn" : "Pricing",
+              "columnFieldId" : "kx80JazfwSUkuMlnYAdPa"
+            },
+            {
+              "value" : "",
+              "column" : "RequestBuild",
+              "schema" : { },
+              "fieldId" : "_bU720QP7MRSqxbigz3II",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "flight_id",
+              "outputColumn" : "Flight_id",
+              "columnFieldId" : "kx80JazfwSUkuMlnYAdPa"
+            },
+            {
+              "value" : "",
+              "column" : "RequestBuild",
+              "schema" : { },
+              "fieldId" : "JRPp7s4QxR6ClY-cyqjDl",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "currency",
+              "outputColumn" : "Currency",
+              "columnFieldId" : "kx80JazfwSUkuMlnYAdPa"
+            },
+            {
+              "value" : "",
+              "column" : "RequestBuild",
+              "schema" : { },
+              "fieldId" : "XR57dTDymVh6Dzjewq8xg",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "priceType",
+              "outputColumn" : "PriceType",
+              "columnFieldId" : "kx80JazfwSUkuMlnYAdPa"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Source",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+            "category" : "Source",
+            "jsonQuery" : "source",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Destination",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "541I57dySy2CBVVVpRwHZ",
+            "category" : "Destination",
+            "jsonQuery" : "destination",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Passengers",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+            "category" : "Passengers",
+            "jsonQuery" : "passengers[]",
+            "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+            "sourceNodeName" : "transform_1"
+          },
+          {
+            "name" : "Journey_date",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+            "category" : "Journey_date",
+            "jsonQuery" : "journey_date",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Name",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+            "category" : "Name",
+            "jsonQuery" : "name",
+            "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Age",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+            "category" : "Age",
+            "jsonQuery" : "age",
+            "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "RequestBuild",
+            "type" : "object",
+            "fieldId" : "kx80JazfwSUkuMlnYAdPa",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "a2jRM6Y5iUjC0LDFDSEzr",
+            "sourceNodeName" : "json_builder_1"
+          },
+          {
+            "name" : "Pricing",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "vtF6PqRZdbJPrXMc_LWPX",
+            "category" : "Pricing",
+            "jsonQuery" : "pricing[]",
+            "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+            "sourceNodeName" : "json_extract_3"
+          },
+          {
+            "name" : "Flight_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "_bU720QP7MRSqxbigz3II",
+            "category" : "Flight_id",
+            "jsonQuery" : "flight_id",
+            "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+            "sourceNodeName" : "json_extract_3"
+          },
+          {
+            "name" : "Currency",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "JRPp7s4QxR6ClY-cyqjDl",
+            "category" : "Currency",
+            "jsonQuery" : "currency",
+            "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+            "sourceNodeName" : "json_extract_3"
+          },
+          {
+            "name" : "PriceType",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "XR57dTDymVh6Dzjewq8xg",
+            "category" : "PriceType",
+            "jsonQuery" : "priceType",
+            "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+            "sourceNodeName" : "json_extract_3"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 7,
+        "errorStatement" : ""
+      },
+      "type" : "JsonExtract",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 136
+      },
+      "position" : {
+        "x" : 365.3846153846155,
+        "y" : 600
+      },
+      "selected" : false
+    },
+    {
+      "id" : "kyGg7Kg4bOjKgkGP-j2Uf",
+      "data" : {
+        "name" : "Transform",
+        "note" : "",
+        "type" : "TransformNode",
+        "error" : false,
+        "label" : "transform_2",
+        "nodeId" : "kyGg7Kg4bOjKgkGP-j2Uf",
+        "createdAt" : "2026-03-20T08:58:35.555Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Source",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+                "category" : "Source",
+                "jsonQuery" : "source",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Destination",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "541I57dySy2CBVVVpRwHZ",
+                "category" : "Destination",
+                "jsonQuery" : "destination",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Passengers",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+                "category" : "Passengers",
+                "jsonQuery" : "passengers[]",
+                "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+                "sourceNodeName" : "transform_1"
+              },
+              {
+                "name" : "Journey_date",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+                "category" : "Journey_date",
+                "jsonQuery" : "journey_date",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Name",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+                "category" : "Name",
+                "jsonQuery" : "name",
+                "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Age",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+                "category" : "Age",
+                "jsonQuery" : "age",
+                "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "RequestBuild",
+                "type" : "object",
+                "fieldId" : "kx80JazfwSUkuMlnYAdPa",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "a2jRM6Y5iUjC0LDFDSEzr",
+                "sourceNodeName" : "json_builder_1"
+              },
+              {
+                "name" : "Pricing",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "vtF6PqRZdbJPrXMc_LWPX",
+                "category" : "Pricing",
+                "jsonQuery" : "pricing[]",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "Flight_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "_bU720QP7MRSqxbigz3II",
+                "category" : "Flight_id",
+                "jsonQuery" : "flight_id",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "Currency",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "JRPp7s4QxR6ClY-cyqjDl",
+                "category" : "Currency",
+                "jsonQuery" : "currency",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "PriceType",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "XR57dTDymVh6Dzjewq8xg",
+                "category" : "PriceType",
+                "jsonQuery" : "priceType",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              }
+            ],
+            "source" : {
+              "id" : "nRmeQcXs3-lxlL80Ryc7X",
+              "name" : "json_extract_3",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "transformationOperations" : [
+            {
+              "id" : "29U4-7KJni0mX8n6md4nC",
+              "value" : "array",
+              "column" : "Pricing",
+              "fieldId" : "vtF6PqRZdbJPrXMc_LWPX",
+              "operation" : "Explode"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Source",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+            "category" : "Source",
+            "jsonQuery" : "source",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Destination",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "541I57dySy2CBVVVpRwHZ",
+            "category" : "Destination",
+            "jsonQuery" : "destination",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Passengers",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+            "category" : "Passengers",
+            "jsonQuery" : "passengers[]",
+            "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+            "sourceNodeName" : "transform_1"
+          },
+          {
+            "name" : "Journey_date",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+            "category" : "Journey_date",
+            "jsonQuery" : "journey_date",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Name",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+            "category" : "Name",
+            "jsonQuery" : "name",
+            "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Age",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+            "category" : "Age",
+            "jsonQuery" : "age",
+            "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "RequestBuild",
+            "type" : "object",
+            "fieldId" : "kx80JazfwSUkuMlnYAdPa",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "a2jRM6Y5iUjC0LDFDSEzr",
+            "sourceNodeName" : "json_builder_1"
+          },
+          {
+            "name" : "Pricing",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "vtF6PqRZdbJPrXMc_LWPX",
+            "category" : "Pricing",
+            "jsonQuery" : "pricing[]",
+            "sourceNodeId" : "kyGg7Kg4bOjKgkGP-j2Uf",
+            "sourceNodeName" : "transform_2"
+          },
+          {
+            "name" : "Flight_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "_bU720QP7MRSqxbigz3II",
+            "category" : "Flight_id",
+            "jsonQuery" : "flight_id",
+            "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+            "sourceNodeName" : "json_extract_3"
+          },
+          {
+            "name" : "Currency",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "JRPp7s4QxR6ClY-cyqjDl",
+            "category" : "Currency",
+            "jsonQuery" : "currency",
+            "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+            "sourceNodeName" : "json_extract_3"
+          },
+          {
+            "name" : "PriceType",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "XR57dTDymVh6Dzjewq8xg",
+            "category" : "PriceType",
+            "jsonQuery" : "priceType",
+            "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+            "sourceNodeName" : "json_extract_3"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 8,
+        "errorStatement" : ""
+      },
+      "type" : "TransformNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 365.3846153846154,
+        "y" : 434.61538461538464
+      },
+      "selected" : false
+    },
+    {
+      "id" : "qoCjwDd4D3QzZ5QSarUqE",
+      "data" : {
+        "name" : "Json Extract",
+        "note" : "",
+        "type" : "JsonExtract",
+        "error" : false,
+        "label" : "json_extract_4",
+        "nodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+        "createdAt" : "2026-03-20T08:58:53.188Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Source",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+                "category" : "Source",
+                "jsonQuery" : "source",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Destination",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "541I57dySy2CBVVVpRwHZ",
+                "category" : "Destination",
+                "jsonQuery" : "destination",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Passengers",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+                "category" : "Passengers",
+                "jsonQuery" : "passengers[]",
+                "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+                "sourceNodeName" : "transform_1"
+              },
+              {
+                "name" : "Journey_date",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+                "category" : "Journey_date",
+                "jsonQuery" : "journey_date",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Name",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+                "category" : "Name",
+                "jsonQuery" : "name",
+                "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Age",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+                "category" : "Age",
+                "jsonQuery" : "age",
+                "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "RequestBuild",
+                "type" : "object",
+                "fieldId" : "kx80JazfwSUkuMlnYAdPa",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "a2jRM6Y5iUjC0LDFDSEzr",
+                "sourceNodeName" : "json_builder_1"
+              },
+              {
+                "name" : "Pricing",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "vtF6PqRZdbJPrXMc_LWPX",
+                "category" : "Pricing",
+                "jsonQuery" : "pricing[]",
+                "sourceNodeId" : "kyGg7Kg4bOjKgkGP-j2Uf",
+                "sourceNodeName" : "transform_2"
+              },
+              {
+                "name" : "Flight_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "_bU720QP7MRSqxbigz3II",
+                "category" : "Flight_id",
+                "jsonQuery" : "flight_id",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "Currency",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "JRPp7s4QxR6ClY-cyqjDl",
+                "category" : "Currency",
+                "jsonQuery" : "currency",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "PriceType",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "XR57dTDymVh6Dzjewq8xg",
+                "category" : "PriceType",
+                "jsonQuery" : "priceType",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              }
+            ],
+            "source" : {
+              "id" : "kyGg7Kg4bOjKgkGP-j2Uf",
+              "name" : "transform_2",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "jsonExtractConfig" : [
+            {
+              "value" : "",
+              "column" : "Pricing",
+              "schema" : { },
+              "fieldId" : "m44pjsVRmn99KMllEPghM",
+              "category" : "",
+              "dataType" : "integer",
+              "jsonQuery" : "basePrice",
+              "outputColumn" : "BasePrice",
+              "columnFieldId" : "vtF6PqRZdbJPrXMc_LWPX"
+            },
+            {
+              "value" : "",
+              "column" : "Pricing",
+              "schema" : { },
+              "fieldId" : "0Asbia649cj6jKmp7djfX",
+              "category" : "",
+              "dataType" : "float",
+              "jsonQuery" : "demandFactor",
+              "outputColumn" : "DemandFactor",
+              "columnFieldId" : "vtF6PqRZdbJPrXMc_LWPX"
+            },
+            {
+              "value" : "",
+              "column" : "Pricing",
+              "schema" : { },
+              "fieldId" : "rbDChek3tBqGBf2u_dNsa",
+              "category" : "",
+              "dataType" : "integer",
+              "jsonQuery" : "tax",
+              "outputColumn" : "Tax",
+              "columnFieldId" : "vtF6PqRZdbJPrXMc_LWPX"
+            },
+            {
+              "value" : "",
+              "column" : "Pricing",
+              "schema" : { },
+              "fieldId" : "EEhtAw16kvp4dTVLIR6N7",
+              "category" : "",
+              "dataType" : "integer",
+              "jsonQuery" : "dynamicPrice",
+              "outputColumn" : "DynamicPrice",
+              "columnFieldId" : "vtF6PqRZdbJPrXMc_LWPX"
+            },
+            {
+              "value" : "",
+              "column" : "Pricing",
+              "schema" : { },
+              "fieldId" : "hdvtEyzdDIPeXxPt6V9MH",
+              "category" : "",
+              "dataType" : "integer",
+              "jsonQuery" : "finalPrice",
+              "outputColumn" : "FinalPrice",
+              "columnFieldId" : "vtF6PqRZdbJPrXMc_LWPX"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Source",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+            "category" : "Source",
+            "jsonQuery" : "source",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Destination",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "541I57dySy2CBVVVpRwHZ",
+            "category" : "Destination",
+            "jsonQuery" : "destination",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Passengers",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+            "category" : "Passengers",
+            "jsonQuery" : "passengers[]",
+            "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+            "sourceNodeName" : "transform_1"
+          },
+          {
+            "name" : "Journey_date",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+            "category" : "Journey_date",
+            "jsonQuery" : "journey_date",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Name",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+            "category" : "Name",
+            "jsonQuery" : "name",
+            "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Age",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+            "category" : "Age",
+            "jsonQuery" : "age",
+            "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "RequestBuild",
+            "type" : "object",
+            "fieldId" : "kx80JazfwSUkuMlnYAdPa",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "a2jRM6Y5iUjC0LDFDSEzr",
+            "sourceNodeName" : "json_builder_1"
+          },
+          {
+            "name" : "Pricing",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "vtF6PqRZdbJPrXMc_LWPX",
+            "category" : "Pricing",
+            "jsonQuery" : "pricing[]",
+            "sourceNodeId" : "kyGg7Kg4bOjKgkGP-j2Uf",
+            "sourceNodeName" : "transform_2"
+          },
+          {
+            "name" : "Flight_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "_bU720QP7MRSqxbigz3II",
+            "category" : "Flight_id",
+            "jsonQuery" : "flight_id",
+            "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+            "sourceNodeName" : "json_extract_3"
+          },
+          {
+            "name" : "Currency",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "JRPp7s4QxR6ClY-cyqjDl",
+            "category" : "Currency",
+            "jsonQuery" : "currency",
+            "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+            "sourceNodeName" : "json_extract_3"
+          },
+          {
+            "name" : "PriceType",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "XR57dTDymVh6Dzjewq8xg",
+            "category" : "PriceType",
+            "jsonQuery" : "priceType",
+            "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+            "sourceNodeName" : "json_extract_3"
+          },
+          {
+            "name" : "BasePrice",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "m44pjsVRmn99KMllEPghM",
+            "category" : "BasePrice",
+            "jsonQuery" : "basePrice",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          },
+          {
+            "name" : "DemandFactor",
+            "type" : "float",
+            "schema" : { },
+            "fieldId" : "0Asbia649cj6jKmp7djfX",
+            "category" : "DemandFactor",
+            "jsonQuery" : "demandFactor",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          },
+          {
+            "name" : "Tax",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "rbDChek3tBqGBf2u_dNsa",
+            "category" : "Tax",
+            "jsonQuery" : "tax",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          },
+          {
+            "name" : "DynamicPrice",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "EEhtAw16kvp4dTVLIR6N7",
+            "category" : "DynamicPrice",
+            "jsonQuery" : "dynamicPrice",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          },
+          {
+            "name" : "FinalPrice",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "hdvtEyzdDIPeXxPt6V9MH",
+            "category" : "FinalPrice",
+            "jsonQuery" : "finalPrice",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 9,
+        "errorStatement" : ""
+      },
+      "type" : "JsonExtract",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 136
+      },
+      "position" : {
+        "x" : 352.56410256410254,
+        "y" : 233.33333333333337
+      },
+      "selected" : false
+    },
+    {
+      "id" : "Uw8JT-El9aqv2FGZapqzX",
+      "data" : {
+        "name" : "Aggregate",
+        "note" : "",
+        "type" : "AggregateNode",
+        "error" : false,
+        "label" : "aggregate_1",
+        "nodeId" : "Uw8JT-El9aqv2FGZapqzX",
+        "createdAt" : "2026-03-20T09:01:46.711Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Source",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+                "category" : "Source",
+                "jsonQuery" : "source",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Destination",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "541I57dySy2CBVVVpRwHZ",
+                "category" : "Destination",
+                "jsonQuery" : "destination",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Passengers",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+                "category" : "Passengers",
+                "jsonQuery" : "passengers[]",
+                "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+                "sourceNodeName" : "transform_1"
+              },
+              {
+                "name" : "Journey_date",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+                "category" : "Journey_date",
+                "jsonQuery" : "journey_date",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Name",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+                "category" : "Name",
+                "jsonQuery" : "name",
+                "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Age",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+                "category" : "Age",
+                "jsonQuery" : "age",
+                "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "RequestBuild",
+                "type" : "object",
+                "fieldId" : "kx80JazfwSUkuMlnYAdPa",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "a2jRM6Y5iUjC0LDFDSEzr",
+                "sourceNodeName" : "json_builder_1"
+              },
+              {
+                "name" : "Pricing",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "vtF6PqRZdbJPrXMc_LWPX",
+                "category" : "Pricing",
+                "jsonQuery" : "pricing[]",
+                "sourceNodeId" : "kyGg7Kg4bOjKgkGP-j2Uf",
+                "sourceNodeName" : "transform_2"
+              },
+              {
+                "name" : "Flight_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "_bU720QP7MRSqxbigz3II",
+                "category" : "Flight_id",
+                "jsonQuery" : "flight_id",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "Currency",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "JRPp7s4QxR6ClY-cyqjDl",
+                "category" : "Currency",
+                "jsonQuery" : "currency",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "PriceType",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "XR57dTDymVh6Dzjewq8xg",
+                "category" : "PriceType",
+                "jsonQuery" : "priceType",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "BasePrice",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "m44pjsVRmn99KMllEPghM",
+                "category" : "BasePrice",
+                "jsonQuery" : "basePrice",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "DemandFactor",
+                "type" : "float",
+                "schema" : { },
+                "fieldId" : "0Asbia649cj6jKmp7djfX",
+                "category" : "DemandFactor",
+                "jsonQuery" : "demandFactor",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "Tax",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "rbDChek3tBqGBf2u_dNsa",
+                "category" : "Tax",
+                "jsonQuery" : "tax",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "DynamicPrice",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "EEhtAw16kvp4dTVLIR6N7",
+                "category" : "DynamicPrice",
+                "jsonQuery" : "dynamicPrice",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "FinalPrice",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "hdvtEyzdDIPeXxPt6V9MH",
+                "category" : "FinalPrice",
+                "jsonQuery" : "finalPrice",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              }
+            ],
+            "source" : {
+              "id" : "qoCjwDd4D3QzZ5QSarUqE",
+              "name" : "json_extract_4",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "groupBy" : "",
+          "groupByById" : [ ],
+          "aggregateOperations" : [
+            {
+              "id" : "ffoxVEd0bDIahhv6eFvhw",
+              "alias" : "TotalPassengers",
+              "column" : "Passengers",
+              "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+              "operation" : "Count"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "TotalPassengers",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "ffoxVEd0bDIahhv6eFvhw",
+            "category" : "Passengers",
+            "sourceNodeId" : "Uw8JT-El9aqv2FGZapqzX",
+            "sourceNodeName" : "aggregate_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 10,
+        "errorStatement" : ""
+      },
+      "type" : "AggregateNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 110
+      },
+      "position" : {
+        "x" : 339.7435897435897,
+        "y" : 50
+      },
+      "selected" : false
+    },
+    {
+      "id" : "IQz_zdYEz8R4pSF483ltR",
+      "data" : {
+        "name" : "Join",
+        "note" : "",
+        "type" : "JoinNode",
+        "error" : false,
+        "label" : "join_1",
+        "nodeId" : "IQz_zdYEz8R4pSF483ltR",
+        "createdAt" : "2026-03-20T09:03:05.723Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "TotalPassengers",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "ffoxVEd0bDIahhv6eFvhw",
+                "category" : "Passengers",
+                "sourceNodeId" : "Uw8JT-El9aqv2FGZapqzX",
+                "sourceNodeName" : "aggregate_1"
+              }
+            ],
+            "source" : {
+              "id" : "Uw8JT-El9aqv2FGZapqzX",
+              "name" : "aggregate_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          },
+          {
+            "data" : [
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Source",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+                "category" : "Source",
+                "jsonQuery" : "source",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Destination",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "541I57dySy2CBVVVpRwHZ",
+                "category" : "Destination",
+                "jsonQuery" : "destination",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Passengers",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+                "category" : "Passengers",
+                "jsonQuery" : "passengers[]",
+                "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+                "sourceNodeName" : "transform_1"
+              },
+              {
+                "name" : "Journey_date",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+                "category" : "Journey_date",
+                "jsonQuery" : "journey_date",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Name",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+                "category" : "Name",
+                "jsonQuery" : "name",
+                "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Age",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+                "category" : "Age",
+                "jsonQuery" : "age",
+                "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "RequestBuild",
+                "type" : "object",
+                "fieldId" : "kx80JazfwSUkuMlnYAdPa",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "a2jRM6Y5iUjC0LDFDSEzr",
+                "sourceNodeName" : "json_builder_1"
+              },
+              {
+                "name" : "Pricing",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "vtF6PqRZdbJPrXMc_LWPX",
+                "category" : "Pricing",
+                "jsonQuery" : "pricing[]",
+                "sourceNodeId" : "kyGg7Kg4bOjKgkGP-j2Uf",
+                "sourceNodeName" : "transform_2"
+              },
+              {
+                "name" : "Flight_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "_bU720QP7MRSqxbigz3II",
+                "category" : "Flight_id",
+                "jsonQuery" : "flight_id",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "Currency",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "JRPp7s4QxR6ClY-cyqjDl",
+                "category" : "Currency",
+                "jsonQuery" : "currency",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "PriceType",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "XR57dTDymVh6Dzjewq8xg",
+                "category" : "PriceType",
+                "jsonQuery" : "priceType",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "BasePrice",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "m44pjsVRmn99KMllEPghM",
+                "category" : "BasePrice",
+                "jsonQuery" : "basePrice",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "DemandFactor",
+                "type" : "float",
+                "schema" : { },
+                "fieldId" : "0Asbia649cj6jKmp7djfX",
+                "category" : "DemandFactor",
+                "jsonQuery" : "demandFactor",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "Tax",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "rbDChek3tBqGBf2u_dNsa",
+                "category" : "Tax",
+                "jsonQuery" : "tax",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "DynamicPrice",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "EEhtAw16kvp4dTVLIR6N7",
+                "category" : "DynamicPrice",
+                "jsonQuery" : "dynamicPrice",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "FinalPrice",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "hdvtEyzdDIPeXxPt6V9MH",
+                "category" : "FinalPrice",
+                "jsonQuery" : "finalPrice",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              }
+            ],
+            "source" : {
+              "id" : "qoCjwDd4D3QzZ5QSarUqE",
+              "name" : "json_extract_4",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "joinQuery" : {
+            "from" : "aggregate_1",
+            "joins" : [ ],
+            "select" : [
+              "aggregate_1.TotalPassengers",
+              "json_extract_4.User_id",
+              "json_extract_4.Source",
+              "json_extract_4.Destination",
+              "json_extract_4.Passengers",
+              "json_extract_4.Journey_date",
+              "json_extract_4.Name",
+              "json_extract_4.Age",
+              "json_extract_4.RequestBuild",
+              "json_extract_4.Pricing",
+              "json_extract_4.Flight_id",
+              "json_extract_4.Currency",
+              "json_extract_4.PriceType",
+              "json_extract_4.BasePrice",
+              "json_extract_4.DemandFactor",
+              "json_extract_4.Tax",
+              "json_extract_4.DynamicPrice",
+              "json_extract_4.FinalPrice"
+            ],
+            "condition" : ""
+          },
+          "sourceMaps" : {
+            "Uw8JT-El9aqv2FGZapqzX" : "aggregate_1",
+            "qoCjwDd4D3QzZ5QSarUqE" : "json_extract_4"
+          },
+          "removedColumns" : { },
+          "selectedSource" : [
+            "aggregate_1",
+            "json_extract_4"
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "TotalPassengers",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "ffoxVEd0bDIahhv6eFvhw",
+            "category" : "Passengers",
+            "sourceNodeId" : "Uw8JT-El9aqv2FGZapqzX",
+            "sourceNodeName" : "aggregate_1"
+          },
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Source",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+            "category" : "Source",
+            "jsonQuery" : "source",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Destination",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "541I57dySy2CBVVVpRwHZ",
+            "category" : "Destination",
+            "jsonQuery" : "destination",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Passengers",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+            "category" : "Passengers",
+            "jsonQuery" : "passengers[]",
+            "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+            "sourceNodeName" : "transform_1"
+          },
+          {
+            "name" : "Journey_date",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+            "category" : "Journey_date",
+            "jsonQuery" : "journey_date",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Name",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+            "category" : "Name",
+            "jsonQuery" : "name",
+            "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Age",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+            "category" : "Age",
+            "jsonQuery" : "age",
+            "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "RequestBuild",
+            "type" : "object",
+            "fieldId" : "kx80JazfwSUkuMlnYAdPa",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "a2jRM6Y5iUjC0LDFDSEzr",
+            "sourceNodeName" : "json_builder_1"
+          },
+          {
+            "name" : "Pricing",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "vtF6PqRZdbJPrXMc_LWPX",
+            "category" : "Pricing",
+            "jsonQuery" : "pricing[]",
+            "sourceNodeId" : "kyGg7Kg4bOjKgkGP-j2Uf",
+            "sourceNodeName" : "transform_2"
+          },
+          {
+            "name" : "Flight_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "_bU720QP7MRSqxbigz3II",
+            "category" : "Flight_id",
+            "jsonQuery" : "flight_id",
+            "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+            "sourceNodeName" : "json_extract_3"
+          },
+          {
+            "name" : "Currency",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "JRPp7s4QxR6ClY-cyqjDl",
+            "category" : "Currency",
+            "jsonQuery" : "currency",
+            "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+            "sourceNodeName" : "json_extract_3"
+          },
+          {
+            "name" : "PriceType",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "XR57dTDymVh6Dzjewq8xg",
+            "category" : "PriceType",
+            "jsonQuery" : "priceType",
+            "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+            "sourceNodeName" : "json_extract_3"
+          },
+          {
+            "name" : "BasePrice",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "m44pjsVRmn99KMllEPghM",
+            "category" : "BasePrice",
+            "jsonQuery" : "basePrice",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          },
+          {
+            "name" : "DemandFactor",
+            "type" : "float",
+            "schema" : { },
+            "fieldId" : "0Asbia649cj6jKmp7djfX",
+            "category" : "DemandFactor",
+            "jsonQuery" : "demandFactor",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          },
+          {
+            "name" : "Tax",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "rbDChek3tBqGBf2u_dNsa",
+            "category" : "Tax",
+            "jsonQuery" : "tax",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          },
+          {
+            "name" : "DynamicPrice",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "EEhtAw16kvp4dTVLIR6N7",
+            "category" : "DynamicPrice",
+            "jsonQuery" : "dynamicPrice",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          },
+          {
+            "name" : "FinalPrice",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "hdvtEyzdDIPeXxPt6V9MH",
+            "category" : "FinalPrice",
+            "jsonQuery" : "finalPrice",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 11,
+        "errorStatement" : "At least two data sources must be selected for a join operation."
+      },
+      "type" : "JoinNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 607.6923076923076,
+        "y" : 142.30769230769232
+      },
+      "selected" : true
+    },
+    {
+      "id" : "CjhFz_xHNVnSbenX_2gE3",
+      "data" : {
+        "name" : "Transform",
+        "note" : "",
+        "type" : "TransformNode",
+        "error" : false,
+        "label" : "transform_3",
+        "nodeId" : "CjhFz_xHNVnSbenX_2gE3",
+        "createdAt" : "2026-03-20T09:03:28.926Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "TotalPassengers",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "ffoxVEd0bDIahhv6eFvhw",
+                "category" : "Passengers",
+                "sourceNodeId" : "Uw8JT-El9aqv2FGZapqzX",
+                "sourceNodeName" : "aggregate_1"
+              },
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Source",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+                "category" : "Source",
+                "jsonQuery" : "source",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Destination",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "541I57dySy2CBVVVpRwHZ",
+                "category" : "Destination",
+                "jsonQuery" : "destination",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Passengers",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+                "category" : "Passengers",
+                "jsonQuery" : "passengers[]",
+                "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+                "sourceNodeName" : "transform_1"
+              },
+              {
+                "name" : "Journey_date",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+                "category" : "Journey_date",
+                "jsonQuery" : "journey_date",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Name",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+                "category" : "Name",
+                "jsonQuery" : "name",
+                "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Age",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+                "category" : "Age",
+                "jsonQuery" : "age",
+                "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "RequestBuild",
+                "type" : "object",
+                "fieldId" : "kx80JazfwSUkuMlnYAdPa",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "a2jRM6Y5iUjC0LDFDSEzr",
+                "sourceNodeName" : "json_builder_1"
+              },
+              {
+                "name" : "Pricing",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "vtF6PqRZdbJPrXMc_LWPX",
+                "category" : "Pricing",
+                "jsonQuery" : "pricing[]",
+                "sourceNodeId" : "kyGg7Kg4bOjKgkGP-j2Uf",
+                "sourceNodeName" : "transform_2"
+              },
+              {
+                "name" : "Flight_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "_bU720QP7MRSqxbigz3II",
+                "category" : "Flight_id",
+                "jsonQuery" : "flight_id",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "Currency",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "JRPp7s4QxR6ClY-cyqjDl",
+                "category" : "Currency",
+                "jsonQuery" : "currency",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "PriceType",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "XR57dTDymVh6Dzjewq8xg",
+                "category" : "PriceType",
+                "jsonQuery" : "priceType",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "BasePrice",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "m44pjsVRmn99KMllEPghM",
+                "category" : "BasePrice",
+                "jsonQuery" : "basePrice",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "DemandFactor",
+                "type" : "float",
+                "schema" : { },
+                "fieldId" : "0Asbia649cj6jKmp7djfX",
+                "category" : "DemandFactor",
+                "jsonQuery" : "demandFactor",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "Tax",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "rbDChek3tBqGBf2u_dNsa",
+                "category" : "Tax",
+                "jsonQuery" : "tax",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "DynamicPrice",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "EEhtAw16kvp4dTVLIR6N7",
+                "category" : "DynamicPrice",
+                "jsonQuery" : "dynamicPrice",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "FinalPrice",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "hdvtEyzdDIPeXxPt6V9MH",
+                "category" : "FinalPrice",
+                "jsonQuery" : "finalPrice",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              }
+            ],
+            "source" : {
+              "id" : "IQz_zdYEz8R4pSF483ltR",
+              "name" : "join_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "transformationOperations" : [
+            {
+              "id" : "7yd-3qv-3Hz1DNay2U37t",
+              "value" : "{{DemandFactor}}",
+              "column" : "BasePrice",
+              "fieldId" : "m44pjsVRmn99KMllEPghM",
+              "operation" : "Multiply",
+              "valueFieldId" : "0Asbia649cj6jKmp7djfX"
+            },
+            {
+              "id" : "owU3DEeFGUMjR98bGhc3t",
+              "value" : "{{TotalPassengers}}",
+              "column" : "DynamicPrice",
+              "fieldId" : "EEhtAw16kvp4dTVLIR6N7",
+              "operation" : "Multiply",
+              "valueFieldId" : "ffoxVEd0bDIahhv6eFvhw"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "TotalPassengers",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "ffoxVEd0bDIahhv6eFvhw",
+            "category" : "Passengers",
+            "sourceNodeId" : "Uw8JT-El9aqv2FGZapqzX",
+            "sourceNodeName" : "aggregate_1"
+          },
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Source",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+            "category" : "Source",
+            "jsonQuery" : "source",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Destination",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "541I57dySy2CBVVVpRwHZ",
+            "category" : "Destination",
+            "jsonQuery" : "destination",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Passengers",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+            "category" : "Passengers",
+            "jsonQuery" : "passengers[]",
+            "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+            "sourceNodeName" : "transform_1"
+          },
+          {
+            "name" : "Journey_date",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+            "category" : "Journey_date",
+            "jsonQuery" : "journey_date",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Name",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+            "category" : "Name",
+            "jsonQuery" : "name",
+            "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Age",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+            "category" : "Age",
+            "jsonQuery" : "age",
+            "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "RequestBuild",
+            "type" : "object",
+            "fieldId" : "kx80JazfwSUkuMlnYAdPa",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "a2jRM6Y5iUjC0LDFDSEzr",
+            "sourceNodeName" : "json_builder_1"
+          },
+          {
+            "name" : "Pricing",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "vtF6PqRZdbJPrXMc_LWPX",
+            "category" : "Pricing",
+            "jsonQuery" : "pricing[]",
+            "sourceNodeId" : "kyGg7Kg4bOjKgkGP-j2Uf",
+            "sourceNodeName" : "transform_2"
+          },
+          {
+            "name" : "Flight_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "_bU720QP7MRSqxbigz3II",
+            "category" : "Flight_id",
+            "jsonQuery" : "flight_id",
+            "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+            "sourceNodeName" : "json_extract_3"
+          },
+          {
+            "name" : "Currency",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "JRPp7s4QxR6ClY-cyqjDl",
+            "category" : "Currency",
+            "jsonQuery" : "currency",
+            "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+            "sourceNodeName" : "json_extract_3"
+          },
+          {
+            "name" : "PriceType",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "XR57dTDymVh6Dzjewq8xg",
+            "category" : "PriceType",
+            "jsonQuery" : "priceType",
+            "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+            "sourceNodeName" : "json_extract_3"
+          },
+          {
+            "name" : "BasePrice",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "m44pjsVRmn99KMllEPghM",
+            "category" : "BasePrice",
+            "jsonQuery" : "basePrice",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          },
+          {
+            "name" : "DemandFactor",
+            "type" : "float",
+            "schema" : { },
+            "fieldId" : "0Asbia649cj6jKmp7djfX",
+            "category" : "DemandFactor",
+            "jsonQuery" : "demandFactor",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          },
+          {
+            "name" : "Tax",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "rbDChek3tBqGBf2u_dNsa",
+            "category" : "Tax",
+            "jsonQuery" : "tax",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          },
+          {
+            "name" : "DynamicPrice",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "EEhtAw16kvp4dTVLIR6N7",
+            "category" : "DynamicPrice",
+            "jsonQuery" : "dynamicPrice",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          },
+          {
+            "name" : "FinalPrice",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "hdvtEyzdDIPeXxPt6V9MH",
+            "category" : "FinalPrice",
+            "jsonQuery" : "finalPrice",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 12,
+        "errorStatement" : ""
+      },
+      "type" : "TransformNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 616.6666666666667,
+        "y" : 328.2051282051283
+      },
+      "selected" : false
+    },
+    {
+      "id" : "l7hymLWh7xC1-m5G5BHzq",
+      "data" : {
+        "name" : "Transform",
+        "note" : "",
+        "type" : "TransformNode",
+        "error" : false,
+        "label" : "transform_4",
+        "nodeId" : "l7hymLWh7xC1-m5G5BHzq",
+        "createdAt" : "2026-03-20T09:06:05.991Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "TotalPassengers",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "ffoxVEd0bDIahhv6eFvhw",
+                "category" : "Passengers",
+                "sourceNodeId" : "Uw8JT-El9aqv2FGZapqzX",
+                "sourceNodeName" : "aggregate_1"
+              },
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Source",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+                "category" : "Source",
+                "jsonQuery" : "source",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Destination",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "541I57dySy2CBVVVpRwHZ",
+                "category" : "Destination",
+                "jsonQuery" : "destination",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Passengers",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+                "category" : "Passengers",
+                "jsonQuery" : "passengers[]",
+                "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+                "sourceNodeName" : "transform_1"
+              },
+              {
+                "name" : "Journey_date",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+                "category" : "Journey_date",
+                "jsonQuery" : "journey_date",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Name",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+                "category" : "Name",
+                "jsonQuery" : "name",
+                "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Age",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+                "category" : "Age",
+                "jsonQuery" : "age",
+                "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "RequestBuild",
+                "type" : "object",
+                "fieldId" : "kx80JazfwSUkuMlnYAdPa",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "a2jRM6Y5iUjC0LDFDSEzr",
+                "sourceNodeName" : "json_builder_1"
+              },
+              {
+                "name" : "Pricing",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "vtF6PqRZdbJPrXMc_LWPX",
+                "category" : "Pricing",
+                "jsonQuery" : "pricing[]",
+                "sourceNodeId" : "kyGg7Kg4bOjKgkGP-j2Uf",
+                "sourceNodeName" : "transform_2"
+              },
+              {
+                "name" : "Flight_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "_bU720QP7MRSqxbigz3II",
+                "category" : "Flight_id",
+                "jsonQuery" : "flight_id",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "Currency",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "JRPp7s4QxR6ClY-cyqjDl",
+                "category" : "Currency",
+                "jsonQuery" : "currency",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "PriceType",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "XR57dTDymVh6Dzjewq8xg",
+                "category" : "PriceType",
+                "jsonQuery" : "priceType",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "BasePrice",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "m44pjsVRmn99KMllEPghM",
+                "category" : "BasePrice",
+                "jsonQuery" : "basePrice",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "DemandFactor",
+                "type" : "float",
+                "schema" : { },
+                "fieldId" : "0Asbia649cj6jKmp7djfX",
+                "category" : "DemandFactor",
+                "jsonQuery" : "demandFactor",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "Tax",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "rbDChek3tBqGBf2u_dNsa",
+                "category" : "Tax",
+                "jsonQuery" : "tax",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "DynamicPrice",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "EEhtAw16kvp4dTVLIR6N7",
+                "category" : "DynamicPrice",
+                "jsonQuery" : "dynamicPrice",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "FinalPrice",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "hdvtEyzdDIPeXxPt6V9MH",
+                "category" : "FinalPrice",
+                "jsonQuery" : "finalPrice",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              }
+            ],
+            "source" : {
+              "id" : "CjhFz_xHNVnSbenX_2gE3",
+              "name" : "transform_3",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "transformationOperations" : [
+            {
+              "id" : "60i0mjgDVv1ppeZJZJFIU",
+              "value" : "{{Tax}}",
+              "column" : "DynamicPrice",
+              "fieldId" : "EEhtAw16kvp4dTVLIR6N7",
+              "operation" : "Add",
+              "valueFieldId" : "rbDChek3tBqGBf2u_dNsa"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "TotalPassengers",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "ffoxVEd0bDIahhv6eFvhw",
+            "category" : "Passengers",
+            "sourceNodeId" : "Uw8JT-El9aqv2FGZapqzX",
+            "sourceNodeName" : "aggregate_1"
+          },
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Source",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+            "category" : "Source",
+            "jsonQuery" : "source",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Destination",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "541I57dySy2CBVVVpRwHZ",
+            "category" : "Destination",
+            "jsonQuery" : "destination",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Passengers",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+            "category" : "Passengers",
+            "jsonQuery" : "passengers[]",
+            "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+            "sourceNodeName" : "transform_1"
+          },
+          {
+            "name" : "Journey_date",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+            "category" : "Journey_date",
+            "jsonQuery" : "journey_date",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Name",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+            "category" : "Name",
+            "jsonQuery" : "name",
+            "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Age",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+            "category" : "Age",
+            "jsonQuery" : "age",
+            "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "RequestBuild",
+            "type" : "object",
+            "fieldId" : "kx80JazfwSUkuMlnYAdPa",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "a2jRM6Y5iUjC0LDFDSEzr",
+            "sourceNodeName" : "json_builder_1"
+          },
+          {
+            "name" : "Pricing",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "vtF6PqRZdbJPrXMc_LWPX",
+            "category" : "Pricing",
+            "jsonQuery" : "pricing[]",
+            "sourceNodeId" : "kyGg7Kg4bOjKgkGP-j2Uf",
+            "sourceNodeName" : "transform_2"
+          },
+          {
+            "name" : "Flight_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "_bU720QP7MRSqxbigz3II",
+            "category" : "Flight_id",
+            "jsonQuery" : "flight_id",
+            "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+            "sourceNodeName" : "json_extract_3"
+          },
+          {
+            "name" : "Currency",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "JRPp7s4QxR6ClY-cyqjDl",
+            "category" : "Currency",
+            "jsonQuery" : "currency",
+            "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+            "sourceNodeName" : "json_extract_3"
+          },
+          {
+            "name" : "PriceType",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "XR57dTDymVh6Dzjewq8xg",
+            "category" : "PriceType",
+            "jsonQuery" : "priceType",
+            "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+            "sourceNodeName" : "json_extract_3"
+          },
+          {
+            "name" : "BasePrice",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "m44pjsVRmn99KMllEPghM",
+            "category" : "BasePrice",
+            "jsonQuery" : "basePrice",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          },
+          {
+            "name" : "DemandFactor",
+            "type" : "float",
+            "schema" : { },
+            "fieldId" : "0Asbia649cj6jKmp7djfX",
+            "category" : "DemandFactor",
+            "jsonQuery" : "demandFactor",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          },
+          {
+            "name" : "Tax",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "rbDChek3tBqGBf2u_dNsa",
+            "category" : "Tax",
+            "jsonQuery" : "tax",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          },
+          {
+            "name" : "DynamicPrice",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "EEhtAw16kvp4dTVLIR6N7",
+            "category" : "DynamicPrice",
+            "jsonQuery" : "dynamicPrice",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          },
+          {
+            "name" : "FinalPrice",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "hdvtEyzdDIPeXxPt6V9MH",
+            "category" : "FinalPrice",
+            "jsonQuery" : "finalPrice",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 13,
+        "errorStatement" : ""
+      },
+      "type" : "TransformNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 608.9743589743591,
+        "y" : 494.8717948717948
+      },
+      "selected" : false
+    },
+    {
+      "id" : "Bh_zLBoHlTmQ_05T7ETCi",
+      "data" : {
+        "name" : "Aggregate",
+        "note" : "",
+        "type" : "AggregateNode",
+        "error" : false,
+        "label" : "aggregate_2",
+        "nodeId" : "Bh_zLBoHlTmQ_05T7ETCi",
+        "createdAt" : "2026-03-20T09:06:50.525Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "TotalPassengers",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "ffoxVEd0bDIahhv6eFvhw",
+                "category" : "Passengers",
+                "sourceNodeId" : "Uw8JT-El9aqv2FGZapqzX",
+                "sourceNodeName" : "aggregate_1"
+              },
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Source",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+                "category" : "Source",
+                "jsonQuery" : "source",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Destination",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "541I57dySy2CBVVVpRwHZ",
+                "category" : "Destination",
+                "jsonQuery" : "destination",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Passengers",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+                "category" : "Passengers",
+                "jsonQuery" : "passengers[]",
+                "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+                "sourceNodeName" : "transform_1"
+              },
+              {
+                "name" : "Journey_date",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+                "category" : "Journey_date",
+                "jsonQuery" : "journey_date",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Name",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+                "category" : "Name",
+                "jsonQuery" : "name",
+                "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Age",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+                "category" : "Age",
+                "jsonQuery" : "age",
+                "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "RequestBuild",
+                "type" : "object",
+                "fieldId" : "kx80JazfwSUkuMlnYAdPa",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "a2jRM6Y5iUjC0LDFDSEzr",
+                "sourceNodeName" : "json_builder_1"
+              },
+              {
+                "name" : "Pricing",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "vtF6PqRZdbJPrXMc_LWPX",
+                "category" : "Pricing",
+                "jsonQuery" : "pricing[]",
+                "sourceNodeId" : "kyGg7Kg4bOjKgkGP-j2Uf",
+                "sourceNodeName" : "transform_2"
+              },
+              {
+                "name" : "Flight_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "_bU720QP7MRSqxbigz3II",
+                "category" : "Flight_id",
+                "jsonQuery" : "flight_id",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "Currency",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "JRPp7s4QxR6ClY-cyqjDl",
+                "category" : "Currency",
+                "jsonQuery" : "currency",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "PriceType",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "XR57dTDymVh6Dzjewq8xg",
+                "category" : "PriceType",
+                "jsonQuery" : "priceType",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "BasePrice",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "m44pjsVRmn99KMllEPghM",
+                "category" : "BasePrice",
+                "jsonQuery" : "basePrice",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "DemandFactor",
+                "type" : "float",
+                "schema" : { },
+                "fieldId" : "0Asbia649cj6jKmp7djfX",
+                "category" : "DemandFactor",
+                "jsonQuery" : "demandFactor",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "Tax",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "rbDChek3tBqGBf2u_dNsa",
+                "category" : "Tax",
+                "jsonQuery" : "tax",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "DynamicPrice",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "EEhtAw16kvp4dTVLIR6N7",
+                "category" : "DynamicPrice",
+                "jsonQuery" : "dynamicPrice",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "FinalPrice",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "hdvtEyzdDIPeXxPt6V9MH",
+                "category" : "FinalPrice",
+                "jsonQuery" : "finalPrice",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              }
+            ],
+            "source" : {
+              "id" : "l7hymLWh7xC1-m5G5BHzq",
+              "name" : "transform_4",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "groupBy" : "",
+          "groupByById" : [ ],
+          "aggregateOperations" : [
+            {
+              "id" : "zBCxlX5suzPmA9jagxXlz",
+              "alias" : "TotalPassengerCount",
+              "column" : "Passengers",
+              "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+              "operation" : "Count"
+            },
+            {
+              "id" : "tPveZ9yFvC6N_2c3EWLen",
+              "alias" : "TotalFareCalculation",
+              "column" : "DynamicPrice",
+              "fieldId" : "EEhtAw16kvp4dTVLIR6N7",
+              "operation" : "Sum"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "TotalPassengerCount",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "zBCxlX5suzPmA9jagxXlz",
+            "category" : "Passengers",
+            "sourceNodeId" : "Bh_zLBoHlTmQ_05T7ETCi",
+            "sourceNodeName" : "aggregate_2"
+          },
+          {
+            "name" : "TotalFareCalculation",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "tPveZ9yFvC6N_2c3EWLen",
+            "category" : "DynamicPrice",
+            "sourceNodeId" : "Bh_zLBoHlTmQ_05T7ETCi",
+            "sourceNodeName" : "aggregate_2"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 14,
+        "errorStatement" : ""
+      },
+      "type" : "AggregateNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 110
+      },
+      "position" : {
+        "x" : 619.2307692307693,
+        "y" : 683.3333333333334
+      },
+      "selected" : false
+    },
+    {
+      "id" : "bV2mE6nrmJwMG2iRhEh13",
+      "data" : {
+        "name" : "Conditional",
+        "note" : "",
+        "type" : "ConditionalNode",
+        "error" : false,
+        "label" : "conditional_1",
+        "nodeId" : "bV2mE6nrmJwMG2iRhEh13",
+        "createdAt" : "2026-03-20T09:08:07.369Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "TotalPassengerCount",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "zBCxlX5suzPmA9jagxXlz",
+                "category" : "Passengers",
+                "sourceNodeId" : "Bh_zLBoHlTmQ_05T7ETCi",
+                "sourceNodeName" : "aggregate_2"
+              },
+              {
+                "name" : "TotalFareCalculation",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "tPveZ9yFvC6N_2c3EWLen",
+                "category" : "DynamicPrice",
+                "sourceNodeId" : "Bh_zLBoHlTmQ_05T7ETCi",
+                "sourceNodeName" : "aggregate_2"
+              }
+            ],
+            "source" : {
+              "id" : "Bh_zLBoHlTmQ_05T7ETCi",
+              "name" : "aggregate_2",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "mode" : "if-else",
+          "hasElse" : true,
+          "conditions" : [
+            {
+              "id" : "SF8Ppv8K_viZZ1TpN_ZeL",
+              "filters" : [
+                {
+                  "id" : 0,
+                  "type" : "integer",
+                  "logic" : "AND",
+                  "value" : "50000",
+                  "column" : "{{TotalFareCalculation}}",
+                  "fieldId" : "tPveZ9yFvC6N_2c3EWLen",
+                  "groupId" : 0,
+                  "parentId" : null,
+                  "operation" : "{column} > {value}",
+                  "valueFormat" : "fixed",
+                  "valueFieldId" : ""
+                }
+              ],
+              "outputName" : "Check Fare",
+              "filterQuery" : "{{TotalFareCalculation}} > 50000"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "TotalPassengerCount",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "zBCxlX5suzPmA9jagxXlz",
+            "category" : "Passengers",
+            "sourceNodeId" : "Bh_zLBoHlTmQ_05T7ETCi",
+            "sourceNodeName" : "aggregate_2"
+          },
+          {
+            "name" : "TotalFareCalculation",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "tPveZ9yFvC6N_2c3EWLen",
+            "category" : "DynamicPrice",
+            "sourceNodeId" : "Bh_zLBoHlTmQ_05T7ETCi",
+            "sourceNodeName" : "aggregate_2"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 15,
+        "errorStatement" : ""
+      },
+      "type" : "ConditionalNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 867.948717948718,
+        "y" : 547.4358974358976
+      },
+      "selected" : false
+    },
+    {
+      "id" : "HhgRMJoTy37fEs6br_xRJ",
+      "data" : {
+        "name" : "Error",
+        "note" : "",
+        "type" : "ErrorNode",
+        "error" : false,
+        "label" : "error_1",
+        "nodeId" : "HhgRMJoTy37fEs6br_xRJ",
+        "createdAt" : "2026-03-20T09:08:37.227Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "TotalPassengerCount",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "zBCxlX5suzPmA9jagxXlz",
+                "category" : "Passengers",
+                "sourceNodeId" : "Bh_zLBoHlTmQ_05T7ETCi",
+                "sourceNodeName" : "aggregate_2"
+              },
+              {
+                "name" : "TotalFareCalculation",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "tPveZ9yFvC6N_2c3EWLen",
+                "category" : "DynamicPrice",
+                "sourceNodeId" : "Bh_zLBoHlTmQ_05T7ETCi",
+                "sourceNodeName" : "aggregate_2"
+              }
+            ],
+            "source" : {
+              "id" : "bV2mE6nrmJwMG2iRhEh13",
+              "name" : "conditional_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "errorJson" : "{\n    \"error\": \"Fare less than 50000\"\n}",
+          "terminateFlow" : true,
+          "httpStatusCode" : "500",
+          "errorColumnName" : "Rejected"
+        },
+        "outputData" : [
+          {
+            "name" : "TotalPassengerCount",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "zBCxlX5suzPmA9jagxXlz",
+            "category" : "Passengers",
+            "sourceNodeId" : "Bh_zLBoHlTmQ_05T7ETCi",
+            "sourceNodeName" : "aggregate_2"
+          },
+          {
+            "name" : "TotalFareCalculation",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "tPveZ9yFvC6N_2c3EWLen",
+            "category" : "DynamicPrice",
+            "sourceNodeId" : "Bh_zLBoHlTmQ_05T7ETCi",
+            "sourceNodeName" : "aggregate_2"
+          },
+          {
+            "name" : "Rejected",
+            "type" : "object",
+            "value" : "{\n    \"error\": \"Fare less than 50000\"\n}",
+            "fieldId" : "HhgRMJoTy37fEs6br_xRJ_error",
+            "category" : "ErrorOutput",
+            "sourceNodeId" : "HhgRMJoTy37fEs6br_xRJ",
+            "sourceNodeName" : "error_1"
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "value" : "500",
+            "fieldId" : "HhgRMJoTy37fEs6br_xRJ_statusCode",
+            "category" : "ErrorOutput",
+            "sourceNodeId" : "HhgRMJoTy37fEs6br_xRJ",
+            "sourceNodeName" : "error_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 17,
+        "errorStatement" : ""
+      },
+      "type" : "ErrorNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 920.5128205128206,
+        "y" : 753.8461538461539
+      },
+      "selected" : false
+    },
+    {
+      "id" : "ikzeXM4fHH6AhGcc2tQXB",
+      "data" : {
+        "name" : "Join",
+        "note" : "",
+        "type" : "JoinNode",
+        "error" : false,
+        "label" : "join_2",
+        "nodeId" : "ikzeXM4fHH6AhGcc2tQXB",
+        "createdAt" : "2026-03-20T09:09:46.371Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "TotalPassengerCount",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "zBCxlX5suzPmA9jagxXlz",
+                "category" : "Passengers",
+                "sourceNodeId" : "Bh_zLBoHlTmQ_05T7ETCi",
+                "sourceNodeName" : "aggregate_2"
+              },
+              {
+                "name" : "TotalFareCalculation",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "tPveZ9yFvC6N_2c3EWLen",
+                "category" : "DynamicPrice",
+                "sourceNodeId" : "Bh_zLBoHlTmQ_05T7ETCi",
+                "sourceNodeName" : "aggregate_2"
+              }
+            ],
+            "source" : {
+              "id" : "Bh_zLBoHlTmQ_05T7ETCi",
+              "name" : "aggregate_2",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          },
+          {
+            "data" : [
+              {
+                "name" : "TotalPassengers",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "ffoxVEd0bDIahhv6eFvhw",
+                "category" : "Passengers",
+                "sourceNodeId" : "Uw8JT-El9aqv2FGZapqzX",
+                "sourceNodeName" : "aggregate_1"
+              },
+              {
+                "name" : "User_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+                "category" : "User_id",
+                "jsonQuery" : "user_id",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Source",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+                "category" : "Source",
+                "jsonQuery" : "source",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Destination",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "541I57dySy2CBVVVpRwHZ",
+                "category" : "Destination",
+                "jsonQuery" : "destination",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Passengers",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+                "category" : "Passengers",
+                "jsonQuery" : "passengers[]",
+                "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+                "sourceNodeName" : "transform_1"
+              },
+              {
+                "name" : "Journey_date",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+                "category" : "Journey_date",
+                "jsonQuery" : "journey_date",
+                "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "Name",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+                "category" : "Name",
+                "jsonQuery" : "name",
+                "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "Age",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+                "category" : "Age",
+                "jsonQuery" : "age",
+                "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "RequestBuild",
+                "type" : "object",
+                "fieldId" : "kx80JazfwSUkuMlnYAdPa",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "a2jRM6Y5iUjC0LDFDSEzr",
+                "sourceNodeName" : "json_builder_1"
+              },
+              {
+                "name" : "Pricing",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "vtF6PqRZdbJPrXMc_LWPX",
+                "category" : "Pricing",
+                "jsonQuery" : "pricing[]",
+                "sourceNodeId" : "kyGg7Kg4bOjKgkGP-j2Uf",
+                "sourceNodeName" : "transform_2"
+              },
+              {
+                "name" : "Flight_id",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "_bU720QP7MRSqxbigz3II",
+                "category" : "Flight_id",
+                "jsonQuery" : "flight_id",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "Currency",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "JRPp7s4QxR6ClY-cyqjDl",
+                "category" : "Currency",
+                "jsonQuery" : "currency",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "PriceType",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "XR57dTDymVh6Dzjewq8xg",
+                "category" : "PriceType",
+                "jsonQuery" : "priceType",
+                "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+                "sourceNodeName" : "json_extract_3"
+              },
+              {
+                "name" : "BasePrice",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "m44pjsVRmn99KMllEPghM",
+                "category" : "BasePrice",
+                "jsonQuery" : "basePrice",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "DemandFactor",
+                "type" : "float",
+                "schema" : { },
+                "fieldId" : "0Asbia649cj6jKmp7djfX",
+                "category" : "DemandFactor",
+                "jsonQuery" : "demandFactor",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "Tax",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "rbDChek3tBqGBf2u_dNsa",
+                "category" : "Tax",
+                "jsonQuery" : "tax",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "DynamicPrice",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "EEhtAw16kvp4dTVLIR6N7",
+                "category" : "DynamicPrice",
+                "jsonQuery" : "dynamicPrice",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              },
+              {
+                "name" : "FinalPrice",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "hdvtEyzdDIPeXxPt6V9MH",
+                "category" : "FinalPrice",
+                "jsonQuery" : "finalPrice",
+                "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+                "sourceNodeName" : "json_extract_4"
+              }
+            ],
+            "source" : {
+              "id" : "l7hymLWh7xC1-m5G5BHzq",
+              "name" : "transform_4",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "joinQuery" : {
+            "from" : "transform_4",
+            "joins" : [
+              {
+                "on" : [
+                  "transform_4.FinalPrice == aggregate_2.TotalFareCalculation"
+                ],
+                "type" : "FULL OUTER",
+                "table" : "aggregate_2",
+                "leftFieldId" : "hdvtEyzdDIPeXxPt6V9MH",
+                "rightFieldId" : "tPveZ9yFvC6N_2c3EWLen",
+                "leftFieldName" : "transform_4.FinalPrice",
+                "rightFieldName" : "aggregate_2.TotalFareCalculation"
+              }
+            ],
+            "select" : [
+              "transform_4.TotalPassengers",
+              "transform_4.User_id",
+              "transform_4.Source",
+              "transform_4.Destination",
+              "transform_4.Passengers",
+              "transform_4.Journey_date",
+              "transform_4.Name",
+              "transform_4.Age",
+              "transform_4.RequestBuild",
+              "transform_4.Pricing",
+              "transform_4.Flight_id",
+              "transform_4.Currency",
+              "transform_4.PriceType",
+              "transform_4.BasePrice",
+              "transform_4.DemandFactor",
+              "transform_4.Tax",
+              "transform_4.DynamicPrice",
+              "transform_4.FinalPrice",
+              "aggregate_2.TotalPassengerCount",
+              "aggregate_2.TotalFareCalculation"
+            ],
+            "condition" : ""
+          },
+          "sourceMaps" : {
+            "Bh_zLBoHlTmQ_05T7ETCi" : "aggregate_2",
+            "l7hymLWh7xC1-m5G5BHzq" : "transform_4"
+          },
+          "removedColumns" : { },
+          "selectedSource" : [
+            "transform_4",
+            "aggregate_2"
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "TotalPassengerCount",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "zBCxlX5suzPmA9jagxXlz",
+            "category" : "Passengers",
+            "sourceNodeId" : "Bh_zLBoHlTmQ_05T7ETCi",
+            "sourceNodeName" : "aggregate_2"
+          },
+          {
+            "name" : "TotalFareCalculation",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "tPveZ9yFvC6N_2c3EWLen",
+            "category" : "DynamicPrice",
+            "sourceNodeId" : "Bh_zLBoHlTmQ_05T7ETCi",
+            "sourceNodeName" : "aggregate_2"
+          },
+          {
+            "name" : "TotalPassengers",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "ffoxVEd0bDIahhv6eFvhw",
+            "category" : "Passengers",
+            "sourceNodeId" : "Uw8JT-El9aqv2FGZapqzX",
+            "sourceNodeName" : "aggregate_1"
+          },
+          {
+            "name" : "User_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "UBSG74hiqWrm0b8GvJm8Y",
+            "category" : "User_id",
+            "jsonQuery" : "user_id",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Source",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "xgrpaf6X0FrdzmZL_J_dO",
+            "category" : "Source",
+            "jsonQuery" : "source",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Destination",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "541I57dySy2CBVVVpRwHZ",
+            "category" : "Destination",
+            "jsonQuery" : "destination",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Passengers",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "uzZIo4KsoO-p2FOzPCKZO",
+            "category" : "Passengers",
+            "jsonQuery" : "passengers[]",
+            "sourceNodeId" : "E1h1fGz11VU35e-uBPiiP",
+            "sourceNodeName" : "transform_1"
+          },
+          {
+            "name" : "Journey_date",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "QsHpsu1oczvCTRd0LU52U",
+            "category" : "Journey_date",
+            "jsonQuery" : "journey_date",
+            "sourceNodeId" : "CyQykBmeJiXlAlpvIQdJ3",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "Name",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "TVZhivjY6vhcW2dmcjsIj",
+            "category" : "Name",
+            "jsonQuery" : "name",
+            "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "Age",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "dslnsBpddrpfAkAm2qZeX",
+            "category" : "Age",
+            "jsonQuery" : "age",
+            "sourceNodeId" : "knz-T7EUX5yU07A3ETls7",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "RequestBuild",
+            "type" : "object",
+            "fieldId" : "kx80JazfwSUkuMlnYAdPa",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "a2jRM6Y5iUjC0LDFDSEzr",
+            "sourceNodeName" : "json_builder_1"
+          },
+          {
+            "name" : "Pricing",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "vtF6PqRZdbJPrXMc_LWPX",
+            "category" : "Pricing",
+            "jsonQuery" : "pricing[]",
+            "sourceNodeId" : "kyGg7Kg4bOjKgkGP-j2Uf",
+            "sourceNodeName" : "transform_2"
+          },
+          {
+            "name" : "Flight_id",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "_bU720QP7MRSqxbigz3II",
+            "category" : "Flight_id",
+            "jsonQuery" : "flight_id",
+            "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+            "sourceNodeName" : "json_extract_3"
+          },
+          {
+            "name" : "Currency",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "JRPp7s4QxR6ClY-cyqjDl",
+            "category" : "Currency",
+            "jsonQuery" : "currency",
+            "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+            "sourceNodeName" : "json_extract_3"
+          },
+          {
+            "name" : "PriceType",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "XR57dTDymVh6Dzjewq8xg",
+            "category" : "PriceType",
+            "jsonQuery" : "priceType",
+            "sourceNodeId" : "nRmeQcXs3-lxlL80Ryc7X",
+            "sourceNodeName" : "json_extract_3"
+          },
+          {
+            "name" : "BasePrice",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "m44pjsVRmn99KMllEPghM",
+            "category" : "BasePrice",
+            "jsonQuery" : "basePrice",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          },
+          {
+            "name" : "DemandFactor",
+            "type" : "float",
+            "schema" : { },
+            "fieldId" : "0Asbia649cj6jKmp7djfX",
+            "category" : "DemandFactor",
+            "jsonQuery" : "demandFactor",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          },
+          {
+            "name" : "Tax",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "rbDChek3tBqGBf2u_dNsa",
+            "category" : "Tax",
+            "jsonQuery" : "tax",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          },
+          {
+            "name" : "DynamicPrice",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "EEhtAw16kvp4dTVLIR6N7",
+            "category" : "DynamicPrice",
+            "jsonQuery" : "dynamicPrice",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          },
+          {
+            "name" : "FinalPrice",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "hdvtEyzdDIPeXxPt6V9MH",
+            "category" : "FinalPrice",
+            "jsonQuery" : "finalPrice",
+            "sourceNodeId" : "qoCjwDd4D3QzZ5QSarUqE",
+            "sourceNodeName" : "json_extract_4"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 16,
+        "errorStatement" : "At least two data sources must be selected for a join operation."
+      },
+      "type" : "JoinNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 860.2564102564104,
+        "y" : 282.05128205128204
+      },
+      "selected" : false
+    },
+    {
+      "id" : "zeaVONtf-decqWRKkoNHE",
+      "data" : {
+        "name" : "Database Insert",
+        "type" : "DatabaseInsertNode",
+        "error" : false,
+        "label" : "database_insert_1",
+        "nodeId" : "zeaVONtf-decqWRKkoNHE",
+        "createdAt" : "2026-03-20T09:10:40.232Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "TotalPassengerCount",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "zBCxlX5suzPmA9jagxXlz",
+                "category" : "Passengers",
+                "sourceNodeId" : "Bh_zLBoHlTmQ_05T7ETCi",
+                "sourceNodeName" : "aggregate_2"
+              },
+              {
+                "name" : "TotalFareCalculation",
+                "type" : "integer",
+                "schema" : { },
+                "fieldId" : "tPveZ9yFvC6N_2c3EWLen",
+                "category" : "DynamicPrice",
+                "sourceNodeId" : "Bh_zLBoHlTmQ_05T7ETCi",
+                "sourceNodeName" : "aggregate_2"
+              }
+            ],
+            "source" : {
+              "id" : "bV2mE6nrmJwMG2iRhEh13",
+              "name" : "conditional_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "columns" : [ ]
+        },
+        "outputData" : [
+          {
+            "name" : "TotalPassengerCount",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "zBCxlX5suzPmA9jagxXlz",
+            "category" : "Passengers",
+            "sourceNodeId" : "Bh_zLBoHlTmQ_05T7ETCi",
+            "sourceNodeName" : "aggregate_2"
+          },
+          {
+            "name" : "TotalFareCalculation",
+            "type" : "integer",
+            "schema" : { },
+            "fieldId" : "tPveZ9yFvC6N_2c3EWLen",
+            "category" : "DynamicPrice",
+            "sourceNodeId" : "Bh_zLBoHlTmQ_05T7ETCi",
+            "sourceNodeName" : "aggregate_2"
+          },
+          {
+            "name" : "insertedRowCount",
+            "type" : "integer",
+            "fieldId" : "zeaVONtf-decqWRKkoNHE_insertedRowCount",
+            "category" : "DatabaseInsert",
+            "sourceNodeId" : "zeaVONtf-decqWRKkoNHE",
+            "sourceNodeName" : "database_insert_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 18,
+        "errorStatement" : ""
+      },
+      "type" : "DatabaseInsertNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 1107.6923076923076,
+        "y" : 342.3076923076923
+      },
+      "selected" : false
+    }
+  ]
+}

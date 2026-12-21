@@ -1,0 +1,10 @@
+{
+  "name" : "qa_grpc_proto_chk",
+  "host" : "demo.connectrpc.com",
+  "port" : 50051,
+  "protoText" : "syntax = \"proto3\"; package a.b.v1; // <script>alert(1)</script>\nservice One { rpc U (M) returns (M); rpc SS (M) returns (stream M); rpc CS (stream M) returns (M); rpc BI (stream M) returns (stream M); } service Two { rpc Ping (M) returns (M); } message M { string v = 1; }",
+  "securityMode" : "PLAINTEXT",
+  "tlsConfig" : null,
+  "vaultType" : null,
+  "vaultId" : null
+}
