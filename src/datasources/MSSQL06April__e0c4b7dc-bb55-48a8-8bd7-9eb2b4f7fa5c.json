@@ -1,0 +1,15 @@
+{
+  "uuid" : "e0c4b7dc-bb55-48a8-8bd7-9eb2b4f7fa5c",
+  "label" : "MSSQL06April",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "mssql-rds-t3-micro.c4nluiwotxne.us-east-2.rds.amazonaws.com",
+  "port" : 1433,
+  "username" : "MSSQL06April-USERNAME-0cea1562-2af5-4f82-be57-498573b1f77c",
+  "password" : "MSSQL06April-PASSWORD-804e1287-7714-4789-b7b4-26a5f821f9d2",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "MSSQL",
+  "testConnection" : false,
+  "connectionQueryParams" : ""
+}

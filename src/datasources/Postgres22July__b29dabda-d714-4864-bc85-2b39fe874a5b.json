@@ -1,0 +1,13 @@
+{
+  "port" : 5432,
+  "label" : "Postgres22July",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "Postgres22July-PASSWORD-889033a6-520a-4f78-8a59-9cf208fbb661",
+  "username" : "Postgres22July-USERNAME-f2606442-b2af-4c09-ab5c-a359d2ba53df",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "52.66.124.250"
+}

@@ -1,0 +1,14 @@
+{
+  "port" : 5432,
+  "uuid" : "a66cf21d-cf04-4ecd-b5e8-c649f20f7357",
+  "label" : "ggggg1",
+  "vaultId" : "ee53de2c-244f-4dba-8a9b-e833c6ebbb04",
+  "password" : "postgres_password",
+  "username" : "postgres_username",
+  "vaultType" : "VAULT",
+  "isVaultKey" : true,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "env.AJI_POSTGRES_HOST"
+}

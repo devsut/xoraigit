@@ -1,0 +1,15 @@
+{
+  "label" : "MongoDb07April",
+  "description" : "",
+  "isVaultKey" : false,
+  "connectionEndpoint" : "test.83whp.mongodb.net",
+  "port" : 10255,
+  "username" : "MongoDb07April-USERNAME-8713cd55-9f87-4a60-9aac-ed6a9e0e1348",
+  "password" : "MongoDb07April-PASSWORD-95c0960c-9af2-463b-bc55-000f71f11c3a",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "MONGODB",
+  "testConnection" : false,
+  "connectionQueryParams" : "",
+  "cloudInstance" : true
+}
