@@ -1,0 +1,14 @@
+{
+  "port" : 5432,
+  "uuid" : "44a0b24f-bbfb-4a0d-95e5-bad3a80e8947",
+  "label" : "PostgresCustom24July",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "PostgresCustom24July-PASSWORD-24dd547b-6785-4f3a-a02e-f542b144a543",
+  "username" : "PostgresCustom24July-USERNAME-365cb115-4b39-4897-bab6-57d927b4509f",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : true,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "52.66.124.250"
+}

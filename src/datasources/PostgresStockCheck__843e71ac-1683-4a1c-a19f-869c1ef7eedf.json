@@ -1,0 +1,13 @@
+{
+  "port" : 5432,
+  "label" : "PostgresStockCheck",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "PostgresStockCheck-PASSWORD-9d027505-270e-4403-9501-13a2d40b6226",
+  "username" : "PostgresStockCheck-USERNAME-a033e6b3-9caf-4452-9905-4ed69e1119b0",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "52.66.124.250"
+}

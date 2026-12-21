@@ -1,0 +1,13 @@
+{
+  "port" : 2222,
+  "label" : "SFTPCustom24June",
+  "password" : "SFTPCustom24June-PASSWORD-1ccd02a0-d24f-4e3f-8380-07d731d8f758",
+  "username" : "SFTPCustom24June-USERNAME-e40c6a95-d302-4a86-8b86-471015efd10c",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "privateKey" : false,
+  "sourceType" : "SFTP",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "18.216.222.93"
+}

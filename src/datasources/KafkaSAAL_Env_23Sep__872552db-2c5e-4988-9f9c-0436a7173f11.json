@@ -1,0 +1,48 @@
+{
+  "uuid" : "0c6ebf9e-21fe-4f95-a5df-f5f2c18bed06",
+  "label" : "KafkaSAAL_Env_23Sep",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : true,
+  "sourceType" : "KAFKA",
+  "description" : "",
+  "saslPassword" : {
+    "key" : "saslPassword",
+    "value" : "env.KAFKA_SASL_PASSWORD",
+    "storeInVault" : false
+  },
+  "saslUsername" : {
+    "key" : "saslUsername",
+    "value" : "env.KAFKA_SASL_USER",
+    "storeInVault" : false
+  },
+  "saslMechanism" : "PLAIN",
+  "advancedConfig" : {
+    "ssl" : null,
+    "sasl" : {
+      "jaasConfig" : null,
+      "oauthScope" : null,
+      "oauthClientId" : null,
+      "oauthClientSecret" : null,
+      "kerberosServiceName" : null,
+      "oauthTokenEndpointUrl" : null,
+      "loginCallbackHandlerClass" : null
+    },
+    "network" : {
+      "retryBackoffMs" : null,
+      "clientDnsLookup" : null,
+      "metadataMaxAgeMs" : null,
+      "requestTimeoutMs" : null,
+      "reconnectBackoffMs" : null,
+      "connectionsMaxIdleMs" : null,
+      "reconnectBackoffMaxMs" : null,
+      "socketConnectionSetupTimeoutMs" : null,
+      "socketConnectionSetupTimeoutMaxMs" : null
+    }
+  },
+  "testConnection" : false,
+  "bootstrapServers" : [
+    "env.KAFKA_TESTING_URL"
+  ],
+  "securityProtocol" : "SASL_PLAINTEXT"
+}

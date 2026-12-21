@@ -1,0 +1,13 @@
+{
+  "port" : 5432,
+  "label" : "test-security-db",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "test-security-db-PASSWORD-eb9c4f50-aef4-478e-be1d-1e1a8a98f62a",
+  "username" : "test-security-db-USERNAME-eefc81ad-d59f-448c-aa00-afd6e891ce91",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "52.66.124.250"
+}

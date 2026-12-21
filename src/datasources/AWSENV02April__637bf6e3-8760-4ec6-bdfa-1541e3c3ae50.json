@@ -1,0 +1,29 @@
+{
+  "uuid" : "637bf6e3-8760-4ec6-bdfa-1541e3c3ae50",
+  "label" : "AWSENV02April",
+  "description" : "",
+  "isVaultKey" : true,
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "AWS_S3",
+  "testConnection" : false,
+  "bucketName" : {
+    "key" : "bucketName",
+    "value" : "env.QA_AWS_BUCKETNAME",
+    "storeInVault" : true
+  },
+  "region" : {
+    "key" : "region",
+    "value" : "env.QA_AWS_REGION",
+    "storeInVault" : true
+  },
+  "accessKey" : {
+    "key" : "accessKey",
+    "value" : "env.QA_AWS_ACCESSKEY",
+    "storeInVault" : true
+  },
+  "secretId" : {
+    "key" : "secretId",
+    "value" : "env.QA_AWS_SECURITYKEY",
+    "storeInVault" : true
+  }
+}

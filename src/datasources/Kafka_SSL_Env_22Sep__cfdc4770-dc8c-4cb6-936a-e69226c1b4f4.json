@@ -1,0 +1,45 @@
+{
+  "label" : "Kafka_SSL_Env_22Sep",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "KAFKA",
+  "description" : "",
+  "advancedConfig" : {
+    "ssl" : {
+      "provider" : null,
+      "keyPassword" : {
+        "key" : "Kafka_SSL_Env_22Sep-SSL-KEY-PASSWORD",
+        "value" : "Kafka-SSL-Env-22Sep-SSL-KEY-PASSWORD-b3f8a1de-9155-41fd-ae20-4421ef43681b",
+        "storeInVault" : true
+      },
+      "keystoreKey" : null,
+      "cipherSuites" : null,
+      "enabledProtocols" : null,
+      "truststoreCertificates" : {
+        "key" : "Kafka_SSL_Env_22Sep-SSL-TRUSTSTORE-CERTIFICATES",
+        "value" : "Kafka-SSL-Env-22Sep-SSL-TRUSTSTORE-CERTIFICATES-90a83d17-01cd-4d02-bbd0-72a4c62a3ba9",
+        "storeInVault" : true
+      },
+      "keystoreCertificateChain" : null,
+      "endpointIdentificationAlgorithm" : null
+    },
+    "sasl" : null,
+    "network" : {
+      "retryBackoffMs" : null,
+      "clientDnsLookup" : null,
+      "metadataMaxAgeMs" : null,
+      "requestTimeoutMs" : null,
+      "reconnectBackoffMs" : null,
+      "connectionsMaxIdleMs" : null,
+      "reconnectBackoffMaxMs" : null,
+      "socketConnectionSetupTimeoutMs" : null,
+      "socketConnectionSetupTimeoutMaxMs" : null
+    }
+  },
+  "testConnection" : false,
+  "bootstrapServers" : [
+    "env.ABHI_KAFKA_ENDPOINT"
+  ],
+  "securityProtocol" : "SSL"
+}

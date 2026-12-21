@@ -1,0 +1,46 @@
+{
+  "uuid" : "296baaa5-3c5e-443b-b5fd-c183bc851d00",
+  "label" : "KafkaSSL_Vault_23Sep",
+  "vaultId" : "4fdb3599-1da5-4b6a-8dec-0c5ba0583300",
+  "vaultType" : "VAULT",
+  "isVaultKey" : true,
+  "sourceType" : "KAFKA",
+  "description" : "",
+  "advancedConfig" : {
+    "ssl" : {
+      "provider" : null,
+      "keyPassword" : {
+        "key" : "keyPassword",
+        "value" : "Truststorepassword",
+        "storeInVault" : true
+      },
+      "keystoreKey" : null,
+      "cipherSuites" : null,
+      "enabledProtocols" : null,
+      "truststoreCertificates" : {
+        "key" : "truststoreCertificates",
+        "value" : "CAcertificate",
+        "storeInVault" : true
+      },
+      "keystoreCertificateChain" : null,
+      "endpointIdentificationAlgorithm" : null
+    },
+    "sasl" : null,
+    "network" : {
+      "retryBackoffMs" : null,
+      "clientDnsLookup" : null,
+      "metadataMaxAgeMs" : null,
+      "requestTimeoutMs" : null,
+      "reconnectBackoffMs" : null,
+      "connectionsMaxIdleMs" : null,
+      "reconnectBackoffMaxMs" : null,
+      "socketConnectionSetupTimeoutMs" : null,
+      "socketConnectionSetupTimeoutMaxMs" : null
+    }
+  },
+  "testConnection" : false,
+  "bootstrapServers" : [
+    "kafka-ssl.xorai-testing.svc.cluster.local:9093"
+  ],
+  "securityProtocol" : "SSL"
+}

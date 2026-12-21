@@ -1,0 +1,15 @@
+{
+  "uuid" : "7f9882ab-7c9f-49ae-89d2-6210c671b090",
+  "label" : "SFTPCustom",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "18.216.222.93",
+  "port" : 2222,
+  "username" : "SFTPCustom-USERNAME-5740cde6-189c-4817-96c9-a3f768b98596",
+  "password" : "SFTPCustom-PASSWORD-39097646-ac58-445d-bd00-f812a3efa444",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "SFTP",
+  "testConnection" : false,
+  "privateKey" : false
+}

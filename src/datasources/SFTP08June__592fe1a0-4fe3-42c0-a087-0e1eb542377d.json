@@ -1,0 +1,13 @@
+{
+  "port" : 2222,
+  "label" : "SFTP08June",
+  "password" : "SFTP08June-PASSWORD-002b8449-df53-4865-b535-9f0247f60956",
+  "username" : "SFTP08June-USERNAME-ffc7eaa9-99e8-4487-9edc-09bfe3f4d2fb",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "privateKey" : false,
+  "sourceType" : "SFTP",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "18.216.222.93"
+}

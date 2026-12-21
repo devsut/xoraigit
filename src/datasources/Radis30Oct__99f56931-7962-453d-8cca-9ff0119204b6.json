@@ -1,0 +1,14 @@
+{
+  "port" : 6379,
+  "label" : "Radis30Oct",
+  "sslMode" : "disable",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "Radis30Oct-PASSWORD-2acbca0e-7bf8-4cfb-a482-ca3c7a398b35",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "REDIS",
+  "description" : "",
+  "databaseName" : "0",
+  "testConnection" : false,
+  "connectionEndpoint" : "redis-agentic.xorai.com"
+}

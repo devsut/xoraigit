@@ -1,0 +1,30 @@
+{
+  "uuid" : "fcde45cf-883b-4eb0-b822-df83432e0309",
+  "label" : "AWS09April",
+  "description" : "",
+  "isVaultKey" : true,
+  "vaultId" : "69a8b43a-3873-4a6b-af95-2a5009f7b5c3",
+  "vaultType" : "VAULT",
+  "sourceType" : "AWS_S3",
+  "testConnection" : false,
+  "bucketName" : {
+    "key" : "bucketName",
+    "value" : "env.QA_AWS_BUCKETNAME_VAULT",
+    "storeInVault" : true
+  },
+  "region" : {
+    "key" : "region",
+    "value" : "env.QA_AWS_REGION_VAULT",
+    "storeInVault" : true
+  },
+  "accessKey" : {
+    "key" : "accessKey",
+    "value" : "env.QA_AWS_ACCESSKEY_VAULT",
+    "storeInVault" : true
+  },
+  "secretId" : {
+    "key" : "secretId",
+    "value" : "env.QA_AWS_SECURITYKEY_VAULT",
+    "storeInVault" : true
+  }
+}
