@@ -1,0 +1,15 @@
+{
+  "name" : "notification_grp_6",
+  "description" : "",
+  "mappings" : [
+    {
+      "entityId" : "a8e35407-8cc8-40ef-95c4-8350f05aa6ee",
+      "type" : "WEBHOOK",
+      "recipients" : [ ],
+      "properties" : {
+        "cc" : [ ],
+        "bcc" : [ ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "name" : "API02Oct",
+  "domain" : "https://agentic-api.xorai.com",
+  "method" : "GET",
+  "path" : "/management/api-entities",
+  "queryParams" : [
+    {
+      "key" : "page",
+      "value" : "1"
+    },
+    {
+      "key" : "size",
+      "value" : "10"
+    },
+    {
+      "key" : "sortBy",
+      "value" : "date"
+    },
+    {
+      "key" : "sortOrder",
+      "value" : "DESC"
+    },
+    {
+      "key" : "intent",
+      "value" : "BASIC_READ"
+    }
+  ],
+  "headers" : [
+    {
+      "key" : "accept",
+      "value" : "application/json, text/plain, */*"
+    },
+    {
+      "key" : "accept-language",
+      "value" : "en-IN,en;q=0.9,gu-IN;q=0.8,gu;q=0.7,en-GB;q=0.6,en-US;q=0.5,hi;q=0.4"
+    },
+    {
+      "key" : "authorization",
+      "value" : "Bearer eyJhbGciOiJSUzI1NiJ9.eyJ1cG4iOiJkZXZhbmcuc3V0aGFyQHhvcmFpLmNvbSIsInVuaXF1ZV9uYW1lIjoiZGV2YW5nLnN1dGhhckB4b3JhaS5jb20iLCJvaWQiOiIzYjY3MTU3ZC04OTIxLTQ2MTYtODQ5MC0yOTA2Nzc3ZGUxZDAiLCJnaXZlbl9uYW1lIjoiRGV2YW5nIiwidGlkIjoiNzkwN2RjNTQtYWU5Zi00OTQxLWJmMTItZjU1NmIzNzY5NDgwIiwiaXNzIjoiaHR0cHM6Ly9yYmFzLnhvcmFpLmNvbS85M2E3YmRiMC1kZTZmLTExZWQtYjVlYS0wMjQyYWMxMjAwMDIiLCJleHAiOjE3OTEwOTA1Njd9.IjaDihj-h-q3-FEUQ2TbxC_cYEt5lPdeCQI69kBt9D2c6zvY87JIqBsteNLES6bwPSB5muMqOsgaTKDv89txVZdyMhrQZyTn0w6XfsduycXi3xzDzwqhjSGj8-Upqp0QQ0cQE1ir6AGySdM2v3gSL9eiM3OmF1DLTZEtb0uhzPmXVQ-CZERScXKka1lulPoFetAoPBQcjv_xkiFSmTVetheb9sC1Q4DhpBy2DkwKP3CGxpH6kZusJI7sVw7kk7vUW8GkB6nsnjnmSudh8zd0ESOimLK0jg3KQddxpF6eUoQLqg3oSRyxWRH080SNxEUqQPSAhCJJDfVpYZ3hAG2few"
+    },
+    {
+      "key" : "origin",
+      "value" : "https://agentic.xorai.com"
+    },
+    {
+      "key" : "priority",
+      "value" : "u=1, i"
+    },
+    {
+      "key" : "referer",
+      "value" : "https://agentic.xorai.com/"
+    },
+    {
+      "key" : "sec-ch-ua",
+      "value" : "\"Chromium\";v=\"154\", \"Google Chrome\";v=\"154\", \"Not A(Brand\";v=\"99\""
+    },
+    {
+      "key" : "sec-ch-ua-mobile",
+      "value" : "?0"
+    },
+    {
+      "key" : "sec-ch-ua-platform",
+      "value" : "\"macOS\""
+    },
+    {
+      "key" : "sec-fetch-dest",
+      "value" : "empty"
+    },
+    {
+      "key" : "sec-fetch-mode",
+      "value" : "cors"
+    },
+    {
+      "key" : "sec-fetch-site",
+      "value" : "same-site"
+    },
+    {
+      "key" : "sid",
+      "value" : "db76c222-a15f-43da-9a27-661a4db4a9d5"
+    },
+    {
+      "key" : "user-agent",
+      "value" : "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+    },
+    {
+      "key" : "workspaceid",
+      "value" : "cbedbf2e-2c25-493d-8b0f-c19beef137a0"
+    },
+    {
+      "key" : "x-timezone",
+      "value" : "Asia/Calcutta"
+    }
+  ],
+  "authId" : null,
+  "requestBody" : {
+    "type" : "FIXED",
+    "value" : { }
+  },
+  "responseBodySchema" : {
+    "type" : "object",
+    "properties" : { }
+  },
+  "timeoutMs" : 30000,
+  "popConfig" : null
+}

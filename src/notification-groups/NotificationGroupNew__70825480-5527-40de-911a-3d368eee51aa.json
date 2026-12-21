@@ -1,0 +1,14 @@
+{
+  "name" : "NotificationGroupNew",
+  "description" : "",
+  "mappings" : [
+    {
+      "entityId" : "2307133c-1440-4eb9-b318-ff1641136475",
+      "type" : "EMAIL",
+      "recipients" : [
+        "hashirba@tigmaminds.com"
+      ],
+      "properties" : { }
+    }
+  ]
+}

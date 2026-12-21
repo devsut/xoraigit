@@ -1,0 +1,10 @@
+{
+  "name" : "grpc_enity",
+  "host" : "localhost",
+  "port" : 9090,
+  "protoText" : "syntax = \"proto2\";\r\n\r\npackage com.xorai.ses.grpc.streamtest;\r\n\r\noption java_multiple_files = true;\r\noption java_package = \"com.xorai.ses.grpc.streamtest\";\r\noption java_outer_classname = \"StreamTestProto\";\r\n\r\nservice StreamTest {\r\n  // unary: one greeting, one reply\r\n  rpc Echo (Greeting) returns (Reply);\r\n  // server streaming: one request, `times` replies\r\n  rpc Repeat (RepeatRequest) returns (stream Reply);\r\n  // client streaming: many greetings, one reply listing them all\r\n  rpc Collect (stream Greeting) returns (Reply);\r\n  // bidirectional: one reply per greeting\r\n  rpc Chat (stream Greeting) returns (stream Reply);\r\n  // unary: returns every metadata header the call carried, to check what a client sends\r\n  rpc EchoMetadata (Greeting) returns (MetadataReply);\r\n}\r\n\r\nmessage Greeting {\r\n  required string name = 1;\r\n  optional string language = 2 [default = \"en\"]; // en, ta or hi\r\n}\r\n\r\nmessage RepeatRequest {\r\n  required string name = 1;\r\n  optional int32 times = 2 [default = 3]; // 1 to 100\r\n}\r\n\r\nmessage Reply {\r\n  required string message = 1;\r\n  optional int32 count = 2;\r\n  repeated string names = 3;\r\n}\r\n\r\nmessage MetadataReply {\r\n  map<string, string> text = 1;          // ordinary headers: key -> value (several values joined with \",\")\r\n  map<string, string> binary_base64 = 2; // -bin headers: key -> the bytes received, base64 (several joined with \",\")\r\n}",
+  "securityMode" : "PLAINTEXT",
+  "tlsConfig" : null,
+  "vaultType" : null,
+  "vaultId" : null
+}

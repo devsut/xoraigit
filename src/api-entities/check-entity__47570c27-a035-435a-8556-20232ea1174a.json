@@ -1,0 +1,19 @@
+{
+  "name" : "check-entity",
+  "domain" : "https://xorai.com",
+  "method" : "POST",
+  "path" : "",
+  "queryParams" : [ ],
+  "headers" : [ ],
+  "authId" : null,
+  "requestBody" : {
+    "type" : "FIXED",
+    "value" : { }
+  },
+  "responseBodySchema" : {
+    "type" : "object",
+    "properties" : { }
+  },
+  "timeoutMs" : 30000,
+  "popConfig" : null
+}

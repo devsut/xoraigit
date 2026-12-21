@@ -1,0 +1,21 @@
+{
+  "name" : "Email_Group",
+  "description" : "Email_Group",
+  "mappings" : [
+    {
+      "entityId" : "bb3481ac-e30e-41cc-ad3a-a2caa3ab0ebd",
+      "type" : "EMAIL",
+      "recipients" : [
+        "abhimanyu.kumar@xorai.com"
+      ],
+      "properties" : {
+        "cc" : [
+          "admin@xorai.com"
+        ],
+        "bcc" : [
+          "ajith.manikandan@xorai.com"
+        ]
+      }
+    }
+  ]
+}

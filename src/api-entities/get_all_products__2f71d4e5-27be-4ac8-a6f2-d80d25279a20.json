@@ -1,0 +1,28 @@
+{
+  "name" : "get all products",
+  "domain" : "https://dummyjson.com",
+  "method" : "GET",
+  "path" : "/products",
+  "queryParams" : [
+    {
+      "key" : "limit",
+      "value" : "0"
+    },
+    {
+      "key" : "size",
+      "value" : "10"
+    }
+  ],
+  "headers" : [ ],
+  "authId" : null,
+  "requestBody" : {
+    "type" : "FIXED",
+    "value" : { }
+  },
+  "responseBodySchema" : {
+    "type" : "object",
+    "properties" : { }
+  },
+  "timeoutMs" : 30000,
+  "popConfig" : null
+}

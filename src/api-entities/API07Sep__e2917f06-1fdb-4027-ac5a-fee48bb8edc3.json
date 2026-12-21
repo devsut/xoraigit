@@ -1,0 +1,104 @@
+{
+  "name" : "API07Sep",
+  "domain" : "https://agentic-api.xorai.com",
+  "method" : "GET",
+  "path" : "/management/api-entities",
+  "queryParams" : [
+    {
+      "key" : "page",
+      "value" : "2"
+    },
+    {
+      "key" : "size",
+      "value" : "10"
+    },
+    {
+      "key" : "sortBy",
+      "value" : "date"
+    },
+    {
+      "key" : "sortOrder",
+      "value" : "DESC"
+    }
+  ],
+  "headers" : [
+    {
+      "key" : "accept",
+      "value" : "application/json, text/plain, */*"
+    },
+    {
+      "key" : "accept-language",
+      "value" : "en-IN,en;q=0.9,gu-IN;q=0.8,gu;q=0.7,en-GB;q=0.6,en-US;q=0.5,hi;q=0.4"
+    },
+    {
+      "key" : "authorization",
+      "value" : "Bearer eyJhbGciOiJSUzI1NiJ9.eyJ1cG4iOiJkZXZhbmcuc3V0aGFyQHhvcmFpLmNvbSIsInVuaXF1ZV9uYW1lIjoiZGV2YW5nLnN1dGhhckB4b3JhaS5jb20iLCJvaWQiOiIzYjY3MTU3ZC04OTIxLTQ2MTYtODQ5MC0yOTA2Nzc3ZGUxZDAiLCJnaXZlbl9uYW1lIjoiRGV2YW5nIiwidGlkIjoiNzkwN2RjNTQtYWU5Zi00OTQxLWJmMTItZjU1NmIzNzY5NDgwIiwiaXNzIjoiaHR0cHM6Ly9yYmFzLnhvcmFpLmNvbS85M2E3YmRiMC1kZTZmLTExZWQtYjVlYS0wMjQyYWMxMjAwMDIiLCJleHAiOjE3ODg5MzEyNTh9.W2RKUO5a_jRnv6Bp47exyZ7-C4P_3UTU8avBLHki_k1fft17t3yClt670_JeGxqrQ0wXEOSomookm2LXh3O1DsMKbU-BLnMQwBQOqFiMHvkFAhZ9lXjiSf235YC7tjYSv60QCdmzIlZqrTtz-sMMN8ch1HT1pqXuXhVHIZtcBp0HzyBtPIFyl5nEKVmtTV2Nd1PQlhukhOnQhMYkl6hhcpYDiFVlQeDAs3CsWw6CslLgMocGQplYJOFLVv6rmr63rNn04iTU2rTHAJux-BHGzTD8MzZ7RvMAXOqnWUsVoH4CzqvrVYFYEo5TuQfZXMqLZgJh4iBYYJJGGcDTYjVbNQ"
+    },
+    {
+      "key" : "origin",
+      "value" : "https://agentic.xorai.com"
+    },
+    {
+      "key" : "priority",
+      "value" : "u=1, i"
+    },
+    {
+      "key" : "referer",
+      "value" : "https://agentic.xorai.com/"
+    },
+    {
+      "key" : "sec-ch-ua",
+      "value" : "\"Not=A?Brand\";v=\"99\", \"Google Chrome\";v=\"151\", \"Chromium\";v=\"151\""
+    },
+    {
+      "key" : "sec-ch-ua-mobile",
+      "value" : "?0"
+    },
+    {
+      "key" : "sec-ch-ua-platform",
+      "value" : "\"macOS\""
+    },
+    {
+      "key" : "sec-fetch-dest",
+      "value" : "empty"
+    },
+    {
+      "key" : "sec-fetch-mode",
+      "value" : "cors"
+    },
+    {
+      "key" : "sec-fetch-site",
+      "value" : "same-site"
+    },
+    {
+      "key" : "sid",
+      "value" : "7ec8467b-a8d1-4c39-8143-caa446478478"
+    },
+    {
+      "key" : "user-agent",
+      "value" : "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+    },
+    {
+      "key" : "workspaceid",
+      "value" : "cbedbf2e-2c25-493d-8b0f-c19beef137a0"
+    },
+    {
+      "key" : "x-timezone",
+      "value" : "Asia/Calcutta"
+    }
+  ],
+  "authId" : null,
+  "requestBody" : {
+    "type" : "FIXED",
+    "value" : { }
+  },
+  "responseBodySchema" : {
+    "CC" : "MasterCard",
+    "type" : "object",
+    "email" : "devang.suthar@xorai.com",
+    "properties" : { },
+    "Credit Card Number" : "1234-0987-8637-0989"
+  },
+  "timeoutMs" : 30000,
+  "popConfig" : null
+}

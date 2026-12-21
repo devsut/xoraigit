@@ -1,0 +1,10 @@
+{
+  "name" : "qa_grpc_eliza_tls",
+  "host" : "demo.connectrpc.com",
+  "port" : 443,
+  "protoText" : "syntax = \"proto3\"; package connectrpc.eliza.v1; service ElizaService { rpc Say(SayRequest) returns (SayResponse); rpc Converse(stream ConverseRequest) returns (stream ConverseResponse); rpc Introduce(IntroduceRequest) returns (stream IntroduceResponse); } message SayRequest { string sentence = 1; } message SayResponse { string sentence = 1; } message ConverseRequest { string sentence = 1; } message ConverseResponse { string sentence = 1; } message IntroduceRequest { string name = 1; } message IntroduceResponse { string sentence = 1; }",
+  "securityMode" : "TLS",
+  "tlsConfig" : [ ],
+  "vaultType" : "GLOBALVAULT",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee"
+}

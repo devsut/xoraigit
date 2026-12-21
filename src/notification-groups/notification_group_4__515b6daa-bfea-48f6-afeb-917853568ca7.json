@@ -1,0 +1,15 @@
+{
+  "name" : "notification_group_4",
+  "description" : "",
+  "mappings" : [
+    {
+      "entityId" : "0e002183-3d1c-456b-993a-a037c4214e1e",
+      "type" : "WEBHOOK",
+      "recipients" : [ ],
+      "properties" : {
+        "cc" : [ ],
+        "bcc" : [ ]
+      }
+    }
+  ]
+}

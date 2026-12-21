@@ -1,0 +1,38 @@
+{
+  "name" : "Combo_notification_group",
+  "description" : "Combo_notification_group",
+  "mappings" : [
+    {
+      "entityId" : "035b6125-d5e3-4d49-b040-614b72aeb0ba",
+      "type" : "EMAIL",
+      "recipients" : [
+        "devangs@tigmaminds.com"
+      ],
+      "properties" : {
+        "cc" : [ ],
+        "bcc" : [ ]
+      }
+    },
+    {
+      "entityId" : "43026f51-50d2-408f-838b-e8f5f46db301",
+      "type" : "EMAIL",
+      "recipients" : [
+        "devangs@tigmaminds.com",
+        "admin@xorai.com"
+      ],
+      "properties" : {
+        "cc" : [ ],
+        "bcc" : [ ]
+      }
+    },
+    {
+      "entityId" : "46d0bf0c-8587-4de8-a16d-12218caef435",
+      "type" : "WEBHOOK",
+      "recipients" : [ ],
+      "properties" : {
+        "cc" : [ ],
+        "bcc" : [ ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "pipelineId" : "d69c141d-b2db-45a3-9995-9bd4678a1135",
+  "pipelineVersion" : "2",
+  "schedulerName" : "InventorySync",
+  "scheduleType" : "interval",
+  "timezone" : "UTC",
+  "status" : true,
+  "cronExpression" : "",
+  "intervalValue" : 1,
+  "intervalUnit" : "days",
+  "runAtOnce" : null,
+  "method" : "POST",
+  "engineUrl" : "https://qa.xorai.com",
+  "payload" : {
+    "syncId" : "SYNC10001",
+    "syncType" : "FULL",
+    "warehouseId" : "WH001"
+  },
+  "headers" : { },
+  "queryParams" : { }
+}
