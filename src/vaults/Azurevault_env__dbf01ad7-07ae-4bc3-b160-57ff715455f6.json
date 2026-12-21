@@ -1,0 +1,5 @@
+{
+  "clientId" : "env.AZURE_VAULT_CLIENTID",
+  "secretId" : "env.AZURE_VAULT_SECRETVALUE",
+  "tenantId" : "env.AZURE_VAULT_TENANTID"
+}

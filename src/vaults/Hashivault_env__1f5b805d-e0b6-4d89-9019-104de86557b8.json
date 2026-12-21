@@ -1,0 +1,5 @@
+{
+  "roleId" : "env.HASHI_VAULT_ROLE_ID",
+  "secretId" : "env.HASHI_VAULT_SECRETID",
+  "bucketPath" : "env.HASHI_VAULT_BUCKET"
+}
