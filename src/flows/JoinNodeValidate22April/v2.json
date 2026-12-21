@@ -1,0 +1,2016 @@
+{
+  "edges" : [
+    {
+      "id" : "rT9UL2NKP5M1ccxSZKf_F",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "sL5yl6byj2p5ULKpcHatM",
+      "target" : "lOE3XE-cpPMkJMpg3Faae",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "MwZl_ZxMFMlNS62xpgOPg",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "sL5yl6byj2p5ULKpcHatM",
+      "target" : "TO_nVybBdstJyEZVt0uLW",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "CkIVZWqRZTclhxh5mtem9",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "lOE3XE-cpPMkJMpg3Faae",
+      "target" : "hvs2y-1YBSAmzmt4bjaRI",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "PDEkprNn6gjGjhIKqybli",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "TO_nVybBdstJyEZVt0uLW",
+      "target" : "DXQAW4toQXSR1-3brrsyL",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "BQIWqxE0pFI3I4S3oz5Ej",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "hvs2y-1YBSAmzmt4bjaRI",
+      "target" : "8wcmzTHsrDPhs-vnKeAv4",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "TOHhsMs8EbJhfy1Nto8CE",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "DXQAW4toQXSR1-3brrsyL",
+      "target" : "8wcmzTHsrDPhs-vnKeAv4",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "TH_vT4KrzpGBgpW4I1jcK",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "8wcmzTHsrDPhs-vnKeAv4",
+      "target" : "o8SwWn4soFsQNtn_inQHg",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : "success-input"
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "sL5yl6byj2p5ULKpcHatM",
+      "data" : {
+        "name" : "Web API",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "web_api_1",
+        "nodeId" : "sL5yl6byj2p5ULKpcHatM",
+        "createdAt" : "2026-04-22T05:15:08.383Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : { },
+          "apiInfo" : {
+            "url" : "JoinNodeValidate22April",
+            "method" : "GET",
+            "headers" : [ ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "JoinNodeValidate22April",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "9_TVZuCDH2egTIhGguMBB"
+                }
+              ],
+              "fieldId" : "gdMwZRhd_btu_9US2GY7j"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [ ],
+            "originMethod" : "GET",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : { },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "authenticationId" : "",
+            "isPathValidating" : false,
+            "originQueryParams" : [ ]
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "sL5yl6byj2p5ULKpcHatM_headers",
+            "category" : "headers",
+            "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "sL5yl6byj2p5ULKpcHatM_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "sL5yl6byj2p5ULKpcHatM_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "sL5yl6byj2p5ULKpcHatM_method",
+            "category" : "method",
+            "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "JoinNodeValidate22April",
+            "schema" : { },
+            "fieldId" : "sL5yl6byj2p5ULKpcHatM_url",
+            "category" : "url",
+            "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "sL5yl6byj2p5ULKpcHatM_payload",
+            "category" : "payload",
+            "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 50,
+        "y" : 135.89743589743583
+      },
+      "selected" : false
+    },
+    {
+      "id" : "lOE3XE-cpPMkJMpg3Faae",
+      "data" : {
+        "name" : "Business Entity",
+        "note" : "",
+        "type" : "BusinessEntityNode",
+        "error" : false,
+        "label" : "users",
+        "nodeId" : "lOE3XE-cpPMkJMpg3Faae",
+        "createdAt" : "2026-04-22T05:15:36.048Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_headers",
+                "category" : "headers",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_method",
+                "category" : "method",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "JoinNodeValidate22April",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_url",
+                "category" : "url",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_payload",
+                "category" : "payload",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "sL5yl6byj2p5ULKpcHatM",
+              "name" : "web_api_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "query" : "SELECT \"users\".\"id\", \"users\".\"name\", \"users\".\"email\", \"users\".\"phone_no\", \"users\".\"profile_pic\" FROM \"users\"",
+          "filters" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "AND",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "timeout" : "10000",
+          "entityId" : "01f554b5-43d8-40fb-90e0-daecaa5d62cc",
+          "sourceType" : "POSTGRES",
+          "filterQuery" : "",
+          "connectionId" : "6a99175d-d071-4ae9-b904-f7f013556f35",
+          "renameMapping" : { },
+          "selectedEntity" : {
+            "id" : "01f554b5-43d8-40fb-90e0-daecaa5d62cc",
+            "createdAt" : "2026-04-20T13:42:05.863793",
+            "createdBy" : "Devang Suthar",
+            "isHealthy" : false,
+            "updatedAt" : "2026-04-20T14:00:10.306672",
+            "entityName" : "BEPostgresEnvUsers",
+            "businessEntity" : {
+              "tables" : [
+                {
+                  "id" : "users",
+                  "cid" : "6a99175d-d071-4ae9-b904-f7f013556f35",
+                  "name" : "users",
+                  "db_name" : "postgres"
+                }
+              ],
+              "basicInfo" : {
+                "entityName" : "BEPostgresEnvUsers",
+                "description" : ""
+              },
+              "databases" : [
+                {
+                  "id" : "postgres",
+                  "name" : "postgres"
+                }
+              ],
+              "joinQuery" : {
+                "from" : "users",
+                "joins" : [ ],
+                "select" : [
+                  "users.id",
+                  "users.name",
+                  "users.email",
+                  "users.phone_no",
+                  "users.profile_pic"
+                ],
+                "columns" : [
+                  {
+                    "name" : "users.id",
+                    "type" : "long"
+                  },
+                  {
+                    "name" : "users.name",
+                    "type" : "string"
+                  },
+                  {
+                    "name" : "users.email",
+                    "type" : "string"
+                  },
+                  {
+                    "name" : "users.phone_no",
+                    "type" : "string"
+                  },
+                  {
+                    "name" : "users.profile_pic",
+                    "type" : "string"
+                  }
+                ],
+                "condition" : "",
+                "customQuery" : ""
+              },
+              "sourceType" : "POSTGRES",
+              "connections" : [
+                {
+                  "id" : "6a99175d-d071-4ae9-b904-f7f013556f35",
+                  "name" : "PostgresEnv20AprilVault"
+                }
+              ]
+            },
+            "associatedPipelines" : [
+              {
+                "label" : "Devang",
+                "versions" : [
+                  "637b3460-8486-4a3d-9bc0-ed325d7724f0"
+                ],
+                "pipelineId" : "a9769e0b-5256-4aa9-b8d9-574c3601fd2c",
+                "pipelineName" : "JoinNodeValidate22April"
+              },
+              {
+                "label" : "Devang",
+                "versions" : [
+                  "37325a28-c90d-4e8d-a3c4-6133ec609423"
+                ],
+                "pipelineId" : "f765c517-21fd-49ca-ac87-017a0d8c45f3",
+                "pipelineName" : "BEEnvFlow"
+              }
+            ]
+          },
+          "noSqlColumnName" : "",
+          "selectedColumns" : [
+            "users.id",
+            "users.name",
+            "users.email",
+            "users.phone_no",
+            "users.profile_pic"
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "long",
+            "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.id",
+            "category" : "BEPostgresEnvUsers",
+            "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+            "sourceNodeName" : "users"
+          },
+          {
+            "name" : "name",
+            "type" : "string",
+            "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.name",
+            "category" : "BEPostgresEnvUsers",
+            "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+            "sourceNodeName" : "users"
+          },
+          {
+            "name" : "email",
+            "type" : "string",
+            "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.email",
+            "category" : "BEPostgresEnvUsers",
+            "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+            "sourceNodeName" : "users"
+          },
+          {
+            "name" : "phone_no",
+            "type" : "string",
+            "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.phone_no",
+            "category" : "BEPostgresEnvUsers",
+            "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+            "sourceNodeName" : "users"
+          },
+          {
+            "name" : "profile_pic",
+            "type" : "string",
+            "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.profile_pic",
+            "category" : "BEPostgresEnvUsers",
+            "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+            "sourceNodeName" : "users"
+          },
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "sL5yl6byj2p5ULKpcHatM_headers",
+            "category" : "headers",
+            "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "sL5yl6byj2p5ULKpcHatM_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "sL5yl6byj2p5ULKpcHatM_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "sL5yl6byj2p5ULKpcHatM_method",
+            "category" : "method",
+            "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "JoinNodeValidate22April",
+            "schema" : { },
+            "fieldId" : "sL5yl6byj2p5ULKpcHatM_url",
+            "category" : "url",
+            "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "sL5yl6byj2p5ULKpcHatM_payload",
+            "category" : "payload",
+            "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "BusinessEntityNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 177,
+        "height" : 168
+      },
+      "position" : {
+        "x" : 280.7692307692307,
+        "y" : 50
+      },
+      "selected" : false
+    },
+    {
+      "id" : "TO_nVybBdstJyEZVt0uLW",
+      "data" : {
+        "name" : "Business Entity",
+        "note" : "",
+        "type" : "BusinessEntityNode",
+        "error" : false,
+        "label" : "Address",
+        "nodeId" : "TO_nVybBdstJyEZVt0uLW",
+        "createdAt" : "2026-04-22T05:15:39.616Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_headers",
+                "category" : "headers",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_method",
+                "category" : "method",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "JoinNodeValidate22April",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_url",
+                "category" : "url",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_payload",
+                "category" : "payload",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "sL5yl6byj2p5ULKpcHatM",
+              "name" : "web_api_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "query" : "SELECT \"address\".\"addressline1\", \"address\".\"street\", \"address\".\"city\", \"address\".\"zipcode\", \"address\".\"user_id\" FROM \"address\"",
+          "filters" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "AND",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "timeout" : "10000",
+          "entityId" : "f32780ec-dee0-40dd-9735-ba4930d32a40",
+          "sourceType" : "POSTGRES",
+          "filterQuery" : "",
+          "connectionId" : "a8e6544a-d463-47c1-a26e-62f1a9f9aa7a",
+          "renameMapping" : { },
+          "selectedEntity" : {
+            "id" : "f32780ec-dee0-40dd-9735-ba4930d32a40",
+            "createdAt" : "2026-04-20T12:45:56.57419",
+            "createdBy" : "Devang Suthar",
+            "isHealthy" : false,
+            "updatedAt" : "2026-04-20T14:00:10.25623",
+            "updatedBy" : "Devang Suthar",
+            "entityName" : "BEPostgresEnvAddress",
+            "businessEntity" : {
+              "tables" : [
+                {
+                  "id" : "address",
+                  "cid" : "a8e6544a-d463-47c1-a26e-62f1a9f9aa7a",
+                  "name" : "address",
+                  "db_name" : "postgres"
+                }
+              ],
+              "basicInfo" : {
+                "entityName" : "BEPostgresEnvAddress",
+                "description" : ""
+              },
+              "databases" : [
+                {
+                  "id" : "postgres",
+                  "name" : "postgres"
+                }
+              ],
+              "joinQuery" : {
+                "from" : "address",
+                "joins" : [ ],
+                "select" : [
+                  "address.addressline1",
+                  "address.street",
+                  "address.city",
+                  "address.zipcode",
+                  "address.user_id"
+                ],
+                "columns" : [
+                  {
+                    "name" : "address.id",
+                    "type" : "long",
+                    "alias" : "ids"
+                  },
+                  {
+                    "name" : "address.addressline1",
+                    "type" : "string"
+                  },
+                  {
+                    "name" : "address.street",
+                    "type" : "string"
+                  },
+                  {
+                    "name" : "address.city",
+                    "type" : "string"
+                  },
+                  {
+                    "name" : "address.zipcode",
+                    "type" : "string"
+                  },
+                  {
+                    "name" : "address.user_id",
+                    "type" : "long"
+                  }
+                ],
+                "condition" : "",
+                "customQuery" : ""
+              },
+              "sourceType" : "POSTGRES",
+              "connections" : [
+                {
+                  "id" : "a8e6544a-d463-47c1-a26e-62f1a9f9aa7a",
+                  "name" : "PostgresEnv20AprilCustom"
+                }
+              ]
+            },
+            "associatedPipelines" : [
+              {
+                "label" : "Devang",
+                "versions" : [
+                  "37325a28-c90d-4e8d-a3c4-6133ec609423"
+                ],
+                "pipelineId" : "f765c517-21fd-49ca-ac87-017a0d8c45f3",
+                "pipelineName" : "BEEnvFlow"
+              }
+            ]
+          },
+          "noSqlColumnName" : "",
+          "selectedColumns" : [
+            "address.id",
+            "address.addressline1",
+            "address.street",
+            "address.city",
+            "address.zipcode",
+            "address.user_id"
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "ids",
+            "type" : "long",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.id",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "addressline1",
+            "type" : "string",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.addressline1",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "street",
+            "type" : "string",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.street",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "city",
+            "type" : "string",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.city",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "zipcode",
+            "type" : "string",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.zipcode",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "user_id",
+            "type" : "long",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.user_id",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "sL5yl6byj2p5ULKpcHatM_headers",
+            "category" : "headers",
+            "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "sL5yl6byj2p5ULKpcHatM_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "sL5yl6byj2p5ULKpcHatM_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "sL5yl6byj2p5ULKpcHatM_method",
+            "category" : "method",
+            "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "JoinNodeValidate22April",
+            "schema" : { },
+            "fieldId" : "sL5yl6byj2p5ULKpcHatM_url",
+            "category" : "url",
+            "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "sL5yl6byj2p5ULKpcHatM_payload",
+            "category" : "payload",
+            "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "BusinessEntityNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 177,
+        "height" : 168
+      },
+      "position" : {
+        "x" : 262.8205128205128,
+        "y" : 325.6410256410255
+      },
+      "selected" : false
+    },
+    {
+      "id" : "hvs2y-1YBSAmzmt4bjaRI",
+      "data" : {
+        "name" : "Filter",
+        "note" : "",
+        "type" : "FilterNode",
+        "error" : false,
+        "label" : "users",
+        "nodeId" : "hvs2y-1YBSAmzmt4bjaRI",
+        "createdAt" : "2026-04-22T05:16:28.550Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "id",
+                "type" : "long",
+                "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.id",
+                "category" : "BEPostgresEnvUsers",
+                "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+                "sourceNodeName" : "users"
+              },
+              {
+                "name" : "name",
+                "type" : "string",
+                "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.name",
+                "category" : "BEPostgresEnvUsers",
+                "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+                "sourceNodeName" : "users"
+              },
+              {
+                "name" : "email",
+                "type" : "string",
+                "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.email",
+                "category" : "BEPostgresEnvUsers",
+                "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+                "sourceNodeName" : "users"
+              },
+              {
+                "name" : "phone_no",
+                "type" : "string",
+                "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.phone_no",
+                "category" : "BEPostgresEnvUsers",
+                "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+                "sourceNodeName" : "users"
+              },
+              {
+                "name" : "profile_pic",
+                "type" : "string",
+                "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.profile_pic",
+                "category" : "BEPostgresEnvUsers",
+                "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+                "sourceNodeName" : "users"
+              },
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_headers",
+                "category" : "headers",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_method",
+                "category" : "method",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "JoinNodeValidate22April",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_url",
+                "category" : "url",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_payload",
+                "category" : "payload",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "lOE3XE-cpPMkJMpg3Faae",
+              "name" : "users",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "rowFilters" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "filterQuery" : "",
+          "filteredData" : [
+            {
+              "name" : "id",
+              "type" : "long",
+              "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.id",
+              "category" : "BEPostgresEnvUsers",
+              "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+              "sourceNodeName" : "users"
+            },
+            {
+              "name" : "phone_no",
+              "type" : "string",
+              "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.phone_no",
+              "category" : "BEPostgresEnvUsers",
+              "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+              "sourceNodeName" : "users"
+            },
+            {
+              "name" : "name",
+              "type" : "string",
+              "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.name",
+              "category" : "BEPostgresEnvUsers",
+              "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+              "sourceNodeName" : "users"
+            },
+            {
+              "name" : "email",
+              "type" : "string",
+              "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.email",
+              "category" : "BEPostgresEnvUsers",
+              "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+              "sourceNodeName" : "users"
+            },
+            {
+              "name" : "profile_pic",
+              "type" : "string",
+              "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.profile_pic",
+              "category" : "BEPostgresEnvUsers",
+              "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+              "sourceNodeName" : "users"
+            }
+          ],
+          "unFilteredData" : [
+            {
+              "name" : "headers",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "sL5yl6byj2p5ULKpcHatM_headers",
+              "category" : "headers",
+              "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "jwtClaims",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "sL5yl6byj2p5ULKpcHatM_jwtClaims",
+              "category" : "jwtClaims",
+              "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "queryParams",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "sL5yl6byj2p5ULKpcHatM_queryParams",
+              "category" : "queryParams",
+              "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "method",
+              "type" : "string",
+              "value" : "GET",
+              "schema" : { },
+              "fieldId" : "sL5yl6byj2p5ULKpcHatM_method",
+              "category" : "method",
+              "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "url",
+              "type" : "string",
+              "value" : "JoinNodeValidate22April",
+              "schema" : { },
+              "fieldId" : "sL5yl6byj2p5ULKpcHatM_url",
+              "category" : "url",
+              "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "payload",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "sL5yl6byj2p5ULKpcHatM_payload",
+              "category" : "payload",
+              "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+              "sourceNodeName" : "web_api_1"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "long",
+            "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.id",
+            "category" : "BEPostgresEnvUsers",
+            "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+            "sourceNodeName" : "users"
+          },
+          {
+            "name" : "name",
+            "type" : "string",
+            "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.name",
+            "category" : "BEPostgresEnvUsers",
+            "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+            "sourceNodeName" : "users"
+          },
+          {
+            "name" : "email",
+            "type" : "string",
+            "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.email",
+            "category" : "BEPostgresEnvUsers",
+            "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+            "sourceNodeName" : "users"
+          },
+          {
+            "name" : "phone_no",
+            "type" : "string",
+            "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.phone_no",
+            "category" : "BEPostgresEnvUsers",
+            "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+            "sourceNodeName" : "users"
+          },
+          {
+            "name" : "profile_pic",
+            "type" : "string",
+            "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.profile_pic",
+            "category" : "BEPostgresEnvUsers",
+            "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+            "sourceNodeName" : "users"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 5,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "FilterNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 506.41025641025635,
+        "y" : 75.6410256410256
+      },
+      "selected" : false
+    },
+    {
+      "id" : "DXQAW4toQXSR1-3brrsyL",
+      "data" : {
+        "name" : "Filter",
+        "note" : "",
+        "type" : "FilterNode",
+        "error" : false,
+        "label" : "address",
+        "nodeId" : "DXQAW4toQXSR1-3brrsyL",
+        "createdAt" : "2026-04-22T05:16:41.982Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "ids",
+                "type" : "long",
+                "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.id",
+                "category" : "BEPostgresEnvAddress",
+                "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+                "sourceNodeName" : "Address"
+              },
+              {
+                "name" : "addressline1",
+                "type" : "string",
+                "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.addressline1",
+                "category" : "BEPostgresEnvAddress",
+                "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+                "sourceNodeName" : "Address"
+              },
+              {
+                "name" : "street",
+                "type" : "string",
+                "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.street",
+                "category" : "BEPostgresEnvAddress",
+                "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+                "sourceNodeName" : "Address"
+              },
+              {
+                "name" : "city",
+                "type" : "string",
+                "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.city",
+                "category" : "BEPostgresEnvAddress",
+                "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+                "sourceNodeName" : "Address"
+              },
+              {
+                "name" : "zipcode",
+                "type" : "string",
+                "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.zipcode",
+                "category" : "BEPostgresEnvAddress",
+                "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+                "sourceNodeName" : "Address"
+              },
+              {
+                "name" : "user_id",
+                "type" : "long",
+                "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.user_id",
+                "category" : "BEPostgresEnvAddress",
+                "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+                "sourceNodeName" : "Address"
+              },
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_headers",
+                "category" : "headers",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_method",
+                "category" : "method",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "JoinNodeValidate22April",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_url",
+                "category" : "url",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "sL5yl6byj2p5ULKpcHatM_payload",
+                "category" : "payload",
+                "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "TO_nVybBdstJyEZVt0uLW",
+              "name" : "Address",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "rowFilters" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "filterQuery" : "",
+          "filteredData" : [
+            {
+              "name" : "ids",
+              "type" : "long",
+              "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.id",
+              "category" : "BEPostgresEnvAddress",
+              "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+              "sourceNodeName" : "Address"
+            },
+            {
+              "name" : "addressline1",
+              "type" : "string",
+              "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.addressline1",
+              "category" : "BEPostgresEnvAddress",
+              "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+              "sourceNodeName" : "Address"
+            },
+            {
+              "name" : "street",
+              "type" : "string",
+              "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.street",
+              "category" : "BEPostgresEnvAddress",
+              "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+              "sourceNodeName" : "Address"
+            },
+            {
+              "name" : "city",
+              "type" : "string",
+              "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.city",
+              "category" : "BEPostgresEnvAddress",
+              "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+              "sourceNodeName" : "Address"
+            },
+            {
+              "name" : "zipcode",
+              "type" : "string",
+              "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.zipcode",
+              "category" : "BEPostgresEnvAddress",
+              "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+              "sourceNodeName" : "Address"
+            },
+            {
+              "name" : "user_id",
+              "type" : "long",
+              "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.user_id",
+              "category" : "BEPostgresEnvAddress",
+              "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+              "sourceNodeName" : "Address"
+            }
+          ],
+          "unFilteredData" : [
+            {
+              "name" : "headers",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "sL5yl6byj2p5ULKpcHatM_headers",
+              "category" : "headers",
+              "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "jwtClaims",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "sL5yl6byj2p5ULKpcHatM_jwtClaims",
+              "category" : "jwtClaims",
+              "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "queryParams",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "sL5yl6byj2p5ULKpcHatM_queryParams",
+              "category" : "queryParams",
+              "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "method",
+              "type" : "string",
+              "value" : "GET",
+              "schema" : { },
+              "fieldId" : "sL5yl6byj2p5ULKpcHatM_method",
+              "category" : "method",
+              "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "url",
+              "type" : "string",
+              "value" : "JoinNodeValidate22April",
+              "schema" : { },
+              "fieldId" : "sL5yl6byj2p5ULKpcHatM_url",
+              "category" : "url",
+              "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "payload",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "sL5yl6byj2p5ULKpcHatM_payload",
+              "category" : "payload",
+              "sourceNodeId" : "sL5yl6byj2p5ULKpcHatM",
+              "sourceNodeName" : "web_api_1"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "ids",
+            "type" : "long",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.id",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "addressline1",
+            "type" : "string",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.addressline1",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "street",
+            "type" : "string",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.street",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "city",
+            "type" : "string",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.city",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "zipcode",
+            "type" : "string",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.zipcode",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "user_id",
+            "type" : "long",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.user_id",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 4,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "FilterNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 541.0256410256409,
+        "y" : 329.48717948717945
+      },
+      "selected" : false
+    },
+    {
+      "id" : "8wcmzTHsrDPhs-vnKeAv4",
+      "data" : {
+        "name" : "Join",
+        "note" : "",
+        "type" : "JoinNode",
+        "error" : false,
+        "label" : "join_1",
+        "nodeId" : "8wcmzTHsrDPhs-vnKeAv4",
+        "createdAt" : "2026-04-22T05:17:02.166Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "id",
+                "type" : "long",
+                "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.id",
+                "category" : "BEPostgresEnvUsers",
+                "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+                "sourceNodeName" : "users"
+              },
+              {
+                "name" : "name",
+                "type" : "string",
+                "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.name",
+                "category" : "BEPostgresEnvUsers",
+                "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+                "sourceNodeName" : "users"
+              },
+              {
+                "name" : "email",
+                "type" : "string",
+                "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.email",
+                "category" : "BEPostgresEnvUsers",
+                "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+                "sourceNodeName" : "users"
+              },
+              {
+                "name" : "phone_no",
+                "type" : "string",
+                "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.phone_no",
+                "category" : "BEPostgresEnvUsers",
+                "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+                "sourceNodeName" : "users"
+              },
+              {
+                "name" : "profile_pic",
+                "type" : "string",
+                "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.profile_pic",
+                "category" : "BEPostgresEnvUsers",
+                "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+                "sourceNodeName" : "users"
+              }
+            ],
+            "source" : {
+              "id" : "hvs2y-1YBSAmzmt4bjaRI",
+              "name" : "users",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          },
+          {
+            "data" : [
+              {
+                "name" : "ids",
+                "type" : "long",
+                "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.id",
+                "category" : "BEPostgresEnvAddress",
+                "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+                "sourceNodeName" : "Address"
+              },
+              {
+                "name" : "addressline1",
+                "type" : "string",
+                "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.addressline1",
+                "category" : "BEPostgresEnvAddress",
+                "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+                "sourceNodeName" : "Address"
+              },
+              {
+                "name" : "street",
+                "type" : "string",
+                "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.street",
+                "category" : "BEPostgresEnvAddress",
+                "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+                "sourceNodeName" : "Address"
+              },
+              {
+                "name" : "city",
+                "type" : "string",
+                "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.city",
+                "category" : "BEPostgresEnvAddress",
+                "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+                "sourceNodeName" : "Address"
+              },
+              {
+                "name" : "zipcode",
+                "type" : "string",
+                "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.zipcode",
+                "category" : "BEPostgresEnvAddress",
+                "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+                "sourceNodeName" : "Address"
+              },
+              {
+                "name" : "user_id",
+                "type" : "long",
+                "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.user_id",
+                "category" : "BEPostgresEnvAddress",
+                "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+                "sourceNodeName" : "Address"
+              }
+            ],
+            "source" : {
+              "id" : "DXQAW4toQXSR1-3brrsyL",
+              "name" : "address",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "joinQuery" : {
+            "from" : "address",
+            "joins" : [
+              {
+                "on" : [
+                  "address.user_id != users.id"
+                ],
+                "type" : "INNER",
+                "table" : "users",
+                "leftFieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.user_id",
+                "rightFieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.id",
+                "leftFieldName" : "address.user_id",
+                "rightFieldName" : "users.id"
+              }
+            ],
+            "select" : [
+              "address.ids",
+              "address.addressline1",
+              "address.street",
+              "address.city",
+              "address.zipcode",
+              "address.user_id",
+              "users.id",
+              "users.name",
+              "users.email",
+              "users.phone_no",
+              "users.profile_pic"
+            ],
+            "condition" : ""
+          },
+          "sourceMaps" : {
+            "DXQAW4toQXSR1-3brrsyL" : "address",
+            "hvs2y-1YBSAmzmt4bjaRI" : "users"
+          },
+          "removedColumns" : { },
+          "selectedSource" : [
+            "users",
+            "address"
+          ],
+          "whereConditions" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "whereConditionQuery" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "ids",
+            "type" : "long",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.id",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "addressline1",
+            "type" : "string",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.addressline1",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "street",
+            "type" : "string",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.street",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "city",
+            "type" : "string",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.city",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "zipcode",
+            "type" : "string",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.zipcode",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "user_id",
+            "type" : "long",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.user_id",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "id",
+            "type" : "long",
+            "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.id",
+            "category" : "BEPostgresEnvUsers",
+            "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+            "sourceNodeName" : "users"
+          },
+          {
+            "name" : "name",
+            "type" : "string",
+            "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.name",
+            "category" : "BEPostgresEnvUsers",
+            "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+            "sourceNodeName" : "users"
+          },
+          {
+            "name" : "email",
+            "type" : "string",
+            "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.email",
+            "category" : "BEPostgresEnvUsers",
+            "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+            "sourceNodeName" : "users"
+          },
+          {
+            "name" : "phone_no",
+            "type" : "string",
+            "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.phone_no",
+            "category" : "BEPostgresEnvUsers",
+            "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+            "sourceNodeName" : "users"
+          },
+          {
+            "name" : "profile_pic",
+            "type" : "string",
+            "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.profile_pic",
+            "category" : "BEPostgresEnvUsers",
+            "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+            "sourceNodeName" : "users"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 6,
+        "errorStatement" : "At least two data sources must be selected for a join operation.",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "JoinNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 801.2820512820512,
+        "y" : 229.48717948717942
+      },
+      "selected" : true
+    },
+    {
+      "id" : "o8SwWn4soFsQNtn_inQHg",
+      "data" : {
+        "name" : "Success",
+        "note" : "",
+        "type" : "SuccessNode",
+        "error" : false,
+        "label" : "success_1",
+        "nodeId" : "o8SwWn4soFsQNtn_inQHg",
+        "createdAt" : "2026-04-22T05:18:34.492Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "ids",
+                "type" : "long",
+                "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.id",
+                "category" : "BEPostgresEnvAddress",
+                "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+                "sourceNodeName" : "Address"
+              },
+              {
+                "name" : "addressline1",
+                "type" : "string",
+                "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.addressline1",
+                "category" : "BEPostgresEnvAddress",
+                "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+                "sourceNodeName" : "Address"
+              },
+              {
+                "name" : "street",
+                "type" : "string",
+                "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.street",
+                "category" : "BEPostgresEnvAddress",
+                "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+                "sourceNodeName" : "Address"
+              },
+              {
+                "name" : "city",
+                "type" : "string",
+                "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.city",
+                "category" : "BEPostgresEnvAddress",
+                "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+                "sourceNodeName" : "Address"
+              },
+              {
+                "name" : "zipcode",
+                "type" : "string",
+                "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.zipcode",
+                "category" : "BEPostgresEnvAddress",
+                "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+                "sourceNodeName" : "Address"
+              },
+              {
+                "name" : "user_id",
+                "type" : "long",
+                "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.user_id",
+                "category" : "BEPostgresEnvAddress",
+                "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+                "sourceNodeName" : "Address"
+              },
+              {
+                "name" : "id",
+                "type" : "long",
+                "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.id",
+                "category" : "BEPostgresEnvUsers",
+                "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+                "sourceNodeName" : "users"
+              },
+              {
+                "name" : "name",
+                "type" : "string",
+                "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.name",
+                "category" : "BEPostgresEnvUsers",
+                "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+                "sourceNodeName" : "users"
+              },
+              {
+                "name" : "email",
+                "type" : "string",
+                "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.email",
+                "category" : "BEPostgresEnvUsers",
+                "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+                "sourceNodeName" : "users"
+              },
+              {
+                "name" : "phone_no",
+                "type" : "string",
+                "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.phone_no",
+                "category" : "BEPostgresEnvUsers",
+                "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+                "sourceNodeName" : "users"
+              },
+              {
+                "name" : "profile_pic",
+                "type" : "string",
+                "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.profile_pic",
+                "category" : "BEPostgresEnvUsers",
+                "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+                "sourceNodeName" : "users"
+              }
+            ],
+            "source" : {
+              "id" : "8wcmzTHsrDPhs-vnKeAv4",
+              "name" : "join_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "contentType" : "application/json",
+          "responseMode" : "columns",
+          "httpStatusCode" : "200",
+          "responseBodyMode" : "keyvalue",
+          "sendAllRowsAsArray" : true,
+          "responseBodyColumns" : [
+            {
+              "name" : "ids",
+              "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.id"
+            },
+            {
+              "name" : "addressline1",
+              "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.addressline1"
+            },
+            {
+              "name" : "street",
+              "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.street"
+            },
+            {
+              "name" : "city",
+              "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.city"
+            },
+            {
+              "name" : "zipcode",
+              "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.zipcode"
+            },
+            {
+              "name" : "user_id",
+              "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.user_id"
+            },
+            {
+              "name" : "id",
+              "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.id"
+            },
+            {
+              "name" : "name",
+              "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.name"
+            },
+            {
+              "name" : "email",
+              "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.email"
+            },
+            {
+              "name" : "phone_no",
+              "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.phone_no"
+            },
+            {
+              "name" : "profile_pic",
+              "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.profile_pic"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "ids",
+            "type" : "long",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.id",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "addressline1",
+            "type" : "string",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.addressline1",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "street",
+            "type" : "string",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.street",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "city",
+            "type" : "string",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.city",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "zipcode",
+            "type" : "string",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.zipcode",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "user_id",
+            "type" : "long",
+            "fieldId" : "TO_nVybBdstJyEZVt0uLW_entity_address.user_id",
+            "category" : "BEPostgresEnvAddress",
+            "sourceNodeId" : "TO_nVybBdstJyEZVt0uLW",
+            "sourceNodeName" : "Address"
+          },
+          {
+            "name" : "id",
+            "type" : "long",
+            "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.id",
+            "category" : "BEPostgresEnvUsers",
+            "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+            "sourceNodeName" : "users"
+          },
+          {
+            "name" : "name",
+            "type" : "string",
+            "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.name",
+            "category" : "BEPostgresEnvUsers",
+            "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+            "sourceNodeName" : "users"
+          },
+          {
+            "name" : "email",
+            "type" : "string",
+            "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.email",
+            "category" : "BEPostgresEnvUsers",
+            "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+            "sourceNodeName" : "users"
+          },
+          {
+            "name" : "phone_no",
+            "type" : "string",
+            "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.phone_no",
+            "category" : "BEPostgresEnvUsers",
+            "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+            "sourceNodeName" : "users"
+          },
+          {
+            "name" : "profile_pic",
+            "type" : "string",
+            "fieldId" : "lOE3XE-cpPMkJMpg3Faae_entity_users.profile_pic",
+            "category" : "BEPostgresEnvUsers",
+            "sourceNodeId" : "lOE3XE-cpPMkJMpg3Faae",
+            "sourceNodeName" : "users"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 7,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "SuccessNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 1084.6153846153848,
+        "y" : 185.89743589743588
+      },
+      "selected" : false
+    }
+  ]
+}

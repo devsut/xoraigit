@@ -1,0 +1,2444 @@
+{
+  "edges" : [
+    {
+      "id" : "6UMI5bsRErNkd7vkCgLJQ",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "3d3Slp4myAnJsoGvvqauv",
+      "target" : "09XEFKfKW-2FL4zbWm-Bu",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "o7Qs4iaDmrsPODIrhN_Eg",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "3d3Slp4myAnJsoGvvqauv",
+      "target" : "XGM0nC2t5gXzrDN6oXWt4",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "KqeIPrRnyBgmNxsfS5rN1",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "09XEFKfKW-2FL4zbWm-Bu",
+      "target" : "UIZYilI9-xtpwkgdtGV6d",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "UgXBHqUHGZAHoBDsEgMjK",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "XGM0nC2t5gXzrDN6oXWt4",
+      "target" : "UIZYilI9-xtpwkgdtGV6d",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "krvA5CKKBeY1vv2g0cCL3",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "UIZYilI9-xtpwkgdtGV6d",
+      "target" : "xXKD3m8HmjGgokt4ibvmH",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : "http-response-input"
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "3d3Slp4myAnJsoGvvqauv",
+      "data" : {
+        "name" : "Web API",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "web_api_1",
+        "nodeId" : "3d3Slp4myAnJsoGvvqauv",
+        "createdAt" : "2026-04-01T12:51:28.853Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : { },
+          "apiInfo" : {
+            "url" : "JoinNodeValidateFlow01April2026",
+            "method" : "POST",
+            "headers" : [ ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "JoinNodeValidateFlow01April2026",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "XAb-0tWP7alVtqo0lvMxh"
+                }
+              ],
+              "fieldId" : "OdvRe6vOTqlXe-kga94V5"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [ ],
+            "originMethod" : "POST",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : { },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "authenticationId" : "",
+            "isPathValidating" : true,
+            "originQueryParams" : [ ]
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "3d3Slp4myAnJsoGvvqauv_headers",
+            "category" : "headers",
+            "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "3d3Slp4myAnJsoGvvqauv_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "3d3Slp4myAnJsoGvvqauv_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "3d3Slp4myAnJsoGvvqauv_method",
+            "category" : "method",
+            "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "JoinNodeValidateFlow01April2026",
+            "schema" : { },
+            "fieldId" : "3d3Slp4myAnJsoGvvqauv_url",
+            "category" : "url",
+            "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "3d3Slp4myAnJsoGvvqauv_payload",
+            "category" : "payload",
+            "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 284.6153846153846,
+        "y" : 226.9230769230769
+      },
+      "selected" : false
+    },
+    {
+      "id" : "09XEFKfKW-2FL4zbWm-Bu",
+      "data" : {
+        "name" : "Database Query",
+        "note" : "",
+        "type" : "DatabaseQueryNode",
+        "error" : false,
+        "label" : "ticket_bookings",
+        "nodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+        "createdAt" : "2026-04-01T12:51:57.389Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_headers",
+                "category" : "headers",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_method",
+                "category" : "method",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "JoinNodeValidateFlow01April2026",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_url",
+                "category" : "url",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_payload",
+                "category" : "payload",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "3d3Slp4myAnJsoGvvqauv",
+              "name" : "web_api_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "columns" : [
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "ticket_id",
+              "valueFormat" : "fixed",
+              "columnDataType" : "varchar",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "user_id",
+              "valueFormat" : "fixed",
+              "columnDataType" : "varchar",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "source",
+              "valueFormat" : "fixed",
+              "columnDataType" : "varchar",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "destination",
+              "valueFormat" : "fixed",
+              "columnDataType" : "varchar",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "journey_date",
+              "valueFormat" : "fixed",
+              "columnDataType" : "date",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "booking_date",
+              "valueFormat" : "fixed",
+              "columnDataType" : "timestamp",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "status",
+              "valueFormat" : "fixed",
+              "columnDataType" : "varchar",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "double",
+              "nullable" : true,
+              "columnName" : "booking_amount",
+              "valueFormat" : "fixed",
+              "columnDataType" : "numeric",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "double",
+              "nullable" : true,
+              "columnName" : "cancellation_charge",
+              "valueFormat" : "fixed",
+              "columnDataType" : "numeric",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "double",
+              "nullable" : true,
+              "columnName" : "refund_amount",
+              "valueFormat" : "fixed",
+              "columnDataType" : "numeric",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "payment_id",
+              "valueFormat" : "fixed",
+              "columnDataType" : "varchar",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "payment_method",
+              "valueFormat" : "fixed",
+              "columnDataType" : "varchar",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "payment_status",
+              "valueFormat" : "fixed",
+              "columnDataType" : "varchar",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "transaction_ref",
+              "valueFormat" : "fixed",
+              "columnDataType" : "varchar",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "refund_id",
+              "valueFormat" : "fixed",
+              "columnDataType" : "varchar",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "refund_status",
+              "valueFormat" : "fixed",
+              "columnDataType" : "varchar",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "refund_date",
+              "valueFormat" : "fixed",
+              "columnDataType" : "timestamp",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "created_at",
+              "valueFormat" : "fixed",
+              "columnDataType" : "timestamp",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "updated_at",
+              "valueFormat" : "fixed",
+              "columnDataType" : "timestamp",
+              "autoIncremented" : false
+            }
+          ],
+          "timeout" : "10000",
+          "tableName" : "ticket_bookings",
+          "sourceType" : "POSTGRES",
+          "tableSchema" : [
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "ticket_id",
+              "primaryKey" : true,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "user_id",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "source",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "destination",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "journey_date",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "date",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "booking_date",
+              "primaryKey" : false,
+              "defaultValue" : "CURRENT_TIMESTAMP",
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "status",
+              "primaryKey" : false,
+              "defaultValue" : "'BOOKED'::character varying",
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "double",
+              "nullable" : true,
+              "columnName" : "booking_amount",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "numeric",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "double",
+              "nullable" : true,
+              "columnName" : "cancellation_charge",
+              "primaryKey" : false,
+              "defaultValue" : "0",
+              "autoGenerated" : false,
+              "columnDataType" : "numeric",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "double",
+              "nullable" : true,
+              "columnName" : "refund_amount",
+              "primaryKey" : false,
+              "defaultValue" : "0",
+              "autoGenerated" : false,
+              "columnDataType" : "numeric",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "payment_id",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "payment_method",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "payment_status",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "transaction_ref",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "refund_id",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "refund_status",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "refund_date",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "created_at",
+              "primaryKey" : false,
+              "defaultValue" : "CURRENT_TIMESTAMP",
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "updated_at",
+              "primaryKey" : false,
+              "defaultValue" : "CURRENT_TIMESTAMP",
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            }
+          ],
+          "useSqlQuery" : false,
+          "connectionId" : "e6d3478c-9ff0-404b-8377-75145ba3cbb4",
+          "databaseName" : "bookings",
+          "connectionLabel" : "Postgres31March",
+          "whereConditions" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "ticket_id",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_ticket_id",
+            "category" : "ticket_id",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "user_id",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_user_id",
+            "category" : "user_id",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "source",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_source",
+            "category" : "source",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "destination",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_destination",
+            "category" : "destination",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "journey_date",
+            "type" : "datetime",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_journey_date",
+            "category" : "journey_date",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "booking_date",
+            "type" : "datetime",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_booking_date",
+            "category" : "booking_date",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "status",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_status",
+            "category" : "status",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "booking_amount",
+            "type" : "double",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_booking_amount",
+            "category" : "booking_amount",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "cancellation_charge",
+            "type" : "double",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_cancellation_charge",
+            "category" : "cancellation_charge",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "refund_amount",
+            "type" : "double",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_refund_amount",
+            "category" : "refund_amount",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "payment_id",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_payment_id",
+            "category" : "payment_id",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "payment_method",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_payment_method",
+            "category" : "payment_method",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "payment_status",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_payment_status",
+            "category" : "payment_status",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "transaction_ref",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_transaction_ref",
+            "category" : "transaction_ref",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "refund_id",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_refund_id",
+            "category" : "refund_id",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "refund_status",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_refund_status",
+            "category" : "refund_status",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "refund_date",
+            "type" : "datetime",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_refund_date",
+            "category" : "refund_date",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "created_at",
+            "type" : "datetime",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_created_at",
+            "category" : "created_at",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "updated_at",
+            "type" : "datetime",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_updated_at",
+            "category" : "updated_at",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "3d3Slp4myAnJsoGvvqauv_headers",
+            "category" : "headers",
+            "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "3d3Slp4myAnJsoGvvqauv_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "3d3Slp4myAnJsoGvvqauv_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "3d3Slp4myAnJsoGvvqauv_method",
+            "category" : "method",
+            "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "JoinNodeValidateFlow01April2026",
+            "schema" : { },
+            "fieldId" : "3d3Slp4myAnJsoGvvqauv_url",
+            "category" : "url",
+            "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "3d3Slp4myAnJsoGvvqauv_payload",
+            "category" : "payload",
+            "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "DatabaseQueryNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 178
+      },
+      "position" : {
+        "x" : 515.3846153846154,
+        "y" : 174.3589743589744
+      },
+      "selected" : false
+    },
+    {
+      "id" : "XGM0nC2t5gXzrDN6oXWt4",
+      "data" : {
+        "name" : "Database Query",
+        "note" : "",
+        "type" : "DatabaseQueryNode",
+        "error" : false,
+        "label" : "refund_transactions",
+        "nodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+        "createdAt" : "2026-04-01T12:52:03.391Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_headers",
+                "category" : "headers",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_method",
+                "category" : "method",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "JoinNodeValidateFlow01April2026",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_url",
+                "category" : "url",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_payload",
+                "category" : "payload",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "3d3Slp4myAnJsoGvvqauv",
+              "name" : "web_api_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "columns" : [
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "refund_id",
+              "valueFormat" : "fixed",
+              "columnDataType" : "serial",
+              "autoIncremented" : true
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "ticket_id",
+              "valueFormat" : "fixed",
+              "columnDataType" : "varchar",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "user_id",
+              "valueFormat" : "fixed",
+              "columnDataType" : "varchar",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "double",
+              "nullable" : false,
+              "columnName" : "refund_amount",
+              "valueFormat" : "fixed",
+              "columnDataType" : "numeric",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "status",
+              "valueFormat" : "fixed",
+              "columnDataType" : "varchar",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "datetime",
+              "nullable" : false,
+              "columnName" : "created_at",
+              "valueFormat" : "fixed",
+              "columnDataType" : "timestamp",
+              "autoIncremented" : false
+            }
+          ],
+          "timeout" : "10000",
+          "tableName" : "refund_transactions",
+          "sourceType" : "POSTGRES",
+          "tableSchema" : [
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "refund_id",
+              "primaryKey" : true,
+              "defaultValue" : "nextval('refund_transactions_refund_id_seq'::regclass)",
+              "autoGenerated" : true,
+              "columnDataType" : "serial",
+              "isNonUpdatable" : false,
+              "autoIncremented" : true
+            },
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "ticket_id",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "user_id",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "double",
+              "nullable" : false,
+              "columnName" : "refund_amount",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "numeric",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "status",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "datetime",
+              "nullable" : false,
+              "columnName" : "created_at",
+              "primaryKey" : false,
+              "defaultValue" : "now()",
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            }
+          ],
+          "useSqlQuery" : false,
+          "connectionId" : "e6d3478c-9ff0-404b-8377-75145ba3cbb4",
+          "databaseName" : "bookings",
+          "connectionLabel" : "Postgres31March",
+          "whereConditions" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "refund_id",
+            "type" : "string",
+            "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_refund_id",
+            "category" : "refund_id",
+            "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+            "sourceNodeName" : "refund_transactions"
+          },
+          {
+            "name" : "ticket_id",
+            "type" : "string",
+            "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_ticket_id",
+            "category" : "ticket_id",
+            "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+            "sourceNodeName" : "refund_transactions"
+          },
+          {
+            "name" : "user_id",
+            "type" : "string",
+            "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_user_id",
+            "category" : "user_id",
+            "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+            "sourceNodeName" : "refund_transactions"
+          },
+          {
+            "name" : "refund_amount",
+            "type" : "double",
+            "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_refund_amount",
+            "category" : "refund_amount",
+            "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+            "sourceNodeName" : "refund_transactions"
+          },
+          {
+            "name" : "status",
+            "type" : "string",
+            "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_status",
+            "category" : "status",
+            "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+            "sourceNodeName" : "refund_transactions"
+          },
+          {
+            "name" : "created_at",
+            "type" : "datetime",
+            "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_created_at",
+            "category" : "created_at",
+            "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+            "sourceNodeName" : "refund_transactions"
+          },
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "3d3Slp4myAnJsoGvvqauv_headers",
+            "category" : "headers",
+            "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "3d3Slp4myAnJsoGvvqauv_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "3d3Slp4myAnJsoGvvqauv_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "3d3Slp4myAnJsoGvvqauv_method",
+            "category" : "method",
+            "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "JoinNodeValidateFlow01April2026",
+            "schema" : { },
+            "fieldId" : "3d3Slp4myAnJsoGvvqauv_url",
+            "category" : "url",
+            "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "3d3Slp4myAnJsoGvvqauv_payload",
+            "category" : "payload",
+            "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "DatabaseQueryNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 200
+      },
+      "position" : {
+        "x" : 475.64102564102575,
+        "y" : 458.97435897435884
+      },
+      "selected" : false
+    },
+    {
+      "id" : "UIZYilI9-xtpwkgdtGV6d",
+      "data" : {
+        "name" : "Join",
+        "note" : "",
+        "type" : "JoinNode",
+        "error" : false,
+        "label" : "join_1",
+        "nodeId" : "UIZYilI9-xtpwkgdtGV6d",
+        "createdAt" : "2026-04-01T12:53:12.707Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "ticket_id",
+                "type" : "string",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_ticket_id",
+                "category" : "ticket_id",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "user_id",
+                "type" : "string",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_user_id",
+                "category" : "user_id",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "source",
+                "type" : "string",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_source",
+                "category" : "source",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "destination",
+                "type" : "string",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_destination",
+                "category" : "destination",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "journey_date",
+                "type" : "datetime",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_journey_date",
+                "category" : "journey_date",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "booking_date",
+                "type" : "datetime",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_booking_date",
+                "category" : "booking_date",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "status",
+                "type" : "string",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_status",
+                "category" : "status",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "booking_amount",
+                "type" : "double",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_booking_amount",
+                "category" : "booking_amount",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "cancellation_charge",
+                "type" : "double",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_cancellation_charge",
+                "category" : "cancellation_charge",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "refund_amount",
+                "type" : "double",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_refund_amount",
+                "category" : "refund_amount",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "payment_id",
+                "type" : "string",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_payment_id",
+                "category" : "payment_id",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "payment_method",
+                "type" : "string",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_payment_method",
+                "category" : "payment_method",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "payment_status",
+                "type" : "string",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_payment_status",
+                "category" : "payment_status",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "transaction_ref",
+                "type" : "string",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_transaction_ref",
+                "category" : "transaction_ref",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "refund_id",
+                "type" : "string",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_refund_id",
+                "category" : "refund_id",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "refund_status",
+                "type" : "string",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_refund_status",
+                "category" : "refund_status",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "refund_date",
+                "type" : "datetime",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_refund_date",
+                "category" : "refund_date",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "created_at",
+                "type" : "datetime",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_created_at",
+                "category" : "created_at",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "updated_at",
+                "type" : "datetime",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_updated_at",
+                "category" : "updated_at",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_headers",
+                "category" : "headers",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_method",
+                "category" : "method",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "JoinNodeValidateFlow01April2026",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_url",
+                "category" : "url",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_payload",
+                "category" : "payload",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "09XEFKfKW-2FL4zbWm-Bu",
+              "name" : "ticket_bookings",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          },
+          {
+            "data" : [
+              {
+                "name" : "refund_id",
+                "type" : "string",
+                "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_refund_id",
+                "category" : "refund_id",
+                "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+                "sourceNodeName" : "refund_transactions"
+              },
+              {
+                "name" : "ticket_id",
+                "type" : "string",
+                "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_ticket_id",
+                "category" : "ticket_id",
+                "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+                "sourceNodeName" : "refund_transactions"
+              },
+              {
+                "name" : "user_id",
+                "type" : "string",
+                "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_user_id",
+                "category" : "user_id",
+                "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+                "sourceNodeName" : "refund_transactions"
+              },
+              {
+                "name" : "refund_amount",
+                "type" : "double",
+                "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_refund_amount",
+                "category" : "refund_amount",
+                "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+                "sourceNodeName" : "refund_transactions"
+              },
+              {
+                "name" : "status",
+                "type" : "string",
+                "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_status",
+                "category" : "status",
+                "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+                "sourceNodeName" : "refund_transactions"
+              },
+              {
+                "name" : "created_at",
+                "type" : "datetime",
+                "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_created_at",
+                "category" : "created_at",
+                "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+                "sourceNodeName" : "refund_transactions"
+              },
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_headers",
+                "category" : "headers",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_method",
+                "category" : "method",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "JoinNodeValidateFlow01April2026",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_url",
+                "category" : "url",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "3d3Slp4myAnJsoGvvqauv_payload",
+                "category" : "payload",
+                "sourceNodeId" : "3d3Slp4myAnJsoGvvqauv",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "XGM0nC2t5gXzrDN6oXWt4",
+              "name" : "refund_transactions",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "joinQuery" : {
+            "from" : "ticket_bookings",
+            "joins" : [
+              {
+                "on" : [
+                  "ticket_bookings.ticket_id = refund_transactions.ticket_id"
+                ],
+                "type" : "INNER",
+                "table" : "refund_transactions",
+                "leftFieldId" : "09XEFKfKW-2FL4zbWm-Bu_ticket_id",
+                "rightFieldId" : "XGM0nC2t5gXzrDN6oXWt4_ticket_id",
+                "leftFieldName" : "ticket_bookings.ticket_id",
+                "rightFieldName" : "refund_transactions.ticket_id"
+              }
+            ],
+            "select" : [
+              "ticket_bookings.source",
+              "ticket_bookings.destination",
+              "ticket_bookings.journey_date",
+              "ticket_bookings.booking_date",
+              "ticket_bookings.booking_amount",
+              "ticket_bookings.cancellation_charge",
+              "ticket_bookings.payment_id",
+              "ticket_bookings.payment_method",
+              "ticket_bookings.payment_status",
+              "ticket_bookings.transaction_ref",
+              "ticket_bookings.refund_status",
+              "ticket_bookings.refund_date",
+              "ticket_bookings.updated_at",
+              "refund_transactions.refund_id",
+              "refund_transactions.ticket_id",
+              "refund_transactions.user_id",
+              "refund_transactions.refund_amount",
+              "refund_transactions.status",
+              "refund_transactions.created_at",
+              "ticket_bookings.ticket_id as tid",
+              "ticket_bookings.user_id as uid",
+              "ticket_bookings.status as sta",
+              "ticket_bookings.refund_amount as ramount",
+              "ticket_bookings.refund_id as rid",
+              "ticket_bookings.created_at as cat"
+            ],
+            "condition" : ""
+          },
+          "sourceMaps" : {
+            "09XEFKfKW-2FL4zbWm-Bu" : "ticket_bookings",
+            "XGM0nC2t5gXzrDN6oXWt4" : "refund_transactions"
+          },
+          "removedColumns" : {
+            "ticket_bookings" : [
+              "ticket_bookings.headers",
+              "ticket_bookings.jwtClaims",
+              "ticket_bookings.queryParams",
+              "ticket_bookings.method",
+              "ticket_bookings.url",
+              "ticket_bookings.payload"
+            ],
+            "refund_transactions" : [
+              "refund_transactions.payload",
+              "refund_transactions.method",
+              "refund_transactions.queryParams",
+              "refund_transactions.jwtClaims",
+              "refund_transactions.headers",
+              "refund_transactions.url"
+            ]
+          },
+          "selectedSource" : [
+            "ticket_bookings",
+            "refund_transactions"
+          ],
+          "whereConditions" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "AND",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "whereConditionQuery" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "source",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_source",
+            "category" : "source",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "destination",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_destination",
+            "category" : "destination",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "journey_date",
+            "type" : "datetime",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_journey_date",
+            "category" : "journey_date",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "booking_date",
+            "type" : "datetime",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_booking_date",
+            "category" : "booking_date",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "booking_amount",
+            "type" : "double",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_booking_amount",
+            "category" : "booking_amount",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "cancellation_charge",
+            "type" : "double",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_cancellation_charge",
+            "category" : "cancellation_charge",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "payment_id",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_payment_id",
+            "category" : "payment_id",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "payment_method",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_payment_method",
+            "category" : "payment_method",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "payment_status",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_payment_status",
+            "category" : "payment_status",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "transaction_ref",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_transaction_ref",
+            "category" : "transaction_ref",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "refund_status",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_refund_status",
+            "category" : "refund_status",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "refund_date",
+            "type" : "datetime",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_refund_date",
+            "category" : "refund_date",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "updated_at",
+            "type" : "datetime",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_updated_at",
+            "category" : "updated_at",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "refund_id",
+            "type" : "string",
+            "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_refund_id",
+            "category" : "refund_id",
+            "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+            "sourceNodeName" : "refund_transactions"
+          },
+          {
+            "name" : "ticket_id",
+            "type" : "string",
+            "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_ticket_id",
+            "category" : "ticket_id",
+            "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+            "sourceNodeName" : "refund_transactions"
+          },
+          {
+            "name" : "user_id",
+            "type" : "string",
+            "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_user_id",
+            "category" : "user_id",
+            "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+            "sourceNodeName" : "refund_transactions"
+          },
+          {
+            "name" : "refund_amount",
+            "type" : "double",
+            "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_refund_amount",
+            "category" : "refund_amount",
+            "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+            "sourceNodeName" : "refund_transactions"
+          },
+          {
+            "name" : "status",
+            "type" : "string",
+            "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_status",
+            "category" : "status",
+            "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+            "sourceNodeName" : "refund_transactions"
+          },
+          {
+            "name" : "created_at",
+            "type" : "datetime",
+            "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_created_at",
+            "category" : "created_at",
+            "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+            "sourceNodeName" : "refund_transactions"
+          },
+          {
+            "name" : "tid",
+            "type" : "string",
+            "alias" : "tid",
+            "fieldId" : "UIZYilI9-xtpwkgdtGV6d_09XEFKfKW-2FL4zbWm-Bu_ticket_id",
+            "oldName" : "ticket_id",
+            "category" : "ticket_id",
+            "sourceNodeId" : "UIZYilI9-xtpwkgdtGV6d",
+            "sourceNodeName" : "join_1"
+          },
+          {
+            "name" : "uid",
+            "type" : "string",
+            "alias" : "uid",
+            "fieldId" : "UIZYilI9-xtpwkgdtGV6d_09XEFKfKW-2FL4zbWm-Bu_user_id",
+            "oldName" : "user_id",
+            "category" : "user_id",
+            "sourceNodeId" : "UIZYilI9-xtpwkgdtGV6d",
+            "sourceNodeName" : "join_1"
+          },
+          {
+            "name" : "sta",
+            "type" : "string",
+            "alias" : "sta",
+            "fieldId" : "UIZYilI9-xtpwkgdtGV6d_09XEFKfKW-2FL4zbWm-Bu_status",
+            "oldName" : "status",
+            "category" : "status",
+            "sourceNodeId" : "UIZYilI9-xtpwkgdtGV6d",
+            "sourceNodeName" : "join_1"
+          },
+          {
+            "name" : "ramount",
+            "type" : "double",
+            "alias" : "ramount",
+            "fieldId" : "UIZYilI9-xtpwkgdtGV6d_09XEFKfKW-2FL4zbWm-Bu_refund_amount",
+            "oldName" : "refund_amount",
+            "category" : "refund_amount",
+            "sourceNodeId" : "UIZYilI9-xtpwkgdtGV6d",
+            "sourceNodeName" : "join_1"
+          },
+          {
+            "name" : "rid",
+            "type" : "string",
+            "alias" : "rid",
+            "fieldId" : "UIZYilI9-xtpwkgdtGV6d_09XEFKfKW-2FL4zbWm-Bu_refund_id",
+            "oldName" : "refund_id",
+            "category" : "refund_id",
+            "sourceNodeId" : "UIZYilI9-xtpwkgdtGV6d",
+            "sourceNodeName" : "join_1"
+          },
+          {
+            "name" : "cat",
+            "type" : "datetime",
+            "alias" : "cat",
+            "fieldId" : "UIZYilI9-xtpwkgdtGV6d_09XEFKfKW-2FL4zbWm-Bu_created_at",
+            "oldName" : "created_at",
+            "category" : "created_at",
+            "sourceNodeId" : "UIZYilI9-xtpwkgdtGV6d",
+            "sourceNodeName" : "join_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 4,
+        "errorStatement" : "At least two data sources must be selected for a join operation.",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "JoinNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 734.6153846153845,
+        "y" : 321.79487179487177
+      },
+      "selected" : true
+    },
+    {
+      "id" : "xXKD3m8HmjGgokt4ibvmH",
+      "data" : {
+        "name" : "Http Response",
+        "note" : "",
+        "type" : "HttpResponseNode",
+        "error" : false,
+        "label" : "http_response_1",
+        "nodeId" : "xXKD3m8HmjGgokt4ibvmH",
+        "createdAt" : "2026-04-01T12:54:51.912Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "source",
+                "type" : "string",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_source",
+                "category" : "source",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "destination",
+                "type" : "string",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_destination",
+                "category" : "destination",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "journey_date",
+                "type" : "datetime",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_journey_date",
+                "category" : "journey_date",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "booking_date",
+                "type" : "datetime",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_booking_date",
+                "category" : "booking_date",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "booking_amount",
+                "type" : "double",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_booking_amount",
+                "category" : "booking_amount",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "cancellation_charge",
+                "type" : "double",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_cancellation_charge",
+                "category" : "cancellation_charge",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "payment_id",
+                "type" : "string",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_payment_id",
+                "category" : "payment_id",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "payment_method",
+                "type" : "string",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_payment_method",
+                "category" : "payment_method",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "payment_status",
+                "type" : "string",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_payment_status",
+                "category" : "payment_status",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "transaction_ref",
+                "type" : "string",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_transaction_ref",
+                "category" : "transaction_ref",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "refund_status",
+                "type" : "string",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_refund_status",
+                "category" : "refund_status",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "refund_date",
+                "type" : "datetime",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_refund_date",
+                "category" : "refund_date",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "updated_at",
+                "type" : "datetime",
+                "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_updated_at",
+                "category" : "updated_at",
+                "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+                "sourceNodeName" : "ticket_bookings"
+              },
+              {
+                "name" : "refund_id",
+                "type" : "string",
+                "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_refund_id",
+                "category" : "refund_id",
+                "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+                "sourceNodeName" : "refund_transactions"
+              },
+              {
+                "name" : "ticket_id",
+                "type" : "string",
+                "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_ticket_id",
+                "category" : "ticket_id",
+                "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+                "sourceNodeName" : "refund_transactions"
+              },
+              {
+                "name" : "user_id",
+                "type" : "string",
+                "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_user_id",
+                "category" : "user_id",
+                "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+                "sourceNodeName" : "refund_transactions"
+              },
+              {
+                "name" : "refund_amount",
+                "type" : "double",
+                "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_refund_amount",
+                "category" : "refund_amount",
+                "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+                "sourceNodeName" : "refund_transactions"
+              },
+              {
+                "name" : "status",
+                "type" : "string",
+                "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_status",
+                "category" : "status",
+                "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+                "sourceNodeName" : "refund_transactions"
+              },
+              {
+                "name" : "created_at",
+                "type" : "datetime",
+                "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_created_at",
+                "category" : "created_at",
+                "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+                "sourceNodeName" : "refund_transactions"
+              },
+              {
+                "name" : "tid",
+                "type" : "string",
+                "alias" : "tid",
+                "fieldId" : "UIZYilI9-xtpwkgdtGV6d_09XEFKfKW-2FL4zbWm-Bu_ticket_id",
+                "oldName" : "ticket_id",
+                "category" : "ticket_id",
+                "sourceNodeId" : "UIZYilI9-xtpwkgdtGV6d",
+                "sourceNodeName" : "join_1"
+              },
+              {
+                "name" : "uid",
+                "type" : "string",
+                "alias" : "uid",
+                "fieldId" : "UIZYilI9-xtpwkgdtGV6d_09XEFKfKW-2FL4zbWm-Bu_user_id",
+                "oldName" : "user_id",
+                "category" : "user_id",
+                "sourceNodeId" : "UIZYilI9-xtpwkgdtGV6d",
+                "sourceNodeName" : "join_1"
+              },
+              {
+                "name" : "sta",
+                "type" : "string",
+                "alias" : "sta",
+                "fieldId" : "UIZYilI9-xtpwkgdtGV6d_09XEFKfKW-2FL4zbWm-Bu_status",
+                "oldName" : "status",
+                "category" : "status",
+                "sourceNodeId" : "UIZYilI9-xtpwkgdtGV6d",
+                "sourceNodeName" : "join_1"
+              },
+              {
+                "name" : "ramount",
+                "type" : "double",
+                "alias" : "ramount",
+                "fieldId" : "UIZYilI9-xtpwkgdtGV6d_09XEFKfKW-2FL4zbWm-Bu_refund_amount",
+                "oldName" : "refund_amount",
+                "category" : "refund_amount",
+                "sourceNodeId" : "UIZYilI9-xtpwkgdtGV6d",
+                "sourceNodeName" : "join_1"
+              },
+              {
+                "name" : "rid",
+                "type" : "string",
+                "alias" : "rid",
+                "fieldId" : "UIZYilI9-xtpwkgdtGV6d_09XEFKfKW-2FL4zbWm-Bu_refund_id",
+                "oldName" : "refund_id",
+                "category" : "refund_id",
+                "sourceNodeId" : "UIZYilI9-xtpwkgdtGV6d",
+                "sourceNodeName" : "join_1"
+              },
+              {
+                "name" : "cat",
+                "type" : "datetime",
+                "alias" : "cat",
+                "fieldId" : "UIZYilI9-xtpwkgdtGV6d_09XEFKfKW-2FL4zbWm-Bu_created_at",
+                "oldName" : "created_at",
+                "category" : "created_at",
+                "sourceNodeId" : "UIZYilI9-xtpwkgdtGV6d",
+                "sourceNodeName" : "join_1"
+              }
+            ],
+            "source" : {
+              "id" : "UIZYilI9-xtpwkgdtGV6d",
+              "name" : "join_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "errorBody" : "{\"error\": \"Internal Server Error\"}",
+          "contentType" : "application/json",
+          "isVisualMode" : false,
+          "responseBody" : "{\n  \"tid\": \"{{tid}}\",\n  \"uid\": \"{{uid}}\",\n  \"ticket_id\": \"{{ticket_id}}\",\n  \"user_id\": \"{{user_id}}\"\n}",
+          "responseMode" : "successOnly",
+          "includeHeaders" : false,
+          "errorBodyFormat" : "json",
+          "errorStatusCode" : "500",
+          "responseAsArray" : false,
+          "conditionEnabled" : false,
+          "conditionFilters" : [ ],
+          "isErrorVisualMode" : false,
+          "successStatusCode" : "200",
+          "responseBodyFormat" : "column",
+          "errorBodyReferences" : [ ],
+          "useColumnNamesAsKeys" : false,
+          "responseBodyReferences" : [
+            {
+              "fieldId" : "UIZYilI9-xtpwkgdtGV6d_09XEFKfKW-2FL4zbWm-Bu_ticket_id",
+              "reference" : "tid"
+            },
+            {
+              "fieldId" : "UIZYilI9-xtpwkgdtGV6d_09XEFKfKW-2FL4zbWm-Bu_user_id",
+              "reference" : "uid"
+            },
+            {
+              "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_ticket_id",
+              "reference" : "ticket_id"
+            },
+            {
+              "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_user_id",
+              "reference" : "user_id"
+            }
+          ],
+          "conditionDefaultResponse" : "success",
+          "useColumnNamesAsKeysError" : false
+        },
+        "outputData" : [
+          {
+            "name" : "source",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_source",
+            "category" : "source",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "destination",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_destination",
+            "category" : "destination",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "journey_date",
+            "type" : "datetime",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_journey_date",
+            "category" : "journey_date",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "booking_date",
+            "type" : "datetime",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_booking_date",
+            "category" : "booking_date",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "booking_amount",
+            "type" : "double",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_booking_amount",
+            "category" : "booking_amount",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "cancellation_charge",
+            "type" : "double",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_cancellation_charge",
+            "category" : "cancellation_charge",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "payment_id",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_payment_id",
+            "category" : "payment_id",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "payment_method",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_payment_method",
+            "category" : "payment_method",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "payment_status",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_payment_status",
+            "category" : "payment_status",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "transaction_ref",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_transaction_ref",
+            "category" : "transaction_ref",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "refund_status",
+            "type" : "string",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_refund_status",
+            "category" : "refund_status",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "refund_date",
+            "type" : "datetime",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_refund_date",
+            "category" : "refund_date",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "updated_at",
+            "type" : "datetime",
+            "fieldId" : "09XEFKfKW-2FL4zbWm-Bu_updated_at",
+            "category" : "updated_at",
+            "sourceNodeId" : "09XEFKfKW-2FL4zbWm-Bu",
+            "sourceNodeName" : "ticket_bookings"
+          },
+          {
+            "name" : "refund_id",
+            "type" : "string",
+            "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_refund_id",
+            "category" : "refund_id",
+            "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+            "sourceNodeName" : "refund_transactions"
+          },
+          {
+            "name" : "ticket_id",
+            "type" : "string",
+            "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_ticket_id",
+            "category" : "ticket_id",
+            "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+            "sourceNodeName" : "refund_transactions"
+          },
+          {
+            "name" : "user_id",
+            "type" : "string",
+            "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_user_id",
+            "category" : "user_id",
+            "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+            "sourceNodeName" : "refund_transactions"
+          },
+          {
+            "name" : "refund_amount",
+            "type" : "double",
+            "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_refund_amount",
+            "category" : "refund_amount",
+            "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+            "sourceNodeName" : "refund_transactions"
+          },
+          {
+            "name" : "status",
+            "type" : "string",
+            "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_status",
+            "category" : "status",
+            "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+            "sourceNodeName" : "refund_transactions"
+          },
+          {
+            "name" : "created_at",
+            "type" : "datetime",
+            "fieldId" : "XGM0nC2t5gXzrDN6oXWt4_created_at",
+            "category" : "created_at",
+            "sourceNodeId" : "XGM0nC2t5gXzrDN6oXWt4",
+            "sourceNodeName" : "refund_transactions"
+          },
+          {
+            "name" : "tid",
+            "type" : "string",
+            "alias" : "tid",
+            "fieldId" : "UIZYilI9-xtpwkgdtGV6d_09XEFKfKW-2FL4zbWm-Bu_ticket_id",
+            "oldName" : "ticket_id",
+            "category" : "ticket_id",
+            "sourceNodeId" : "UIZYilI9-xtpwkgdtGV6d",
+            "sourceNodeName" : "join_1"
+          },
+          {
+            "name" : "uid",
+            "type" : "string",
+            "alias" : "uid",
+            "fieldId" : "UIZYilI9-xtpwkgdtGV6d_09XEFKfKW-2FL4zbWm-Bu_user_id",
+            "oldName" : "user_id",
+            "category" : "user_id",
+            "sourceNodeId" : "UIZYilI9-xtpwkgdtGV6d",
+            "sourceNodeName" : "join_1"
+          },
+          {
+            "name" : "sta",
+            "type" : "string",
+            "alias" : "sta",
+            "fieldId" : "UIZYilI9-xtpwkgdtGV6d_09XEFKfKW-2FL4zbWm-Bu_status",
+            "oldName" : "status",
+            "category" : "status",
+            "sourceNodeId" : "UIZYilI9-xtpwkgdtGV6d",
+            "sourceNodeName" : "join_1"
+          },
+          {
+            "name" : "ramount",
+            "type" : "double",
+            "alias" : "ramount",
+            "fieldId" : "UIZYilI9-xtpwkgdtGV6d_09XEFKfKW-2FL4zbWm-Bu_refund_amount",
+            "oldName" : "refund_amount",
+            "category" : "refund_amount",
+            "sourceNodeId" : "UIZYilI9-xtpwkgdtGV6d",
+            "sourceNodeName" : "join_1"
+          },
+          {
+            "name" : "rid",
+            "type" : "string",
+            "alias" : "rid",
+            "fieldId" : "UIZYilI9-xtpwkgdtGV6d_09XEFKfKW-2FL4zbWm-Bu_refund_id",
+            "oldName" : "refund_id",
+            "category" : "refund_id",
+            "sourceNodeId" : "UIZYilI9-xtpwkgdtGV6d",
+            "sourceNodeName" : "join_1"
+          },
+          {
+            "name" : "cat",
+            "type" : "datetime",
+            "alias" : "cat",
+            "fieldId" : "UIZYilI9-xtpwkgdtGV6d_09XEFKfKW-2FL4zbWm-Bu_created_at",
+            "oldName" : "created_at",
+            "category" : "created_at",
+            "sourceNodeId" : "UIZYilI9-xtpwkgdtGV6d",
+            "sourceNodeName" : "join_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 5,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "HttpResponseNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 1012.8205128205127,
+        "y" : 307.6923076923077
+      },
+      "selected" : false
+    }
+  ]
+}

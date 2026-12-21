@@ -1,0 +1,523 @@
+{
+  "edges" : [
+    {
+      "id" : "of5abFyEQhmU5SR-uqAgA",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "fG0N9a3gJnsXVilKrUKMw",
+      "target" : "7hFXOfrXpU2_MNWDc_V0H",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "BwsGlYoBCUgsI8K9en3rI",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "7hFXOfrXpU2_MNWDc_V0H",
+      "target" : "I1AUS6sZSDvlMyv9M4GFt",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : "success-input"
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "fG0N9a3gJnsXVilKrUKMw",
+      "data" : {
+        "name" : "Web API",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "web_api_1",
+        "nodeId" : "fG0N9a3gJnsXVilKrUKMw",
+        "createdAt" : "2026-04-20T09:55:47.658Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : { },
+          "apiInfo" : {
+            "url" : "BEmongoDbEnv",
+            "method" : "POST",
+            "headers" : [ ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "BEmongoDbEnv",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "_I5a_LLVIL4Bd13UV0nQE"
+                }
+              ],
+              "fieldId" : "5W4CTBb0Bgia8sdwdM0bx"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [ ],
+            "originMethod" : "POST",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : { },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "authenticationId" : "",
+            "isPathValidating" : false,
+            "originQueryParams" : [ ]
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "fG0N9a3gJnsXVilKrUKMw_headers",
+            "category" : "headers",
+            "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "fG0N9a3gJnsXVilKrUKMw_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "fG0N9a3gJnsXVilKrUKMw_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "fG0N9a3gJnsXVilKrUKMw_method",
+            "category" : "method",
+            "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "BEmongoDbEnv",
+            "schema" : { },
+            "fieldId" : "fG0N9a3gJnsXVilKrUKMw_url",
+            "category" : "url",
+            "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "fG0N9a3gJnsXVilKrUKMw_payload",
+            "category" : "payload",
+            "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 179.48717948717947,
+        "y" : 247.43589743589743
+      },
+      "selected" : false
+    },
+    {
+      "id" : "I1AUS6sZSDvlMyv9M4GFt",
+      "data" : {
+        "name" : "Success",
+        "note" : "",
+        "type" : "SuccessNode",
+        "error" : false,
+        "label" : "success_1",
+        "nodeId" : "I1AUS6sZSDvlMyv9M4GFt",
+        "createdAt" : "2026-04-20T09:58:41.808Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "fG0N9a3gJnsXVilKrUKMw_headers",
+                "category" : "headers",
+                "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "fG0N9a3gJnsXVilKrUKMw_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "fG0N9a3gJnsXVilKrUKMw_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "fG0N9a3gJnsXVilKrUKMw_method",
+                "category" : "method",
+                "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "BEmongoDbEnv",
+                "schema" : { },
+                "fieldId" : "fG0N9a3gJnsXVilKrUKMw_url",
+                "category" : "url",
+                "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "fG0N9a3gJnsXVilKrUKMw_payload",
+                "category" : "payload",
+                "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "deletedRowCount",
+                "type" : "integer",
+                "fieldId" : "7hFXOfrXpU2_MNWDc_V0H_deletedRowCount",
+                "category" : "DatabaseDelete",
+                "sourceNodeId" : "7hFXOfrXpU2_MNWDc_V0H",
+                "sourceNodeName" : "database_delete_1"
+              }
+            ],
+            "source" : {
+              "id" : "7hFXOfrXpU2_MNWDc_V0H",
+              "name" : "database_delete_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "contentType" : "application/json",
+          "responseMode" : "columns",
+          "httpStatusCode" : "200",
+          "responseBodyMode" : "keyvalue",
+          "sendAllRowsAsArray" : false,
+          "responseBodyColumns" : [
+            {
+              "name" : "deletedRowCount",
+              "fieldId" : "7hFXOfrXpU2_MNWDc_V0H_deletedRowCount"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "fG0N9a3gJnsXVilKrUKMw_headers",
+            "category" : "headers",
+            "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "fG0N9a3gJnsXVilKrUKMw_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "fG0N9a3gJnsXVilKrUKMw_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "fG0N9a3gJnsXVilKrUKMw_method",
+            "category" : "method",
+            "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "BEmongoDbEnv",
+            "schema" : { },
+            "fieldId" : "fG0N9a3gJnsXVilKrUKMw_url",
+            "category" : "url",
+            "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "fG0N9a3gJnsXVilKrUKMw_payload",
+            "category" : "payload",
+            "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "deletedRowCount",
+            "type" : "integer",
+            "fieldId" : "7hFXOfrXpU2_MNWDc_V0H_deletedRowCount",
+            "category" : "DatabaseDelete",
+            "sourceNodeId" : "7hFXOfrXpU2_MNWDc_V0H",
+            "sourceNodeName" : "database_delete_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : "Selected response column \"updatedRowCount\" was deleted.",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "SuccessNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 714.1025641025641,
+        "y" : 434.6153846153845
+      },
+      "selected" : true
+    },
+    {
+      "id" : "7hFXOfrXpU2_MNWDc_V0H",
+      "data" : {
+        "name" : "Database Delete",
+        "note" : "",
+        "type" : "DatabaseDeleteNode",
+        "error" : false,
+        "label" : "database_delete_1",
+        "nodeId" : "7hFXOfrXpU2_MNWDc_V0H",
+        "createdAt" : "2026-04-20T10:03:57.498Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "fG0N9a3gJnsXVilKrUKMw_headers",
+                "category" : "headers",
+                "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "fG0N9a3gJnsXVilKrUKMw_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "fG0N9a3gJnsXVilKrUKMw_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "fG0N9a3gJnsXVilKrUKMw_method",
+                "category" : "method",
+                "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "BEmongoDbEnv",
+                "schema" : { },
+                "fieldId" : "fG0N9a3gJnsXVilKrUKMw_url",
+                "category" : "url",
+                "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "fG0N9a3gJnsXVilKrUKMw_payload",
+                "category" : "payload",
+                "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "fG0N9a3gJnsXVilKrUKMw",
+              "name" : "web_api_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "query" : "{\n  \"delete\": \"users\",\n  \"deletes\": [\n    {\n      \"q\": { \"id\": \"U1001\" },  \n      \"limit\": 1              \n    }\n  ]\n}",
+          "timeout" : "10000",
+          "sqlQuery" : "{\n  \"delete\": \"users\",\n  \"deletes\": [\n    {\n      \"q\": { \"id\": \"U1001\" },  \n      \"limit\": 1              \n    }\n  ]\n}",
+          "tableName" : "users",
+          "sourceType" : "MONGODB",
+          "useSqlQuery" : true,
+          "connectionId" : "b3919373-3d49-41eb-9499-2aa38d1615e9",
+          "databaseName" : "business-entity",
+          "connectionLabel" : "MongoDBEnv",
+          "whereConditions" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "fG0N9a3gJnsXVilKrUKMw_headers",
+            "category" : "headers",
+            "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "fG0N9a3gJnsXVilKrUKMw_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "fG0N9a3gJnsXVilKrUKMw_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "fG0N9a3gJnsXVilKrUKMw_method",
+            "category" : "method",
+            "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "BEmongoDbEnv",
+            "schema" : { },
+            "fieldId" : "fG0N9a3gJnsXVilKrUKMw_url",
+            "category" : "url",
+            "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "fG0N9a3gJnsXVilKrUKMw_payload",
+            "category" : "payload",
+            "sourceNodeId" : "fG0N9a3gJnsXVilKrUKMw",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "deletedRowCount",
+            "type" : "integer",
+            "fieldId" : "7hFXOfrXpU2_MNWDc_V0H_deletedRowCount",
+            "category" : "DatabaseDelete",
+            "sourceNodeId" : "7hFXOfrXpU2_MNWDc_V0H",
+            "sourceNodeName" : "database_delete_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "DatabaseDeleteNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 187,
+        "height" : 202
+      },
+      "position" : {
+        "x" : 301.28205128205127,
+        "y" : 466.6666666666667
+      },
+      "selected" : false
+    }
+  ]
+}

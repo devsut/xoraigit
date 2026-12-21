@@ -1,0 +1,1371 @@
+{
+  "edges" : [
+    {
+      "id" : "PDJxSJsG0ouaNed2DyVCZ",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "SWhDSfsnH4MF0G7pwvQy1",
+      "target" : "2gwVDIzIurCh0eeHXI1hg",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "gGjvPVNspiRo8DUnFwtlA",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "2gwVDIzIurCh0eeHXI1hg",
+      "target" : "MZdX2LZ42JJeYN4GkLYsM",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "HmnqtqCpwI5BG11KCKD6j",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "MZdX2LZ42JJeYN4GkLYsM",
+      "target" : "pMQ5KJeBRYY4Nlj5S1uck",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "7FVvx-uHQyzdxOFXrDlTP",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "pMQ5KJeBRYY4Nlj5S1uck",
+      "target" : "bqrOZlUgt2u9EW08wxhid",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : "success-input"
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "SWhDSfsnH4MF0G7pwvQy1",
+      "data" : {
+        "name" : "Web API",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "web_api_1",
+        "nodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+        "createdAt" : "2026-04-21T06:16:03.837Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : {
+            "age" : "number",
+            "name" : "string",
+            "roles" : [
+              "string"
+            ],
+            "skills" : [
+              {
+                "name" : "string",
+                "level" : "string",
+                "experienceYears" : "number"
+              }
+            ],
+            "contact" : {
+              "email" : "string",
+              "phone" : "string",
+              "alternatePhones" : "array"
+            },
+            "profile" : {
+              "city" : "string",
+              "state" : "string",
+              "country" : "string",
+              "postalCode" : "string",
+              "coordinates" : {
+                "lat" : "number",
+                "lng" : "number"
+              }
+            },
+            "isActive" : "boolean",
+            "metadata" : {
+              "source" : "string",
+              "version" : "number",
+              "createdAt" : "string",
+              "updatedAt" : "string"
+            },
+            "projects" : [
+              {
+                "id" : "string",
+                "name" : "string",
+                "status" : "string",
+                "technologies" : [
+                  "string"
+                ],
+                "durationMonths" : "number"
+              }
+            ],
+            "employment" : {
+              "salary" : {
+                "amount" : "number",
+                "currency" : "string",
+                "bonusEligible" : "boolean"
+              },
+              "company" : {
+                "name" : "string",
+                "industry" : "string",
+                "employeeCount" : "number"
+              },
+              "position" : "string",
+              "startDate" : "string"
+            },
+            "preferences" : {
+              "theme" : "string",
+              "language" : "string",
+              "notifications" : {
+                "sms" : "boolean",
+                "push" : "boolean",
+                "email" : "boolean"
+              }
+            }
+          },
+          "apiInfo" : {
+            "url" : "script-improvements21April",
+            "method" : "POST",
+            "headers" : [ ],
+            "payload" : {
+              "age" : "number",
+              "name" : "string",
+              "roles" : [
+                "string"
+              ],
+              "skills" : [
+                {
+                  "name" : "string",
+                  "level" : "string",
+                  "experienceYears" : "number"
+                }
+              ],
+              "contact" : {
+                "email" : "string",
+                "phone" : "string",
+                "alternatePhones" : "array"
+              },
+              "profile" : {
+                "city" : "string",
+                "state" : "string",
+                "country" : "string",
+                "postalCode" : "string",
+                "coordinates" : {
+                  "lat" : "number",
+                  "lng" : "number"
+                }
+              },
+              "isActive" : "boolean",
+              "metadata" : {
+                "source" : "string",
+                "version" : "number",
+                "createdAt" : "string",
+                "updatedAt" : "string"
+              },
+              "projects" : [
+                {
+                  "id" : "string",
+                  "name" : "string",
+                  "status" : "string",
+                  "technologies" : [
+                    "string"
+                  ],
+                  "durationMonths" : "number"
+                }
+              ],
+              "employment" : {
+                "salary" : {
+                  "amount" : "number",
+                  "currency" : "string",
+                  "bonusEligible" : "boolean"
+                },
+                "company" : {
+                  "name" : "string",
+                  "industry" : "string",
+                  "employeeCount" : "number"
+                },
+                "position" : "string",
+                "startDate" : "string"
+              },
+              "preferences" : {
+                "theme" : "string",
+                "language" : "string",
+                "notifications" : {
+                  "sms" : "boolean",
+                  "push" : "boolean",
+                  "email" : "boolean"
+                }
+              }
+            },
+            "bodyType" : "raw",
+            "originUrl" : "script-improvements21April",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "WrHUSHQtjMVOEgc6rQD8L"
+                }
+              ],
+              "fieldId" : "elX1T9lNWDScZW17g4P7N"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [ ],
+            "originMethod" : "POST",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : {
+              "age" : "number",
+              "name" : "string",
+              "roles" : [
+                "string"
+              ],
+              "skills" : [
+                {
+                  "name" : "string",
+                  "level" : "string",
+                  "experienceYears" : "number"
+                }
+              ],
+              "contact" : {
+                "email" : "string",
+                "phone" : "string",
+                "alternatePhones" : "array"
+              },
+              "profile" : {
+                "city" : "string",
+                "state" : "string",
+                "country" : "string",
+                "postalCode" : "string",
+                "coordinates" : {
+                  "lat" : "number",
+                  "lng" : "number"
+                }
+              },
+              "isActive" : "boolean",
+              "metadata" : {
+                "source" : "string",
+                "version" : "number",
+                "createdAt" : "string",
+                "updatedAt" : "string"
+              },
+              "projects" : [
+                {
+                  "id" : "string",
+                  "name" : "string",
+                  "status" : "string",
+                  "technologies" : [
+                    "string"
+                  ],
+                  "durationMonths" : "number"
+                }
+              ],
+              "employment" : {
+                "salary" : {
+                  "amount" : "number",
+                  "currency" : "string",
+                  "bonusEligible" : "boolean"
+                },
+                "company" : {
+                  "name" : "string",
+                  "industry" : "string",
+                  "employeeCount" : "number"
+                },
+                "position" : "string",
+                "startDate" : "string"
+              },
+              "preferences" : {
+                "theme" : "string",
+                "language" : "string",
+                "notifications" : {
+                  "sms" : "boolean",
+                  "push" : "boolean",
+                  "email" : "boolean"
+                }
+              }
+            },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "authenticationId" : "",
+            "isPathValidating" : false,
+            "originQueryParams" : [ ]
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_headers",
+            "category" : "headers",
+            "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_method",
+            "category" : "method",
+            "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "script-improvements21April",
+            "schema" : { },
+            "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_url",
+            "category" : "url",
+            "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : {
+              "age" : "number",
+              "name" : "string",
+              "roles" : [
+                "string"
+              ],
+              "skills" : [
+                {
+                  "name" : "string",
+                  "level" : "string",
+                  "experienceYears" : "number"
+                }
+              ],
+              "contact" : {
+                "email" : "string",
+                "phone" : "string",
+                "alternatePhones" : "array"
+              },
+              "profile" : {
+                "city" : "string",
+                "state" : "string",
+                "country" : "string",
+                "postalCode" : "string",
+                "coordinates" : {
+                  "lat" : "number",
+                  "lng" : "number"
+                }
+              },
+              "isActive" : "boolean",
+              "metadata" : {
+                "source" : "string",
+                "version" : "number",
+                "createdAt" : "string",
+                "updatedAt" : "string"
+              },
+              "projects" : [
+                {
+                  "id" : "string",
+                  "name" : "string",
+                  "status" : "string",
+                  "technologies" : [
+                    "string"
+                  ],
+                  "durationMonths" : "number"
+                }
+              ],
+              "employment" : {
+                "salary" : {
+                  "amount" : "number",
+                  "currency" : "string",
+                  "bonusEligible" : "boolean"
+                },
+                "company" : {
+                  "name" : "string",
+                  "industry" : "string",
+                  "employeeCount" : "number"
+                },
+                "position" : "string",
+                "startDate" : "string"
+              },
+              "preferences" : {
+                "theme" : "string",
+                "language" : "string",
+                "notifications" : {
+                  "sms" : "boolean",
+                  "push" : "boolean",
+                  "email" : "boolean"
+                }
+              }
+            },
+            "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_payload",
+            "category" : "payload",
+            "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 50,
+        "y" : 117.94871794871784
+      },
+      "selected" : false
+    },
+    {
+      "id" : "2gwVDIzIurCh0eeHXI1hg",
+      "data" : {
+        "name" : "Filter",
+        "note" : "",
+        "type" : "FilterNode",
+        "error" : false,
+        "label" : "filter_1",
+        "nodeId" : "2gwVDIzIurCh0eeHXI1hg",
+        "createdAt" : "2026-04-21T06:16:47.001Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_headers",
+                "category" : "headers",
+                "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_method",
+                "category" : "method",
+                "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "script-improvements21April",
+                "schema" : { },
+                "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_url",
+                "category" : "url",
+                "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : {
+                  "age" : "number",
+                  "name" : "string",
+                  "roles" : [
+                    "string"
+                  ],
+                  "skills" : [
+                    {
+                      "name" : "string",
+                      "level" : "string",
+                      "experienceYears" : "number"
+                    }
+                  ],
+                  "contact" : {
+                    "email" : "string",
+                    "phone" : "string",
+                    "alternatePhones" : "array"
+                  },
+                  "profile" : {
+                    "city" : "string",
+                    "state" : "string",
+                    "country" : "string",
+                    "postalCode" : "string",
+                    "coordinates" : {
+                      "lat" : "number",
+                      "lng" : "number"
+                    }
+                  },
+                  "isActive" : "boolean",
+                  "metadata" : {
+                    "source" : "string",
+                    "version" : "number",
+                    "createdAt" : "string",
+                    "updatedAt" : "string"
+                  },
+                  "projects" : [
+                    {
+                      "id" : "string",
+                      "name" : "string",
+                      "status" : "string",
+                      "technologies" : [
+                        "string"
+                      ],
+                      "durationMonths" : "number"
+                    }
+                  ],
+                  "employment" : {
+                    "salary" : {
+                      "amount" : "number",
+                      "currency" : "string",
+                      "bonusEligible" : "boolean"
+                    },
+                    "company" : {
+                      "name" : "string",
+                      "industry" : "string",
+                      "employeeCount" : "number"
+                    },
+                    "position" : "string",
+                    "startDate" : "string"
+                  },
+                  "preferences" : {
+                    "theme" : "string",
+                    "language" : "string",
+                    "notifications" : {
+                      "sms" : "boolean",
+                      "push" : "boolean",
+                      "email" : "boolean"
+                    }
+                  }
+                },
+                "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_payload",
+                "category" : "payload",
+                "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "SWhDSfsnH4MF0G7pwvQy1",
+              "name" : "web_api_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "rowFilters" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "filterQuery" : "",
+          "filteredData" : [
+            {
+              "name" : "payload",
+              "type" : "json",
+              "schema" : {
+                "age" : "number",
+                "name" : "string",
+                "roles" : [
+                  "string"
+                ],
+                "skills" : [
+                  {
+                    "name" : "string",
+                    "level" : "string",
+                    "experienceYears" : "number"
+                  }
+                ],
+                "contact" : {
+                  "email" : "string",
+                  "phone" : "string",
+                  "alternatePhones" : "array"
+                },
+                "profile" : {
+                  "city" : "string",
+                  "state" : "string",
+                  "country" : "string",
+                  "postalCode" : "string",
+                  "coordinates" : {
+                    "lat" : "number",
+                    "lng" : "number"
+                  }
+                },
+                "isActive" : "boolean",
+                "metadata" : {
+                  "source" : "string",
+                  "version" : "number",
+                  "createdAt" : "string",
+                  "updatedAt" : "string"
+                },
+                "projects" : [
+                  {
+                    "id" : "string",
+                    "name" : "string",
+                    "status" : "string",
+                    "technologies" : [
+                      "string"
+                    ],
+                    "durationMonths" : "number"
+                  }
+                ],
+                "employment" : {
+                  "salary" : {
+                    "amount" : "number",
+                    "currency" : "string",
+                    "bonusEligible" : "boolean"
+                  },
+                  "company" : {
+                    "name" : "string",
+                    "industry" : "string",
+                    "employeeCount" : "number"
+                  },
+                  "position" : "string",
+                  "startDate" : "string"
+                },
+                "preferences" : {
+                  "theme" : "string",
+                  "language" : "string",
+                  "notifications" : {
+                    "sms" : "boolean",
+                    "push" : "boolean",
+                    "email" : "boolean"
+                  }
+                }
+              },
+              "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_payload",
+              "category" : "payload",
+              "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+              "sourceNodeName" : "web_api_1"
+            }
+          ],
+          "unFilteredData" : [
+            {
+              "name" : "headers",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_headers",
+              "category" : "headers",
+              "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "jwtClaims",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_jwtClaims",
+              "category" : "jwtClaims",
+              "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "queryParams",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_queryParams",
+              "category" : "queryParams",
+              "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "method",
+              "type" : "string",
+              "value" : "POST",
+              "schema" : { },
+              "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_method",
+              "category" : "method",
+              "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "url",
+              "type" : "string",
+              "value" : "script-improvements21April",
+              "schema" : { },
+              "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_url",
+              "category" : "url",
+              "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+              "sourceNodeName" : "web_api_1"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : {
+              "age" : "number",
+              "name" : "string",
+              "roles" : [
+                "string"
+              ],
+              "skills" : [
+                {
+                  "name" : "string",
+                  "level" : "string",
+                  "experienceYears" : "number"
+                }
+              ],
+              "contact" : {
+                "email" : "string",
+                "phone" : "string",
+                "alternatePhones" : "array"
+              },
+              "profile" : {
+                "city" : "string",
+                "state" : "string",
+                "country" : "string",
+                "postalCode" : "string",
+                "coordinates" : {
+                  "lat" : "number",
+                  "lng" : "number"
+                }
+              },
+              "isActive" : "boolean",
+              "metadata" : {
+                "source" : "string",
+                "version" : "number",
+                "createdAt" : "string",
+                "updatedAt" : "string"
+              },
+              "projects" : [
+                {
+                  "id" : "string",
+                  "name" : "string",
+                  "status" : "string",
+                  "technologies" : [
+                    "string"
+                  ],
+                  "durationMonths" : "number"
+                }
+              ],
+              "employment" : {
+                "salary" : {
+                  "amount" : "number",
+                  "currency" : "string",
+                  "bonusEligible" : "boolean"
+                },
+                "company" : {
+                  "name" : "string",
+                  "industry" : "string",
+                  "employeeCount" : "number"
+                },
+                "position" : "string",
+                "startDate" : "string"
+              },
+              "preferences" : {
+                "theme" : "string",
+                "language" : "string",
+                "notifications" : {
+                  "sms" : "boolean",
+                  "push" : "boolean",
+                  "email" : "boolean"
+                }
+              }
+            },
+            "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_payload",
+            "category" : "payload",
+            "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "FilterNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 288.46153846153845,
+        "y" : 120.51282051282044
+      },
+      "selected" : false
+    },
+    {
+      "id" : "MZdX2LZ42JJeYN4GkLYsM",
+      "data" : {
+        "name" : "Generic",
+        "note" : "Generic Node",
+        "type" : "ScriptingNode",
+        "error" : false,
+        "label" : "Generic Node",
+        "nodeId" : "MZdX2LZ42JJeYN4GkLYsM",
+        "createdAt" : "2026-04-21T06:17:03.893Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : {
+                  "age" : "number",
+                  "name" : "string",
+                  "roles" : [
+                    "string"
+                  ],
+                  "skills" : [
+                    {
+                      "name" : "string",
+                      "level" : "string",
+                      "experienceYears" : "number"
+                    }
+                  ],
+                  "contact" : {
+                    "email" : "string",
+                    "phone" : "string",
+                    "alternatePhones" : "array"
+                  },
+                  "profile" : {
+                    "city" : "string",
+                    "state" : "string",
+                    "country" : "string",
+                    "postalCode" : "string",
+                    "coordinates" : {
+                      "lat" : "number",
+                      "lng" : "number"
+                    }
+                  },
+                  "isActive" : "boolean",
+                  "metadata" : {
+                    "source" : "string",
+                    "version" : "number",
+                    "createdAt" : "string",
+                    "updatedAt" : "string"
+                  },
+                  "projects" : [
+                    {
+                      "id" : "string",
+                      "name" : "string",
+                      "status" : "string",
+                      "technologies" : [
+                        "string"
+                      ],
+                      "durationMonths" : "number"
+                    }
+                  ],
+                  "employment" : {
+                    "salary" : {
+                      "amount" : "number",
+                      "currency" : "string",
+                      "bonusEligible" : "boolean"
+                    },
+                    "company" : {
+                      "name" : "string",
+                      "industry" : "string",
+                      "employeeCount" : "number"
+                    },
+                    "position" : "string",
+                    "startDate" : "string"
+                  },
+                  "preferences" : {
+                    "theme" : "string",
+                    "language" : "string",
+                    "notifications" : {
+                      "sms" : "boolean",
+                      "push" : "boolean",
+                      "email" : "boolean"
+                    }
+                  }
+                },
+                "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_payload",
+                "category" : "payload",
+                "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "2gwVDIzIurCh0eeHXI1hg",
+              "name" : "filter_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "content" : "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",
+          "columnId" : "MZdX2LZ42JJeYN4GkLYsM_scriptResult",
+          "columnName" : "scriptResult",
+          "pipelineId" : "26cd7d25-83ef-4531-8608-4b63d6cd1782"
+        },
+        "outputData" : [
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : {
+              "age" : "number",
+              "name" : "string",
+              "roles" : [
+                "string"
+              ],
+              "skills" : [
+                {
+                  "name" : "string",
+                  "level" : "string",
+                  "experienceYears" : "number"
+                }
+              ],
+              "contact" : {
+                "email" : "string",
+                "phone" : "string",
+                "alternatePhones" : "array"
+              },
+              "profile" : {
+                "city" : "string",
+                "state" : "string",
+                "country" : "string",
+                "postalCode" : "string",
+                "coordinates" : {
+                  "lat" : "number",
+                  "lng" : "number"
+                }
+              },
+              "isActive" : "boolean",
+              "metadata" : {
+                "source" : "string",
+                "version" : "number",
+                "createdAt" : "string",
+                "updatedAt" : "string"
+              },
+              "projects" : [
+                {
+                  "id" : "string",
+                  "name" : "string",
+                  "status" : "string",
+                  "technologies" : [
+                    "string"
+                  ],
+                  "durationMonths" : "number"
+                }
+              ],
+              "employment" : {
+                "salary" : {
+                  "amount" : "number",
+                  "currency" : "string",
+                  "bonusEligible" : "boolean"
+                },
+                "company" : {
+                  "name" : "string",
+                  "industry" : "string",
+                  "employeeCount" : "number"
+                },
+                "position" : "string",
+                "startDate" : "string"
+              },
+              "preferences" : {
+                "theme" : "string",
+                "language" : "string",
+                "notifications" : {
+                  "sms" : "boolean",
+                  "push" : "boolean",
+                  "email" : "boolean"
+                }
+              }
+            },
+            "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_payload",
+            "category" : "payload",
+            "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "scriptResult",
+            "type" : "json",
+            "fieldId" : "MZdX2LZ42JJeYN4GkLYsM_Scriptingnode_",
+            "category" : "scriptingNodeResult",
+            "sourceNodeId" : "MZdX2LZ42JJeYN4GkLYsM",
+            "sourceNodeName" : "Generic Node"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "ScriptingNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 548.7179487179486,
+        "y" : 50
+      },
+      "selected" : true
+    },
+    {
+      "id" : "pMQ5KJeBRYY4Nlj5S1uck",
+      "data" : {
+        "name" : "Filter",
+        "note" : "",
+        "type" : "FilterNode",
+        "error" : false,
+        "label" : "filter_2",
+        "nodeId" : "pMQ5KJeBRYY4Nlj5S1uck",
+        "createdAt" : "2026-04-21T06:30:39.272Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : {
+                  "age" : "number",
+                  "name" : "string",
+                  "roles" : [
+                    "string"
+                  ],
+                  "skills" : [
+                    {
+                      "name" : "string",
+                      "level" : "string",
+                      "experienceYears" : "number"
+                    }
+                  ],
+                  "contact" : {
+                    "email" : "string",
+                    "phone" : "string",
+                    "alternatePhones" : "array"
+                  },
+                  "profile" : {
+                    "city" : "string",
+                    "state" : "string",
+                    "country" : "string",
+                    "postalCode" : "string",
+                    "coordinates" : {
+                      "lat" : "number",
+                      "lng" : "number"
+                    }
+                  },
+                  "isActive" : "boolean",
+                  "metadata" : {
+                    "source" : "string",
+                    "version" : "number",
+                    "createdAt" : "string",
+                    "updatedAt" : "string"
+                  },
+                  "projects" : [
+                    {
+                      "id" : "string",
+                      "name" : "string",
+                      "status" : "string",
+                      "technologies" : [
+                        "string"
+                      ],
+                      "durationMonths" : "number"
+                    }
+                  ],
+                  "employment" : {
+                    "salary" : {
+                      "amount" : "number",
+                      "currency" : "string",
+                      "bonusEligible" : "boolean"
+                    },
+                    "company" : {
+                      "name" : "string",
+                      "industry" : "string",
+                      "employeeCount" : "number"
+                    },
+                    "position" : "string",
+                    "startDate" : "string"
+                  },
+                  "preferences" : {
+                    "theme" : "string",
+                    "language" : "string",
+                    "notifications" : {
+                      "sms" : "boolean",
+                      "push" : "boolean",
+                      "email" : "boolean"
+                    }
+                  }
+                },
+                "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_payload",
+                "category" : "payload",
+                "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "scriptResult",
+                "type" : "json",
+                "fieldId" : "MZdX2LZ42JJeYN4GkLYsM_Scriptingnode_",
+                "category" : "scriptingNodeResult",
+                "sourceNodeId" : "MZdX2LZ42JJeYN4GkLYsM",
+                "sourceNodeName" : "Generic Node"
+              }
+            ],
+            "source" : {
+              "id" : "MZdX2LZ42JJeYN4GkLYsM",
+              "name" : "Generic Node",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "rowFilters" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "filterQuery" : "",
+          "filteredData" : [
+            {
+              "name" : "scriptResult",
+              "type" : "json",
+              "fieldId" : "MZdX2LZ42JJeYN4GkLYsM_Scriptingnode_",
+              "category" : "scriptingNodeResult",
+              "sourceNodeId" : "MZdX2LZ42JJeYN4GkLYsM",
+              "sourceNodeName" : "Generic Node"
+            }
+          ],
+          "unFilteredData" : [
+            {
+              "name" : "payload",
+              "type" : "json",
+              "schema" : {
+                "age" : "number",
+                "name" : "string",
+                "roles" : [
+                  "string"
+                ],
+                "skills" : [
+                  {
+                    "name" : "string",
+                    "level" : "string",
+                    "experienceYears" : "number"
+                  }
+                ],
+                "contact" : {
+                  "email" : "string",
+                  "phone" : "string",
+                  "alternatePhones" : "array"
+                },
+                "profile" : {
+                  "city" : "string",
+                  "state" : "string",
+                  "country" : "string",
+                  "postalCode" : "string",
+                  "coordinates" : {
+                    "lat" : "number",
+                    "lng" : "number"
+                  }
+                },
+                "isActive" : "boolean",
+                "metadata" : {
+                  "source" : "string",
+                  "version" : "number",
+                  "createdAt" : "string",
+                  "updatedAt" : "string"
+                },
+                "projects" : [
+                  {
+                    "id" : "string",
+                    "name" : "string",
+                    "status" : "string",
+                    "technologies" : [
+                      "string"
+                    ],
+                    "durationMonths" : "number"
+                  }
+                ],
+                "employment" : {
+                  "salary" : {
+                    "amount" : "number",
+                    "currency" : "string",
+                    "bonusEligible" : "boolean"
+                  },
+                  "company" : {
+                    "name" : "string",
+                    "industry" : "string",
+                    "employeeCount" : "number"
+                  },
+                  "position" : "string",
+                  "startDate" : "string"
+                },
+                "preferences" : {
+                  "theme" : "string",
+                  "language" : "string",
+                  "notifications" : {
+                    "sms" : "boolean",
+                    "push" : "boolean",
+                    "email" : "boolean"
+                  }
+                }
+              },
+              "fieldId" : "SWhDSfsnH4MF0G7pwvQy1_payload",
+              "category" : "payload",
+              "sourceNodeId" : "SWhDSfsnH4MF0G7pwvQy1",
+              "sourceNodeName" : "web_api_1"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "scriptResult",
+            "type" : "json",
+            "fieldId" : "MZdX2LZ42JJeYN4GkLYsM_Scriptingnode_",
+            "category" : "scriptingNodeResult",
+            "sourceNodeId" : "MZdX2LZ42JJeYN4GkLYsM",
+            "sourceNodeName" : "Generic Node"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 4,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "FilterNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 576.9230769230769,
+        "y" : 282.051282051282
+      },
+      "selected" : false
+    },
+    {
+      "id" : "bqrOZlUgt2u9EW08wxhid",
+      "data" : {
+        "name" : "Success",
+        "note" : "",
+        "type" : "SuccessNode",
+        "error" : false,
+        "label" : "success_1",
+        "nodeId" : "bqrOZlUgt2u9EW08wxhid",
+        "createdAt" : "2026-04-21T06:30:49.038Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "scriptResult",
+                "type" : "json",
+                "fieldId" : "MZdX2LZ42JJeYN4GkLYsM_Scriptingnode_",
+                "category" : "scriptingNodeResult",
+                "sourceNodeId" : "MZdX2LZ42JJeYN4GkLYsM",
+                "sourceNodeName" : "Generic Node"
+              }
+            ],
+            "source" : {
+              "id" : "pMQ5KJeBRYY4Nlj5S1uck",
+              "name" : "filter_2",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "contentType" : "application/json",
+          "responseMode" : "columns",
+          "httpStatusCode" : "200",
+          "responseBodyMode" : "editor",
+          "sendAllRowsAsArray" : false,
+          "responseBodyColumns" : [
+            {
+              "name" : "scriptResult",
+              "fieldId" : "MZdX2LZ42JJeYN4GkLYsM_Scriptingnode_"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "scriptResult",
+            "type" : "json",
+            "fieldId" : "MZdX2LZ42JJeYN4GkLYsM_Scriptingnode_",
+            "category" : "scriptingNodeResult",
+            "sourceNodeId" : "MZdX2LZ42JJeYN4GkLYsM",
+            "sourceNodeName" : "Generic Node"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 5,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "SuccessNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 870.5128205128206,
+        "y" : 280.76923076923066
+      },
+      "selected" : false
+    }
+  ]
+}

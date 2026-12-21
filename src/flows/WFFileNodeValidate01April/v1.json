@@ -1,0 +1,572 @@
+{
+  "edges" : [
+    {
+      "id" : "-DnFVDsG-E3ObX50Q7l6z",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "tcwosX4u7J_x9CWr5DHqA",
+      "target" : "obcyoEjf8anGfHQEdBVkZ",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "gJ91bCCiZQ9lLEXr1_uPc",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "obcyoEjf8anGfHQEdBVkZ",
+      "target" : "hoZHIyUvmkJuLqkxqIqrJ",
+      "animated" : false,
+      "sourceHandle" : null,
+      "targetHandle" : "http-response-input"
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "tcwosX4u7J_x9CWr5DHqA",
+      "data" : {
+        "name" : "Web API",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "web_api_1",
+        "nodeId" : "tcwosX4u7J_x9CWr5DHqA",
+        "createdAt" : "2026-04-01T08:40:47.181Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : { },
+          "apiInfo" : {
+            "url" : "FileNodeValidate01April",
+            "method" : "POST",
+            "headers" : [ ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "FileNodeValidate01April",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "xPsr0uQ8MFi0WPid_IWfs"
+                }
+              ],
+              "fieldId" : "ljdODFMVFegeWBMVnZgta"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [ ],
+            "originMethod" : "POST",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : { },
+            "fileValidation" : {
+              "size" : "1",
+              "type" : "",
+              "unit" : "mb"
+            },
+            "authenticationId" : "",
+            "isPathValidating" : false,
+            "originQueryParams" : [ ]
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "tcwosX4u7J_x9CWr5DHqA_headers",
+            "category" : "headers",
+            "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "tcwosX4u7J_x9CWr5DHqA_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "tcwosX4u7J_x9CWr5DHqA_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "tcwosX4u7J_x9CWr5DHqA_method",
+            "category" : "method",
+            "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "FileNodeValidate01April",
+            "schema" : { },
+            "fieldId" : "tcwosX4u7J_x9CWr5DHqA_url",
+            "category" : "url",
+            "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "tcwosX4u7J_x9CWr5DHqA_payload",
+            "category" : "payload",
+            "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 50,
+        "y" : 50
+      },
+      "selected" : false
+    },
+    {
+      "id" : "hoZHIyUvmkJuLqkxqIqrJ",
+      "data" : {
+        "name" : "Http Response",
+        "note" : "",
+        "type" : "HttpResponseNode",
+        "error" : false,
+        "label" : "http_response_1",
+        "nodeId" : "hoZHIyUvmkJuLqkxqIqrJ",
+        "createdAt" : "2026-04-01T08:45:18.115Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "tcwosX4u7J_x9CWr5DHqA_headers",
+                "category" : "headers",
+                "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "tcwosX4u7J_x9CWr5DHqA_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "tcwosX4u7J_x9CWr5DHqA_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "tcwosX4u7J_x9CWr5DHqA_method",
+                "category" : "method",
+                "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "FileNodeValidate01April",
+                "schema" : { },
+                "fieldId" : "tcwosX4u7J_x9CWr5DHqA_url",
+                "category" : "url",
+                "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "tcwosX4u7J_x9CWr5DHqA_payload",
+                "category" : "payload",
+                "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "DownloadFile",
+                "type" : "file",
+                "schema" : {
+                  "key" : "",
+                  "type" : "json",
+                  "column" : {
+                    "age" : "string",
+                    "City" : "string",
+                    "name" : "string"
+                  }
+                },
+                "fieldId" : "obcyoEjf8anGfHQEdBVkZ_fileDownload",
+                "category" : "fileDownloadNode",
+                "sourceNodeId" : "obcyoEjf8anGfHQEdBVkZ",
+                "sourceNodeName" : "download_1"
+              }
+            ],
+            "source" : {
+              "id" : "obcyoEjf8anGfHQEdBVkZ",
+              "name" : "download_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "errorBody" : "{\"error\": \"Internal Server Error\"}",
+          "contentType" : "file",
+          "isVisualMode" : false,
+          "responseBody" : "{{DownloadFile}}",
+          "responseMode" : "successOnly",
+          "includeHeaders" : false,
+          "errorBodyFormat" : "json",
+          "errorStatusCode" : "500",
+          "rawResponseBody" : "DownloadFile",
+          "responseAsArray" : false,
+          "conditionEnabled" : false,
+          "isErrorVisualMode" : false,
+          "successStatusCode" : "200",
+          "responseBodyFormat" : "column",
+          "responseBodyFieldId" : "obcyoEjf8anGfHQEdBVkZ_fileDownload",
+          "useColumnNamesAsKeys" : true,
+          "responseBodyReferences" : [
+            {
+              "fieldId" : "obcyoEjf8anGfHQEdBVkZ_fileDownload",
+              "reference" : "DownloadFile"
+            }
+          ],
+          "conditionDefaultResponse" : "success",
+          "useColumnNamesAsKeysError" : false
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "tcwosX4u7J_x9CWr5DHqA_headers",
+            "category" : "headers",
+            "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "tcwosX4u7J_x9CWr5DHqA_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "tcwosX4u7J_x9CWr5DHqA_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "tcwosX4u7J_x9CWr5DHqA_method",
+            "category" : "method",
+            "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "FileNodeValidate01April",
+            "schema" : { },
+            "fieldId" : "tcwosX4u7J_x9CWr5DHqA_url",
+            "category" : "url",
+            "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "tcwosX4u7J_x9CWr5DHqA_payload",
+            "category" : "payload",
+            "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "DownloadFile",
+            "type" : "file",
+            "schema" : {
+              "key" : "",
+              "type" : "json",
+              "column" : {
+                "age" : "string",
+                "City" : "string",
+                "name" : "string"
+              }
+            },
+            "fieldId" : "obcyoEjf8anGfHQEdBVkZ_fileDownload",
+            "category" : "fileDownloadNode",
+            "sourceNodeId" : "obcyoEjf8anGfHQEdBVkZ",
+            "sourceNodeName" : "download_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : "Column \"01april2026\" used in response body was deleted.",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "HttpResponseNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 753.8461538461537,
+        "y" : 138.4615384615384
+      },
+      "selected" : true
+    },
+    {
+      "id" : "obcyoEjf8anGfHQEdBVkZ",
+      "data" : {
+        "name" : "Download",
+        "note" : "",
+        "type" : "FileDownloadNode",
+        "error" : false,
+        "label" : "download_1",
+        "nodeId" : "obcyoEjf8anGfHQEdBVkZ",
+        "createdAt" : "2026-04-01T09:36:35.038Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "tcwosX4u7J_x9CWr5DHqA_headers",
+                "category" : "headers",
+                "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "tcwosX4u7J_x9CWr5DHqA_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "tcwosX4u7J_x9CWr5DHqA_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "tcwosX4u7J_x9CWr5DHqA_method",
+                "category" : "method",
+                "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "FileNodeValidate01April",
+                "schema" : { },
+                "fieldId" : "tcwosX4u7J_x9CWr5DHqA_url",
+                "category" : "url",
+                "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "object",
+                "schema" : { },
+                "fieldId" : "tcwosX4u7J_x9CWr5DHqA_payload",
+                "category" : "payload",
+                "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "tcwosX4u7J_x9CWr5DHqA",
+              "name" : "web_api_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "label" : "download_1",
+          "timeout" : "30000",
+          "filePath" : {
+            "name" : "01april2026/RenameJsonFile01April-.json",
+            "fieldId" : null
+          },
+          "fileSchema" : {
+            "key" : "",
+            "type" : "json",
+            "column" : [
+              {
+                "name" : "name",
+                "type" : "string",
+                "fieldId" : "6TCIw_sIbFJo2CO-RnEIp"
+              },
+              {
+                "name" : "age",
+                "type" : "string",
+                "fieldId" : "xQDNQm6n_xIRDUOLHS91K"
+              },
+              {
+                "name" : "City",
+                "type" : "string",
+                "fieldId" : "BPfPF8J8snX3pTappWHmI"
+              }
+            ],
+            "fieldId" : "kdHu-IpvV5cgDqm-RLosj"
+          },
+          "sourceType" : "AWS_S3",
+          "inputColumn" : "DownloadFile",
+          "connectionId" : "09a5fdd0-ea85-4e6b-931c-9817414b1520",
+          "connectionLabel" : "test_bucket"
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "tcwosX4u7J_x9CWr5DHqA_headers",
+            "category" : "headers",
+            "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "tcwosX4u7J_x9CWr5DHqA_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "tcwosX4u7J_x9CWr5DHqA_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "tcwosX4u7J_x9CWr5DHqA_method",
+            "category" : "method",
+            "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "FileNodeValidate01April",
+            "schema" : { },
+            "fieldId" : "tcwosX4u7J_x9CWr5DHqA_url",
+            "category" : "url",
+            "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "object",
+            "schema" : { },
+            "fieldId" : "tcwosX4u7J_x9CWr5DHqA_payload",
+            "category" : "payload",
+            "sourceNodeId" : "tcwosX4u7J_x9CWr5DHqA",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "DownloadFile",
+            "type" : "file",
+            "schema" : {
+              "key" : "",
+              "type" : "json",
+              "column" : {
+                "age" : "string",
+                "City" : "string",
+                "name" : "string"
+              }
+            },
+            "fieldId" : "obcyoEjf8anGfHQEdBVkZ_fileDownload",
+            "category" : "fileDownloadNode",
+            "sourceNodeId" : "obcyoEjf8anGfHQEdBVkZ",
+            "sourceNodeName" : "download_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "FileDownloadNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 339.7435897435897,
+        "y" : 137.17948717948718
+      },
+      "selected" : false
+    }
+  ]
+}

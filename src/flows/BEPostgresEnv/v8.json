@@ -1,0 +1,791 @@
+{
+  "edges" : [
+    {
+      "id" : "7XCLX17Aupurkn2htMNaX",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "PsjlAE8BzDnjBARxyd6UJ",
+      "target" : "UhzdUEPLyrWRazrdCkhFY",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "NWhO18PKmcDev5ZcpVF49",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "UhzdUEPLyrWRazrdCkhFY",
+      "target" : "ogEHvA_VX4i36hGAMyzOB",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : "success-input"
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "PsjlAE8BzDnjBARxyd6UJ",
+      "data" : {
+        "name" : "Web API",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "web_api_1",
+        "nodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+        "createdAt" : "2026-04-20T10:08:46.325Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : { },
+          "apiInfo" : {
+            "url" : "BEPostgresEnv",
+            "method" : "POST",
+            "headers" : [ ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "BEPostgresEnv",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "2nDA33Hh-9LSivX8TFheD"
+                }
+              ],
+              "fieldId" : "krdpu3qfqpdF8OO38J6ig"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [ ],
+            "originMethod" : "POST",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : { },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "authenticationId" : "",
+            "isPathValidating" : true,
+            "originQueryParams" : [ ]
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_headers",
+            "category" : "headers",
+            "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_method",
+            "category" : "method",
+            "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "BEPostgresEnv",
+            "schema" : { },
+            "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_url",
+            "category" : "url",
+            "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_payload",
+            "category" : "payload",
+            "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 50,
+        "y" : 50
+      },
+      "selected" : false
+    },
+    {
+      "id" : "ogEHvA_VX4i36hGAMyzOB",
+      "data" : {
+        "name" : "Success",
+        "note" : "",
+        "type" : "SuccessNode",
+        "error" : false,
+        "label" : "success_1",
+        "nodeId" : "ogEHvA_VX4i36hGAMyzOB",
+        "createdAt" : "2026-04-20T10:09:31.977Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "product_id",
+                "type" : "string",
+                "fieldId" : "UhzdUEPLyrWRazrdCkhFY_product_id",
+                "category" : "product_id",
+                "sourceNodeId" : "UhzdUEPLyrWRazrdCkhFY",
+                "sourceNodeName" : "database_delete_1"
+              },
+              {
+                "name" : "product_name",
+                "type" : "string",
+                "fieldId" : "UhzdUEPLyrWRazrdCkhFY_product_name",
+                "category" : "product_name",
+                "sourceNodeId" : "UhzdUEPLyrWRazrdCkhFY",
+                "sourceNodeName" : "database_delete_1"
+              },
+              {
+                "name" : "stock",
+                "type" : "integer",
+                "fieldId" : "UhzdUEPLyrWRazrdCkhFY_stock",
+                "category" : "stock",
+                "sourceNodeId" : "UhzdUEPLyrWRazrdCkhFY",
+                "sourceNodeName" : "database_delete_1"
+              },
+              {
+                "name" : "price",
+                "type" : "double",
+                "fieldId" : "UhzdUEPLyrWRazrdCkhFY_price",
+                "category" : "price",
+                "sourceNodeId" : "UhzdUEPLyrWRazrdCkhFY",
+                "sourceNodeName" : "database_delete_1"
+              },
+              {
+                "name" : "created_at",
+                "type" : "datetime",
+                "fieldId" : "UhzdUEPLyrWRazrdCkhFY_created_at",
+                "category" : "created_at",
+                "sourceNodeId" : "UhzdUEPLyrWRazrdCkhFY",
+                "sourceNodeName" : "database_delete_1"
+              },
+              {
+                "name" : "updated_at",
+                "type" : "datetime",
+                "fieldId" : "UhzdUEPLyrWRazrdCkhFY_updated_at",
+                "category" : "updated_at",
+                "sourceNodeId" : "UhzdUEPLyrWRazrdCkhFY",
+                "sourceNodeName" : "database_delete_1"
+              },
+              {
+                "name" : "deletedRowCount",
+                "type" : "integer",
+                "fieldId" : "UhzdUEPLyrWRazrdCkhFY_deletedRowCount",
+                "category" : "DatabaseDelete",
+                "sourceNodeId" : "UhzdUEPLyrWRazrdCkhFY",
+                "sourceNodeName" : "database_delete_1"
+              },
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_headers",
+                "category" : "headers",
+                "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_method",
+                "category" : "method",
+                "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "BEPostgresEnv",
+                "schema" : { },
+                "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_url",
+                "category" : "url",
+                "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_payload",
+                "category" : "payload",
+                "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "UhzdUEPLyrWRazrdCkhFY",
+              "name" : "database_delete_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "contentType" : "application/json",
+          "responseMode" : "columns",
+          "httpStatusCode" : "200",
+          "responseBodyMode" : "keyvalue",
+          "sendAllRowsAsArray" : true,
+          "responseBodyColumns" : [
+            {
+              "name" : "deletedRowCount",
+              "fieldId" : "UhzdUEPLyrWRazrdCkhFY_deletedRowCount"
+            },
+            {
+              "name" : "product_id",
+              "fieldId" : "UhzdUEPLyrWRazrdCkhFY_product_id"
+            },
+            {
+              "name" : "product_name",
+              "fieldId" : "UhzdUEPLyrWRazrdCkhFY_product_name"
+            },
+            {
+              "name" : "stock",
+              "fieldId" : "UhzdUEPLyrWRazrdCkhFY_stock"
+            },
+            {
+              "name" : "price",
+              "fieldId" : "UhzdUEPLyrWRazrdCkhFY_price"
+            },
+            {
+              "name" : "created_at",
+              "fieldId" : "UhzdUEPLyrWRazrdCkhFY_created_at"
+            },
+            {
+              "name" : "updated_at",
+              "fieldId" : "UhzdUEPLyrWRazrdCkhFY_updated_at"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "product_id",
+            "type" : "string",
+            "fieldId" : "UhzdUEPLyrWRazrdCkhFY_product_id",
+            "category" : "product_id",
+            "sourceNodeId" : "UhzdUEPLyrWRazrdCkhFY",
+            "sourceNodeName" : "database_delete_1"
+          },
+          {
+            "name" : "product_name",
+            "type" : "string",
+            "fieldId" : "UhzdUEPLyrWRazrdCkhFY_product_name",
+            "category" : "product_name",
+            "sourceNodeId" : "UhzdUEPLyrWRazrdCkhFY",
+            "sourceNodeName" : "database_delete_1"
+          },
+          {
+            "name" : "stock",
+            "type" : "integer",
+            "fieldId" : "UhzdUEPLyrWRazrdCkhFY_stock",
+            "category" : "stock",
+            "sourceNodeId" : "UhzdUEPLyrWRazrdCkhFY",
+            "sourceNodeName" : "database_delete_1"
+          },
+          {
+            "name" : "price",
+            "type" : "double",
+            "fieldId" : "UhzdUEPLyrWRazrdCkhFY_price",
+            "category" : "price",
+            "sourceNodeId" : "UhzdUEPLyrWRazrdCkhFY",
+            "sourceNodeName" : "database_delete_1"
+          },
+          {
+            "name" : "created_at",
+            "type" : "datetime",
+            "fieldId" : "UhzdUEPLyrWRazrdCkhFY_created_at",
+            "category" : "created_at",
+            "sourceNodeId" : "UhzdUEPLyrWRazrdCkhFY",
+            "sourceNodeName" : "database_delete_1"
+          },
+          {
+            "name" : "updated_at",
+            "type" : "datetime",
+            "fieldId" : "UhzdUEPLyrWRazrdCkhFY_updated_at",
+            "category" : "updated_at",
+            "sourceNodeId" : "UhzdUEPLyrWRazrdCkhFY",
+            "sourceNodeName" : "database_delete_1"
+          },
+          {
+            "name" : "deletedRowCount",
+            "type" : "integer",
+            "fieldId" : "UhzdUEPLyrWRazrdCkhFY_deletedRowCount",
+            "category" : "DatabaseDelete",
+            "sourceNodeId" : "UhzdUEPLyrWRazrdCkhFY",
+            "sourceNodeName" : "database_delete_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_headers",
+            "category" : "headers",
+            "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_method",
+            "category" : "method",
+            "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "BEPostgresEnv",
+            "schema" : { },
+            "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_url",
+            "category" : "url",
+            "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_payload",
+            "category" : "payload",
+            "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "SuccessNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 467.9487179487179,
+        "y" : 203.8461538461538
+      },
+      "selected" : false
+    },
+    {
+      "id" : "UhzdUEPLyrWRazrdCkhFY",
+      "data" : {
+        "name" : "Database Delete",
+        "note" : "",
+        "type" : "DatabaseDeleteNode",
+        "error" : false,
+        "label" : "database_delete_1",
+        "nodeId" : "UhzdUEPLyrWRazrdCkhFY",
+        "createdAt" : "2026-04-20T10:21:27.455Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_headers",
+                "category" : "headers",
+                "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_method",
+                "category" : "method",
+                "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "BEPostgresEnv",
+                "schema" : { },
+                "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_url",
+                "category" : "url",
+                "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_payload",
+                "category" : "payload",
+                "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "PsjlAE8BzDnjBARxyd6UJ",
+              "name" : "web_api_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "columns" : [
+            {
+              "enabled" : true,
+              "columnName" : "product_id",
+              "columnDataType" : "varchar"
+            },
+            {
+              "enabled" : true,
+              "columnName" : "product_name",
+              "columnDataType" : "varchar"
+            },
+            {
+              "enabled" : true,
+              "columnName" : "stock",
+              "columnDataType" : "int4"
+            },
+            {
+              "enabled" : true,
+              "columnName" : "price",
+              "columnDataType" : "numeric"
+            },
+            {
+              "enabled" : true,
+              "columnName" : "created_at",
+              "columnDataType" : "timestamp"
+            },
+            {
+              "enabled" : true,
+              "columnName" : "updated_at",
+              "columnDataType" : "timestamp"
+            }
+          ],
+          "timeout" : "10000",
+          "tableName" : "products",
+          "sourceType" : "POSTGRES",
+          "tableSchema" : [
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "product_id",
+              "primaryKey" : true,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "product_name",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "integer",
+              "nullable" : true,
+              "columnName" : "stock",
+              "primaryKey" : false,
+              "defaultValue" : "0",
+              "autoGenerated" : false,
+              "columnDataType" : "int4",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "double",
+              "nullable" : true,
+              "columnName" : "price",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "numeric",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "created_at",
+              "primaryKey" : false,
+              "defaultValue" : "now()",
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "updated_at",
+              "primaryKey" : false,
+              "defaultValue" : "now()",
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            }
+          ],
+          "useSqlQuery" : false,
+          "connectionId" : "6a99175d-d071-4ae9-b904-f7f013556f35",
+          "databaseName" : "WMS",
+          "connectionLabel" : "PostgresEnv20AprilVault",
+          "whereConditions" : [
+            {
+              "id" : 0,
+              "type" : "string",
+              "logic" : "",
+              "value" : "12013",
+              "column" : "product_id",
+              "fieldId" : "product_id",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "{column} = '{value}'",
+              "valueFormat" : "fixed",
+              "valueFieldId" : ""
+            }
+          ],
+          "whereConditionQuery" : "product_id = '12013'"
+        },
+        "outputData" : [
+          {
+            "name" : "product_id",
+            "type" : "string",
+            "fieldId" : "UhzdUEPLyrWRazrdCkhFY_product_id",
+            "category" : "product_id",
+            "sourceNodeId" : "UhzdUEPLyrWRazrdCkhFY",
+            "sourceNodeName" : "database_delete_1"
+          },
+          {
+            "name" : "product_name",
+            "type" : "string",
+            "fieldId" : "UhzdUEPLyrWRazrdCkhFY_product_name",
+            "category" : "product_name",
+            "sourceNodeId" : "UhzdUEPLyrWRazrdCkhFY",
+            "sourceNodeName" : "database_delete_1"
+          },
+          {
+            "name" : "stock",
+            "type" : "integer",
+            "fieldId" : "UhzdUEPLyrWRazrdCkhFY_stock",
+            "category" : "stock",
+            "sourceNodeId" : "UhzdUEPLyrWRazrdCkhFY",
+            "sourceNodeName" : "database_delete_1"
+          },
+          {
+            "name" : "price",
+            "type" : "double",
+            "fieldId" : "UhzdUEPLyrWRazrdCkhFY_price",
+            "category" : "price",
+            "sourceNodeId" : "UhzdUEPLyrWRazrdCkhFY",
+            "sourceNodeName" : "database_delete_1"
+          },
+          {
+            "name" : "created_at",
+            "type" : "datetime",
+            "fieldId" : "UhzdUEPLyrWRazrdCkhFY_created_at",
+            "category" : "created_at",
+            "sourceNodeId" : "UhzdUEPLyrWRazrdCkhFY",
+            "sourceNodeName" : "database_delete_1"
+          },
+          {
+            "name" : "updated_at",
+            "type" : "datetime",
+            "fieldId" : "UhzdUEPLyrWRazrdCkhFY_updated_at",
+            "category" : "updated_at",
+            "sourceNodeId" : "UhzdUEPLyrWRazrdCkhFY",
+            "sourceNodeName" : "database_delete_1"
+          },
+          {
+            "name" : "deletedRowCount",
+            "type" : "integer",
+            "fieldId" : "UhzdUEPLyrWRazrdCkhFY_deletedRowCount",
+            "category" : "DatabaseDelete",
+            "sourceNodeId" : "UhzdUEPLyrWRazrdCkhFY",
+            "sourceNodeName" : "database_delete_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_headers",
+            "category" : "headers",
+            "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_method",
+            "category" : "method",
+            "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "BEPostgresEnv",
+            "schema" : { },
+            "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_url",
+            "category" : "url",
+            "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "PsjlAE8BzDnjBARxyd6UJ_payload",
+            "category" : "payload",
+            "sourceNodeId" : "PsjlAE8BzDnjBARxyd6UJ",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "DatabaseDeleteNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 186,
+        "height" : 202
+      },
+      "position" : {
+        "x" : 147.43589743589746,
+        "y" : 306.4102564102564
+      },
+      "selected" : true
+    }
+  ]
+}
