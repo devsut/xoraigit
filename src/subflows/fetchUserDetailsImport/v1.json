@@ -1,0 +1,1671 @@
+{
+  "edges" : [
+    {
+      "id" : "rVZfvc_kpM7hCg-10BcZG",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "_8YzrW3PfYiSZgWRjEYjj",
+      "target" : "MAAE0PygggQh1nRf6Vxdo",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "bdfnpbt-OHroc-4r_I4JV",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "MAAE0PygggQh1nRf6Vxdo",
+      "target" : "Uj8eOxmZq7y--6v7bSeT-",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "WWD1fnvJs21LNrxzLDJCp",
+      "data" : {
+        "conditionId" : "QPO_pKUaO41Ecyq6Ksb5j"
+      },
+      "type" : "conditional",
+      "label" : "Condition 1",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "Uj8eOxmZq7y--6v7bSeT-",
+      "target" : "qw2RWTQneTRa26yUY1nLR",
+      "animated" : false,
+      "selected" : false,
+      "sourceHandle" : null,
+      "targetHandle" : null
+    },
+    {
+      "id" : "vafWejBEcyvovASGeFoBV",
+      "data" : {
+        "conditionId" : "_DAXxn-Fa0i7dLVeYp-rb"
+      },
+      "type" : "conditional",
+      "label" : "Condition 2",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "Uj8eOxmZq7y--6v7bSeT-",
+      "target" : "WS0H2bVaDXSKWW5ZlIgL8",
+      "animated" : false,
+      "selected" : false,
+      "sourceHandle" : null,
+      "targetHandle" : null
+    },
+    {
+      "id" : "QlYNF7_hAAnYpzpuG-ZRf",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "qw2RWTQneTRa26yUY1nLR",
+      "target" : "MLAUgmS1alv6hsXQQuvek",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "iQJ4T12IqofVVMjxATNTH",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "WS0H2bVaDXSKWW5ZlIgL8",
+      "target" : "MLAUgmS1alv6hsXQQuvek",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "2yjBMqmTkOy9iVHFKl7dJ",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "MLAUgmS1alv6hsXQQuvek",
+      "target" : "iwSRJdVPaI7Vucw82tihg",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "q1q4Q8LbyOANzAbx1ejxu",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "iwSRJdVPaI7Vucw82tihg",
+      "target" : "hLShc2ArvTa-zR78w4an1",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "_8YzrW3PfYiSZgWRjEYjj",
+      "data" : {
+        "name" : "Subflow Start",
+        "note" : "",
+        "type" : "Subflow_Start_Node",
+        "error" : false,
+        "label" : "subflow_start_1",
+        "nodeId" : "_8YzrW3PfYiSZgWRjEYjj",
+        "createdAt" : "2026-01-18T15:26:00.836Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "inputData" : [
+            {
+              "name" : "id",
+              "type" : "string",
+              "fieldId" : "2oyZmMkufVWDu_MalrPwb",
+              "required" : true,
+              "defaultValue" : ""
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "2oyZmMkufVWDu_MalrPwb",
+            "required" : true,
+            "defaultValue" : ""
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "Subflow_Start_Node",
+      "measured" : {
+        "width" : 160,
+        "height" : 114
+      },
+      "position" : {
+        "x" : 50,
+        "y" : 91.02564102564102
+      },
+      "selected" : false
+    },
+    {
+      "id" : "MAAE0PygggQh1nRf6Vxdo",
+      "data" : {
+        "name" : "Http Request",
+        "note" : "",
+        "type" : "HttpRequestNode",
+        "error" : false,
+        "label" : "http_request_1",
+        "nodeId" : "MAAE0PygggQh1nRf6Vxdo",
+        "createdAt" : "2026-01-18T15:26:37.425Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "2oyZmMkufVWDu_MalrPwb",
+                "required" : true,
+                "defaultValue" : ""
+              }
+            ],
+            "source" : {
+              "id" : "_8YzrW3PfYiSZgWRjEYjj",
+              "name" : "Subflow Start",
+              "error" : false,
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "mode" : "API",
+          "method" : "GET",
+          "baseUrl" : "https://dummyjson.com",
+          "charset" : "UTF-8",
+          "headers" : [ ],
+          "payload" : "{}",
+          "timeout" : "10000",
+          "useCurl" : false,
+          "curlText" : "",
+          "endpoint" : "/products/{{id}}",
+          "authConfig" : "",
+          "bodyFormat" : "fixed",
+          "bodyParams" : [ ],
+          "maxWorkers" : 0,
+          "bodyFieldId" : "",
+          "contentType" : "application/json",
+          "queryParams" : [ ],
+          "entityPayload" : {
+            "id" : "MAAE0PygggQh1nRf6Vxdo",
+            "mode" : "API",
+            "name" : "http_request_1",
+            "method" : "GET",
+            "source" : { },
+            "charset" : "UTF-8",
+            "headers" : { },
+            "payload" : { },
+            "base_url" : "https://dummyjson.com",
+            "endpoint" : "/products/{{id}}",
+            "timeouts" : {
+              "socket" : "",
+              "connect" : "",
+              "connection_request" : ""
+            },
+            "sourceName" : "http_request_1",
+            "sourceType" : "API",
+            "workspaceId" : "",
+            "content_type" : "application/json",
+            "query_params" : { },
+            "retry_strategy" : {
+              "enabled" : false
+            },
+            "max_number_of_workers" : 0,
+            "disableSSLVerification" : false
+          },
+          "sslVerification" : false,
+          "selectedAuthType" : "",
+          "selectedConnectionId" : "",
+          "selectedBodyColumnName" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "2oyZmMkufVWDu_MalrPwb",
+            "required" : true,
+            "defaultValue" : ""
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_statusCode",
+            "category" : "statusCode",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "processTime",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_processTime",
+            "category" : "processTime",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "error",
+            "type" : "json",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_error",
+            "category" : "error",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "response",
+            "type" : "json",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_response",
+            "category" : "response",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_method",
+            "category" : "method",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_payload",
+            "category" : "payload",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "responseHeaders",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_responseHeaders",
+            "category" : "responseHeaders",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : ""
+      },
+      "type" : "HttpRequestNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 114
+      },
+      "position" : {
+        "x" : 260.25641025641016,
+        "y" : 196.15384615384613
+      },
+      "selected" : false
+    },
+    {
+      "id" : "Uj8eOxmZq7y--6v7bSeT-",
+      "data" : {
+        "name" : "Conditional",
+        "note" : "",
+        "type" : "ConditionalNode",
+        "error" : false,
+        "label" : "conditional_1",
+        "nodeId" : "Uj8eOxmZq7y--6v7bSeT-",
+        "createdAt" : "2026-01-18T15:32:27.310Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "2oyZmMkufVWDu_MalrPwb",
+                "required" : true,
+                "defaultValue" : ""
+              },
+              {
+                "name" : "statusCode",
+                "type" : "integer",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_statusCode",
+                "category" : "statusCode",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "processTime",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_processTime",
+                "category" : "processTime",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "error",
+                "type" : "json",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_error",
+                "category" : "error",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "response",
+                "type" : "json",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_response",
+                "category" : "response",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_method",
+                "category" : "method",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_payload",
+                "category" : "payload",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "responseHeaders",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_responseHeaders",
+                "category" : "responseHeaders",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              }
+            ],
+            "source" : {
+              "id" : "MAAE0PygggQh1nRf6Vxdo",
+              "name" : "http_request_1",
+              "error" : false,
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "mode" : "if-else",
+          "hasElse" : true,
+          "conditions" : [
+            {
+              "id" : "QPO_pKUaO41Ecyq6Ksb5j",
+              "filters" : [
+                {
+                  "id" : 0,
+                  "type" : "integer",
+                  "logic" : "AND",
+                  "value" : "200",
+                  "column" : "statusCode",
+                  "fieldId" : "MAAE0PygggQh1nRf6Vxdo_statusCode",
+                  "groupId" : 0,
+                  "parentId" : null,
+                  "operation" : "{column} = {value}",
+                  "valueFormat" : "fixed"
+                }
+              ],
+              "outputName" : "Condition 1",
+              "filterQuery" : "statusCode = 200"
+            },
+            {
+              "id" : "_DAXxn-Fa0i7dLVeYp-rb",
+              "filters" : [
+                {
+                  "id" : 1,
+                  "type" : "integer",
+                  "logic" : "AND",
+                  "value" : "200",
+                  "column" : "statusCode",
+                  "fieldId" : "MAAE0PygggQh1nRf6Vxdo_statusCode",
+                  "groupId" : 0,
+                  "parentId" : null,
+                  "operation" : "{column} != {value}",
+                  "valueFormat" : "fixed"
+                }
+              ],
+              "outputName" : "Condition 2",
+              "filterQuery" : "statusCode != 200"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "2oyZmMkufVWDu_MalrPwb",
+            "required" : true,
+            "defaultValue" : ""
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_statusCode",
+            "category" : "statusCode",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "processTime",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_processTime",
+            "category" : "processTime",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "error",
+            "type" : "json",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_error",
+            "category" : "error",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "response",
+            "type" : "json",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_response",
+            "category" : "response",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_method",
+            "category" : "method",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_payload",
+            "category" : "payload",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "responseHeaders",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_responseHeaders",
+            "category" : "responseHeaders",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : ""
+      },
+      "type" : "ConditionalNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 510.2564102564103,
+        "y" : 171.79487179487177
+      },
+      "selected" : false
+    },
+    {
+      "id" : "qw2RWTQneTRa26yUY1nLR",
+      "data" : {
+        "name" : "JSON Builder",
+        "note" : "",
+        "type" : "JsonTransformerNode",
+        "error" : false,
+        "label" : "json_builder_1",
+        "nodeId" : "qw2RWTQneTRa26yUY1nLR",
+        "createdAt" : "2026-01-18T15:34:50.897Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "2oyZmMkufVWDu_MalrPwb",
+                "required" : true,
+                "defaultValue" : ""
+              },
+              {
+                "name" : "statusCode",
+                "type" : "integer",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_statusCode",
+                "category" : "statusCode",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "processTime",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_processTime",
+                "category" : "processTime",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "error",
+                "type" : "json",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_error",
+                "category" : "error",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "response",
+                "type" : "json",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_response",
+                "category" : "response",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_method",
+                "category" : "method",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_payload",
+                "category" : "payload",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "responseHeaders",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_responseHeaders",
+                "category" : "responseHeaders",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              }
+            ],
+            "source" : {
+              "id" : "Uj8eOxmZq7y--6v7bSeT-",
+              "name" : "conditional_1",
+              "error" : false,
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "json" : "{\r\n    \"statusCode kya hai\": \"[statusCode]\",\r\n    \"response\": \"[response]\",\r\n    \"msg\": \"response aa gya\"\r\n}",
+          "columnId" : "9l6UFOC32KjMPR7JWbvvh",
+          "columnName" : "successResponse",
+          "removeNull" : false
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "2oyZmMkufVWDu_MalrPwb",
+            "required" : true,
+            "defaultValue" : ""
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_statusCode",
+            "category" : "statusCode",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "processTime",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_processTime",
+            "category" : "processTime",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "error",
+            "type" : "json",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_error",
+            "category" : "error",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "response",
+            "type" : "json",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_response",
+            "category" : "response",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_method",
+            "category" : "method",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_payload",
+            "category" : "payload",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "responseHeaders",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_responseHeaders",
+            "category" : "responseHeaders",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "successResponse",
+            "type" : "object",
+            "fieldId" : "9l6UFOC32KjMPR7JWbvvh",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "qw2RWTQneTRa26yUY1nLR",
+            "sourceNodeName" : "json_builder_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 5,
+        "errorStatement" : "",
+        "previousInputHash" : "[{\"name\":\"id\",\"type\":\"string\"},{\"name\":\"statusCode\",\"type\":\"integer\"},{\"name\":\"processTime\",\"type\":\"string\"},{\"name\":\"error\",\"type\":\"json\"},{\"name\":\"response\",\"type\":\"json\"},{\"name\":\"queryParams\",\"type\":\"string\"},{\"name\":\"method\",\"type\":\"string\"},{\"name\":\"payload\",\"type\":\"string\"},{\"name\":\"responseHeaders\",\"type\":\"string\"}]"
+      },
+      "type" : "JsonTransformerNode",
+      "measured" : {
+        "width" : 160,
+        "height" : 114
+      },
+      "position" : {
+        "x" : 728.2051282051282,
+        "y" : 50
+      },
+      "selected" : false
+    },
+    {
+      "id" : "WS0H2bVaDXSKWW5ZlIgL8",
+      "data" : {
+        "name" : "JSON Builder",
+        "note" : "",
+        "type" : "JsonTransformerNode",
+        "error" : false,
+        "label" : "json_builder_2",
+        "nodeId" : "WS0H2bVaDXSKWW5ZlIgL8",
+        "createdAt" : "2026-01-18T15:34:53.308Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "2oyZmMkufVWDu_MalrPwb",
+                "required" : true,
+                "defaultValue" : ""
+              },
+              {
+                "name" : "statusCode",
+                "type" : "integer",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_statusCode",
+                "category" : "statusCode",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "processTime",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_processTime",
+                "category" : "processTime",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "error",
+                "type" : "json",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_error",
+                "category" : "error",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "response",
+                "type" : "json",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_response",
+                "category" : "response",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_method",
+                "category" : "method",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_payload",
+                "category" : "payload",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "responseHeaders",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_responseHeaders",
+                "category" : "responseHeaders",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              }
+            ],
+            "source" : {
+              "id" : "Uj8eOxmZq7y--6v7bSeT-",
+              "name" : "conditional_1",
+              "error" : false,
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "json" : "{\r\n    \"statusCode kya hai\": \"[statusCode]\",\r\n    \"response\": \"[response]\",\r\n    \"msg\": \"response nhi aaya gya\"\r\n}",
+          "columnId" : "EuMSAN71vvzzDU0wPi0pm",
+          "columnName" : "errorResponse",
+          "removeNull" : false
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "2oyZmMkufVWDu_MalrPwb",
+            "required" : true,
+            "defaultValue" : ""
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_statusCode",
+            "category" : "statusCode",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "processTime",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_processTime",
+            "category" : "processTime",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "error",
+            "type" : "json",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_error",
+            "category" : "error",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "response",
+            "type" : "json",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_response",
+            "category" : "response",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_method",
+            "category" : "method",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_payload",
+            "category" : "payload",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "responseHeaders",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_responseHeaders",
+            "category" : "responseHeaders",
+            "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "errorResponse",
+            "type" : "object",
+            "fieldId" : "EuMSAN71vvzzDU0wPi0pm",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "WS0H2bVaDXSKWW5ZlIgL8",
+            "sourceNodeName" : "json_builder_2"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 4,
+        "errorStatement" : "",
+        "previousInputHash" : "[{\"name\":\"id\",\"type\":\"string\"},{\"name\":\"statusCode\",\"type\":\"integer\"},{\"name\":\"processTime\",\"type\":\"string\"},{\"name\":\"error\",\"type\":\"json\"},{\"name\":\"response\",\"type\":\"json\"},{\"name\":\"queryParams\",\"type\":\"string\"},{\"name\":\"method\",\"type\":\"string\"},{\"name\":\"payload\",\"type\":\"string\"},{\"name\":\"responseHeaders\",\"type\":\"string\"}]"
+      },
+      "type" : "JsonTransformerNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 114
+      },
+      "position" : {
+        "x" : 758.974358974359,
+        "y" : 350
+      },
+      "selected" : false
+    },
+    {
+      "id" : "MLAUgmS1alv6hsXQQuvek",
+      "data" : {
+        "name" : "Union",
+        "note" : "",
+        "type" : "UnionNode",
+        "error" : false,
+        "label" : "union_1",
+        "nodeId" : "MLAUgmS1alv6hsXQQuvek",
+        "createdAt" : "2026-01-18T15:39:27.519Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "2oyZmMkufVWDu_MalrPwb",
+                "required" : true,
+                "defaultValue" : ""
+              },
+              {
+                "name" : "statusCode",
+                "type" : "integer",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_statusCode",
+                "category" : "statusCode",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "processTime",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_processTime",
+                "category" : "processTime",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "error",
+                "type" : "json",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_error",
+                "category" : "error",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "response",
+                "type" : "json",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_response",
+                "category" : "response",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_method",
+                "category" : "method",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_payload",
+                "category" : "payload",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "responseHeaders",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_responseHeaders",
+                "category" : "responseHeaders",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "successResponse",
+                "type" : "object",
+                "fieldId" : "9l6UFOC32KjMPR7JWbvvh",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "qw2RWTQneTRa26yUY1nLR",
+                "sourceNodeName" : "json_builder_1"
+              }
+            ],
+            "source" : {
+              "id" : "qw2RWTQneTRa26yUY1nLR",
+              "name" : "json_builder_1",
+              "error" : false,
+              "errorColumns" : [ ]
+            }
+          },
+          {
+            "data" : [
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "2oyZmMkufVWDu_MalrPwb",
+                "required" : true,
+                "defaultValue" : ""
+              },
+              {
+                "name" : "statusCode",
+                "type" : "integer",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_statusCode",
+                "category" : "statusCode",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "processTime",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_processTime",
+                "category" : "processTime",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "error",
+                "type" : "json",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_error",
+                "category" : "error",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "response",
+                "type" : "json",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_response",
+                "category" : "response",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_method",
+                "category" : "method",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_payload",
+                "category" : "payload",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "responseHeaders",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_responseHeaders",
+                "category" : "responseHeaders",
+                "sourceNodeId" : "MAAE0PygggQh1nRf6Vxdo",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "errorResponse",
+                "type" : "object",
+                "fieldId" : "EuMSAN71vvzzDU0wPi0pm",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "WS0H2bVaDXSKWW5ZlIgL8",
+                "sourceNodeName" : "json_builder_2"
+              }
+            ],
+            "source" : {
+              "id" : "WS0H2bVaDXSKWW5ZlIgL8",
+              "name" : "json_builder_2",
+              "error" : false,
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "concatType" : "UnionByName",
+          "outPutSchema" : [ ],
+          "removeDuplicates" : true
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "2oyZmMkufVWDu_MalrPwb",
+            "required" : true,
+            "defaultValue" : "",
+            "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+            "sourceNodeName" : "union_1"
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_statusCode",
+            "category" : "statusCode",
+            "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+            "sourceNodeName" : "union_1"
+          },
+          {
+            "name" : "processTime",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_processTime",
+            "category" : "processTime",
+            "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+            "sourceNodeName" : "union_1"
+          },
+          {
+            "name" : "error",
+            "type" : "json",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_error",
+            "category" : "error",
+            "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+            "sourceNodeName" : "union_1"
+          },
+          {
+            "name" : "response",
+            "type" : "json",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_response",
+            "category" : "response",
+            "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+            "sourceNodeName" : "union_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+            "sourceNodeName" : "union_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_method",
+            "category" : "method",
+            "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+            "sourceNodeName" : "union_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_payload",
+            "category" : "payload",
+            "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+            "sourceNodeName" : "union_1"
+          },
+          {
+            "name" : "responseHeaders",
+            "type" : "string",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_responseHeaders",
+            "category" : "responseHeaders",
+            "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+            "sourceNodeName" : "union_1"
+          },
+          {
+            "name" : "successResponse",
+            "type" : "object",
+            "fieldId" : "9l6UFOC32KjMPR7JWbvvh",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+            "sourceNodeName" : "union_1"
+          },
+          {
+            "name" : "errorResponse",
+            "type" : "object",
+            "fieldId" : "EuMSAN71vvzzDU0wPi0pm",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+            "sourceNodeName" : "union_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 6,
+        "errorStatement" : ""
+      },
+      "type" : "UnionNode",
+      "measured" : {
+        "width" : 160,
+        "height" : 118
+      },
+      "position" : {
+        "x" : 957.6923076923076,
+        "y" : 188.46153846153845
+      },
+      "selected" : false
+    },
+    {
+      "id" : "iwSRJdVPaI7Vucw82tihg",
+      "data" : {
+        "name" : "Filter",
+        "note" : "",
+        "type" : "FilterNode",
+        "error" : false,
+        "label" : "filter_1",
+        "nodeId" : "iwSRJdVPaI7Vucw82tihg",
+        "createdAt" : "2026-01-18T15:42:01.656Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "2oyZmMkufVWDu_MalrPwb",
+                "required" : true,
+                "defaultValue" : "",
+                "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+                "sourceNodeName" : "union_1"
+              },
+              {
+                "name" : "statusCode",
+                "type" : "integer",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_statusCode",
+                "category" : "statusCode",
+                "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+                "sourceNodeName" : "union_1"
+              },
+              {
+                "name" : "processTime",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_processTime",
+                "category" : "processTime",
+                "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+                "sourceNodeName" : "union_1"
+              },
+              {
+                "name" : "error",
+                "type" : "json",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_error",
+                "category" : "error",
+                "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+                "sourceNodeName" : "union_1"
+              },
+              {
+                "name" : "response",
+                "type" : "json",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_response",
+                "category" : "response",
+                "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+                "sourceNodeName" : "union_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+                "sourceNodeName" : "union_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_method",
+                "category" : "method",
+                "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+                "sourceNodeName" : "union_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_payload",
+                "category" : "payload",
+                "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+                "sourceNodeName" : "union_1"
+              },
+              {
+                "name" : "responseHeaders",
+                "type" : "string",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_responseHeaders",
+                "category" : "responseHeaders",
+                "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+                "sourceNodeName" : "union_1"
+              },
+              {
+                "name" : "successResponse",
+                "type" : "object",
+                "fieldId" : "9l6UFOC32KjMPR7JWbvvh",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+                "sourceNodeName" : "union_1"
+              },
+              {
+                "name" : "errorResponse",
+                "type" : "object",
+                "fieldId" : "EuMSAN71vvzzDU0wPi0pm",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+                "sourceNodeName" : "union_1"
+              }
+            ],
+            "source" : {
+              "id" : "MLAUgmS1alv6hsXQQuvek",
+              "name" : "union_1",
+              "error" : false,
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "rowFilters" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "filterQuery" : "",
+          "filteredData" : [
+            {
+              "name" : "id",
+              "type" : "string",
+              "fieldId" : "2oyZmMkufVWDu_MalrPwb",
+              "required" : true,
+              "defaultValue" : "",
+              "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+              "sourceNodeName" : "union_1"
+            },
+            {
+              "name" : "statusCode",
+              "type" : "integer",
+              "fieldId" : "MAAE0PygggQh1nRf6Vxdo_statusCode",
+              "category" : "statusCode",
+              "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+              "sourceNodeName" : "union_1"
+            },
+            {
+              "name" : "error",
+              "type" : "json",
+              "fieldId" : "MAAE0PygggQh1nRf6Vxdo_error",
+              "category" : "error",
+              "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+              "sourceNodeName" : "union_1"
+            },
+            {
+              "name" : "successResponse",
+              "type" : "object",
+              "fieldId" : "9l6UFOC32KjMPR7JWbvvh",
+              "category" : "JsonBuilderOutput",
+              "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+              "sourceNodeName" : "union_1"
+            },
+            {
+              "name" : "errorResponse",
+              "type" : "object",
+              "fieldId" : "EuMSAN71vvzzDU0wPi0pm",
+              "category" : "JsonBuilderOutput",
+              "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+              "sourceNodeName" : "union_1"
+            }
+          ],
+          "unFilteredData" : [
+            {
+              "name" : "processTime",
+              "type" : "string",
+              "fieldId" : "MAAE0PygggQh1nRf6Vxdo_processTime",
+              "category" : "processTime",
+              "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+              "sourceNodeName" : "union_1"
+            },
+            {
+              "name" : "response",
+              "type" : "json",
+              "fieldId" : "MAAE0PygggQh1nRf6Vxdo_response",
+              "category" : "response",
+              "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+              "sourceNodeName" : "union_1"
+            },
+            {
+              "name" : "queryParams",
+              "type" : "string",
+              "fieldId" : "MAAE0PygggQh1nRf6Vxdo_queryParams",
+              "category" : "queryParams",
+              "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+              "sourceNodeName" : "union_1"
+            },
+            {
+              "name" : "method",
+              "type" : "string",
+              "fieldId" : "MAAE0PygggQh1nRf6Vxdo_method",
+              "category" : "method",
+              "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+              "sourceNodeName" : "union_1"
+            },
+            {
+              "name" : "payload",
+              "type" : "string",
+              "fieldId" : "MAAE0PygggQh1nRf6Vxdo_payload",
+              "category" : "payload",
+              "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+              "sourceNodeName" : "union_1"
+            },
+            {
+              "name" : "responseHeaders",
+              "type" : "string",
+              "fieldId" : "MAAE0PygggQh1nRf6Vxdo_responseHeaders",
+              "category" : "responseHeaders",
+              "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+              "sourceNodeName" : "union_1"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "2oyZmMkufVWDu_MalrPwb",
+            "required" : true,
+            "defaultValue" : "",
+            "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+            "sourceNodeName" : "union_1"
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_statusCode",
+            "category" : "statusCode",
+            "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+            "sourceNodeName" : "union_1"
+          },
+          {
+            "name" : "error",
+            "type" : "json",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_error",
+            "category" : "error",
+            "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+            "sourceNodeName" : "union_1"
+          },
+          {
+            "name" : "successResponse",
+            "type" : "object",
+            "fieldId" : "9l6UFOC32KjMPR7JWbvvh",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+            "sourceNodeName" : "union_1"
+          },
+          {
+            "name" : "errorResponse",
+            "type" : "object",
+            "fieldId" : "EuMSAN71vvzzDU0wPi0pm",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+            "sourceNodeName" : "union_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 7,
+        "errorStatement" : ""
+      },
+      "type" : "FilterNode",
+      "measured" : {
+        "width" : 160,
+        "height" : 114
+      },
+      "position" : {
+        "x" : 1123.076923076923,
+        "y" : 383.3333333333333
+      },
+      "selected" : false
+    },
+    {
+      "id" : "hLShc2ArvTa-zR78w4an1",
+      "data" : {
+        "name" : "Subflow End",
+        "note" : "",
+        "type" : "Subflow_End_Node",
+        "error" : false,
+        "label" : "subflow_end_1",
+        "nodeId" : "hLShc2ArvTa-zR78w4an1",
+        "createdAt" : "2026-01-18T15:42:49.480Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "2oyZmMkufVWDu_MalrPwb",
+                "required" : true,
+                "defaultValue" : "",
+                "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+                "sourceNodeName" : "union_1"
+              },
+              {
+                "name" : "statusCode",
+                "type" : "integer",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_statusCode",
+                "category" : "statusCode",
+                "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+                "sourceNodeName" : "union_1"
+              },
+              {
+                "name" : "error",
+                "type" : "json",
+                "fieldId" : "MAAE0PygggQh1nRf6Vxdo_error",
+                "category" : "error",
+                "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+                "sourceNodeName" : "union_1"
+              },
+              {
+                "name" : "successResponse",
+                "type" : "object",
+                "fieldId" : "9l6UFOC32KjMPR7JWbvvh",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+                "sourceNodeName" : "union_1"
+              },
+              {
+                "name" : "errorResponse",
+                "type" : "object",
+                "fieldId" : "EuMSAN71vvzzDU0wPi0pm",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+                "sourceNodeName" : "union_1"
+              }
+            ],
+            "source" : {
+              "id" : "iwSRJdVPaI7Vucw82tihg",
+              "name" : "filter_1",
+              "error" : false,
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "responseBody" : "",
+          "rawResponseBody" : "",
+          "responseAsArray" : true,
+          "subflowStatusCode" : "200",
+          "responseBodyFieldId" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "2oyZmMkufVWDu_MalrPwb",
+            "required" : true,
+            "defaultValue" : "",
+            "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+            "sourceNodeName" : "union_1"
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_statusCode",
+            "category" : "statusCode",
+            "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+            "sourceNodeName" : "union_1"
+          },
+          {
+            "name" : "error",
+            "type" : "json",
+            "fieldId" : "MAAE0PygggQh1nRf6Vxdo_error",
+            "category" : "error",
+            "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+            "sourceNodeName" : "union_1"
+          },
+          {
+            "name" : "successResponse",
+            "type" : "object",
+            "fieldId" : "9l6UFOC32KjMPR7JWbvvh",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+            "sourceNodeName" : "union_1"
+          },
+          {
+            "name" : "errorResponse",
+            "type" : "object",
+            "fieldId" : "EuMSAN71vvzzDU0wPi0pm",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "MLAUgmS1alv6hsXQQuvek",
+            "sourceNodeName" : "union_1"
+          },
+          {
+            "name" : "subflowStatusCode",
+            "type" : "string",
+            "value" : "200",
+            "fieldId" : "hLShc2ArvTa-zR78w4an1_subflowStatusCode",
+            "category" : "subflowEndNodeStatusCode",
+            "sourceNodeId" : "hLShc2ArvTa-zR78w4an1",
+            "sourceNodeName" : "subflow_end_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 8,
+        "errorStatement" : ""
+      },
+      "type" : "Subflow_End_Node",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 1292.678487196468,
+        "y" : 302.9236613159237
+      },
+      "selected" : true
+    }
+  ]
+}

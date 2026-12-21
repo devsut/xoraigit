@@ -1,0 +1,486 @@
+{
+  "edges" : [
+    {
+      "id" : "SEQEppuxx5Nu9-YwYw2fj",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "xnEZlCnMKJ6yzfJFwngp2",
+      "target" : "aTH_RqzxyQ92bYZDEbsPm",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "3uvxx8df88e1qydibY4MY",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "aTH_RqzxyQ92bYZDEbsPm",
+      "target" : "awDl3jG3MQbOgjfJhYB8o",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : "success-input"
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "xnEZlCnMKJ6yzfJFwngp2",
+      "data" : {
+        "name" : "Subflow Start",
+        "note" : "",
+        "type" : "Subflow_Start_Node",
+        "error" : false,
+        "label" : "subflow_start_1",
+        "nodeId" : "xnEZlCnMKJ6yzfJFwngp2",
+        "createdAt" : "2026-06-08T10:28:47.464Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "inputData" : [
+            {
+              "name" : "syncId",
+              "type" : "string",
+              "fieldId" : "vWRQsHU4iNs3iuRHNRspz",
+              "required" : true,
+              "defaultValue" : "SYNC10001"
+            },
+            {
+              "name" : "warehouseId",
+              "type" : "string",
+              "fieldId" : "k0iennSAAOO3SVaypLXx-",
+              "required" : true,
+              "defaultValue" : "WH001"
+            },
+            {
+              "name" : "syncType",
+              "type" : "string",
+              "fieldId" : "vSJBADUY6HXYIK7GPzTPv",
+              "required" : true,
+              "defaultValue" : "FULL"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "syncId",
+            "type" : "string",
+            "fieldId" : "vWRQsHU4iNs3iuRHNRspz",
+            "required" : true,
+            "defaultValue" : "SYNC10001",
+            "sourceNodeId" : "xnEZlCnMKJ6yzfJFwngp2",
+            "sourceNodeName" : "subflow_start_1"
+          },
+          {
+            "name" : "warehouseId",
+            "type" : "string",
+            "fieldId" : "k0iennSAAOO3SVaypLXx-",
+            "required" : true,
+            "defaultValue" : "WH001",
+            "sourceNodeId" : "xnEZlCnMKJ6yzfJFwngp2",
+            "sourceNodeName" : "subflow_start_1"
+          },
+          {
+            "name" : "syncType",
+            "type" : "string",
+            "fieldId" : "vSJBADUY6HXYIK7GPzTPv",
+            "required" : true,
+            "defaultValue" : "FULL",
+            "sourceNodeId" : "xnEZlCnMKJ6yzfJFwngp2",
+            "sourceNodeName" : "subflow_start_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "Subflow_Start_Node",
+      "dragging" : false,
+      "measured" : {
+        "width" : 210,
+        "height" : 72
+      },
+      "position" : {
+        "x" : 111.1564147708321,
+        "y" : 330.4943501856222
+      },
+      "selected" : false
+    },
+    {
+      "id" : "aTH_RqzxyQ92bYZDEbsPm",
+      "data" : {
+        "name" : "Http Request",
+        "note" : "",
+        "type" : "HttpRequestNode",
+        "error" : false,
+        "label" : "http_request_1",
+        "nodeId" : "aTH_RqzxyQ92bYZDEbsPm",
+        "createdAt" : "2026-06-08T10:29:21.008Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "syncId",
+                "type" : "string",
+                "fieldId" : "vWRQsHU4iNs3iuRHNRspz",
+                "required" : true,
+                "defaultValue" : "SYNC10001",
+                "sourceNodeId" : "xnEZlCnMKJ6yzfJFwngp2",
+                "sourceNodeName" : "subflow_start_1"
+              },
+              {
+                "name" : "warehouseId",
+                "type" : "string",
+                "fieldId" : "k0iennSAAOO3SVaypLXx-",
+                "required" : true,
+                "defaultValue" : "WH001",
+                "sourceNodeId" : "xnEZlCnMKJ6yzfJFwngp2",
+                "sourceNodeName" : "subflow_start_1"
+              },
+              {
+                "name" : "syncType",
+                "type" : "string",
+                "fieldId" : "vSJBADUY6HXYIK7GPzTPv",
+                "required" : true,
+                "defaultValue" : "FULL",
+                "sourceNodeId" : "xnEZlCnMKJ6yzfJFwngp2",
+                "sourceNodeName" : "subflow_start_1"
+              }
+            ],
+            "source" : {
+              "id" : "xnEZlCnMKJ6yzfJFwngp2",
+              "name" : "subflow_start_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "mode" : "",
+          "method" : "GET",
+          "baseUrl" : "https://externalAPIofTheInventory",
+          "charset" : "",
+          "headers" : [ ],
+          "payload" : "",
+          "retries" : 0,
+          "timeout" : "10000",
+          "useCurl" : false,
+          "curlText" : "",
+          "endpoint" : "",
+          "authConfig" : "",
+          "bodyFormat" : "fixed",
+          "bodyParams" : [ ],
+          "maxWorkers" : 0,
+          "mockSchema" : {
+            "case" : "camel",
+            "count" : 5,
+            "schema" : {
+              "products" : {
+                "type" : "array",
+                "items" : {
+                  "type" : "object",
+                  "fields" : {
+                    "sku" : {
+                      "type" : "regex",
+                      "pattern" : "SKU[0-9]{4}"
+                    },
+                    "stock" : {
+                      "max" : 100,
+                      "min" : 0,
+                      "type" : "number"
+                    },
+                    "productName" : {
+                      "type" : "product_name"
+                    }
+                  }
+                }
+              },
+              "warehouseId" : {
+                "type" : "const",
+                "value" : "WH001"
+              }
+            },
+            "single" : true
+          },
+          "bodyFieldId" : "",
+          "contentType" : "application/json",
+          "errorSchema" : { },
+          "queryParams" : [ ],
+          "retryEnabled" : false,
+          "entityPayload" : {
+            "id" : "aTH_RqzxyQ92bYZDEbsPm",
+            "mode" : "",
+            "name" : "http_request_1",
+            "method" : "GET",
+            "source" : { },
+            "charset" : "",
+            "headers" : { },
+            "payload" : { },
+            "base_url" : "https://externalAPIofTheInventory",
+            "endpoint" : "",
+            "timeouts" : {
+              "socket" : "",
+              "connect" : "",
+              "connection_request" : ""
+            },
+            "sourceName" : "http_request_1",
+            "sourceType" : "API",
+            "workspaceId" : "",
+            "content_type" : "application/json",
+            "query_params" : { },
+            "retry_strategy" : {
+              "enabled" : false
+            },
+            "max_number_of_workers" : 0,
+            "disableSSLVerification" : false
+          },
+          "authConfigName" : "",
+          "bodyParamsMode" : "keyValue",
+          "responseSchema" : { },
+          "reuseAuthToken" : true,
+          "sslVerification" : false,
+          "retryStatusCodes" : "",
+          "selectedAuthType" : "",
+          "multipartFormData" : [ ],
+          "retryIntervalSeconds" : "",
+          "selectedConnectionId" : "",
+          "selectedBodyColumnName" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "syncId",
+            "type" : "string",
+            "fieldId" : "vWRQsHU4iNs3iuRHNRspz",
+            "required" : true,
+            "defaultValue" : "SYNC10001",
+            "sourceNodeId" : "xnEZlCnMKJ6yzfJFwngp2",
+            "sourceNodeName" : "subflow_start_1"
+          },
+          {
+            "name" : "warehouseId",
+            "type" : "string",
+            "fieldId" : "k0iennSAAOO3SVaypLXx-",
+            "required" : true,
+            "defaultValue" : "WH001",
+            "sourceNodeId" : "xnEZlCnMKJ6yzfJFwngp2",
+            "sourceNodeName" : "subflow_start_1"
+          },
+          {
+            "name" : "syncType",
+            "type" : "string",
+            "fieldId" : "vSJBADUY6HXYIK7GPzTPv",
+            "required" : true,
+            "defaultValue" : "FULL",
+            "sourceNodeId" : "xnEZlCnMKJ6yzfJFwngp2",
+            "sourceNodeName" : "subflow_start_1"
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "fieldId" : "aTH_RqzxyQ92bYZDEbsPm_statusCode",
+            "category" : "statusCode",
+            "sourceNodeId" : "aTH_RqzxyQ92bYZDEbsPm",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "error",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "aTH_RqzxyQ92bYZDEbsPm_error",
+            "category" : "error",
+            "sourceNodeId" : "aTH_RqzxyQ92bYZDEbsPm",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "response",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "aTH_RqzxyQ92bYZDEbsPm_response",
+            "category" : "response",
+            "sourceNodeId" : "aTH_RqzxyQ92bYZDEbsPm",
+            "sourceNodeName" : "http_request_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "HttpRequestNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 203,
+        "height" : 72
+      },
+      "position" : {
+        "x" : 356.84856181800143,
+        "y" : 366.2809406805643
+      },
+      "selected" : false
+    },
+    {
+      "id" : "awDl3jG3MQbOgjfJhYB8o",
+      "data" : {
+        "name" : "Success",
+        "note" : "",
+        "type" : "SuccessNode",
+        "error" : false,
+        "label" : "success_1",
+        "nodeId" : "awDl3jG3MQbOgjfJhYB8o",
+        "createdAt" : "2026-06-08T10:35:12.755Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "syncId",
+                "type" : "string",
+                "fieldId" : "vWRQsHU4iNs3iuRHNRspz",
+                "required" : true,
+                "defaultValue" : "SYNC10001",
+                "sourceNodeId" : "xnEZlCnMKJ6yzfJFwngp2",
+                "sourceNodeName" : "subflow_start_1"
+              },
+              {
+                "name" : "warehouseId",
+                "type" : "string",
+                "fieldId" : "k0iennSAAOO3SVaypLXx-",
+                "required" : true,
+                "defaultValue" : "WH001",
+                "sourceNodeId" : "xnEZlCnMKJ6yzfJFwngp2",
+                "sourceNodeName" : "subflow_start_1"
+              },
+              {
+                "name" : "syncType",
+                "type" : "string",
+                "fieldId" : "vSJBADUY6HXYIK7GPzTPv",
+                "required" : true,
+                "defaultValue" : "FULL",
+                "sourceNodeId" : "xnEZlCnMKJ6yzfJFwngp2",
+                "sourceNodeName" : "subflow_start_1"
+              },
+              {
+                "name" : "statusCode",
+                "type" : "integer",
+                "fieldId" : "aTH_RqzxyQ92bYZDEbsPm_statusCode",
+                "category" : "statusCode",
+                "sourceNodeId" : "aTH_RqzxyQ92bYZDEbsPm",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "error",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "aTH_RqzxyQ92bYZDEbsPm_error",
+                "category" : "error",
+                "sourceNodeId" : "aTH_RqzxyQ92bYZDEbsPm",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "response",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "aTH_RqzxyQ92bYZDEbsPm_response",
+                "category" : "response",
+                "sourceNodeId" : "aTH_RqzxyQ92bYZDEbsPm",
+                "sourceNodeName" : "http_request_1"
+              }
+            ],
+            "source" : {
+              "id" : "aTH_RqzxyQ92bYZDEbsPm",
+              "name" : "http_request_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "contentType" : "application/json",
+          "responseMode" : "columns",
+          "httpStatusCode" : "200",
+          "responseBodyMode" : "keyvalue",
+          "sendAllRowsAsArray" : false,
+          "responseBodyColumns" : [
+            {
+              "name" : "response",
+              "fieldId" : "aTH_RqzxyQ92bYZDEbsPm_response"
+            }
+          ],
+          "subflowResponseDataType" : "json"
+        },
+        "outputData" : [
+          {
+            "name" : "syncId",
+            "type" : "string",
+            "fieldId" : "vWRQsHU4iNs3iuRHNRspz",
+            "required" : true,
+            "defaultValue" : "SYNC10001",
+            "sourceNodeId" : "xnEZlCnMKJ6yzfJFwngp2",
+            "sourceNodeName" : "subflow_start_1"
+          },
+          {
+            "name" : "warehouseId",
+            "type" : "string",
+            "fieldId" : "k0iennSAAOO3SVaypLXx-",
+            "required" : true,
+            "defaultValue" : "WH001",
+            "sourceNodeId" : "xnEZlCnMKJ6yzfJFwngp2",
+            "sourceNodeName" : "subflow_start_1"
+          },
+          {
+            "name" : "syncType",
+            "type" : "string",
+            "fieldId" : "vSJBADUY6HXYIK7GPzTPv",
+            "required" : true,
+            "defaultValue" : "FULL",
+            "sourceNodeId" : "xnEZlCnMKJ6yzfJFwngp2",
+            "sourceNodeName" : "subflow_start_1"
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "fieldId" : "aTH_RqzxyQ92bYZDEbsPm_statusCode",
+            "category" : "statusCode",
+            "sourceNodeId" : "aTH_RqzxyQ92bYZDEbsPm",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "error",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "aTH_RqzxyQ92bYZDEbsPm_error",
+            "category" : "error",
+            "sourceNodeId" : "aTH_RqzxyQ92bYZDEbsPm",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "response",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "aTH_RqzxyQ92bYZDEbsPm_response",
+            "category" : "response",
+            "sourceNodeId" : "aTH_RqzxyQ92bYZDEbsPm",
+            "sourceNodeName" : "http_request_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "SuccessNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 169,
+        "height" : 72
+      },
+      "position" : {
+        "x" : 661.4226659654473,
+        "y" : 387.2546065350292
+      },
+      "selected" : true
+    }
+  ]
+}

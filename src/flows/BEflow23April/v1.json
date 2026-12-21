@@ -1,0 +1,2018 @@
+{
+  "edges" : [
+    {
+      "id" : "6mX7McoJG2gZlzP2OAf7r",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "Xre39Pi2YvoQQs0xWJJHx",
+      "target" : "p3ikHLe4e_O_OjturdoJ2",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "Yg7U8dg4A2t1ZgIZAAeXM",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "Xre39Pi2YvoQQs0xWJJHx",
+      "target" : "9tHoKuAzdgoFW4_hSWYi7",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "MhmYN5FfRBjqftDVRoasJ",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "p3ikHLe4e_O_OjturdoJ2",
+      "target" : "_QS86McifFYVeoEBLltOq",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "kTyUOQ3j510e99jzM0V0c",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "9tHoKuAzdgoFW4_hSWYi7",
+      "target" : "Zk8vFNIHEgPMQIhEMj4L4",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "-EDC6-FubAYjNVuBOV2vv",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "_QS86McifFYVeoEBLltOq",
+      "target" : "FOeroZMxTA4uJCYWWjlIg",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "-aq-Td9C51QYRCD0QqWzv",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "Zk8vFNIHEgPMQIhEMj4L4",
+      "target" : "FOeroZMxTA4uJCYWWjlIg",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "vAEmWu7gaFbqa3-dg0kmA",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "FOeroZMxTA4uJCYWWjlIg",
+      "target" : "Q2aCxGvp2s8lPd4Zh0Hfe",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : "success-input"
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "Xre39Pi2YvoQQs0xWJJHx",
+      "data" : {
+        "name" : "Web API",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "web_api_1",
+        "nodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+        "createdAt" : "2026-04-09T08:02:39.112Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : { },
+          "apiInfo" : {
+            "url" : "BEFlow09April",
+            "method" : "POST",
+            "headers" : [ ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "BEFlow09April",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "GWMha3766uOPKBzq3ooFH"
+                }
+              ],
+              "fieldId" : "PIPNUsDpBAkawO4wET-cu"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [ ],
+            "originMethod" : "POST",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : { },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "authenticationId" : "",
+            "isPathValidating" : true,
+            "originQueryParams" : [ ]
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_headers",
+            "category" : "headers",
+            "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_method",
+            "category" : "method",
+            "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "BEFlow09April",
+            "schema" : { },
+            "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_url",
+            "category" : "url",
+            "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_payload",
+            "category" : "payload",
+            "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : -17.385525566394406,
+        "y" : 172.18182795608521
+      },
+      "selected" : false
+    },
+    {
+      "id" : "p3ikHLe4e_O_OjturdoJ2",
+      "data" : {
+        "name" : "Business Entity",
+        "note" : "",
+        "type" : "BusinessEntityNode",
+        "error" : false,
+        "label" : "business_entity_1",
+        "nodeId" : "p3ikHLe4e_O_OjturdoJ2",
+        "createdAt" : "2026-04-09T08:03:04.317Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_headers",
+                "category" : "headers",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_method",
+                "category" : "method",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "BEFlow09April",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_url",
+                "category" : "url",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_payload",
+                "category" : "payload",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "Xre39Pi2YvoQQs0xWJJHx",
+              "name" : "web_api_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "query" : "SELECT \"address\".\"id\", \"address\".\"addressline1\", \"address\".\"street\", \"address\".\"city\", \"address\".\"zipcode\", \"address\".\"user_id\" FROM \"address\"",
+          "filters" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "AND",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "timeout" : "10000",
+          "entityId" : "b4800807-cbeb-45ba-8299-8369a6651218",
+          "sourceType" : "POSTGRES",
+          "filterQuery" : "",
+          "connectionId" : "da22278f-058d-4c7f-b42b-6042940ce0a2",
+          "renameMapping" : { },
+          "selectedEntity" : {
+            "id" : "b4800807-cbeb-45ba-8299-8369a6651218",
+            "createdAt" : "2026-03-05T18:03:54.946321",
+            "createdBy" : "Devang Suthar",
+            "isHealthy" : false,
+            "updatedAt" : "2026-04-06T14:07:28.692812",
+            "entityName" : "BEAddress05",
+            "businessEntity" : {
+              "tables" : [
+                {
+                  "id" : "address",
+                  "cid" : "da22278f-058d-4c7f-b42b-6042940ce0a2",
+                  "name" : "address",
+                  "db_name" : "postgres"
+                }
+              ],
+              "basicInfo" : {
+                "entityName" : "BEAddress05",
+                "description" : ""
+              },
+              "databases" : [
+                {
+                  "id" : "postgres",
+                  "name" : "postgres"
+                }
+              ],
+              "joinQuery" : {
+                "from" : "address",
+                "joins" : [ ],
+                "select" : [
+                  "address.id",
+                  "address.addressline1",
+                  "address.street",
+                  "address.city",
+                  "address.zipcode",
+                  "address.user_id"
+                ],
+                "columns" : [
+                  {
+                    "name" : "address.id",
+                    "type" : "long"
+                  },
+                  {
+                    "name" : "address.addressline1",
+                    "type" : "string"
+                  },
+                  {
+                    "name" : "address.street",
+                    "type" : "string"
+                  },
+                  {
+                    "name" : "address.city",
+                    "type" : "string"
+                  },
+                  {
+                    "name" : "address.zipcode",
+                    "type" : "string"
+                  },
+                  {
+                    "name" : "address.user_id",
+                    "type" : "long"
+                  }
+                ],
+                "condition" : "",
+                "customQuery" : ""
+              },
+              "sourceType" : "POSTGRES",
+              "connections" : [
+                {
+                  "id" : "da22278f-058d-4c7f-b42b-6042940ce0a2",
+                  "name" : "Postgres05MarchVault"
+                }
+              ]
+            },
+            "associatedPipelines" : [
+              {
+                "label" : "Devang",
+                "versions" : [
+                  "904ce5f6-95c6-4fa4-8088-6e318e9109f3"
+                ],
+                "pipelineId" : "a751fd08-3f50-4a88-9ec2-dfc881929b35",
+                "pipelineName" : "BEValdiate05March"
+              }
+            ]
+          },
+          "noSqlColumnName" : "",
+          "selectedColumns" : [
+            "address.id",
+            "address.addressline1",
+            "address.street",
+            "address.city",
+            "address.zipcode",
+            "address.user_id"
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "long",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.id",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "addressline1",
+            "type" : "string",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.addressline1",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "street",
+            "type" : "string",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.street",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "city",
+            "type" : "string",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.city",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "zipcode",
+            "type" : "string",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.zipcode",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "user_id",
+            "type" : "long",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.user_id",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_headers",
+            "category" : "headers",
+            "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_method",
+            "category" : "method",
+            "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "BEFlow09April",
+            "schema" : { },
+            "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_url",
+            "category" : "url",
+            "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_payload",
+            "category" : "payload",
+            "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "BusinessEntityNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 177,
+        "height" : 168
+      },
+      "position" : {
+        "x" : 199.53078500790485,
+        "y" : 55.00722790584926
+      },
+      "selected" : false
+    },
+    {
+      "id" : "9tHoKuAzdgoFW4_hSWYi7",
+      "data" : {
+        "name" : "Business Entity",
+        "note" : "",
+        "type" : "BusinessEntityNode",
+        "error" : false,
+        "label" : "business_entity_2",
+        "nodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+        "createdAt" : "2026-04-09T08:03:26.380Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_headers",
+                "category" : "headers",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_method",
+                "category" : "method",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "BEFlow09April",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_url",
+                "category" : "url",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_payload",
+                "category" : "payload",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "Xre39Pi2YvoQQs0xWJJHx",
+              "name" : "web_api_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "query" : "SELECT \"users\".\"id\", \"users\".\"name\", \"users\".\"email\", \"users\".\"phone_no\", \"users\".\"profile_pic\" FROM \"users\"",
+          "filters" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "AND",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "timeout" : "10000",
+          "entityId" : "bb888fe0-ed09-4ec5-b253-6cc2bb8cbe5b",
+          "sourceType" : "POSTGRES",
+          "filterQuery" : "",
+          "connectionId" : "da22278f-058d-4c7f-b42b-6042940ce0a2",
+          "renameMapping" : { },
+          "selectedEntity" : {
+            "id" : "bb888fe0-ed09-4ec5-b253-6cc2bb8cbe5b",
+            "createdAt" : "2026-03-05T18:04:15.416739",
+            "createdBy" : "Devang Suthar",
+            "isHealthy" : false,
+            "updatedAt" : "2026-04-06T14:07:28.692812",
+            "entityName" : "BEUsers05",
+            "businessEntity" : {
+              "tables" : [
+                {
+                  "id" : "users",
+                  "cid" : "da22278f-058d-4c7f-b42b-6042940ce0a2",
+                  "name" : "users",
+                  "db_name" : "postgres"
+                }
+              ],
+              "basicInfo" : {
+                "entityName" : "BEUsers05",
+                "description" : ""
+              },
+              "databases" : [
+                {
+                  "id" : "postgres",
+                  "name" : "postgres"
+                }
+              ],
+              "joinQuery" : {
+                "from" : "users",
+                "joins" : [ ],
+                "select" : [
+                  "users.id",
+                  "users.name",
+                  "users.email",
+                  "users.phone_no",
+                  "users.profile_pic"
+                ],
+                "columns" : [
+                  {
+                    "name" : "users.id",
+                    "type" : "long"
+                  },
+                  {
+                    "name" : "users.name",
+                    "type" : "string"
+                  },
+                  {
+                    "name" : "users.email",
+                    "type" : "string"
+                  },
+                  {
+                    "name" : "users.phone_no",
+                    "type" : "string"
+                  },
+                  {
+                    "name" : "users.profile_pic",
+                    "type" : "string"
+                  }
+                ],
+                "condition" : "",
+                "customQuery" : ""
+              },
+              "sourceType" : "POSTGRES",
+              "connections" : [
+                {
+                  "id" : "da22278f-058d-4c7f-b42b-6042940ce0a2",
+                  "name" : "Postgres05MarchVault"
+                }
+              ]
+            },
+            "associatedPipelines" : [
+              {
+                "label" : "Devang",
+                "versions" : [
+                  "904ce5f6-95c6-4fa4-8088-6e318e9109f3"
+                ],
+                "pipelineId" : "a751fd08-3f50-4a88-9ec2-dfc881929b35",
+                "pipelineName" : "BEValdiate05March"
+              }
+            ]
+          },
+          "noSqlColumnName" : "",
+          "selectedColumns" : [
+            "users.id",
+            "users.name",
+            "users.email",
+            "users.phone_no",
+            "users.profile_pic"
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "long",
+            "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.id",
+            "category" : "BEUsers05",
+            "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+            "sourceNodeName" : "business_entity_2"
+          },
+          {
+            "name" : "name",
+            "type" : "string",
+            "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.name",
+            "category" : "BEUsers05",
+            "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+            "sourceNodeName" : "business_entity_2"
+          },
+          {
+            "name" : "email",
+            "type" : "string",
+            "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.email",
+            "category" : "BEUsers05",
+            "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+            "sourceNodeName" : "business_entity_2"
+          },
+          {
+            "name" : "phone_no",
+            "type" : "string",
+            "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.phone_no",
+            "category" : "BEUsers05",
+            "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+            "sourceNodeName" : "business_entity_2"
+          },
+          {
+            "name" : "profile_pic",
+            "type" : "string",
+            "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.profile_pic",
+            "category" : "BEUsers05",
+            "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+            "sourceNodeName" : "business_entity_2"
+          },
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_headers",
+            "category" : "headers",
+            "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_method",
+            "category" : "method",
+            "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "BEFlow09April",
+            "schema" : { },
+            "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_url",
+            "category" : "url",
+            "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_payload",
+            "category" : "payload",
+            "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "BusinessEntityNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 177,
+        "height" : 168
+      },
+      "position" : {
+        "x" : 213.5640275378467,
+        "y" : 280.84913183480444
+      },
+      "selected" : false
+    },
+    {
+      "id" : "_QS86McifFYVeoEBLltOq",
+      "data" : {
+        "name" : "Filter",
+        "note" : "",
+        "type" : "FilterNode",
+        "error" : false,
+        "label" : "filter_1",
+        "nodeId" : "_QS86McifFYVeoEBLltOq",
+        "createdAt" : "2026-04-09T08:03:55.154Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "id",
+                "type" : "long",
+                "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.id",
+                "category" : "BEAddress05",
+                "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "addressline1",
+                "type" : "string",
+                "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.addressline1",
+                "category" : "BEAddress05",
+                "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "street",
+                "type" : "string",
+                "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.street",
+                "category" : "BEAddress05",
+                "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "city",
+                "type" : "string",
+                "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.city",
+                "category" : "BEAddress05",
+                "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "zipcode",
+                "type" : "string",
+                "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.zipcode",
+                "category" : "BEAddress05",
+                "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "user_id",
+                "type" : "long",
+                "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.user_id",
+                "category" : "BEAddress05",
+                "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_headers",
+                "category" : "headers",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_method",
+                "category" : "method",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "BEFlow09April",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_url",
+                "category" : "url",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_payload",
+                "category" : "payload",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "p3ikHLe4e_O_OjturdoJ2",
+              "name" : "business_entity_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "rowFilters" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "filterQuery" : "",
+          "filteredData" : [
+            {
+              "name" : "id",
+              "type" : "long",
+              "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.id",
+              "category" : "BEAddress05",
+              "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+              "sourceNodeName" : "business_entity_1"
+            },
+            {
+              "name" : "addressline1",
+              "type" : "string",
+              "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.addressline1",
+              "category" : "BEAddress05",
+              "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+              "sourceNodeName" : "business_entity_1"
+            },
+            {
+              "name" : "street",
+              "type" : "string",
+              "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.street",
+              "category" : "BEAddress05",
+              "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+              "sourceNodeName" : "business_entity_1"
+            },
+            {
+              "name" : "city",
+              "type" : "string",
+              "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.city",
+              "category" : "BEAddress05",
+              "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+              "sourceNodeName" : "business_entity_1"
+            },
+            {
+              "name" : "zipcode",
+              "type" : "string",
+              "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.zipcode",
+              "category" : "BEAddress05",
+              "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+              "sourceNodeName" : "business_entity_1"
+            },
+            {
+              "name" : "user_id",
+              "type" : "long",
+              "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.user_id",
+              "category" : "BEAddress05",
+              "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+              "sourceNodeName" : "business_entity_1"
+            }
+          ],
+          "unFilteredData" : [
+            {
+              "name" : "headers",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_headers",
+              "category" : "headers",
+              "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "jwtClaims",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_jwtClaims",
+              "category" : "jwtClaims",
+              "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "queryParams",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_queryParams",
+              "category" : "queryParams",
+              "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "method",
+              "type" : "string",
+              "value" : "POST",
+              "schema" : { },
+              "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_method",
+              "category" : "method",
+              "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "url",
+              "type" : "string",
+              "value" : "BEFlow09April",
+              "schema" : { },
+              "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_url",
+              "category" : "url",
+              "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "payload",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_payload",
+              "category" : "payload",
+              "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+              "sourceNodeName" : "web_api_1"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "long",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.id",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "addressline1",
+            "type" : "string",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.addressline1",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "street",
+            "type" : "string",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.street",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "city",
+            "type" : "string",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.city",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "zipcode",
+            "type" : "string",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.zipcode",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "user_id",
+            "type" : "long",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.user_id",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 5,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "FilterNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 421.9681402927561,
+        "y" : 110.60351859839955
+      },
+      "selected" : false
+    },
+    {
+      "id" : "Zk8vFNIHEgPMQIhEMj4L4",
+      "data" : {
+        "name" : "Filter",
+        "note" : "",
+        "type" : "FilterNode",
+        "error" : false,
+        "label" : "filter_2",
+        "nodeId" : "Zk8vFNIHEgPMQIhEMj4L4",
+        "createdAt" : "2026-04-09T08:03:56.103Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "id",
+                "type" : "long",
+                "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.id",
+                "category" : "BEUsers05",
+                "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+                "sourceNodeName" : "business_entity_2"
+              },
+              {
+                "name" : "name",
+                "type" : "string",
+                "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.name",
+                "category" : "BEUsers05",
+                "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+                "sourceNodeName" : "business_entity_2"
+              },
+              {
+                "name" : "email",
+                "type" : "string",
+                "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.email",
+                "category" : "BEUsers05",
+                "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+                "sourceNodeName" : "business_entity_2"
+              },
+              {
+                "name" : "phone_no",
+                "type" : "string",
+                "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.phone_no",
+                "category" : "BEUsers05",
+                "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+                "sourceNodeName" : "business_entity_2"
+              },
+              {
+                "name" : "profile_pic",
+                "type" : "string",
+                "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.profile_pic",
+                "category" : "BEUsers05",
+                "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+                "sourceNodeName" : "business_entity_2"
+              },
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_headers",
+                "category" : "headers",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_method",
+                "category" : "method",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "BEFlow09April",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_url",
+                "category" : "url",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_payload",
+                "category" : "payload",
+                "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "9tHoKuAzdgoFW4_hSWYi7",
+              "name" : "business_entity_2",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "rowFilters" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "filterQuery" : "",
+          "filteredData" : [
+            {
+              "name" : "id",
+              "type" : "long",
+              "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.id",
+              "category" : "BEUsers05",
+              "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+              "sourceNodeName" : "business_entity_2"
+            },
+            {
+              "name" : "name",
+              "type" : "string",
+              "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.name",
+              "category" : "BEUsers05",
+              "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+              "sourceNodeName" : "business_entity_2"
+            },
+            {
+              "name" : "email",
+              "type" : "string",
+              "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.email",
+              "category" : "BEUsers05",
+              "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+              "sourceNodeName" : "business_entity_2"
+            },
+            {
+              "name" : "profile_pic",
+              "type" : "string",
+              "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.profile_pic",
+              "category" : "BEUsers05",
+              "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+              "sourceNodeName" : "business_entity_2"
+            },
+            {
+              "name" : "phone_no",
+              "type" : "string",
+              "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.phone_no",
+              "category" : "BEUsers05",
+              "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+              "sourceNodeName" : "business_entity_2"
+            }
+          ],
+          "unFilteredData" : [
+            {
+              "name" : "headers",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_headers",
+              "category" : "headers",
+              "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "jwtClaims",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_jwtClaims",
+              "category" : "jwtClaims",
+              "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "queryParams",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_queryParams",
+              "category" : "queryParams",
+              "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "method",
+              "type" : "string",
+              "value" : "POST",
+              "schema" : { },
+              "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_method",
+              "category" : "method",
+              "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "url",
+              "type" : "string",
+              "value" : "BEFlow09April",
+              "schema" : { },
+              "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_url",
+              "category" : "url",
+              "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "payload",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "Xre39Pi2YvoQQs0xWJJHx_payload",
+              "category" : "payload",
+              "sourceNodeId" : "Xre39Pi2YvoQQs0xWJJHx",
+              "sourceNodeName" : "web_api_1"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "long",
+            "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.id",
+            "category" : "BEUsers05",
+            "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+            "sourceNodeName" : "business_entity_2"
+          },
+          {
+            "name" : "name",
+            "type" : "string",
+            "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.name",
+            "category" : "BEUsers05",
+            "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+            "sourceNodeName" : "business_entity_2"
+          },
+          {
+            "name" : "email",
+            "type" : "string",
+            "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.email",
+            "category" : "BEUsers05",
+            "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+            "sourceNodeName" : "business_entity_2"
+          },
+          {
+            "name" : "phone_no",
+            "type" : "string",
+            "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.phone_no",
+            "category" : "BEUsers05",
+            "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+            "sourceNodeName" : "business_entity_2"
+          },
+          {
+            "name" : "profile_pic",
+            "type" : "string",
+            "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.profile_pic",
+            "category" : "BEUsers05",
+            "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+            "sourceNodeName" : "business_entity_2"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 4,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "FilterNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 423.4357748896217,
+        "y" : 277.91386264107337
+      },
+      "selected" : false
+    },
+    {
+      "id" : "FOeroZMxTA4uJCYWWjlIg",
+      "data" : {
+        "name" : "Join",
+        "note" : "",
+        "type" : "JoinNode",
+        "error" : false,
+        "label" : "join_1",
+        "nodeId" : "FOeroZMxTA4uJCYWWjlIg",
+        "createdAt" : "2026-04-09T08:04:22.155Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "id",
+                "type" : "long",
+                "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.id",
+                "category" : "BEAddress05",
+                "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "addressline1",
+                "type" : "string",
+                "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.addressline1",
+                "category" : "BEAddress05",
+                "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "street",
+                "type" : "string",
+                "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.street",
+                "category" : "BEAddress05",
+                "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "city",
+                "type" : "string",
+                "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.city",
+                "category" : "BEAddress05",
+                "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "zipcode",
+                "type" : "string",
+                "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.zipcode",
+                "category" : "BEAddress05",
+                "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "user_id",
+                "type" : "long",
+                "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.user_id",
+                "category" : "BEAddress05",
+                "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+                "sourceNodeName" : "business_entity_1"
+              }
+            ],
+            "source" : {
+              "id" : "_QS86McifFYVeoEBLltOq",
+              "name" : "filter_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          },
+          {
+            "data" : [
+              {
+                "name" : "id",
+                "type" : "long",
+                "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.id",
+                "category" : "BEUsers05",
+                "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+                "sourceNodeName" : "business_entity_2"
+              },
+              {
+                "name" : "name",
+                "type" : "string",
+                "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.name",
+                "category" : "BEUsers05",
+                "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+                "sourceNodeName" : "business_entity_2"
+              },
+              {
+                "name" : "email",
+                "type" : "string",
+                "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.email",
+                "category" : "BEUsers05",
+                "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+                "sourceNodeName" : "business_entity_2"
+              },
+              {
+                "name" : "phone_no",
+                "type" : "string",
+                "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.phone_no",
+                "category" : "BEUsers05",
+                "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+                "sourceNodeName" : "business_entity_2"
+              },
+              {
+                "name" : "profile_pic",
+                "type" : "string",
+                "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.profile_pic",
+                "category" : "BEUsers05",
+                "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+                "sourceNodeName" : "business_entity_2"
+              }
+            ],
+            "source" : {
+              "id" : "Zk8vFNIHEgPMQIhEMj4L4",
+              "name" : "filter_2",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "joinQuery" : {
+            "from" : "filter_1",
+            "joins" : [
+              {
+                "on" : [
+                  "filter_1.id = filter_2.id"
+                ],
+                "type" : "FULL OUTER",
+                "table" : "filter_2",
+                "leftFieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.id",
+                "rightFieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.id",
+                "leftFieldName" : "filter_1.id",
+                "rightFieldName" : "filter_2.id"
+              }
+            ],
+            "select" : [
+              "filter_1.id",
+              "filter_1.addressline1",
+              "filter_1.street",
+              "filter_1.city",
+              "filter_1.zipcode",
+              "filter_1.user_id",
+              "filter_2.name",
+              "filter_2.email",
+              "filter_2.phone_no",
+              "filter_2.profile_pic",
+              "filter_2.id as ids"
+            ],
+            "condition" : ""
+          },
+          "sourceMaps" : {
+            "Zk8vFNIHEgPMQIhEMj4L4" : "filter_2",
+            "_QS86McifFYVeoEBLltOq" : "filter_1"
+          },
+          "removedColumns" : { },
+          "selectedSource" : [
+            "filter_1",
+            "filter_2"
+          ],
+          "whereConditions" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "AND",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "whereConditionQuery" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "long",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.id",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "addressline1",
+            "type" : "string",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.addressline1",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "street",
+            "type" : "string",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.street",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "city",
+            "type" : "string",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.city",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "zipcode",
+            "type" : "string",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.zipcode",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "user_id",
+            "type" : "long",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.user_id",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "name",
+            "type" : "string",
+            "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.name",
+            "category" : "BEUsers05",
+            "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+            "sourceNodeName" : "business_entity_2"
+          },
+          {
+            "name" : "email",
+            "type" : "string",
+            "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.email",
+            "category" : "BEUsers05",
+            "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+            "sourceNodeName" : "business_entity_2"
+          },
+          {
+            "name" : "phone_no",
+            "type" : "string",
+            "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.phone_no",
+            "category" : "BEUsers05",
+            "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+            "sourceNodeName" : "business_entity_2"
+          },
+          {
+            "name" : "profile_pic",
+            "type" : "string",
+            "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.profile_pic",
+            "category" : "BEUsers05",
+            "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+            "sourceNodeName" : "business_entity_2"
+          },
+          {
+            "name" : "ids",
+            "type" : "long",
+            "alias" : "ids",
+            "fieldId" : "FOeroZMxTA4uJCYWWjlIg_9tHoKuAzdgoFW4_hSWYi7_entity_users.id",
+            "oldName" : "id",
+            "category" : "BEUsers05",
+            "sourceNodeId" : "FOeroZMxTA4uJCYWWjlIg",
+            "sourceNodeName" : "join_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 6,
+        "errorStatement" : "At least two data sources must be selected for a join operation.",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "JoinNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 672.9336563567668,
+        "y" : 151.69728731063523
+      },
+      "selected" : false
+    },
+    {
+      "id" : "Q2aCxGvp2s8lPd4Zh0Hfe",
+      "data" : {
+        "name" : "Success",
+        "note" : "",
+        "type" : "SuccessNode",
+        "error" : false,
+        "label" : "success_1",
+        "nodeId" : "Q2aCxGvp2s8lPd4Zh0Hfe",
+        "createdAt" : "2026-04-09T08:04:48.566Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "id",
+                "type" : "long",
+                "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.id",
+                "category" : "BEAddress05",
+                "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "addressline1",
+                "type" : "string",
+                "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.addressline1",
+                "category" : "BEAddress05",
+                "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "street",
+                "type" : "string",
+                "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.street",
+                "category" : "BEAddress05",
+                "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "city",
+                "type" : "string",
+                "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.city",
+                "category" : "BEAddress05",
+                "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "zipcode",
+                "type" : "string",
+                "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.zipcode",
+                "category" : "BEAddress05",
+                "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "user_id",
+                "type" : "long",
+                "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.user_id",
+                "category" : "BEAddress05",
+                "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "name",
+                "type" : "string",
+                "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.name",
+                "category" : "BEUsers05",
+                "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+                "sourceNodeName" : "business_entity_2"
+              },
+              {
+                "name" : "email",
+                "type" : "string",
+                "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.email",
+                "category" : "BEUsers05",
+                "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+                "sourceNodeName" : "business_entity_2"
+              },
+              {
+                "name" : "phone_no",
+                "type" : "string",
+                "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.phone_no",
+                "category" : "BEUsers05",
+                "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+                "sourceNodeName" : "business_entity_2"
+              },
+              {
+                "name" : "profile_pic",
+                "type" : "string",
+                "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.profile_pic",
+                "category" : "BEUsers05",
+                "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+                "sourceNodeName" : "business_entity_2"
+              },
+              {
+                "name" : "ids",
+                "type" : "long",
+                "alias" : "ids",
+                "fieldId" : "FOeroZMxTA4uJCYWWjlIg_9tHoKuAzdgoFW4_hSWYi7_entity_users.id",
+                "oldName" : "id",
+                "category" : "BEUsers05",
+                "sourceNodeId" : "FOeroZMxTA4uJCYWWjlIg",
+                "sourceNodeName" : "join_1"
+              }
+            ],
+            "source" : {
+              "id" : "FOeroZMxTA4uJCYWWjlIg",
+              "name" : "join_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "contentType" : "application/json",
+          "responseBody" : "{\n  \"message\": \"Success\",\n  \"id\": \"{{id}}\",\n  \"addressline1\": \"{{addressline1}}\",\n  \"street\": \"{{street}}\",\n  \"city\": \"{{city}}\",\n  \"zipcode\": \"{{zipcode}}\",\n  \"user_id\": \"{{user_id}}\",\n  \"name\": \"{{name}}\",\n  \"email\": \"{{email}}\",\n  \"phone_no\": \"{{phone_no}}\",\n  \"profile_pic\": \"{{profile_pic}}\",\n  \"ids\": \"{{ids}}\"\n}",
+          "responseMode" : "json",
+          "httpStatusCode" : "200",
+          "responseBodyMode" : "keyvalue",
+          "sendAllRowsAsArray" : true,
+          "responseBodyReferences" : [
+            {
+              "reference" : "Success"
+            },
+            {
+              "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.id",
+              "reference" : "{{id}}"
+            },
+            {
+              "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.addressline1",
+              "reference" : "{{addressline1}}"
+            },
+            {
+              "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.street",
+              "reference" : "{{street}}"
+            },
+            {
+              "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.city",
+              "reference" : "{{city}}"
+            },
+            {
+              "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.zipcode",
+              "reference" : "{{zipcode}}"
+            },
+            {
+              "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.user_id",
+              "reference" : "{{user_id}}"
+            },
+            {
+              "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.name",
+              "reference" : "{{name}}"
+            },
+            {
+              "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.email",
+              "reference" : "{{email}}"
+            },
+            {
+              "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.phone_no",
+              "reference" : "{{phone_no}}"
+            },
+            {
+              "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.profile_pic",
+              "reference" : "{{profile_pic}}"
+            },
+            {
+              "fieldId" : "FOeroZMxTA4uJCYWWjlIg_9tHoKuAzdgoFW4_hSWYi7_entity_users.id",
+              "reference" : "{{ids}}"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "long",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.id",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "addressline1",
+            "type" : "string",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.addressline1",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "street",
+            "type" : "string",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.street",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "city",
+            "type" : "string",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.city",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "zipcode",
+            "type" : "string",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.zipcode",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "user_id",
+            "type" : "long",
+            "fieldId" : "p3ikHLe4e_O_OjturdoJ2_entity_address.user_id",
+            "category" : "BEAddress05",
+            "sourceNodeId" : "p3ikHLe4e_O_OjturdoJ2",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "name",
+            "type" : "string",
+            "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.name",
+            "category" : "BEUsers05",
+            "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+            "sourceNodeName" : "business_entity_2"
+          },
+          {
+            "name" : "email",
+            "type" : "string",
+            "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.email",
+            "category" : "BEUsers05",
+            "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+            "sourceNodeName" : "business_entity_2"
+          },
+          {
+            "name" : "phone_no",
+            "type" : "string",
+            "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.phone_no",
+            "category" : "BEUsers05",
+            "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+            "sourceNodeName" : "business_entity_2"
+          },
+          {
+            "name" : "profile_pic",
+            "type" : "string",
+            "fieldId" : "9tHoKuAzdgoFW4_hSWYi7_entity_users.profile_pic",
+            "category" : "BEUsers05",
+            "sourceNodeId" : "9tHoKuAzdgoFW4_hSWYi7",
+            "sourceNodeName" : "business_entity_2"
+          },
+          {
+            "name" : "ids",
+            "type" : "long",
+            "alias" : "ids",
+            "fieldId" : "FOeroZMxTA4uJCYWWjlIg_9tHoKuAzdgoFW4_hSWYi7_entity_users.id",
+            "oldName" : "id",
+            "category" : "BEUsers05",
+            "sourceNodeId" : "FOeroZMxTA4uJCYWWjlIg",
+            "sourceNodeName" : "join_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 7,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "SuccessNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 938.5755183894332,
+        "y" : 94.45953803287838
+      },
+      "selected" : true
+    }
+  ]
+}

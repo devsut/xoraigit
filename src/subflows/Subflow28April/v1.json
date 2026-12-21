@@ -1,0 +1,312 @@
+{
+  "edges" : [
+    {
+      "id" : "Bs-qtFVgrEKiu-EaCVnZX",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "0tTXYeT-VaT0HT3gJMpj_",
+      "target" : "5YTRTAGbq-ApVaLjUVExB",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "n-ltK57A1n_ffaU5UK_yi",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "5YTRTAGbq-ApVaLjUVExB",
+      "target" : "v2rnBMaSmk6ChZ1qyoqka",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : "success-input"
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "0tTXYeT-VaT0HT3gJMpj_",
+      "data" : {
+        "name" : "Subflow Start",
+        "note" : "",
+        "type" : "Subflow_Start_Node",
+        "error" : false,
+        "label" : "subflow_start_1",
+        "nodeId" : "0tTXYeT-VaT0HT3gJMpj_",
+        "createdAt" : "2026-04-28T10:49:29.596Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "inputData" : [
+            {
+              "name" : "id",
+              "type" : "string",
+              "fieldId" : "XAPAv9Nbj1YWjkvTVMwxd",
+              "required" : true,
+              "defaultValue" : "1"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "XAPAv9Nbj1YWjkvTVMwxd",
+            "required" : true,
+            "defaultValue" : "1",
+            "sourceNodeId" : "0tTXYeT-VaT0HT3gJMpj_",
+            "sourceNodeName" : "subflow_start_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "Subflow_Start_Node",
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 205.1282051282051,
+        "y" : 442.3076923076923
+      },
+      "selected" : false
+    },
+    {
+      "id" : "5YTRTAGbq-ApVaLjUVExB",
+      "data" : {
+        "name" : "Subflow",
+        "note" : "",
+        "type" : "SubflowNode",
+        "error" : false,
+        "label" : "fetchUserDetailsImport",
+        "nodeId" : "5YTRTAGbq-ApVaLjUVExB",
+        "createdAt" : "2026-04-28T10:49:48.143Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "XAPAv9Nbj1YWjkvTVMwxd",
+                "required" : true,
+                "defaultValue" : "1",
+                "sourceNodeId" : "0tTXYeT-VaT0HT3gJMpj_",
+                "sourceNodeName" : "subflow_start_1"
+              }
+            ],
+            "source" : {
+              "id" : "0tTXYeT-VaT0HT3gJMpj_",
+              "name" : "subflow_start_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "subFlowData" : {
+            "inputData" : [
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "2oyZmMkufVWDu_MalrPwb",
+                "required" : true,
+                "defaultValue" : ""
+              }
+            ]
+          },
+          "inputMapping" : {
+            "id" : {
+              "name" : "{{id}}",
+              "fieldId" : "XAPAv9Nbj1YWjkvTVMwxd"
+            }
+          },
+          "selectedSubflow" : "35217e10-9481-4100-8e2f-66afde576b62",
+          "selectedSubflowName" : "fetchUserDetailsImport",
+          "subflowResponseDataType" : "json"
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "XAPAv9Nbj1YWjkvTVMwxd",
+            "required" : true,
+            "defaultValue" : "1",
+            "sourceNodeId" : "0tTXYeT-VaT0HT3gJMpj_",
+            "sourceNodeName" : "subflow_start_1"
+          },
+          {
+            "name" : "subflowError",
+            "type" : "json",
+            "fieldId" : "5YTRTAGbq-ApVaLjUVExB_SubflowError_",
+            "category" : "Subflow Output",
+            "sourceNodeId" : "5YTRTAGbq-ApVaLjUVExB",
+            "sourceNodeName" : "fetchUserDetailsImport"
+          },
+          {
+            "name" : "subflowResult",
+            "type" : "json",
+            "fieldId" : "5YTRTAGbq-ApVaLjUVExB_SubflowStatusResult_",
+            "category" : "Subflow Output",
+            "sourceNodeId" : "5YTRTAGbq-ApVaLjUVExB",
+            "sourceNodeName" : "fetchUserDetailsImport"
+          },
+          {
+            "name" : "subflowStatusCode",
+            "type" : "integer",
+            "fieldId" : "5YTRTAGbq-ApVaLjUVExB_SubflowStatusCode_",
+            "category" : "Subflow Output",
+            "sourceNodeId" : "5YTRTAGbq-ApVaLjUVExB",
+            "sourceNodeName" : "fetchUserDetailsImport"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "SubflowNode",
+      "measured" : {
+        "width" : 214,
+        "height" : 150
+      },
+      "position" : {
+        "x" : 428.2051282051282,
+        "y" : 641.025641025641
+      },
+      "selected" : false
+    },
+    {
+      "id" : "v2rnBMaSmk6ChZ1qyoqka",
+      "data" : {
+        "name" : "Success",
+        "note" : "",
+        "type" : "SuccessNode",
+        "error" : false,
+        "label" : "success_1",
+        "nodeId" : "v2rnBMaSmk6ChZ1qyoqka",
+        "createdAt" : "2026-04-28T10:50:02.947Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "id",
+                "type" : "string",
+                "fieldId" : "XAPAv9Nbj1YWjkvTVMwxd",
+                "required" : true,
+                "defaultValue" : "1",
+                "sourceNodeId" : "0tTXYeT-VaT0HT3gJMpj_",
+                "sourceNodeName" : "subflow_start_1"
+              },
+              {
+                "name" : "subflowError",
+                "type" : "json",
+                "fieldId" : "5YTRTAGbq-ApVaLjUVExB_SubflowError_",
+                "category" : "Subflow Output",
+                "sourceNodeId" : "5YTRTAGbq-ApVaLjUVExB",
+                "sourceNodeName" : "fetchUserDetailsImport"
+              },
+              {
+                "name" : "subflowResult",
+                "type" : "json",
+                "fieldId" : "5YTRTAGbq-ApVaLjUVExB_SubflowStatusResult_",
+                "category" : "Subflow Output",
+                "sourceNodeId" : "5YTRTAGbq-ApVaLjUVExB",
+                "sourceNodeName" : "fetchUserDetailsImport"
+              },
+              {
+                "name" : "subflowStatusCode",
+                "type" : "integer",
+                "fieldId" : "5YTRTAGbq-ApVaLjUVExB_SubflowStatusCode_",
+                "category" : "Subflow Output",
+                "sourceNodeId" : "5YTRTAGbq-ApVaLjUVExB",
+                "sourceNodeName" : "fetchUserDetailsImport"
+              }
+            ],
+            "source" : {
+              "id" : "5YTRTAGbq-ApVaLjUVExB",
+              "name" : "fetchUserDetailsImport",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "contentType" : "application/json",
+          "responseMode" : "columns",
+          "httpStatusCode" : "200",
+          "responseBodyMode" : "keyvalue",
+          "sendAllRowsAsArray" : false,
+          "responseBodyColumns" : [
+            {
+              "name" : "subflowResult",
+              "fieldId" : "5YTRTAGbq-ApVaLjUVExB_SubflowStatusResult_"
+            },
+            {
+              "name" : "subflowStatusCode",
+              "fieldId" : "5YTRTAGbq-ApVaLjUVExB_SubflowStatusCode_"
+            },
+            {
+              "name" : "id",
+              "fieldId" : "XAPAv9Nbj1YWjkvTVMwxd"
+            }
+          ],
+          "subflowResponseDataType" : "json"
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "string",
+            "fieldId" : "XAPAv9Nbj1YWjkvTVMwxd",
+            "required" : true,
+            "defaultValue" : "1",
+            "sourceNodeId" : "0tTXYeT-VaT0HT3gJMpj_",
+            "sourceNodeName" : "subflow_start_1"
+          },
+          {
+            "name" : "subflowError",
+            "type" : "json",
+            "fieldId" : "5YTRTAGbq-ApVaLjUVExB_SubflowError_",
+            "category" : "Subflow Output",
+            "sourceNodeId" : "5YTRTAGbq-ApVaLjUVExB",
+            "sourceNodeName" : "fetchUserDetailsImport"
+          },
+          {
+            "name" : "subflowResult",
+            "type" : "json",
+            "fieldId" : "5YTRTAGbq-ApVaLjUVExB_SubflowStatusResult_",
+            "category" : "Subflow Output",
+            "sourceNodeId" : "5YTRTAGbq-ApVaLjUVExB",
+            "sourceNodeName" : "fetchUserDetailsImport"
+          },
+          {
+            "name" : "subflowStatusCode",
+            "type" : "integer",
+            "fieldId" : "5YTRTAGbq-ApVaLjUVExB_SubflowStatusCode_",
+            "category" : "Subflow Output",
+            "sourceNodeId" : "5YTRTAGbq-ApVaLjUVExB",
+            "sourceNodeName" : "fetchUserDetailsImport"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "SuccessNode",
+      "measured" : {
+        "width" : 160,
+        "height" : 128
+      },
+      "position" : {
+        "x" : 729.3984061695022,
+        "y" : 385.47912832506466
+      },
+      "selected" : true
+    }
+  ]
+}
