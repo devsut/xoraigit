@@ -1,0 +1,34 @@
+{
+  "label" : "LMS_Auth",
+  "isVaultKey" : true,
+  "username" : "LMS-Auth-Username-fa72577b-5707-4748-b748-1986dba586ad",
+  "password" : "LMS-Auth-Password-3e622401-efab-4d6f-97f3-6e69d6f7ed40",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "API",
+  "testConnection" : false,
+  "authenticationMethod" : "BASIC",
+  "url" : "",
+  "method" : "",
+  "headers" : [
+    {
+      "key" : "Content-Type",
+      "value" : "application/json",
+      "storeInVault" : false
+    }
+  ],
+  "authHeader" : [
+    {
+      "key" : "Authorization",
+      "value" : "Bearer",
+      "storeInVault" : false
+    }
+  ],
+  "globalHeaders" : [ ],
+  "rejectUnauthorized" : false,
+  "extendedApiProperties" : {
+    "claims" : [ ]
+  },
+  "xAuthHeader" : [ ],
+  "isMtlsEnabled" : false
+}

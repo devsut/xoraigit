@@ -1,0 +1,38 @@
+{
+  "label" : "test",
+  "vaultId" : "305e59a7-893b-4d77-a2d3-975c8d65bf6b",
+  "vaultType" : "VAULT",
+  "sourceType" : "API",
+  "authenticationMethod" : "OAUTH",
+  "url" : "https://agentic.xorai.com/workflow?pipelineId=98434271342d3718",
+  "method" : "POST",
+  "headers" : [ ],
+  "authHeader" : [ ],
+  "globalHeaders" : [ ],
+  "rejectUnauthorized" : false,
+  "extendedApiProperties" : {
+    "queryParams" : [ ],
+    "payload" : [
+      {
+        "key" : "payload",
+        "value" : "test-payload-payload-8e95e758-4ff5-481c-82f7-7d71d59ba874",
+        "storeInVault" : true
+      }
+    ],
+    "responseKeys" : [ ],
+    "grandType" : "Authorization_code",
+    "authenticationType" : "Client_secret",
+    "clientAssertionType" : "urn:ietf:params:oauth:client-assertion-type:jwt-bearer",
+    "signingAlgorithm" : "RS256",
+    "thumbprintHashAlgorithm" : "SHA-1",
+    "TokenTTLinSec" : 3600,
+    "scope" : "",
+    "certificate" : "",
+    "clientId" : "",
+    "enablePrivateKey" : false,
+    "privateKey" : "",
+    "passphrase" : ""
+  },
+  "xAuthHeader" : [ ],
+  "isMtlsEnabled" : false
+}

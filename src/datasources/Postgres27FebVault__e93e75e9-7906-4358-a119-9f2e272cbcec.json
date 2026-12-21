@@ -1,0 +1,14 @@
+{
+  "uuid" : "e93e75e9-7906-4358-a119-9f2e272cbcec",
+  "label" : "Postgres27FebVault",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "postgres_username",
+  "password" : "postgres_password",
+  "vaultId" : "46342176-5602-4f36-a8ec-2a1ca35cf885",
+  "vaultType" : "VAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false
+}

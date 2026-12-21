@@ -1,0 +1,12 @@
+{
+  "label" : "postegres321",
+  "description" : "added desc",
+  "isVaultKey" : false,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "postegres321-USERNAME-8295a971-c168-4a9a-aadd-3bfdd5960ead",
+  "password" : "postegres321-PASSWORD-56e2a6b5-c954-42e4-9eee-7dd41ed8fcdf",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES"
+}

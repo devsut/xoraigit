@@ -1,0 +1,13 @@
+{
+  "label" : "faiz-postgres-datasource",
+  "description" : "Personal Postgres Server",
+  "isVaultKey" : false,
+  "connectionEndpoint" : "business-entity-job-crawler.j.aivencloud.com",
+  "port" : 27476,
+  "username" : "faiz-postgres-datasource-USERNAME-e0c34d7f-771a-460a-8fb3-37c68aad0984",
+  "password" : "faiz-postgres-datasource-PASSWORD-99fa6a3f-3f20-4af2-961a-4e17e7add666",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES",
+  "databaseName" : "postgres"
+}

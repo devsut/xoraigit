@@ -1,0 +1,14 @@
+{
+  "uuid" : "178d84f5-9174-4be4-b957-aa300c367e9c",
+  "label" : "Dremio_Cloud_Yes_Custom",
+  "description" : "Dremio_Cloud_Yes_Cus",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "data.dremio.cloud",
+  "password" : "Dremio-Cloud-Yes-Custom-PASSWORD-c43bc486-30a1-41da-b27b-507f92f35b75",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "DREMIO",
+  "testConnection" : false,
+  "connectionQueryParams" : "useEncryption=true&CATALOG=d50bd60e-307a-4f0a-b6f3-23d3bba2750a",
+  "cloudInstance" : true
+}

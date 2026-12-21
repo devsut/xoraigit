@@ -1,0 +1,60 @@
+{
+  "label" : "oauth-authz",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "API",
+  "authenticationMethod" : "OAUTH",
+  "url" : "https://leightisgreat.free.beeceptor.com/mock/oatuh/authz",
+  "method" : "POST",
+  "headers" : [ ],
+  "authHeader" : [ ],
+  "globalHeaders" : [ ],
+  "rejectUnauthorized" : false,
+  "extendedApiProperties" : {
+    "queryParams" : [ ],
+    "payload" : [
+      {
+        "key" : "client_id",
+        "value" : "CLIENT_ID_123",
+        "storeInVault" : false
+      },
+      {
+        "key" : "redirect_uri",
+        "value" : "https://app.example.com/callback",
+        "storeInVault" : false
+      },
+      {
+        "key" : "code",
+        "value" : "AUTH_CODE_789",
+        "storeInVault" : false
+      },
+      {
+        "key" : "client_secret",
+        "value" : "V3RyS29kQ2hhbGxlbmdlVmVyaWZpZXI",
+        "storeInVault" : false
+      }
+    ],
+    "responseKeys" : [
+      {
+        "key" : "Authorization",
+        "value" : "access_token",
+        "storeInVault" : false,
+        "prefix" : "Bearer"
+      }
+    ],
+    "grandType" : "Authorization_code",
+    "authenticationType" : "Client_secret",
+    "clientAssertionType" : "urn:ietf:params:oauth:client-assertion-type:jwt-bearer",
+    "signingAlgorithm" : "RS256",
+    "thumbprintHashAlgorithm" : "SHA-1",
+    "TokenTTLinSec" : 3600,
+    "scope" : "",
+    "certificate" : "",
+    "clientId" : "",
+    "enablePrivateKey" : false,
+    "privateKey" : "",
+    "passphrase" : ""
+  },
+  "xAuthHeader" : [ ],
+  "isMtlsEnabled" : false
+}

@@ -1,0 +1,14 @@
+{
+  "uuid" : "57f638a1-a634-4072-82b0-c4c0ea86e5ae",
+  "label" : "XORAI-POSTGRES-DB-VAULT",
+  "description" : "",
+  "isVaultKey" : false,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "XORAI-POSTGRES-DB-VAULT-USERNAME-6d9f10ce-3316-4daf-8fca-4b7e36bfe06f",
+  "password" : "XORAI-POSTGRES-DB-VAULT-PASSWORD-af3f2a0d-7202-43f4-a816-02a33a7aa88a",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false
+}

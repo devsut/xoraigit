@@ -1,0 +1,33 @@
+{
+  "label" : "api_datasource",
+  "username" : "api_datasource-Username-07c398ec-4e5e-497e-8256-8de75eeccd96",
+  "password" : "api_datasource-Password-724767de-b790-4f9c-af4b-5585e1810ded",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "API",
+  "authenticationMethod" : "BASIC",
+  "url" : "https://example.com",
+  "method" : "GET",
+  "headers" : [ ],
+  "authHeader" : [
+    {
+      "key" : "",
+      "value" : "",
+      "storeInVault" : false
+    }
+  ],
+  "globalHeaders" : [ ],
+  "rejectUnauthorized" : false,
+  "extendedApiProperties" : {
+    "accessTokenJQuery" : null,
+    "claims" : [ ]
+  },
+  "xAuthHeader" : [
+    {
+      "key" : "",
+      "value" : "",
+      "storeInVault" : false
+    }
+  ],
+  "isMtlsEnabled" : false
+}

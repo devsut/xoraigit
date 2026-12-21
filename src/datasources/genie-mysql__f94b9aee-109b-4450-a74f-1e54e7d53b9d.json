@@ -1,0 +1,15 @@
+{
+  "uuid" : "f94b9aee-109b-4450-a74f-1e54e7d53b9d",
+  "label" : "genie-mysql",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "43.204.188.18",
+  "port" : 3306,
+  "username" : "genie-mysql-USERNAME-6355f285-db7b-4e74-accc-0ab0af1656d3",
+  "password" : "genie-mysql-PASSWORD-fb123869-c336-41fa-9ac5-1b0a707edf78",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "MYSQL",
+  "testConnection" : false,
+  "maxConnections" : 10
+}
