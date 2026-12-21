@@ -1,0 +1,15 @@
+{
+  "uuid" : "b9fd5641-a0b9-4455-9e0d-6e92f7e7321f",
+  "label" : "SFTP20MarchVault",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "18.216.222.93",
+  "port" : 2222,
+  "username" : "sftpUsername",
+  "password" : "sftpPassword",
+  "vaultId" : "44c4383c-e87d-48a1-9686-d557f6d17dfa",
+  "vaultType" : "VAULT",
+  "sourceType" : "SFTP",
+  "testConnection" : false,
+  "privateKey" : false
+}

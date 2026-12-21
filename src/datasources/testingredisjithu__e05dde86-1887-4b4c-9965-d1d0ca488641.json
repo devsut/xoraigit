@@ -1,0 +1,14 @@
+{
+  "port" : 6379,
+  "label" : "testingredisjithu",
+  "sslMode" : "disable",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "testingredisjithu-PASSWORD-6485d2e4-a2a2-4f13-9c6d-7069b3501050",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "REDIS",
+  "description" : "",
+  "databaseName" : "0",
+  "testConnection" : false,
+  "connectionEndpoint" : "redis-agentic.xorai.com"
+}

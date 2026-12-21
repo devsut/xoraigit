@@ -1,0 +1,30 @@
+{
+  "uuid" : "dd069a33-5553-4fda-8ae0-c2fd3f3e9bf0",
+  "label" : "AWS24March",
+  "description" : "",
+  "isVaultKey" : true,
+  "vaultId" : "1837ddba-90a4-44a5-b661-c5a85fbcc9cc",
+  "vaultType" : "VAULT",
+  "sourceType" : "AWS_S3",
+  "testConnection" : false,
+  "bucketName" : {
+    "key" : "bucketName",
+    "value" : "bucketName",
+    "storeInVault" : true
+  },
+  "region" : {
+    "key" : "region",
+    "value" : "Region",
+    "storeInVault" : true
+  },
+  "accessKey" : {
+    "key" : "accessKey",
+    "value" : "accessKey",
+    "storeInVault" : true
+  },
+  "secretId" : {
+    "key" : "secretId",
+    "value" : "securityKey",
+    "storeInVault" : true
+  }
+}

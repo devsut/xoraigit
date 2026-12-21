@@ -1,0 +1,14 @@
+{
+  "uuid" : "6a99175d-d071-4ae9-b904-f7f013556f35",
+  "label" : "PostgresEnv20AprilVault",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "env.QA_ENV_POSTGRES_URL",
+  "port" : 5432,
+  "username" : "env.QA_POSTGRES_USERNAME_VAULT",
+  "password" : "env.QA_POSTGRES_PASSWORD_VAULT",
+  "vaultId" : "469b01cf-ee9e-45b9-a92c-8bbbc70fe2ce",
+  "vaultType" : "VAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false
+}

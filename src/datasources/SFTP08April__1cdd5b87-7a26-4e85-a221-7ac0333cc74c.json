@@ -1,0 +1,15 @@
+{
+  "uuid" : "1cdd5b87-7a26-4e85-a221-7ac0333cc74c",
+  "label" : "SFTP08April",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "18.216.222.93",
+  "port" : 2222,
+  "username" : "SFTP08April-USERNAME-e4aa1913-67c0-461f-a4ef-9ce96281efde",
+  "password" : "SFTP08April-PASSWORD-3e2e1dff-57d2-45eb-9ad5-d908881bca19",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "SFTP",
+  "testConnection" : false,
+  "privateKey" : false
+}

@@ -1,0 +1,14 @@
+{
+  "port" : 10000,
+  "label" : "redisbulktesting",
+  "sslMode" : "require",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "redisbulktesting-PASSWORD-38f6bbb4-543d-4797-b7fd-028347cff689",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "REDIS",
+  "description" : "",
+  "databaseName" : "0",
+  "testConnection" : false,
+  "connectionEndpoint" : "xorai-redis-test-1124pk.centralindia.redis.azure.net"
+}

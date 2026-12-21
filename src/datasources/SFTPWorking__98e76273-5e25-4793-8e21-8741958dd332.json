@@ -1,0 +1,13 @@
+{
+  "label" : "SFTPWorking",
+  "description" : "",
+  "isVaultKey" : false,
+  "connectionEndpoint" : "18.216.222.93",
+  "port" : 2222,
+  "username" : "SFTPWorking-USERNAME-cc4d3f05-207d-4cfd-92a3-14d64f0e873f",
+  "password" : "SFTPWorking-PASSWORD-9a96affa-8472-4a3b-8628-fc1f52769bf0",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "SFTP",
+  "testConnection" : false,
+  "privateKey" : false
+}
