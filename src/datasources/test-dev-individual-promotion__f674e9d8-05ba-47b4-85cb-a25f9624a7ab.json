@@ -1,0 +1,13 @@
+{
+  "port" : 5432,
+  "label" : "test-dev-individual-promotion",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "test-dev-individual-promotion-PASSWORD-3f391cd2-3790-418f-8aa9-cc36452b1963",
+  "username" : "test-dev-individual-promotion-USERNAME-853a59e2-5b86-4a9d-9885-6dd05821f441",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "52.66.124.250"
+}

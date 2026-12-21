@@ -1,0 +1,96 @@
+{
+  "label" : "testlabel",
+  "isVaultKey" : true,
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "API",
+  "authenticationMethod" : "OAUTH",
+  "url" : "https://test.com",
+  "method" : "POST",
+  "headers" : [ ],
+  "authHeader" : [ ],
+  "globalHeaders" : [ ],
+  "rejectUnauthorized" : false,
+  "extendedApiProperties" : {
+    "queryParams" : [ ],
+    "payload" : [ ],
+    "responseKeys" : [ ],
+    "grandType" : {
+      "key" : "grandType",
+      "value" : "Client_credentials",
+      "storeInVault" : false
+    },
+    "authenticationType" : {
+      "key" : "authenticationType",
+      "value" : "Client_assertion",
+      "storeInVault" : false
+    },
+    "clientAssertionType" : {
+      "key" : "clientAssertionType",
+      "value" : "urn:ietf:params:oauth:client-assertion-type:jwt-bearer",
+      "storeInVault" : false
+    },
+    "signingAlgorithm" : {
+      "key" : "signingAlgorithm",
+      "value" : "RS256",
+      "storeInVault" : false
+    },
+    "thumbprintHashAlgorithm" : {
+      "key" : "thumbprintHashAlgorithm",
+      "value" : "SHA-1",
+      "storeInVault" : false
+    },
+    "TokenTTLinSec" : {
+      "key" : "TokenTTLinSec",
+      "value" : "3600",
+      "storeInVault" : false
+    },
+    "scope" : {
+      "key" : "scope",
+      "value" : "test scope",
+      "storeInVault" : false
+    },
+    "certificate" : {
+      "key" : "certificate",
+      "value" : "testlabel-Certificate-62656635-7b2c-4a60-8c39-9e55c26c4313",
+      "storeInVault" : true
+    },
+    "clientId" : {
+      "key" : "clientId",
+      "value" : "testlabel-ClientId-7fe93971-d22d-49d8-85dc-d9871808696f",
+      "storeInVault" : true
+    },
+    "enablePrivateKey" : {
+      "key" : "enablePrivateKey",
+      "value" : "false",
+      "storeInVault" : false
+    },
+    "privateKey" : {
+      "key" : "privateKey",
+      "value" : "",
+      "storeInVault" : false
+    },
+    "passphrase" : {
+      "key" : "passphrase",
+      "value" : "",
+      "storeInVault" : false
+    },
+    "audience" : {
+      "key" : "audience",
+      "value" : "testlabel-Audience-23966e39-c3d6-4ea8-b244-1f6067eb86f2",
+      "storeInVault" : true
+    },
+    "issuers" : {
+      "key" : "issuers",
+      "value" : "U2FsdGVkX1/jWSCq8GDWHyRcdeVVRD160So18koqffQ=",
+      "storeInVault" : false
+    },
+    "clientSecret" : {
+      "key" : "clientSecret",
+      "value" : "",
+      "storeInVault" : false
+    }
+  },
+  "xAuthHeader" : [ ],
+  "isMtlsEnabled" : false
+}

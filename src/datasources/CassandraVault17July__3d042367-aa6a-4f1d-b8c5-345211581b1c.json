@@ -1,0 +1,15 @@
+{
+  "port" : 9042,
+  "uuid" : "3d042367-aa6a-4f1d-b8c5-345211581b1c",
+  "label" : "CassandraVault17July",
+  "vaultId" : "d6944375-c497-4c83-9f18-cb6b56a71d9b",
+  "password" : "CassandraPassword",
+  "username" : "CassandraUsername",
+  "vaultType" : "VAULT",
+  "isVaultKey" : true,
+  "sourceType" : "CASSANDRA",
+  "description" : "",
+  "maxConnections" : 6,
+  "testConnection" : false,
+  "connectionEndpoint" : "k8s-xoraidev-cassandr-3d3275fe79-fcade5a836cea5e4.elb.ap-south-1.amazonaws.com"
+}

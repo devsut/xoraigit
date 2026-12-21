@@ -1,0 +1,13 @@
+{
+  "uuid" : "5db19adc-1b27-4027-911f-a29ee3636766",
+  "label" : "SnowflakeEnv",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "env.SNOWFLAKEPASSWORD",
+  "username" : "env.SNOWFLAKEUSERNAME",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : true,
+  "sourceType" : "SNOWFLAKE",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "env.SNOWFLAKEENDPOINT"
+}

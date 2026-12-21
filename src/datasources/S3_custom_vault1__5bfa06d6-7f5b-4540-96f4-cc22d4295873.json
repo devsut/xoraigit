@@ -1,0 +1,26 @@
+{
+  "uuid" : "5bfa06d6-7f5b-4540-96f4-cc22d4295873",
+  "label" : "S3_custom_vault1",
+  "description" : "Connection for storing application logs",
+  "isVaultKey" : true,
+  "vaultId" : "b9db7d41-5497-49ea-bdb3-7b97f7c602e9",
+  "vaultType" : "VAULT",
+  "sourceType" : "AWS_S3",
+  "testConnection" : false,
+  "bucketName" : {
+    "key" : "bucket_name",
+    "value" : "aws-bucket-name-4fcadbb8-9ab9-4f7b-8003-13857d83907f",
+    "storeInVault" : true
+  },
+  "regionName" : "us-east-2",
+  "accessKey" : {
+    "key" : "accessKey",
+    "value" : "aws-accessKey-0a697db4-ff86-4dce-bf23-6395f194422b",
+    "storeInVault" : true
+  },
+  "secretId" : {
+    "key" : "secret_id",
+    "value" : "aws-seceretId-65ffbe7c-fd45-49de-b8fc-75b93b5eb3b6",
+    "storeInVault" : true
+  }
+}

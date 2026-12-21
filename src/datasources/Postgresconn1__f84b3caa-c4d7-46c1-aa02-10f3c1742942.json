@@ -1,0 +1,14 @@
+{
+  "uuid" : "f84b3caa-c4d7-46c1-aa02-10f3c1742942",
+  "label" : "Postgresconn1",
+  "description" : "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "abhi-postgres-USERNAME-c6117b55-9615-4cf9-a2a7-c44000119ef3",
+  "password" : "abhi-postgres-PASSWORD-8b76506d-4552-48a9-bc09-b6bd5bdef96c",
+  "vaultId" : "faf37690-438b-458d-b3a0-c9ddfbf29c12",
+  "vaultType" : "VAULT",
+  "sourceType" : "POSTGRES",
+  "databaseName" : "agentic_dev"
+}

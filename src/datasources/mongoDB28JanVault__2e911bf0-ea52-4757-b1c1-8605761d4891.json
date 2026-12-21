@@ -1,0 +1,16 @@
+{
+  "uuid" : "2e911bf0-ea52-4757-b1c1-8605761d4891",
+  "label" : "mongoDB28JanVault",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "test.83whp.mongodb.net",
+  "port" : 10255,
+  "username" : "mongodbusername",
+  "password" : "mongodbpassword",
+  "vaultId" : "0cc58af3-d243-4ef5-8780-0f0d069d5d2e",
+  "vaultType" : "VAULT",
+  "sourceType" : "MONGODB",
+  "testConnection" : false,
+  "connectionQueryParams" : "",
+  "cloudInstance" : true
+}
