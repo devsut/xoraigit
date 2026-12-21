@@ -1,0 +1,12 @@
+{
+  "ssl" : false,
+  "tls" : true,
+  "from" : "env.NOTIFYEMAIL",
+  "host" : "smtp.gmail.com",
+  "port" : "587",
+  "apiKey" : null,
+  "region" : "us-east1",
+  "password" : "env.NOTIFYAPPPASSWORD",
+  "provider" : "SMTP",
+  "username" : "env.NOTIFYEMAIL"
+}

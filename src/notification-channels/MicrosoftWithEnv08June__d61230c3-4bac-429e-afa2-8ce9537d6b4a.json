@@ -1,0 +1,7 @@
+{
+  "from" : "MicrosoftWithEnv08June-FROM-02ddc4d7-d997-4745-93f8-2ba503294f48",
+  "clientId" : "MicrosoftWithEnv08June-CLIENTID-778da47c-5746-4ab4-86f6-0276f987968a",
+  "provider" : "MICROSOFT_GRAPH",
+  "tenantId" : "MicrosoftWithEnv08June-TENANTID-63b1ceed-283c-4252-bee4-17fdc612ffac",
+  "clientSecret" : "MicrosoftWithEnv08June-CLIENTSECRET-6d0e5044-8981-45a8-a1a0-aee0aef8477d"
+}

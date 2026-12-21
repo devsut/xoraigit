@@ -1,0 +1,7 @@
+{
+  "from" : "env.NOTIFY_EMAIL_MICROSOFT",
+  "clientId" : "env.NOTIFY_AZURE_CLIENT_ID",
+  "provider" : "MICROSOFT_GRAPH",
+  "tenantId" : "env.NOTIFY_AZURE_TENANT_ID",
+  "clientSecret" : "env.NOTIFY_AZURE_CLIENT_SECRET"
+}

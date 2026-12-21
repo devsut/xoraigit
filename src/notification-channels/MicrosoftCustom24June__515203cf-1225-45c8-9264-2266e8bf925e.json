@@ -1,0 +1,7 @@
+{
+  "from" : "MicrosoftCustom24June-FROM-e79608d9-b316-4dcb-8e50-f410f556bc6e",
+  "clientId" : "MicrosoftCustom24June-CLIENTID-89204d9c-6591-4343-b8f5-7d3d95246484",
+  "provider" : "MICROSOFT_GRAPH",
+  "tenantId" : "MicrosoftCustom24June-TENANTID-722c2f1b-3091-46e6-a863-60b852d78453",
+  "clientSecret" : "MicrosoftCustom24June-CLIENTSECRET-be406496-a74d-4978-ac9d-a4a2f3ec30b2"
+}

@@ -1,0 +1,12 @@
+{
+  "ssl" : false,
+  "tls" : false,
+  "from" : "norificationChannel-USERNAME-b05804f7-ab6f-4e0a-a960-4bc6de215ae4",
+  "host" : "smtp.example.com",
+  "port" : "577",
+  "apiKey" : "",
+  "region" : "",
+  "password" : "norificationChannel-PASSWORD-039a98fd-46e8-40a5-a4c5-ea6503aed112",
+  "provider" : "SMTP",
+  "username" : "norificationChannel-USERNAME-b05804f7-ab6f-4e0a-a960-4bc6de215ae4"
+}
