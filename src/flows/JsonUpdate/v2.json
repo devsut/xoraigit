@@ -1,0 +1,851 @@
+{
+  "edges" : [
+    {
+      "id" : "WBMutu5Qhqqa-5pP6hUxr",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "Dff5rjgUe_INC0Qpe-0-T",
+      "target" : "FfK2kPd95hAYRnQPy5ERu",
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "N9bclclXNYWsFBDi_2zoA",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "y7wrR2W71gyWZ8jPJ6FTf",
+      "target" : "Wfkbvc6moiqI0gLNNwR9x",
+      "sourceHandle" : "success",
+      "targetHandle" : "success-input"
+    },
+    {
+      "id" : "VqLgFRlQs5cNPPeU9Fro5",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "FfK2kPd95hAYRnQPy5ERu",
+      "target" : "y7wrR2W71gyWZ8jPJ6FTf",
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "Dff5rjgUe_INC0Qpe-0-T",
+      "data" : {
+        "name" : "Trigger",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "trigger_1",
+        "nodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+        "createdAt" : "2026-08-04T12:16:47.882Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : { },
+          "apiInfo" : {
+            "url" : "jsonUpdate",
+            "method" : "GET",
+            "headers" : [ ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "jsonUpdate",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "8UnRUOkSuygShZqMK_1Q_"
+                }
+              ],
+              "fieldId" : "6yZFuXPLD6yeswLGuFzEj"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [ ],
+            "triggerMode" : "rest",
+            "originMethod" : "POST",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : { },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "schedulerConfig" : {
+              "enabled" : true,
+              "timezone" : "UTC",
+              "scheduleType" : "cron",
+              "schedulerName" : "scheduler_T8SvfEyM",
+              "cronExpression" : "0 0 9 * * 1-5"
+            },
+            "authenticationId" : "",
+            "isPathValidating" : true,
+            "originQueryParams" : [ ],
+            "authenticationName" : ""
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_headers",
+            "category" : "headers",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_method",
+            "category" : "method",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "jsonUpdate",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_url",
+            "category" : "url",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_payload",
+            "category" : "payload",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "measured" : {
+        "width" : 160,
+        "height" : 72
+      },
+      "position" : {
+        "x" : 50,
+        "y" : 50
+      },
+      "selected" : false
+    },
+    {
+      "id" : "FfK2kPd95hAYRnQPy5ERu",
+      "data" : {
+        "name" : "JSON Builder",
+        "note" : "",
+        "type" : "JsonTransformerNode",
+        "error" : false,
+        "label" : "json_builder_1",
+        "nodeId" : "FfK2kPd95hAYRnQPy5ERu",
+        "createdAt" : "2026-08-04T12:16:54.285Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_headers",
+                "category" : "headers",
+                "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_method",
+                "category" : "method",
+                "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "jsonUpdate",
+                "schema" : { },
+                "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_url",
+                "category" : "url",
+                "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_payload",
+                "category" : "payload",
+                "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+                "sourceNodeName" : "trigger_1"
+              }
+            ],
+            "source" : {
+              "id" : "Dff5rjgUe_INC0Qpe-0-T",
+              "name" : "trigger_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "json" : "{\n  \"partnerId\": \"PARTNER001\",\n  \"organizationId\": \"ORG001\",\n  \"billingAccountNumbers\": [\n    \"985523202\"\n  ],\n  \"phoneNumbers\": [\n    \"9876543210\",\n    \"9876543211\",\n    \"9876543212\"\n  ],\n  \"accountStatus\": \"ACTIVE\",\n  \"lineStatus\": \"ACTIVE\",\n  \"linePagination\": {\n    \"limit\": 20,\n    \"offset\": 0\n  }\n}",
+          "columnId" : "cbKvIXoSP2RFbbJaezTaW",
+          "columnName" : "JSbuild",
+          "removeNull" : false
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_headers",
+            "category" : "headers",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_method",
+            "category" : "method",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "jsonUpdate",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_url",
+            "category" : "url",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_payload",
+            "category" : "payload",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "JSbuild",
+            "type" : "json",
+            "schema" : {
+              "partnerId" : "PARTNER001",
+              "lineStatus" : "ACTIVE",
+              "phoneNumbers" : [
+                "9876543210"
+              ],
+              "accountStatus" : "ACTIVE",
+              "linePagination" : {
+                "limit" : "integer",
+                "offset" : "integer"
+              },
+              "organizationId" : "ORG001",
+              "billingAccountNumbers" : [
+                "985523202"
+              ]
+            },
+            "fieldId" : "cbKvIXoSP2RFbbJaezTaW",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "FfK2kPd95hAYRnQPy5ERu",
+            "sourceNodeName" : "json_builder_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "JsonTransformerNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 199,
+        "height" : 72
+      },
+      "position" : {
+        "x" : 132.05128205128204,
+        "y" : 226.92307692307696
+      },
+      "selected" : false
+    },
+    {
+      "id" : "Wfkbvc6moiqI0gLNNwR9x",
+      "data" : {
+        "name" : "Success",
+        "note" : "",
+        "type" : "SuccessNode",
+        "error" : false,
+        "label" : "success_1",
+        "nodeId" : "Wfkbvc6moiqI0gLNNwR9x",
+        "createdAt" : "2026-08-04T12:17:08.773Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_headers",
+                "category" : "headers",
+                "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_method",
+                "category" : "method",
+                "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "jsonUpdate",
+                "schema" : { },
+                "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_url",
+                "category" : "url",
+                "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_payload",
+                "category" : "payload",
+                "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "JSbuild",
+                "type" : "json",
+                "schema" : {
+                  "partnerId" : "PARTNER001",
+                  "lineStatus" : "ACTIVE",
+                  "phoneNumbers" : [
+                    "9876543210"
+                  ],
+                  "accountStatus" : "ACTIVE",
+                  "linePagination" : {
+                    "limit" : "integer",
+                    "offset" : "integer"
+                  },
+                  "organizationId" : "ORG001",
+                  "billingAccountNumbers" : [
+                    "985523202"
+                  ]
+                },
+                "fieldId" : "cbKvIXoSP2RFbbJaezTaW",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "FfK2kPd95hAYRnQPy5ERu",
+                "sourceNodeName" : "json_builder_1"
+              }
+            ],
+            "source" : {
+              "id" : "y7wrR2W71gyWZ8jPJ6FTf",
+              "name" : "json_update_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "contentType" : "application/json",
+          "responseMode" : "columns",
+          "httpStatusCode" : "200",
+          "responseBodyMode" : "keyvalue",
+          "sendAllRowsAsArray" : false,
+          "responseBodyColumns" : [
+            {
+              "name" : "JSbuild",
+              "fieldId" : "cbKvIXoSP2RFbbJaezTaW"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_headers",
+            "category" : "headers",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_method",
+            "category" : "method",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "jsonUpdate",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_url",
+            "category" : "url",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_payload",
+            "category" : "payload",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "JSbuild",
+            "type" : "json",
+            "schema" : {
+              "partnerId" : "PARTNER001",
+              "lineStatus" : "ACTIVE",
+              "phoneNumbers" : [
+                "9876543210"
+              ],
+              "accountStatus" : "ACTIVE",
+              "linePagination" : {
+                "limit" : "integer",
+                "offset" : "integer"
+              },
+              "organizationId" : "ORG001",
+              "billingAccountNumbers" : [
+                "985523202"
+              ]
+            },
+            "fieldId" : "cbKvIXoSP2RFbbJaezTaW",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "FfK2kPd95hAYRnQPy5ERu",
+            "sourceNodeName" : "json_builder_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 4,
+        "errorStatement" : "Selected response column \"partnerId\" was deleted.; Selected response column \"organizationId\" was deleted.; Selected response column \"accountStatus\" was deleted.; Selected response column \"billingAccountNumbers\" was deleted.",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "SuccessNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 169,
+        "height" : 72
+      },
+      "position" : {
+        "x" : 924.3589743589741,
+        "y" : 102.56410256410257
+      },
+      "selected" : true
+    },
+    {
+      "id" : "y7wrR2W71gyWZ8jPJ6FTf",
+      "data" : {
+        "name" : "JSON Update",
+        "note" : "",
+        "type" : "JsonUpdateNode",
+        "error" : false,
+        "label" : "json_update_1",
+        "nodeId" : "y7wrR2W71gyWZ8jPJ6FTf",
+        "createdAt" : "2026-08-04T12:21:04.277Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_headers",
+                "category" : "headers",
+                "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_method",
+                "category" : "method",
+                "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "jsonUpdate",
+                "schema" : { },
+                "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_url",
+                "category" : "url",
+                "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_payload",
+                "category" : "payload",
+                "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "JSbuild",
+                "type" : "json",
+                "schema" : {
+                  "partnerId" : "PARTNER001",
+                  "lineStatus" : "ACTIVE",
+                  "phoneNumbers" : [
+                    "9876543210"
+                  ],
+                  "accountStatus" : "ACTIVE",
+                  "linePagination" : {
+                    "limit" : "integer",
+                    "offset" : "integer"
+                  },
+                  "organizationId" : "ORG001",
+                  "billingAccountNumbers" : [
+                    "985523202"
+                  ]
+                },
+                "fieldId" : "cbKvIXoSP2RFbbJaezTaW",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "FfK2kPd95hAYRnQPy5ERu",
+                "sourceNodeName" : "json_builder_1"
+              }
+            ],
+            "source" : {
+              "id" : "FfK2kPd95hAYRnQPy5ERu",
+              "name" : "json_builder_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "keyValues" : [
+            {
+              "id" : "Bk4Vt3yfxzIgqIkXV3QBY",
+              "path" : "partnerId",
+              "value" : "PARTNER002",
+              "append" : false,
+              "column" : "JSbuild",
+              "fieldId" : "cbKvIXoSP2RFbbJaezTaW",
+              "valueFieldId" : null
+            },
+            {
+              "id" : "cgfmDpdCG-XfpG8bxMJE1",
+              "path" : "organizationId",
+              "value" : "ORG002",
+              "append" : false,
+              "column" : "JSbuild",
+              "fieldId" : "cbKvIXoSP2RFbbJaezTaW",
+              "valueFieldId" : null
+            },
+            {
+              "id" : "m265MTfnNfr_CZa156PDB",
+              "path" : "billingAccountNumbers[1]",
+              "value" : "989898989897",
+              "append" : true,
+              "column" : "JSbuild",
+              "fieldId" : "cbKvIXoSP2RFbbJaezTaW",
+              "valueFieldId" : null
+            },
+            {
+              "id" : "XZOjleA9aVkhb8OqCSREn",
+              "path" : "phoneNumbers[3]",
+              "value" : "5436424654262",
+              "append" : false,
+              "column" : "JSbuild",
+              "fieldId" : "cbKvIXoSP2RFbbJaezTaW",
+              "valueFieldId" : null
+            },
+            {
+              "id" : "joNPJEA6MWsRTGSiKM-6I",
+              "path" : "accountStatus",
+              "value" : "INACTIVE",
+              "append" : false,
+              "column" : "JSbuild",
+              "fieldId" : "cbKvIXoSP2RFbbJaezTaW",
+              "valueFieldId" : null
+            },
+            {
+              "id" : "kLwOM6w5QFAGb_PqYGvoz",
+              "path" : "lineStatus",
+              "value" : "INACTIVE",
+              "append" : false,
+              "column" : "JSbuild",
+              "fieldId" : "cbKvIXoSP2RFbbJaezTaW",
+              "valueFieldId" : null
+            },
+            {
+              "id" : "XbdptFlxHlAa3lkdLlBo5",
+              "path" : "linePagination.limit",
+              "value" : "40",
+              "append" : false,
+              "column" : "JSbuild",
+              "fieldId" : "cbKvIXoSP2RFbbJaezTaW",
+              "valueFieldId" : null
+            },
+            {
+              "id" : "h_NnGmsKpGzHDgt6Uv2F-",
+              "path" : "linePagination.dummy",
+              "value" : "dummy",
+              "append" : false,
+              "column" : "JSbuild",
+              "fieldId" : "cbKvIXoSP2RFbbJaezTaW",
+              "valueFieldId" : null
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_headers",
+            "category" : "headers",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_method",
+            "category" : "method",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "jsonUpdate",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_url",
+            "category" : "url",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Dff5rjgUe_INC0Qpe-0-T_payload",
+            "category" : "payload",
+            "sourceNodeId" : "Dff5rjgUe_INC0Qpe-0-T",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "JSbuild",
+            "type" : "json",
+            "schema" : {
+              "partnerId" : "PARTNER001",
+              "lineStatus" : "ACTIVE",
+              "phoneNumbers" : [
+                "9876543210"
+              ],
+              "accountStatus" : "ACTIVE",
+              "linePagination" : {
+                "limit" : "integer",
+                "offset" : "integer"
+              },
+              "organizationId" : "ORG001",
+              "billingAccountNumbers" : [
+                "985523202"
+              ]
+            },
+            "fieldId" : "cbKvIXoSP2RFbbJaezTaW",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "FfK2kPd95hAYRnQPy5ERu",
+            "sourceNodeName" : "json_builder_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : "Column \"value\" (used as value) was deleted.",
+        "duplicateColumns" : [ ],
+        "previousInputHash" : "[{\"name\":\"headers\",\"type\":\"json\"},{\"name\":\"jwtClaims\",\"type\":\"json\"},{\"name\":\"queryParams\",\"type\":\"json\"},{\"name\":\"method\",\"type\":\"string\"},{\"name\":\"url\",\"type\":\"string\"},{\"name\":\"payload\",\"type\":\"json\"},{\"name\":\"JSbuild\",\"type\":\"json\"}]"
+      },
+      "type" : "JsonUpdateNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 199,
+        "height" : 72
+      },
+      "position" : {
+        "x" : 655.128205128205,
+        "y" : 203.84615384615384
+      },
+      "selected" : false
+    }
+  ]
+}

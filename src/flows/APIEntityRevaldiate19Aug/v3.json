@@ -1,0 +1,1298 @@
+{
+  "edges" : [
+    {
+      "id" : "B_nNJRL4WtK9iZVUeyVgw",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "N4Z7VIQ24TtjhVm_ymVLg",
+      "target" : "mYeOx-sgwRcoEuYUclKbc",
+      "sourceHandle" : "success",
+      "targetHandle" : "success-input"
+    },
+    {
+      "id" : "gtOD7-mAY2HEDQSy3pJ3M",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "xebfI6sJkGOfzi2I_H4Nm",
+      "target" : "Nt-CNmQ3amD5CdXOsR9I4",
+      "sourceHandle" : null,
+      "targetHandle" : null
+    },
+    {
+      "id" : "GEheJiJeh5n1--ZinsxJu",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "Nt-CNmQ3amD5CdXOsR9I4",
+      "target" : "N4Z7VIQ24TtjhVm_ymVLg",
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "eX6MEOWVwJoUtEDrymFOw",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "N4Z7VIQ24TtjhVm_ymVLg",
+      "target" : "IOCMLdIZCJaR6f9bZ9pFb",
+      "sourceHandle" : null,
+      "targetHandle" : null
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "xebfI6sJkGOfzi2I_H4Nm",
+      "data" : {
+        "name" : "Trigger",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "trigger_1",
+        "nodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+        "createdAt" : "2026-08-19T13:13:54.709Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : { },
+          "apiInfo" : {
+            "url" : "APIEntityRevaldiate19Aug",
+            "method" : "GET",
+            "headers" : [ ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "APIEntityRevaldiate19Aug",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "Olj3YgImmxyJ3pjP2RCdM"
+                }
+              ],
+              "fieldId" : "wNO90v25JTZGC6FqrGxoN"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [ ],
+            "triggerMode" : "rest",
+            "originMethod" : "GET",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : { },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "schedulerConfig" : {
+              "enabled" : true,
+              "timezone" : "UTC",
+              "scheduleType" : "cron",
+              "schedulerName" : "scheduler_uroENdaH",
+              "cronExpression" : "0 0 9 * * 1-5"
+            },
+            "authenticationId" : "",
+            "isPathValidating" : false,
+            "originQueryParams" : [ ],
+            "authenticationName" : ""
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_headers",
+            "category" : "headers",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_method",
+            "category" : "method",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "APIEntityRevaldiate19Aug",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_url",
+            "category" : "url",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_payload",
+            "category" : "payload",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 72
+      },
+      "position" : {
+        "x" : 50,
+        "y" : 219.23076923076934
+      },
+      "selected" : false
+    },
+    {
+      "id" : "N4Z7VIQ24TtjhVm_ymVLg",
+      "data" : {
+        "name" : "Http Request",
+        "note" : "",
+        "type" : "HttpRequestNode",
+        "error" : false,
+        "label" : "http_request_1",
+        "nodeId" : "N4Z7VIQ24TtjhVm_ymVLg",
+        "createdAt" : "2026-08-19T13:13:56.192Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_headers",
+                "category" : "headers",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_method",
+                "category" : "method",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "APIEntityRevaldiate19Aug",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_url",
+                "category" : "url",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_payload",
+                "category" : "payload",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "account",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "KyHUzbz_VuZ0dx31aSSBk",
+                "category" : "account",
+                "jsonQuery" : "account",
+                "sourceNodeId" : "Nt-CNmQ3amD5CdXOsR9I4",
+                "sourceNodeName" : "jsonextract_1"
+              }
+            ],
+            "source" : {
+              "id" : "Nt-CNmQ3amD5CdXOsR9I4",
+              "name" : "jsonextract_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "mode" : "API",
+          "method" : "GET",
+          "baseUrl" : "https://agentic-api.xorai.com",
+          "charset" : "UTF-8",
+          "headers" : [
+            {
+              "key" : "accept",
+              "value" : "application/json, text/plain, */*",
+              "valueFormat" : "fixed"
+            },
+            {
+              "key" : "accept-language",
+              "value" : "en-IN,en;q=0.9,gu-IN;q=0.8,gu;q=0.7,en-GB;q=0.6,en-US;q=0.5,hi;q=0.4",
+              "valueFormat" : "fixed"
+            },
+            {
+              "key" : "authorization",
+              "value" : "Bearer eyJhbGciOiJSUzI1NiJ9.eyJ1cG4iOiJkZXZhbmcuc3V0aGFyQHhvcmFpLmNvbSIsInVuaXF1ZV9uYW1lIjoiZGV2YW5nLnN1dGhhckB4b3JhaS5jb20iLCJvaWQiOiIzYjY3MTU3ZC04OTIxLTQ2MTYtODQ5MC0yOTA2Nzc3ZGUxZDAiLCJnaXZlbl9uYW1lIjoiRGV2YW5nIiwidGlkIjoiNzkwN2RjNTQtYWU5Zi00OTQxLWJmMTItZjU1NmIzNzY5NDgwIiwiaXNzIjoiaHR0cHM6Ly9yYmFzLnhvcmFpLmNvbS85M2E3YmRiMC1kZTZmLTExZWQtYjVlYS0wMjQyYWMxMjAwMDIiLCJleHAiOjE3ODg2MDUyMDd9.eXHXPr46bspXvQHuq1O2dEkGAlRW3lNvKrzwPZi5XnR-Z9dggB_lopngxmkTE_kerSrt960QC97NW_KTB8w-fBIiS35nyF3a-pzswgD4dSTqnoXNHs0QkaYIEwvRZZ_cUkn2jCIB3NtMjHwkCJTwrblDnUtsA-UUPCMdtJ76bWOPX0GC_7bcd89bNnA7B7zsFspkYVMUZubDBibJXChhqRB1xN3XDRoVMm9SXOuA9EX5cusxwzRtwoHDwjflcZ9yqEWPLgbH5Prsx39PYAcQ3ynOf-yXDKchymSlvzag2PcYSDozRehPepX5PquZcc8xPOfDe0L_7fDg6G7nWYIYdg",
+              "valueFormat" : "fixed"
+            },
+            {
+              "key" : "origin",
+              "value" : "https://agentic.xorai.com",
+              "valueFormat" : "fixed"
+            },
+            {
+              "key" : "priority",
+              "value" : "u=1, i",
+              "valueFormat" : "fixed"
+            },
+            {
+              "key" : "referer",
+              "value" : "https://agentic.xorai.com/",
+              "valueFormat" : "fixed"
+            },
+            {
+              "key" : "sec-ch-ua",
+              "value" : "\"Not=A?Brand\";v=\"99\", \"Google Chrome\";v=\"151\", \"Chromium\";v=\"151\"",
+              "valueFormat" : "fixed"
+            },
+            {
+              "key" : "sec-ch-ua-mobile",
+              "value" : "?0",
+              "valueFormat" : "fixed"
+            },
+            {
+              "key" : "sec-ch-ua-platform",
+              "value" : "\"macOS\"",
+              "valueFormat" : "fixed"
+            },
+            {
+              "key" : "sec-fetch-dest",
+              "value" : "empty",
+              "valueFormat" : "fixed"
+            },
+            {
+              "key" : "sec-fetch-mode",
+              "value" : "cors",
+              "valueFormat" : "fixed"
+            },
+            {
+              "key" : "sec-fetch-site",
+              "value" : "same-site",
+              "valueFormat" : "fixed"
+            },
+            {
+              "key" : "sid",
+              "value" : "98d577c1-ef07-4815-80d5-919e56961655",
+              "valueFormat" : "fixed"
+            },
+            {
+              "key" : "user-agent",
+              "value" : "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+              "valueFormat" : "fixed"
+            },
+            {
+              "key" : "workspaceid",
+              "value" : "cbedbf2e-2c25-493d-8b0f-c19beef137a0",
+              "valueFormat" : "fixed"
+            },
+            {
+              "key" : "x-timezone",
+              "value" : "Asia/Calcutta",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "payload" : "{}",
+          "retries" : 0,
+          "timeout" : "30000",
+          "useCurl" : false,
+          "curlText" : "",
+          "endpoint" : "/management/api-entities",
+          "asyncMode" : false,
+          "nodeAlert" : false,
+          "authConfig" : "",
+          "bodyFormat" : "fixed",
+          "bodyParams" : [ ],
+          "maxWorkers" : 0,
+          "apiEntityId" : "16f3c6c2-8686-42b2-916e-2432e6c57ee4",
+          "bodyFieldId" : "",
+          "contentType" : "application/json",
+          "errorSchema" : { },
+          "queryParams" : [
+            {
+              "key" : "page",
+              "value" : "1",
+              "valueFormat" : "fixed"
+            },
+            {
+              "key" : "size",
+              "value" : "10",
+              "valueFormat" : "fixed"
+            },
+            {
+              "key" : "sortBy",
+              "value" : "date",
+              "valueFormat" : "fixed"
+            },
+            {
+              "key" : "sortOrder",
+              "value" : "DESC",
+              "valueFormat" : "fixed"
+            },
+            {
+              "key" : "account",
+              "value" : "{{account}}",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "retryEnabled" : false,
+          "useApiEntity" : true,
+          "apiEntityName" : "APIEntityRevalidate",
+          "entityPayload" : {
+            "id" : "N4Z7VIQ24TtjhVm_ymVLg",
+            "mode" : "API",
+            "name" : "http_request_1",
+            "method" : "GET",
+            "source" : { },
+            "charset" : "UTF-8",
+            "headers" : {
+              "sid" : "98d577c1-ef07-4815-80d5-919e56961655",
+              "accept" : "application/json, text/plain, */*",
+              "origin" : "https://agentic.xorai.com",
+              "referer" : "https://agentic.xorai.com/",
+              "priority" : "u=1, i",
+              "sec-ch-ua" : "\"Not=A?Brand\";v=\"99\", \"Google Chrome\";v=\"151\", \"Chromium\";v=\"151\"",
+              "user-agent" : "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+              "x-timezone" : "Asia/Calcutta",
+              "workspaceid" : "cbedbf2e-2c25-493d-8b0f-c19beef137a0",
+              "authorization" : "Bearer eyJhbGciOiJSUzI1NiJ9.eyJ1cG4iOiJkZXZhbmcuc3V0aGFyQHhvcmFpLmNvbSIsInVuaXF1ZV9uYW1lIjoiZGV2YW5nLnN1dGhhckB4b3JhaS5jb20iLCJvaWQiOiIzYjY3MTU3ZC04OTIxLTQ2MTYtODQ5MC0yOTA2Nzc3ZGUxZDAiLCJnaXZlbl9uYW1lIjoiRGV2YW5nIiwidGlkIjoiNzkwN2RjNTQtYWU5Zi00OTQxLWJmMTItZjU1NmIzNzY5NDgwIiwiaXNzIjoiaHR0cHM6Ly9yYmFzLnhvcmFpLmNvbS85M2E3YmRiMC1kZTZmLTExZWQtYjVlYS0wMjQyYWMxMjAwMDIiLCJleHAiOjE3ODg2MDUyMDd9.eXHXPr46bspXvQHuq1O2dEkGAlRW3lNvKrzwPZi5XnR-Z9dggB_lopngxmkTE_kerSrt960QC97NW_KTB8w-fBIiS35nyF3a-pzswgD4dSTqnoXNHs0QkaYIEwvRZZ_cUkn2jCIB3NtMjHwkCJTwrblDnUtsA-UUPCMdtJ76bWOPX0GC_7bcd89bNnA7B7zsFspkYVMUZubDBibJXChhqRB1xN3XDRoVMm9SXOuA9EX5cusxwzRtwoHDwjflcZ9yqEWPLgbH5Prsx39PYAcQ3ynOf-yXDKchymSlvzag2PcYSDozRehPepX5PquZcc8xPOfDe0L_7fDg6G7nWYIYdg",
+              "sec-fetch-dest" : "empty",
+              "sec-fetch-mode" : "cors",
+              "sec-fetch-site" : "same-site",
+              "accept-language" : "en-IN,en;q=0.9,gu-IN;q=0.8,gu;q=0.7,en-GB;q=0.6,en-US;q=0.5,hi;q=0.4",
+              "sec-ch-ua-mobile" : "?0",
+              "sec-ch-ua-platform" : "\"macOS\""
+            },
+            "payload" : { },
+            "base_url" : "https://agentic-api.xorai.com",
+            "endpoint" : "/management/api-entities",
+            "timeouts" : {
+              "socket" : "",
+              "connect" : "",
+              "connection_request" : ""
+            },
+            "sourceName" : "http_request_1",
+            "sourceType" : "API",
+            "workspaceId" : "",
+            "content_type" : "application/json",
+            "query_params" : {
+              "page" : "1",
+              "size" : "10",
+              "sortBy" : "date",
+              "account" : "{{account}}",
+              "sortOrder" : "DESC"
+            },
+            "retry_strategy" : {
+              "enabled" : false
+            },
+            "max_number_of_workers" : 0,
+            "disableSSLVerification" : false
+          },
+          "authConfigName" : "",
+          "bodyParamsMode" : "keyValue",
+          "popIncludeBody" : false,
+          "responseSchema" : {
+            "type" : "object",
+            "properties" : { }
+          },
+          "reuseAuthToken" : true,
+          "sslVerification" : false,
+          "retryStatusCodes" : "",
+          "selectedAuthType" : "",
+          "multipartFormData" : [ ],
+          "popSignedHeaderKeys" : [ ],
+          "retryIntervalSeconds" : "",
+          "selectedConnectionId" : "",
+          "useProofOfPossession" : false,
+          "selectedBodyColumnName" : "",
+          "popIncludeAuthorizationHeader" : false
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_headers",
+            "category" : "headers",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_method",
+            "category" : "method",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "APIEntityRevaldiate19Aug",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_url",
+            "category" : "url",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_payload",
+            "category" : "payload",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "account",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "KyHUzbz_VuZ0dx31aSSBk",
+            "category" : "account",
+            "jsonQuery" : "account",
+            "sourceNodeId" : "Nt-CNmQ3amD5CdXOsR9I4",
+            "sourceNodeName" : "jsonextract_1"
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "fieldId" : "N4Z7VIQ24TtjhVm_ymVLg_statusCode",
+            "category" : "statusCode",
+            "sourceNodeId" : "N4Z7VIQ24TtjhVm_ymVLg",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "error",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "N4Z7VIQ24TtjhVm_ymVLg_error",
+            "category" : "error",
+            "sourceNodeId" : "N4Z7VIQ24TtjhVm_ymVLg",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "response",
+            "type" : "json",
+            "schema" : {
+              "type" : "object",
+              "properties" : { }
+            },
+            "fieldId" : "N4Z7VIQ24TtjhVm_ymVLg_response",
+            "category" : "response",
+            "sourceNodeId" : "N4Z7VIQ24TtjhVm_ymVLg",
+            "sourceNodeName" : "http_request_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "HttpRequestNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 203,
+        "height" : 72
+      },
+      "position" : {
+        "x" : 448.71794871794873,
+        "y" : 50
+      },
+      "selected" : false
+    },
+    {
+      "id" : "mYeOx-sgwRcoEuYUclKbc",
+      "data" : {
+        "name" : "Success",
+        "note" : "",
+        "type" : "SuccessNode",
+        "error" : false,
+        "label" : "success_1",
+        "nodeId" : "mYeOx-sgwRcoEuYUclKbc",
+        "createdAt" : "2026-08-19T13:13:59.711Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_headers",
+                "category" : "headers",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_method",
+                "category" : "method",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "APIEntityRevaldiate19Aug",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_url",
+                "category" : "url",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_payload",
+                "category" : "payload",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "account",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "KyHUzbz_VuZ0dx31aSSBk",
+                "category" : "account",
+                "jsonQuery" : "account",
+                "sourceNodeId" : "Nt-CNmQ3amD5CdXOsR9I4",
+                "sourceNodeName" : "jsonextract_1"
+              },
+              {
+                "name" : "statusCode",
+                "type" : "integer",
+                "fieldId" : "N4Z7VIQ24TtjhVm_ymVLg_statusCode",
+                "category" : "statusCode",
+                "sourceNodeId" : "N4Z7VIQ24TtjhVm_ymVLg",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "error",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "N4Z7VIQ24TtjhVm_ymVLg_error",
+                "category" : "error",
+                "sourceNodeId" : "N4Z7VIQ24TtjhVm_ymVLg",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "response",
+                "type" : "json",
+                "schema" : {
+                  "type" : "object",
+                  "properties" : { }
+                },
+                "fieldId" : "N4Z7VIQ24TtjhVm_ymVLg_response",
+                "category" : "response",
+                "sourceNodeId" : "N4Z7VIQ24TtjhVm_ymVLg",
+                "sourceNodeName" : "http_request_1"
+              }
+            ],
+            "source" : {
+              "id" : "N4Z7VIQ24TtjhVm_ymVLg",
+              "name" : "http_request_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "contentType" : "application/json",
+          "responseMode" : "columns",
+          "httpStatusCode" : "200",
+          "responseBodyMode" : "keyvalue",
+          "sendAllRowsAsArray" : true,
+          "responseBodyColumns" : [
+            {
+              "name" : "statusCode",
+              "fieldId" : "N4Z7VIQ24TtjhVm_ymVLg_statusCode"
+            },
+            {
+              "name" : "response",
+              "fieldId" : "N4Z7VIQ24TtjhVm_ymVLg_response"
+            },
+            {
+              "name" : "error",
+              "fieldId" : "N4Z7VIQ24TtjhVm_ymVLg_error"
+            },
+            {
+              "name" : "account",
+              "fieldId" : "KyHUzbz_VuZ0dx31aSSBk"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_headers",
+            "category" : "headers",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_method",
+            "category" : "method",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "APIEntityRevaldiate19Aug",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_url",
+            "category" : "url",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_payload",
+            "category" : "payload",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "account",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "KyHUzbz_VuZ0dx31aSSBk",
+            "category" : "account",
+            "jsonQuery" : "account",
+            "sourceNodeId" : "Nt-CNmQ3amD5CdXOsR9I4",
+            "sourceNodeName" : "jsonextract_1"
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "fieldId" : "N4Z7VIQ24TtjhVm_ymVLg_statusCode",
+            "category" : "statusCode",
+            "sourceNodeId" : "N4Z7VIQ24TtjhVm_ymVLg",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "error",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "N4Z7VIQ24TtjhVm_ymVLg_error",
+            "category" : "error",
+            "sourceNodeId" : "N4Z7VIQ24TtjhVm_ymVLg",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "response",
+            "type" : "json",
+            "schema" : {
+              "type" : "object",
+              "properties" : { }
+            },
+            "fieldId" : "N4Z7VIQ24TtjhVm_ymVLg_response",
+            "category" : "response",
+            "sourceNodeId" : "N4Z7VIQ24TtjhVm_ymVLg",
+            "sourceNodeName" : "http_request_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 5,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "SuccessNode",
+      "measured" : {
+        "width" : 169,
+        "height" : 72
+      },
+      "position" : {
+        "x" : 729.4871794871794,
+        "y" : 50.00000000000006
+      },
+      "selected" : false
+    },
+    {
+      "id" : "Nt-CNmQ3amD5CdXOsR9I4",
+      "data" : {
+        "name" : "JsonExtract",
+        "note" : "",
+        "type" : "JsonExtract",
+        "error" : false,
+        "label" : "jsonextract_1",
+        "nodeId" : "Nt-CNmQ3amD5CdXOsR9I4",
+        "createdAt" : "2026-08-19T13:16:40.895Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_headers",
+                "category" : "headers",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_method",
+                "category" : "method",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "APIEntityRevaldiate19Aug",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_url",
+                "category" : "url",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_payload",
+                "category" : "payload",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              }
+            ],
+            "source" : {
+              "id" : "xebfI6sJkGOfzi2I_H4Nm",
+              "name" : "trigger_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "jsonExtractConfig" : [
+            {
+              "value" : "",
+              "column" : "queryParams",
+              "schema" : { },
+              "fieldId" : "KyHUzbz_VuZ0dx31aSSBk",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "account",
+              "invalidJson" : false,
+              "outputColumn" : "account",
+              "columnFieldId" : "xebfI6sJkGOfzi2I_H4Nm_queryParams",
+              "jsonqueryFieldId" : ""
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_headers",
+            "category" : "headers",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_method",
+            "category" : "method",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "APIEntityRevaldiate19Aug",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_url",
+            "category" : "url",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_payload",
+            "category" : "payload",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "account",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "KyHUzbz_VuZ0dx31aSSBk",
+            "category" : "account",
+            "jsonQuery" : "account",
+            "sourceNodeId" : "Nt-CNmQ3amD5CdXOsR9I4",
+            "sourceNodeName" : "jsonextract_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "JsonExtract",
+      "dragging" : false,
+      "measured" : {
+        "width" : 192,
+        "height" : 72
+      },
+      "position" : {
+        "x" : 151.2820512820512,
+        "y" : 64.1025641025642
+      },
+      "selected" : false
+    },
+    {
+      "id" : "IOCMLdIZCJaR6f9bZ9pFb",
+      "data" : {
+        "name" : "Notification",
+        "note" : "",
+        "type" : "NotificationNode",
+        "error" : false,
+        "label" : "notification_2",
+        "nodeId" : "IOCMLdIZCJaR6f9bZ9pFb",
+        "createdAt" : "2026-09-03T10:53:34.551Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_headers",
+                "category" : "headers",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_method",
+                "category" : "method",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "APIEntityRevaldiate19Aug",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_url",
+                "category" : "url",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_payload",
+                "category" : "payload",
+                "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "account",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "KyHUzbz_VuZ0dx31aSSBk",
+                "category" : "account",
+                "jsonQuery" : "account",
+                "sourceNodeId" : "Nt-CNmQ3amD5CdXOsR9I4",
+                "sourceNodeName" : "jsonextract_1"
+              },
+              {
+                "name" : "statusCode",
+                "type" : "integer",
+                "fieldId" : "N4Z7VIQ24TtjhVm_ymVLg_statusCode",
+                "category" : "statusCode",
+                "sourceNodeId" : "N4Z7VIQ24TtjhVm_ymVLg",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "error",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "N4Z7VIQ24TtjhVm_ymVLg_error",
+                "category" : "error",
+                "sourceNodeId" : "N4Z7VIQ24TtjhVm_ymVLg",
+                "sourceNodeName" : "http_request_1"
+              },
+              {
+                "name" : "response",
+                "type" : "json",
+                "schema" : {
+                  "type" : "object",
+                  "properties" : { }
+                },
+                "fieldId" : "N4Z7VIQ24TtjhVm_ymVLg_response",
+                "category" : "response",
+                "sourceNodeId" : "N4Z7VIQ24TtjhVm_ymVLg",
+                "sourceNodeName" : "http_request_1"
+              }
+            ],
+            "source" : {
+              "id" : "N4Z7VIQ24TtjhVm_ymVLg",
+              "name" : "http_request_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "groupId" : "158f988f-f647-43c0-ab70-a75754dec4cc",
+          "channels" : [
+            {
+              "id" : "035b6125-d5e3-4d49-b040-614b72aeb0ba",
+              "name" : "SMTP23July",
+              "type" : "EMAIL"
+            },
+            {
+              "id" : "43026f51-50d2-408f-838b-e8f5f46db301",
+              "name" : "Microsoft-11Aug",
+              "type" : "EMAIL"
+            },
+            {
+              "id" : "46d0bf0c-8587-4de8-a16d-12218caef435",
+              "name" : "New-ENV-Webhook",
+              "type" : "WEBHOOK"
+            }
+          ],
+          "groupName" : "Combo_notification_group",
+          "attachments" : [ ],
+          "addAttachments" : false,
+          "variableParams" : [ ],
+          "processPerRecord" : true,
+          "attachmentColumns" : [ ],
+          "groupEntityTemplates" : {
+            "43026f51-50d2-408f-838b-e8f5f46db301" : "b299d38f-3e91-478f-a5dc-d374f195e5da",
+            "035b6125-d5e3-4d49-b040-614b72aeb0ba" : "71bfe241-193e-4b10-a49b-cc1095da7748",
+            "46d0bf0c-8587-4de8-a16d-12218caef435" : "4c0c0a12-fa58-4588-9d4b-b0d4f3e167cb"
+          },
+          "notificationEntities" : [ ],
+          "groupEntityTemplateNames" : {
+            "43026f51-50d2-408f-838b-e8f5f46db301" : "Master Template",
+            "035b6125-d5e3-4d49-b040-614b72aeb0ba" : "twestkngneqw tm",
+            "46d0bf0c-8587-4de8-a16d-12218caef435" : "webhook-template"
+          }
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_headers",
+            "category" : "headers",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_method",
+            "category" : "method",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "APIEntityRevaldiate19Aug",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_url",
+            "category" : "url",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xebfI6sJkGOfzi2I_H4Nm_payload",
+            "category" : "payload",
+            "sourceNodeId" : "xebfI6sJkGOfzi2I_H4Nm",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "account",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "KyHUzbz_VuZ0dx31aSSBk",
+            "category" : "account",
+            "jsonQuery" : "account",
+            "sourceNodeId" : "Nt-CNmQ3amD5CdXOsR9I4",
+            "sourceNodeName" : "jsonextract_1"
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "fieldId" : "N4Z7VIQ24TtjhVm_ymVLg_statusCode",
+            "category" : "statusCode",
+            "sourceNodeId" : "N4Z7VIQ24TtjhVm_ymVLg",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "error",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "N4Z7VIQ24TtjhVm_ymVLg_error",
+            "category" : "error",
+            "sourceNodeId" : "N4Z7VIQ24TtjhVm_ymVLg",
+            "sourceNodeName" : "http_request_1"
+          },
+          {
+            "name" : "response",
+            "type" : "json",
+            "schema" : {
+              "type" : "object",
+              "properties" : { }
+            },
+            "fieldId" : "N4Z7VIQ24TtjhVm_ymVLg_response",
+            "category" : "response",
+            "sourceNodeId" : "N4Z7VIQ24TtjhVm_ymVLg",
+            "sourceNodeName" : "http_request_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 4,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "NotificationNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 197,
+        "height" : 72
+      },
+      "position" : {
+        "x" : 715.8542883716678,
+        "y" : 227.23902170921346
+      },
+      "selected" : true
+    }
+  ]
+}

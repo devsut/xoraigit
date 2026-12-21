@@ -1,0 +1,325 @@
+{
+  "edges" : [
+    {
+      "id" : "JTHRecmd9Vb_WenXH569U",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "Z-NgVT04YcSIAKpCnrLwh",
+      "target" : "yEvaFHF1rQrhAFibxYywC",
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "Y8O3DV8Udovttuwe2qleo",
+      "type" : "default",
+      "source" : "yEvaFHF1rQrhAFibxYywC",
+      "target" : "msQlDcn1ulyZRKehXG0QD",
+      "sourceHandle" : null,
+      "targetHandle" : null
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "Z-NgVT04YcSIAKpCnrLwh",
+      "data" : {
+        "name" : "Trigger",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "trigger_1",
+        "nodeId" : "Z-NgVT04YcSIAKpCnrLwh",
+        "createdAt" : "2026-09-17T05:07:51.254Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : { },
+          "apiInfo" : {
+            "url" : "",
+            "method" : "",
+            "bodyType" : "raw",
+            "originUrl" : "",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "ryMgQFy0rZ00uOOcaZFr1"
+                }
+              ],
+              "fieldId" : "DsUI3FlyoHBAmpbZZgLoV"
+            },
+            "isPathUsed" : false,
+            "triggerMode" : "kafka",
+            "originMethod" : "",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : { },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "authenticationId" : "",
+            "originQueryParams" : [ ],
+            "authenticationName" : "",
+            "kafkaTriggerConfig" : {
+              "topic" : "test-topic",
+              "offset" : "latest",
+              "enabled" : true,
+              "headers" : [ ],
+              "retryCount" : 0,
+              "payloadType" : "json",
+              "connectionId" : "d1efd15f-4c85-4bb4-9c71-8e91c411978a",
+              "payloadSchema" : { },
+              "connectionLabel" : "Kafka24SepVaultSASL"
+            }
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "key",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "Z-NgVT04YcSIAKpCnrLwh_key",
+            "category" : "key",
+            "sourceNodeId" : "Z-NgVT04YcSIAKpCnrLwh",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Z-NgVT04YcSIAKpCnrLwh_payload",
+            "category" : "payload",
+            "sourceNodeId" : "Z-NgVT04YcSIAKpCnrLwh",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Z-NgVT04YcSIAKpCnrLwh_headers",
+            "category" : "headers",
+            "sourceNodeId" : "Z-NgVT04YcSIAKpCnrLwh",
+            "sourceNodeName" : "trigger_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "measured" : {
+        "width" : 160,
+        "height" : 72
+      },
+      "position" : {
+        "x" : 50,
+        "y" : 167.7720800828484
+      },
+      "selected" : false
+    },
+    {
+      "id" : "yEvaFHF1rQrhAFibxYywC",
+      "data" : {
+        "name" : "Kafka Producer",
+        "note" : "",
+        "type" : "KafkaProducerNode",
+        "error" : false,
+        "label" : "kafka_producer_1",
+        "nodeId" : "yEvaFHF1rQrhAFibxYywC",
+        "createdAt" : "2026-09-17T05:10:43.298Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "key",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "Z-NgVT04YcSIAKpCnrLwh_key",
+                "category" : "key",
+                "sourceNodeId" : "Z-NgVT04YcSIAKpCnrLwh",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Z-NgVT04YcSIAKpCnrLwh_payload",
+                "category" : "payload",
+                "sourceNodeId" : "Z-NgVT04YcSIAKpCnrLwh",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Z-NgVT04YcSIAKpCnrLwh_headers",
+                "category" : "headers",
+                "sourceNodeId" : "Z-NgVT04YcSIAKpCnrLwh",
+                "sourceNodeName" : "trigger_1"
+              }
+            ],
+            "source" : {
+              "id" : "Z-NgVT04YcSIAKpCnrLwh",
+              "name" : "trigger_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "key" : "{{key}}",
+          "sync" : true,
+          "topic" : "test-topic",
+          "value" : "",
+          "headers" : [ ],
+          "asyncMode" : false,
+          "valueMode" : "columns",
+          "connectionId" : "d1efd15f-4c85-4bb4-9c71-8e91c411978a",
+          "resultColumn" : "kafkaResult",
+          "valueColumns" : [
+            "key",
+            "payload"
+          ],
+          "sendTimeoutMs" : 30000,
+          "connectionLabel" : "Kafka24SepVaultSASL"
+        },
+        "outputData" : [
+          {
+            "name" : "key",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "Z-NgVT04YcSIAKpCnrLwh_key",
+            "category" : "key",
+            "sourceNodeId" : "Z-NgVT04YcSIAKpCnrLwh",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Z-NgVT04YcSIAKpCnrLwh_payload",
+            "category" : "payload",
+            "sourceNodeId" : "Z-NgVT04YcSIAKpCnrLwh",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "Z-NgVT04YcSIAKpCnrLwh_headers",
+            "category" : "headers",
+            "sourceNodeId" : "Z-NgVT04YcSIAKpCnrLwh",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "kafkaResult",
+            "type" : "object",
+            "fieldId" : "yEvaFHF1rQrhAFibxYywC_kafkaResult",
+            "category" : "KafkaProducer",
+            "sourceNodeId" : "yEvaFHF1rQrhAFibxYywC",
+            "sourceNodeName" : "kafka_producer_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "KafkaProducerNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 226,
+        "height" : 72
+      },
+      "position" : {
+        "x" : 239.27602467607272,
+        "y" : 50
+      },
+      "selected" : true
+    },
+    {
+      "id" : "msQlDcn1ulyZRKehXG0QD",
+      "data" : {
+        "name" : "Success",
+        "type" : "SuccessNode",
+        "error" : false,
+        "label" : "success_1",
+        "nodeId" : "msQlDcn1ulyZRKehXG0QD",
+        "createdAt" : "2026-09-24T08:25:33.602Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "key",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "Z-NgVT04YcSIAKpCnrLwh_key",
+                "category" : "key",
+                "sourceNodeId" : "Z-NgVT04YcSIAKpCnrLwh",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Z-NgVT04YcSIAKpCnrLwh_payload",
+                "category" : "payload",
+                "sourceNodeId" : "Z-NgVT04YcSIAKpCnrLwh",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "Z-NgVT04YcSIAKpCnrLwh_headers",
+                "category" : "headers",
+                "sourceNodeId" : "Z-NgVT04YcSIAKpCnrLwh",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "kafkaResult",
+                "type" : "object",
+                "fieldId" : "yEvaFHF1rQrhAFibxYywC_kafkaResult",
+                "category" : "KafkaProducer",
+                "sourceNodeId" : "yEvaFHF1rQrhAFibxYywC",
+                "sourceNodeName" : "kafka_producer_1"
+              }
+            ],
+            "source" : {
+              "id" : "yEvaFHF1rQrhAFibxYywC",
+              "name" : "kafka_producer_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : null,
+        "outputData" : [ ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "SuccessNode",
+      "measured" : {
+        "width" : 169,
+        "height" : 72
+      },
+      "position" : {
+        "x" : 581.7913204917152,
+        "y" : 73.95105338994404
+      },
+      "selected" : false
+    }
+  ]
+}
