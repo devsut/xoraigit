@@ -1,0 +1,25 @@
+{
+  "uuid" : "a5b7e731-d0fa-43d4-aa83-eb5294ac1fc7",
+  "label" : "AWS04Jan",
+  "description" : "",
+  "isVaultKey" : true,
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "AWS_S3",
+  "testConnection" : false,
+  "bucketName" : {
+    "key" : "bucketName",
+    "value" : "AWS04Jan-BUCKETNAME-030851aa-05f7-4dfe-894c-0edc905e77e7",
+    "storeInVault" : true
+  },
+  "regionName" : "us-east-2",
+  "accessKey" : {
+    "key" : "accessKey",
+    "value" : "AWS04Jan-ACCESSKEY-e12da5c7-aba1-46c6-b235-4847bfc77538",
+    "storeInVault" : true
+  },
+  "secretId" : {
+    "key" : "secretId",
+    "value" : "AWS04Jan-SECRETID-0cda6f1a-7409-4a8f-9f8f-0abb66be742f",
+    "storeInVault" : true
+  }
+}

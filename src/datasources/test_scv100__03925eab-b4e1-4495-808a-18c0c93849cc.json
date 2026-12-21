@@ -1,0 +1,12 @@
+{
+  "label" : "test_scv100",
+  "connectionEndpoint" : "sftp://18.216.222.93",
+  "port" : 2222,
+  "username" : "test_scv100-USERNAME-39d80a10-9ebb-4a23-b98c-cea4d8e1bb2a",
+  "password" : "test_scv100-PASSWORD-b46396ed-ba94-45e9-962a-5a67c740cc2c",
+  "vaultId" : "faf37690-438b-458d-b3a0-c9ddfbf29c12",
+  "vaultType" : "VAULT",
+  "sourceType" : "SFTP",
+  "isPrivateKey" : false,
+  "privateKey" : false
+}

@@ -1,0 +1,16 @@
+{
+  "uuid" : "5b51a7fe-6255-44ac-949f-c6a46faa532c",
+  "label" : "TestDummyMongo",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "cluster0.xbgyvqz.mongodb.net",
+  "port" : 10255,
+  "username" : "TestDummyMongo-USERNAME-7eb6cd8a-6190-4596-9dfe-0392541c20d5",
+  "password" : "TestDummyMongo-PASSWORD-b39ca026-79f6-4d87-9b2e-c4f755a81bb1",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "MONGODB",
+  "testConnection" : false,
+  "connectionQueryParams" : "?appName=Cluster0",
+  "cloudInstance" : true
+}

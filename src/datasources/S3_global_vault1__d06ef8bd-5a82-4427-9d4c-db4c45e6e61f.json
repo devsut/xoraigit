@@ -1,0 +1,26 @@
+{
+  "uuid" : "d06ef8bd-5a82-4427-9d4c-db4c45e6e61f",
+  "label" : "S3_global_vault1",
+  "description" : "Connection for storing application logs",
+  "isVaultKey" : false,
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "AWS_S3",
+  "testConnection" : true,
+  "bucketName" : {
+    "key" : "S3_global_vault1-BUCKETNAME",
+    "value" : "S3-global-vault1-BUCKETNAME-74de5117-8b99-4525-a4d8-104d55f7344e",
+    "storeInVault" : true
+  },
+  "regionName" : "us-east-2",
+  "accessKey" : {
+    "key" : "S3_global_vault1-ACCESSKEY",
+    "value" : "S3-global-vault1-ACCESSKEY-620fe3a6-5186-4229-857e-e611e8b4f332",
+    "storeInVault" : true
+  },
+  "secretId" : {
+    "key" : "S3_global_vault1-SECRETID",
+    "value" : "S3-global-vault1-SECRETID-f863a272-be17-49e5-88c8-1813e6465220",
+    "storeInVault" : true
+  }
+}

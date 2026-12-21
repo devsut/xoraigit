@@ -1,0 +1,29 @@
+{
+  "uuid" : "796f4c53-6557-45ea-a6fe-6a161f609e5a",
+  "label" : "AWS28May",
+  "description" : "",
+  "isVaultKey" : true,
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "AWS_S3",
+  "testConnection" : false,
+  "bucketName" : {
+    "key" : "bucketName",
+    "value" : "AWS28May-BUCKETNAME-bc64a534-081d-4dc2-8dea-5533d3257f07",
+    "storeInVault" : true
+  },
+  "region" : {
+    "key" : "region",
+    "value" : "AWS28May-REGION-33f76588-9d40-44b6-9e26-203ff22cdb0f",
+    "storeInVault" : true
+  },
+  "accessKey" : {
+    "key" : "accessKey",
+    "value" : "AWS28May-ACCESSKEY-3f9d9718-2dd9-461d-9f26-f3937006b7a6",
+    "storeInVault" : true
+  },
+  "secretId" : {
+    "key" : "secretId",
+    "value" : "AWS28May-SECRETID-fa044b0e-2e62-46cc-a853-a37a76c334b8",
+    "storeInVault" : true
+  }
+}

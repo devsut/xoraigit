@@ -1,0 +1,15 @@
+{
+  "uuid" : "6e8340ae-977e-4bef-b02d-f48bc180b2b3",
+  "label" : "trial_postgres",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "trial-postgres-USERNAME-d575d8cc-c011-4802-a5d6-1221568924e0",
+  "password" : "trial-postgres-PASSWORD-a6206e99-a424-430c-8707-d1438b679b30",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false,
+  "maxConnections" : 6
+}

@@ -1,0 +1,16 @@
+{
+  "port" : 10255,
+  "uuid" : "d12799bd-b944-4186-bc04-1ab6651de8c2",
+  "label" : "MongoDb10June",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "env.MONGODB_PASSWORD",
+  "username" : "env.MONGODB_USERNAME",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : true,
+  "sourceType" : "MONGODB",
+  "description" : "MongoDb10June",
+  "cloudInstance" : true,
+  "testConnection" : false,
+  "connectionEndpoint" : "env.MONGODB_URL",
+  "connectionQueryParams" : ""
+}

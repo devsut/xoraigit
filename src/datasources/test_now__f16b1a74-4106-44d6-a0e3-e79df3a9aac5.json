@@ -1,0 +1,14 @@
+{
+  "uuid" : "f16b1a74-4106-44d6-a0e3-e79df3a9aac5",
+  "label" : "test_now",
+  "description" : "description",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "PostgresconncPostgresconnCompletingPostgresconnCompletingPostgresconnCompletingPostgresconnCompletingPostgresconnCompletingPostgresconnCompletingPostgresconnCompletingPostgresconnCompletingPostgresconnCompletingPostgresconnCompletingPostgresconnCompleting-USERNAME-447a0023-762c-4e5c-b35c-33fdc4114993",
+  "password" : "PostgresconncPostgresconnCompletingPostgresconnCompletingPostgresconnCompletingPostgresconnCompletingPostgresconnCompletingPostgresconnCompletingPostgresconnCompletingPostgresconnCompletingPostgresconnCompletingPostgresconnCompletingPostgresconnCompleting-PASSWORD-dc6966c8-91cc-45d2-8c7d-e9f2795b180d",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES",
+  "databaseName" : "postgres"
+}

@@ -1,0 +1,14 @@
+{
+  "uuid" : "601b26bb-099e-433a-a393-59ed39e1b377",
+  "label" : "Mysql19May",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "mysql-agentic.xorai.com",
+  "port" : 3306,
+  "username" : "Mysql19May-USERNAME-b1ef8b1d-56bf-4297-b0f6-193d2528f320",
+  "password" : "Mysql19May-PASSWORD-b3609ddc-7077-44f7-a2fe-82446de4b0d2",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "MYSQL",
+  "testConnection" : false
+}

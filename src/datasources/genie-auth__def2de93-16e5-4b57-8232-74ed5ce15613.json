@@ -1,0 +1,58 @@
+{
+  "uuid" : "def2de93-16e5-4b57-8232-74ed5ce15613",
+  "label" : "genie-auth",
+  "isVaultKey" : true,
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "API",
+  "authenticationMethod" : "JWT",
+  "url" : "https://dev-lms-api.tigmaminds.com/api/v1/auth",
+  "method" : "POST",
+  "headers" : [ ],
+  "authHeader" : [ ],
+  "globalHeaders" : [ ],
+  "rejectUnauthorized" : false,
+  "extendedApiProperties" : {
+    "queryParams" : [ ],
+    "payload" : [
+      {
+        "key" : "username",
+        "value" : "TESTLMS005",
+        "storeInVault" : false
+      },
+      {
+        "key" : "password",
+        "value" : "Crystalbi123@",
+        "storeInVault" : false
+      }
+    ],
+    "responseKeys" : [
+      {
+        "key" : "Authorization",
+        "value" : "token",
+        "storeInVault" : false,
+        "prefix" : "Bearer"
+      },
+      {
+        "key" : "EmpId",
+        "value" : "user.employeeId",
+        "storeInVault" : false,
+        "prefix" : null
+      },
+      {
+        "key" : "EmpUid",
+        "value" : "user.employeeUid",
+        "storeInVault" : false,
+        "prefix" : null
+      },
+      {
+        "key" : "Role",
+        "value" : "user.employeeRole",
+        "storeInVault" : false,
+        "prefix" : null
+      }
+    ]
+  },
+  "xAuthHeader" : [ ],
+  "isMtlsEnabled" : false
+}

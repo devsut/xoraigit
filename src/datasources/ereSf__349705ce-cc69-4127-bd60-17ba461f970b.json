@@ -1,0 +1,29 @@
+{
+  "label" : "ereSf",
+  "region" : {
+    "key" : "ereSf-REGION",
+    "value" : "ereSf-REGION-e9364c56-dc47-4358-ac21-b26b47400871",
+    "storeInVault" : true
+  },
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "secretId" : {
+    "key" : "ereSf-SECRETID",
+    "value" : "ereSf-SECRETID-20d33c18-d8ec-424b-956f-f527eaa6c34b",
+    "storeInVault" : true
+  },
+  "accessKey" : {
+    "key" : "ereSf-ACCESSKEY",
+    "value" : "ereSf-ACCESSKEY-8ba0a781-9b42-4128-ba56-acdf5c771a30",
+    "storeInVault" : true
+  },
+  "vaultType" : "GLOBALVAULT",
+  "bucketName" : {
+    "key" : "ereSf-BUCKETNAME",
+    "value" : "ereSf-BUCKETNAME-6acc71cb-d1f2-4ae4-afc9-7dcd92569145",
+    "storeInVault" : true
+  },
+  "isVaultKey" : false,
+  "sourceType" : "AWS_S3",
+  "description" : "sfsf",
+  "testConnection" : false
+}

@@ -1,0 +1,13 @@
+{
+  "label" : "Postgres27JanCustom",
+  "description" : "",
+  "isVaultKey" : false,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "Postgres27JanCustom-USERNAME-2b4e626f-0346-4378-85d4-958e12ec5b61",
+  "password" : "Postgres27JanCustom-PASSWORD-410a2459-1d7d-40af-b2b5-6cf261bcb4b1",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false
+}
