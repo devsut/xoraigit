@@ -1,0 +1,7 @@
+{
+  "from" : "Microsoft04Sep-FROM-a959668c-cbaf-4d08-ae8a-75d2b18b4d47",
+  "clientId" : "Microsoft04Sep-CLIENTID-f4feb359-49da-4a34-8686-eb4a6363b48d",
+  "provider" : "MICROSOFT_GRAPH",
+  "tenantId" : "Microsoft04Sep-TENANTID-6ea342c0-13e2-49bd-af32-4c0c1e78b878",
+  "clientSecret" : "Microsoft04Sep-CLIENTSECRET-104b52d9-6db5-42f7-ab76-9d1ec798b94b"
+}

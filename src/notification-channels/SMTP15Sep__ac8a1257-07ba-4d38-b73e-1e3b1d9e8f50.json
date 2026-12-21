@@ -1,0 +1,12 @@
+{
+  "ssl" : false,
+  "tls" : true,
+  "from" : "SMTP15Sep-USERNAME-aed49048-3435-47e6-ba15-f7485e0ac5e3",
+  "host" : "smtp.gmail.com",
+  "port" : "587",
+  "apiKey" : null,
+  "region" : "us-east1",
+  "password" : "SMTP15Sep-PASSWORD-f8d5b947-4a5b-4484-a268-eae78e66c92b",
+  "provider" : "SMTP",
+  "username" : "SMTP15Sep-USERNAME-aed49048-3435-47e6-ba15-f7485e0ac5e3"
+}

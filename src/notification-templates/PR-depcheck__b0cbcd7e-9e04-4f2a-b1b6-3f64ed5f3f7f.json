@@ -1,0 +1,6 @@
+{
+  "content" : "<p>The&nbsp;template&nbsp;is&nbsp;used&nbsp;in&nbsp;duplicate&nbsp;checks</p>",
+  "subject" : "Duplicate checks",
+  "destination_type" : "EMAIL",
+  "sub_notification_type" : "EMAIL"
+}

@@ -1,0 +1,4 @@
+{
+  "url" : "env.WEBHOOK_URL_KEY",
+  "method" : "POST"
+}

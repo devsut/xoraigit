@@ -1,0 +1,6 @@
+{
+  "content" : "<p>Hello, if you fine this means your flow executed successfully</p>",
+  "subject" : "testing",
+  "destination_type" : "EMAIL",
+  "sub_notification_type" : "EMAIL"
+}

@@ -1,0 +1,6 @@
+{
+  "content" : "<p>Some&nbsp;random&nbsp;template</p>",
+  "subject" : "env_mapping_delete_test_subject",
+  "destination_type" : "EMAIL",
+  "sub_notification_type" : "EMAIL"
+}

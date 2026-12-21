@@ -1,0 +1,6 @@
+{
+  "content" : "<html>...</html>",
+  "subject" : "Alert",
+  "destination_type" : "EMAIL",
+  "sub_notification_type" : "EMAIL"
+}

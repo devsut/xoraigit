@@ -1,0 +1,7 @@
+{
+  "from" : "ENV-Microsoft-11Aug-FROM-d15475cb-8ce9-47e0-b0ed-4b3a2300e0c3",
+  "clientId" : "env.MICROSOFTAZURE_CLIENT_ID",
+  "provider" : "MICROSOFT_GRAPH",
+  "tenantId" : "env.MICROSOFTAZURE_TENANT_ID",
+  "clientSecret" : "env.MICROSOFTAZURE_CLIENT_SECRET"
+}
