@@ -1,0 +1,14 @@
+{
+  "port" : 5432,
+  "uuid" : "08e97483-acb8-492d-934d-0dc9a0223558",
+  "label" : "afdfsa",
+  "vaultId" : "d020151b-f244-43bb-b0fa-9338fa9c59b6",
+  "password" : "postgrespassword",
+  "username" : "postgresusername",
+  "vaultType" : "VAULT",
+  "isVaultKey" : true,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "52.66.124.250"
+}

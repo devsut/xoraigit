@@ -1,0 +1,15 @@
+{
+  "port" : 1433,
+  "uuid" : "91d474e9-9ce1-479b-be25-223383a6d80e",
+  "label" : "MssqlEnv15july",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "env.MSSQL_PASSWORD",
+  "username" : "env.MSSQL_USERNAME",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : true,
+  "sourceType" : "MSSQL",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "env.MSSQL_URL",
+  "connectionQueryParams" : ""
+}

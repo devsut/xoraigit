@@ -1,0 +1,13 @@
+{
+  "port" : 5432,
+  "label" : "aji-env-postgres",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "env.AJI_POSTGRES_PASSWORD",
+  "username" : "env.AJI_POSTGRES_USERNAME",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "env.AJI_POSTGRES_HOST"
+}

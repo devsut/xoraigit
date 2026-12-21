@@ -1,0 +1,13 @@
+{
+  "port" : 5432,
+  "label" : "revert_v2",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "revert-v2-PASSWORD-71bae0cc-756e-4c02-8990-d9c7a8657bf9",
+  "username" : "revert-v2-USERNAME-e9d977dc-69f9-4d9d-a636-4ea422f5c818",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "52.66.124.250"
+}

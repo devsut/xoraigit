@@ -1,0 +1,13 @@
+{
+  "port" : 5432,
+  "label" : "sprint-demo-connection",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "sprint-demo-connection-PASSWORD-31606110-4c19-4333-8055-e7d8a29a9fb5",
+  "username" : "sprint-demo-connection-USERNAME-f14e6f5c-5fea-474a-a87a-c7694b5c2990",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "POSTGRES",
+  "description" : "Postgress connection for sprint demo",
+  "testConnection" : false,
+  "connectionEndpoint" : "52.66.124.250"
+}

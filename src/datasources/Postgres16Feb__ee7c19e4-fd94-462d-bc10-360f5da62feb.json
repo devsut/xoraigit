@@ -1,0 +1,13 @@
+{
+  "port" : 5432,
+  "label" : "Postgres16Feb",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "Postgres16Feb-PASSWORD-579d6bb4-0420-4305-a11d-614d8298aaa6",
+  "username" : "Postgres16Feb-USERNAME-78a64d99-5ece-4686-8152-3f8416863be9",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "52.66.124.250"
+}

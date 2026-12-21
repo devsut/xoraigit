@@ -1,0 +1,15 @@
+{
+  "port" : 10255,
+  "label" : "PSTR_ADMIN_MONGODB",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "PSTR-ADMIN-MONGODB-PASSWORD-1d73aaf7-8098-49d3-b41e-2e83af7e726b",
+  "username" : "PSTR-ADMIN-MONGODB-USERNAME-cead71ed-61de-4d9f-9cee-70108deeac71",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "MONGODB",
+  "description" : "",
+  "cloudInstance" : true,
+  "testConnection" : false,
+  "connectionEndpoint" : "cluster0.cl5bq.mongodb.net",
+  "connectionQueryParams" : ""
+}

@@ -1,0 +1,13 @@
+{
+  "port" : 5432,
+  "label" : "revert-test-postgre-conn",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "revert-test-postgre-conn-PASSWORD-0151e300-5311-4ac2-9c51-474e2ceccc1c",
+  "username" : "revert-test-postgre-conn-USERNAME-a55da3ce-d231-4176-8d26-f61f8dd4df76",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "52.66.124.250"
+}

@@ -1,0 +1,13 @@
+{
+  "port" : 5432,
+  "label" : "Postgres09June",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "Postgres09June-PASSWORD-95bf0a74-fb00-4718-8365-395ba7fbafa6",
+  "username" : "Postgres09June-USERNAME-3e63470c-24cd-4fae-a78b-89870cf28b35",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "52.66.124.250"
+}

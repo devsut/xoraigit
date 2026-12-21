@@ -1,0 +1,47 @@
+{
+  "label" : "Kafka24SepVaultSASL",
+  "vaultId" : "16467a28-7f93-429f-9da8-e8536ea4f6e8",
+  "vaultType" : "VAULT",
+  "isVaultKey" : true,
+  "sourceType" : "KAFKA",
+  "description" : "",
+  "saslPassword" : {
+    "key" : "saslPassword",
+    "value" : "SASLPASSWORD",
+    "storeInVault" : true
+  },
+  "saslUsername" : {
+    "key" : "saslUsername",
+    "value" : "SASLUSERNAME",
+    "storeInVault" : true
+  },
+  "saslMechanism" : "PLAIN",
+  "advancedConfig" : {
+    "ssl" : null,
+    "sasl" : {
+      "jaasConfig" : null,
+      "oauthScope" : null,
+      "oauthClientId" : null,
+      "oauthClientSecret" : null,
+      "kerberosServiceName" : null,
+      "oauthTokenEndpointUrl" : null,
+      "loginCallbackHandlerClass" : null
+    },
+    "network" : {
+      "retryBackoffMs" : null,
+      "clientDnsLookup" : null,
+      "metadataMaxAgeMs" : null,
+      "requestTimeoutMs" : null,
+      "reconnectBackoffMs" : null,
+      "connectionsMaxIdleMs" : null,
+      "reconnectBackoffMaxMs" : null,
+      "socketConnectionSetupTimeoutMs" : null,
+      "socketConnectionSetupTimeoutMaxMs" : null
+    }
+  },
+  "testConnection" : false,
+  "bootstrapServers" : [
+    "65.2.186.56:9096"
+  ],
+  "securityProtocol" : "SASL_PLAINTEXT"
+}
