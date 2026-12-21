@@ -1,0 +1,5 @@
+{
+  "roleId" : "env.ENVVAULTROLEID",
+  "secretId" : "env.ENVVAULTSECRETID",
+  "bucketPath" : "env.ENVVAULTBUCKETNAME"
+}

@@ -1,0 +1,30 @@
+{
+  "tables" : [ ],
+  "basicInfo" : {
+    "entityName" : "BEMongoDBEnv",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "testdb",
+      "name" : "testdb"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "",
+    "joins" : [ ],
+    "select" : [ ],
+    "columns" : [ ],
+    "joinType" : "visual",
+    "condition" : "",
+    "customQuery" : "",
+    "filterableColumns" : [ ]
+  },
+  "sourceType" : "MONGODB",
+  "connections" : [
+    {
+      "id" : "b3919373-3d49-41eb-9499-2aa38d1615e9",
+      "name" : "MongoDBEnv"
+    }
+  ]
+}

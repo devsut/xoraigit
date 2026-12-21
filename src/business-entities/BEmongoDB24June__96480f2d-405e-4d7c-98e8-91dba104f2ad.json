@@ -1,0 +1,31 @@
+{
+  "tables" : [ ],
+  "basicInfo" : {
+    "schema" : "",
+    "entityName" : "BEmongoDB24June",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "business-entity",
+      "name" : "business-entity"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "",
+    "joins" : [ ],
+    "select" : [ ],
+    "columns" : [ ],
+    "joinType" : "query",
+    "condition" : "",
+    "customQuery" : "",
+    "filterableColumns" : [ ]
+  },
+  "sourceType" : "MONGODB",
+  "connections" : [
+    {
+      "id" : "74a6c926-4b14-41aa-8e23-2bc5a9ad8be1",
+      "name" : "MongoDBEnv24June"
+    }
+  ]
+}

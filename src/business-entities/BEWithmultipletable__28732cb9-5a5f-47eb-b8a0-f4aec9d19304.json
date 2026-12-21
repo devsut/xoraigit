@@ -1,0 +1,357 @@
+{
+  "tables" : [
+    {
+      "id" : "USER",
+      "cid" : "30e9afef-8c12-4ed5-821b-8cb9415deee1",
+      "name" : "USER",
+      "db_name" : "DEMO"
+    },
+    {
+      "id" : "USERS",
+      "cid" : "30e9afef-8c12-4ed5-821b-8cb9415deee1",
+      "name" : "USERS",
+      "db_name" : "DEMO"
+    }
+  ],
+  "basicInfo" : {
+    "schema" : "",
+    "entityName" : "BEWithmultipletable",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "DEMO",
+      "name" : "DEMO"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "USER",
+    "joins" : [ ],
+    "select" : [
+      "IDS",
+      "NAME",
+      "DESCRIPTION",
+      "ID",
+      "FIRSTNAME",
+      "LASTNAME",
+      "MAIDENNAME",
+      "AGE",
+      "GENDER",
+      "EMAIL",
+      "PHONE",
+      "USERNAME",
+      "PASSWORD",
+      "BIRTHDATE",
+      "IMAGE",
+      "BLOODGROUP",
+      "HEIGHT",
+      "WEIGHT",
+      "EYECOLOR",
+      "HAIR",
+      "IP",
+      "ADDRESS",
+      "MACADDRESS",
+      "UNIVERSITY",
+      "BANK",
+      "COMPANY",
+      "EIN",
+      "SSN",
+      "USERAGENT",
+      "CRYPTO",
+      "ROLE"
+    ],
+    "columns" : [
+      {
+        "name" : "IDS",
+        "type" : "double"
+      },
+      {
+        "name" : "NAME",
+        "type" : "string"
+      },
+      {
+        "name" : "DESCRIPTION",
+        "type" : "string"
+      },
+      {
+        "name" : "ID",
+        "type" : "string"
+      },
+      {
+        "name" : "FIRSTNAME",
+        "type" : "string"
+      },
+      {
+        "name" : "LASTNAME",
+        "type" : "string"
+      },
+      {
+        "name" : "MAIDENNAME",
+        "type" : "string"
+      },
+      {
+        "name" : "AGE",
+        "type" : "string"
+      },
+      {
+        "name" : "GENDER",
+        "type" : "string"
+      },
+      {
+        "name" : "EMAIL",
+        "type" : "string"
+      },
+      {
+        "name" : "PHONE",
+        "type" : "string"
+      },
+      {
+        "name" : "USERNAME",
+        "type" : "string"
+      },
+      {
+        "name" : "PASSWORD",
+        "type" : "string"
+      },
+      {
+        "name" : "BIRTHDATE",
+        "type" : "string"
+      },
+      {
+        "name" : "IMAGE",
+        "type" : "string"
+      },
+      {
+        "name" : "BLOODGROUP",
+        "type" : "string"
+      },
+      {
+        "name" : "HEIGHT",
+        "type" : "double"
+      },
+      {
+        "name" : "WEIGHT",
+        "type" : "double"
+      },
+      {
+        "name" : "EYECOLOR",
+        "type" : "string"
+      },
+      {
+        "name" : "HAIR",
+        "type" : "string"
+      },
+      {
+        "name" : "IP",
+        "type" : "string"
+      },
+      {
+        "name" : "ADDRESS",
+        "type" : "string"
+      },
+      {
+        "name" : "MACADDRESS",
+        "type" : "string"
+      },
+      {
+        "name" : "UNIVERSITY",
+        "type" : "string"
+      },
+      {
+        "name" : "BANK",
+        "type" : "string"
+      },
+      {
+        "name" : "COMPANY",
+        "type" : "string"
+      },
+      {
+        "name" : "EIN",
+        "type" : "string"
+      },
+      {
+        "name" : "SSN",
+        "type" : "string"
+      },
+      {
+        "name" : "USERAGENT",
+        "type" : "string"
+      },
+      {
+        "name" : "CRYPTO",
+        "type" : "string"
+      },
+      {
+        "name" : "ROLE",
+        "type" : "string"
+      }
+    ],
+    "condition" : "",
+    "customQuery" : "SELECT \"USER\".\"ID\" AS ids, \"USER\".\"NAME\", \"USER\".\"DESCRIPTION\", \"USERS\".\"ID\", \"USERS\".\"FIRSTNAME\", \"USERS\".\"LASTNAME\", \"USERS\".\"MAIDENNAME\", \"USERS\".\"AGE\", \"USERS\".\"GENDER\", \"USERS\".\"EMAIL\", \"USERS\".\"PHONE\", \"USERS\".\"USERNAME\", \"USERS\".\"PASSWORD\", \"USERS\".\"BIRTHDATE\", \"USERS\".\"IMAGE\", \"USERS\".\"BLOODGROUP\", \"USERS\".\"HEIGHT\", \"USERS\".\"WEIGHT\", \"USERS\".\"EYECOLOR\", \"USERS\".\"HAIR\", \"USERS\".\"IP\", \"USERS\".\"ADDRESS\", \"USERS\".\"MACADDRESS\", \"USERS\".\"UNIVERSITY\", \"USERS\".\"BANK\", \"USERS\".\"COMPANY\", \"USERS\".\"EIN\", \"USERS\".\"SSN\", \"USERS\".\"USERAGENT\", \"USERS\".\"CRYPTO\", \"USERS\".\"ROLE\" FROM \"USER\" INNER JOIN \"USERS\" ON \"USER\".\"ID\" = \"USERS\".\"ID\"",
+    "filterableColumns" : [
+      {
+        "name" : "ID",
+        "dataType" : "double",
+        "tableName" : "USER"
+      },
+      {
+        "name" : "NAME",
+        "dataType" : "string",
+        "tableName" : "USER"
+      },
+      {
+        "name" : "DESCRIPTION",
+        "dataType" : "string",
+        "tableName" : "USER"
+      },
+      {
+        "name" : "ID",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "FIRSTNAME",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "LASTNAME",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "MAIDENNAME",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "AGE",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "GENDER",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "EMAIL",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "PHONE",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "USERNAME",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "PASSWORD",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "BIRTHDATE",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "IMAGE",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "BLOODGROUP",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "HEIGHT",
+        "dataType" : "double",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "WEIGHT",
+        "dataType" : "double",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "EYECOLOR",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "HAIR",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "IP",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "ADDRESS",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "MACADDRESS",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "UNIVERSITY",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "BANK",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "COMPANY",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "EIN",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "SSN",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "USERAGENT",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "CRYPTO",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      },
+      {
+        "name" : "ROLE",
+        "dataType" : "string",
+        "tableName" : "USERS"
+      }
+    ]
+  },
+  "row-filter" : null,
+  "sourceType" : "SNOWFLAKE",
+  "connections" : [
+    {
+      "id" : "30e9afef-8c12-4ed5-821b-8cb9415deee1",
+      "name" : "SnowflakeEnvVault"
+    }
+  ]
+}

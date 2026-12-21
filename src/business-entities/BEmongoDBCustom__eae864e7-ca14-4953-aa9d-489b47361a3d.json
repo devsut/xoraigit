@@ -1,0 +1,28 @@
+{
+  "tables" : [ ],
+  "basicInfo" : {
+    "entityName" : "BEmongoDBCustom",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "testdb",
+      "name" : "testdb"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "",
+    "joins" : [ ],
+    "select" : [ ],
+    "columns" : [ ],
+    "condition" : "",
+    "customQuery" : ""
+  },
+  "sourceType" : "MONGODB",
+  "connections" : [
+    {
+      "id" : "99d5e375-d4e0-44d8-be7e-efcb9875e201",
+      "name" : "MongoDBCustom"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "tables" : [
+    {
+      "id" : "users",
+      "cid" : "6a99175d-d071-4ae9-b904-f7f013556f35",
+      "name" : "users",
+      "db_name" : "postgres"
+    }
+  ],
+  "basicInfo" : {
+    "entityName" : "BEPostgresEnvUsers",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "postgres",
+      "name" : "postgres"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "users",
+    "joins" : [ ],
+    "select" : [
+      "users.id",
+      "users.name",
+      "users.email",
+      "users.phone_no",
+      "users.profile_pic"
+    ],
+    "columns" : [
+      {
+        "name" : "users.id",
+        "type" : "long"
+      },
+      {
+        "name" : "users.name",
+        "type" : "string"
+      },
+      {
+        "name" : "users.email",
+        "type" : "string"
+      },
+      {
+        "name" : "users.phone_no",
+        "type" : "string"
+      },
+      {
+        "name" : "users.profile_pic",
+        "type" : "string"
+      }
+    ],
+    "condition" : "",
+    "customQuery" : ""
+  },
+  "sourceType" : "POSTGRES",
+  "connections" : [
+    {
+      "id" : "6a99175d-d071-4ae9-b904-f7f013556f35",
+      "name" : "PostgresEnv20AprilVault"
+    }
+  ]
+}

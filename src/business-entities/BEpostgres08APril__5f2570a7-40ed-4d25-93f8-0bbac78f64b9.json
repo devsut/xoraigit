@@ -1,0 +1,116 @@
+{
+  "tables" : [
+    {
+      "id" : "products",
+      "cid" : "e2b3cb2b-7f9a-41c3-a51a-08dcdb83d8f7",
+      "name" : "products",
+      "db_name" : "WMS"
+    },
+    {
+      "id" : "return_transactions",
+      "cid" : "e2b3cb2b-7f9a-41c3-a51a-08dcdb83d8f7",
+      "name" : "return_transactions",
+      "db_name" : "WMS"
+    }
+  ],
+  "basicInfo" : {
+    "entityName" : "BEpostgres08APril",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "WMS",
+      "name" : "WMS"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "products",
+    "joins" : [ ],
+    "select" : [
+      "products.product_id as pid",
+      "products.product_name",
+      "products.stock",
+      "products.price",
+      "products.created_at as cat",
+      "products.updated_at as uat",
+      "return_transactions.return_id",
+      "return_transactions.order_id",
+      "return_transactions.user_id",
+      "return_transactions.product_id",
+      "return_transactions.quantity",
+      "return_transactions.reason",
+      "return_transactions.status",
+      "return_transactions.created_at"
+    ],
+    "columns" : [
+      {
+        "name" : "products.product_id",
+        "type" : "string",
+        "alias" : "pid"
+      },
+      {
+        "name" : "products.product_name",
+        "type" : "string"
+      },
+      {
+        "name" : "products.stock",
+        "type" : "integer"
+      },
+      {
+        "name" : "products.price",
+        "type" : "double"
+      },
+      {
+        "name" : "products.created_at",
+        "type" : "datetime",
+        "alias" : "cat"
+      },
+      {
+        "name" : "products.updated_at",
+        "type" : "datetime",
+        "alias" : "uat"
+      },
+      {
+        "name" : "return_transactions.return_id",
+        "type" : "string"
+      },
+      {
+        "name" : "return_transactions.order_id",
+        "type" : "string"
+      },
+      {
+        "name" : "return_transactions.user_id",
+        "type" : "string"
+      },
+      {
+        "name" : "return_transactions.product_id",
+        "type" : "string"
+      },
+      {
+        "name" : "return_transactions.quantity",
+        "type" : "integer"
+      },
+      {
+        "name" : "return_transactions.reason",
+        "type" : "string"
+      },
+      {
+        "name" : "return_transactions.status",
+        "type" : "string"
+      },
+      {
+        "name" : "return_transactions.created_at",
+        "type" : "datetime"
+      }
+    ],
+    "condition" : "",
+    "customQuery" : "SELECT \"products\".\"product_id\" AS pid, \"products\".\"product_name\", \"products\".\"stock\", \"products\".\"price\", \"products\".\"created_at\" AS cat, \"products\".\"updated_at\" AS uat, \"return_transactions\".\"return_id\", \"return_transactions\".\"order_id\", \"return_transactions\".\"user_id\", \"return_transactions\".\"product_id\", \"return_transactions\".\"quantity\", \"return_transactions\".\"reason\", \"return_transactions\".\"status\", \"return_transactions\".\"created_at\" FROM \"products\" FULL OUTER JOIN \"return_transactions\" ON \"products\".\"product_id\" = \"return_transactions\".\"product_id\""
+  },
+  "sourceType" : "POSTGRES",
+  "connections" : [
+    {
+      "id" : "e2b3cb2b-7f9a-41c3-a51a-08dcdb83d8f7",
+      "name" : "Postgres08April"
+    }
+  ]
+}

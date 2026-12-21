@@ -1,0 +1,67 @@
+{
+  "tables" : [
+    {
+      "id" : "products",
+      "cid" : "869b13a9-6ad9-4dc9-9e7e-d0d0118439cd",
+      "name" : "products",
+      "db_name" : "WMS"
+    }
+  ],
+  "basicInfo" : {
+    "entityName" : "BEpostgres09April",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "WMS",
+      "name" : "WMS"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "products",
+    "joins" : [ ],
+    "select" : [
+      "products.product_id",
+      "products.product_name",
+      "products.stock",
+      "products.price",
+      "products.created_at",
+      "products.updated_at"
+    ],
+    "columns" : [
+      {
+        "name" : "products.product_id",
+        "type" : "string"
+      },
+      {
+        "name" : "products.product_name",
+        "type" : "string"
+      },
+      {
+        "name" : "products.stock",
+        "type" : "integer"
+      },
+      {
+        "name" : "products.price",
+        "type" : "double"
+      },
+      {
+        "name" : "products.created_at",
+        "type" : "datetime"
+      },
+      {
+        "name" : "products.updated_at",
+        "type" : "datetime"
+      }
+    ],
+    "condition" : "",
+    "customQuery" : ""
+  },
+  "sourceType" : "POSTGRES",
+  "connections" : [
+    {
+      "id" : "869b13a9-6ad9-4dc9-9e7e-d0d0118439cd",
+      "name" : "Postgres09April"
+    }
+  ]
+}

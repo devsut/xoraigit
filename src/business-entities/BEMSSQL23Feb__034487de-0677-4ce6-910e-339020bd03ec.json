@@ -1,0 +1,174 @@
+{
+  "tables" : [
+    {
+      "id" : "customer_1000",
+      "cid" : "fe6e0fb4-fad7-4ad9-a601-be0293bcb1f3",
+      "name" : "customer_1000",
+      "db_name" : "etl_demo"
+    },
+    {
+      "id" : "New_customers_CSV",
+      "cid" : "fe6e0fb4-fad7-4ad9-a601-be0293bcb1f3",
+      "name" : "New_customers_CSV",
+      "db_name" : "etl_demo"
+    }
+  ],
+  "basicInfo" : {
+    "entityName" : "BEMSSQL23Feb",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "etl_demo",
+      "name" : "etl_demo"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "customer_1000",
+    "joins" : [
+      {
+        "on" : [
+          "customer_1000.CustomerId = New_customers_CSV.Id"
+        ],
+        "type" : "INNER",
+        "table" : "New_customers_CSV",
+        "visualJoin" : {
+          "table1" : "customer_1000",
+          "table2" : "New_customers_CSV",
+          "column1" : "CustomerId",
+          "column2" : "Id",
+          "joinType" : "INNER",
+          "operator" : "="
+        }
+      }
+    ],
+    "select" : [
+      "customer_1000.Index",
+      "customer_1000.CustomerId",
+      "customer_1000.FirstName",
+      "customer_1000.LastName",
+      "customer_1000.Company",
+      "customer_1000.City",
+      "customer_1000.Country",
+      "customer_1000.Phone1",
+      "customer_1000.Phone2",
+      "customer_1000.Email",
+      "customer_1000.SubscriptionDate",
+      "customer_1000.Website",
+      "New_customers_CSV.Id",
+      "New_customers_CSV.Cust_Name",
+      "New_customers_CSV.Cust_Number",
+      "New_customers_CSV.Cust_Address",
+      "New_customers_CSV.Cust_State",
+      "New_customers_CSV.Cust_DOB",
+      "New_customers_CSV.Cust_Email",
+      "New_customers_CSV.Cust_Created_By",
+      "New_customers_CSV.Cust_Created_Datetime",
+      "New_customers_CSV.Cust_Updated_By",
+      "New_customers_CSV.Cust_Updated_Datetime"
+    ],
+    "columns" : [
+      {
+        "name" : "customer_1000.Index",
+        "type" : "integer"
+      },
+      {
+        "name" : "customer_1000.CustomerId",
+        "type" : "string"
+      },
+      {
+        "name" : "customer_1000.FirstName",
+        "type" : "string"
+      },
+      {
+        "name" : "customer_1000.LastName",
+        "type" : "string"
+      },
+      {
+        "name" : "customer_1000.Company",
+        "type" : "string"
+      },
+      {
+        "name" : "customer_1000.City",
+        "type" : "string"
+      },
+      {
+        "name" : "customer_1000.Country",
+        "type" : "string"
+      },
+      {
+        "name" : "customer_1000.Phone1",
+        "type" : "string"
+      },
+      {
+        "name" : "customer_1000.Phone2",
+        "type" : "string"
+      },
+      {
+        "name" : "customer_1000.Email",
+        "type" : "string"
+      },
+      {
+        "name" : "customer_1000.SubscriptionDate",
+        "type" : "datetime"
+      },
+      {
+        "name" : "customer_1000.Website",
+        "type" : "string"
+      },
+      {
+        "name" : "New_customers_CSV.Id",
+        "type" : "string"
+      },
+      {
+        "name" : "New_customers_CSV.Cust_Name",
+        "type" : "string"
+      },
+      {
+        "name" : "New_customers_CSV.Cust_Number",
+        "type" : "string"
+      },
+      {
+        "name" : "New_customers_CSV.Cust_Address",
+        "type" : "string"
+      },
+      {
+        "name" : "New_customers_CSV.Cust_State",
+        "type" : "string"
+      },
+      {
+        "name" : "New_customers_CSV.Cust_DOB",
+        "type" : "string"
+      },
+      {
+        "name" : "New_customers_CSV.Cust_Email",
+        "type" : "string"
+      },
+      {
+        "name" : "New_customers_CSV.Cust_Created_By",
+        "type" : "string"
+      },
+      {
+        "name" : "New_customers_CSV.Cust_Created_Datetime",
+        "type" : "string"
+      },
+      {
+        "name" : "New_customers_CSV.Cust_Updated_By",
+        "type" : "string"
+      },
+      {
+        "name" : "New_customers_CSV.Cust_Updated_Datetime",
+        "type" : "string"
+      }
+    ],
+    "condition" : "",
+    "customQuery" : ""
+  },
+  "sourceType" : "MSSQL",
+  "connections" : [
+    {
+      "id" : "fe6e0fb4-fad7-4ad9-a601-be0293bcb1f3",
+      "name" : "MSSQL23Vault"
+    }
+  ]
+}

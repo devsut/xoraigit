@@ -1,0 +1,97 @@
+{
+  "tables" : [
+    {
+      "id" : "customers",
+      "cid" : "2d82acf9-4c3a-4097-b1f8-5bf5cd28588d",
+      "name" : "customers",
+      "db_name" : "etl_demo"
+    }
+  ],
+  "basicInfo" : {
+    "entityName" : "BEMSSQL10April",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "etl_demo",
+      "name" : "etl_demo"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "customers",
+    "joins" : [ ],
+    "select" : [
+      "customers.idx",
+      "customers.customer_id",
+      "customers.first_name",
+      "customers.last_name",
+      "customers.company",
+      "customers.city",
+      "customers.country",
+      "customers.phone_1",
+      "customers.phone_2",
+      "customers.email",
+      "customers.subscription_date",
+      "customers.website"
+    ],
+    "columns" : [
+      {
+        "name" : "customers.idx",
+        "type" : "integer"
+      },
+      {
+        "name" : "customers.customer_id",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.first_name",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.last_name",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.company",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.city",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.country",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.phone_1",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.phone_2",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.email",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.subscription_date",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.website",
+        "type" : "string"
+      }
+    ],
+    "condition" : "",
+    "customQuery" : ""
+  },
+  "sourceType" : "MSSQL",
+  "connections" : [
+    {
+      "id" : "2d82acf9-4c3a-4097-b1f8-5bf5cd28588d",
+      "name" : "MSSQL10April"
+    }
+  ]
+}
