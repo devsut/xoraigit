@@ -1,0 +1,14 @@
+{
+  "port" : 5432,
+  "uuid" : "4a0f8ce6-d8f6-45ce-bdc3-91951b838dce",
+  "label" : "Postgres28May",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "Postgres28May-PASSWORD-49ab26a8-f736-4bec-9c29-0886d060a206",
+  "username" : "Postgres28May-USERNAME-935e580d-b243-42a8-8cbc-6a3bdbf93d03",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : true,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "52.66.124.250"
+}

@@ -1,0 +1,14 @@
+{
+  "uuid" : "869b13a9-6ad9-4dc9-9e7e-d0d0118439cd",
+  "label" : "Postgres09April",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "env.QA_ENV_POSTGRES_USERNAME",
+  "password" : "env.QA_ENV_POSTGRES_PASSWORD",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false
+}

@@ -1,0 +1,15 @@
+{
+  "port" : 27017,
+  "label" : "PSTR_MONGODB",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "PSTR-MONGODB-PASSWORD-9349b37f-0f35-46d3-9c56-4e0edbb39411",
+  "username" : "PSTR-MONGODB-USERNAME-a1ca7260-61d8-4dc5-bd10-f8017ea0a6ba",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "MONGODB",
+  "description" : "",
+  "cloudInstance" : false,
+  "testConnection" : false,
+  "connectionEndpoint" : "3.109.211.22",
+  "connectionQueryParams" : ""
+}

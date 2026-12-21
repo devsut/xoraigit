@@ -1,0 +1,14 @@
+{
+  "uuid" : "623404ce-8bb1-4dda-8ddc-1b402ea78c75",
+  "label" : "Mysql28April",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "env.QA_MYSQL_URL",
+  "port" : 3306,
+  "username" : "env.QA_MYSQL_USERNAME",
+  "password" : "env.QA_MYSQL_PASSWORD",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "MYSQL",
+  "testConnection" : false
+}

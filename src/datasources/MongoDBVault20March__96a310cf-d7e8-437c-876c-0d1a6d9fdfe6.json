@@ -1,0 +1,16 @@
+{
+  "uuid" : "96a310cf-d7e8-437c-876c-0d1a6d9fdfe6",
+  "label" : "MongoDBVault20March",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "test.83whp.mongodb.net",
+  "port" : 10255,
+  "username" : "MongoDBVault20March-USERNAME-411b1a24-52c6-47ad-a484-d99ffd5f3cbc",
+  "password" : "MongoDBVault20March-PASSWORD-e48038a5-55ae-4cb0-b13d-db1c707c2638",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "MONGODB",
+  "testConnection" : false,
+  "connectionQueryParams" : "",
+  "cloudInstance" : true
+}

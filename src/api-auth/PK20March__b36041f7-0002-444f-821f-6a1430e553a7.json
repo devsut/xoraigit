@@ -1,0 +1,21 @@
+{
+  "label" : "PK20March",
+  "vaultId" : "1ee48b75-a1e6-4524-87a9-fa0f7c7838a2",
+  "authType" : "INBOUND",
+  "apiConfig" : null,
+  "vaultType" : "VAULT",
+  "authMethod" : "PUBLIC_KEY",
+  "isVaultKey" : false,
+  "credentials" : [
+    {
+      "key" : "content",
+      "value" : "a-string-secret-at-least-256-bits-long",
+      "storeInVault" : true
+    },
+    {
+      "key" : "issuers",
+      "value" : "Test",
+      "storeInVault" : false
+    }
+  ]
+}

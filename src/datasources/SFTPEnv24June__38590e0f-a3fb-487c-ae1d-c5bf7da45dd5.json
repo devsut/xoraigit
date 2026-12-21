@@ -1,0 +1,15 @@
+{
+  "port" : 2222,
+  "uuid" : "38590e0f-a3fb-487c-ae1d-c5bf7da45dd5",
+  "label" : "SFTPEnv24June",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "env.QA_SFTP_PASSWORD",
+  "username" : "env.QA_SFTP_USERNAME",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : true,
+  "privateKey" : false,
+  "sourceType" : "SFTP",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "env.QA_SFTP_URL"
+}

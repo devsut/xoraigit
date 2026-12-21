@@ -1,0 +1,29 @@
+{
+  "uuid" : "4d1c4372-9c35-49a3-af8c-c959a8414576",
+  "label" : "AWSEnv24June",
+  "region" : {
+    "key" : "region",
+    "value" : "env.QA_AWS_REGION",
+    "storeInVault" : true
+  },
+  "secretId" : {
+    "key" : "secretId",
+    "value" : "env.QA_AWS_SECURITYKEY",
+    "storeInVault" : true
+  },
+  "accessKey" : {
+    "key" : "accessKey",
+    "value" : "env.QA_AWS_ACCESSKEY",
+    "storeInVault" : true
+  },
+  "vaultType" : "GLOBALVAULT",
+  "bucketName" : {
+    "key" : "bucketName",
+    "value" : "env.QA_AWS_BUCKETNAME",
+    "storeInVault" : true
+  },
+  "isVaultKey" : true,
+  "sourceType" : "AWS_S3",
+  "description" : "",
+  "testConnection" : false
+}

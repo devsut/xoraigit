@@ -1,0 +1,29 @@
+{
+  "label" : "AWSCustom24June",
+  "region" : {
+    "key" : "AWSCustom24June-REGION",
+    "value" : "AWSCustom24June-REGION-d7aea76b-15a6-48c3-b2d8-da84ae72cfc8",
+    "storeInVault" : true
+  },
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "secretId" : {
+    "key" : "AWSCustom24June-SECRETID",
+    "value" : "AWSCustom24June-SECRETID-d9b26b37-bc9e-4ecb-8f69-d90a6702b328",
+    "storeInVault" : true
+  },
+  "accessKey" : {
+    "key" : "AWSCustom24June-ACCESSKEY",
+    "value" : "AWSCustom24June-ACCESSKEY-5d303646-e8e7-4e4a-aa72-5cfb4c3bb76e",
+    "storeInVault" : true
+  },
+  "vaultType" : "GLOBALVAULT",
+  "bucketName" : {
+    "key" : "AWSCustom24June-BUCKETNAME",
+    "value" : "AWSCustom24June-BUCKETNAME-7a4ffe62-988d-45db-a784-07b0d450eba8",
+    "storeInVault" : true
+  },
+  "isVaultKey" : false,
+  "sourceType" : "AWS_S3",
+  "description" : "",
+  "testConnection" : false
+}

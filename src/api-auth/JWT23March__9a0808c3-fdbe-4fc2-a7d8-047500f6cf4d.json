@@ -1,0 +1,26 @@
+{
+  "label" : "JWT23March",
+  "vaultId" : "fbd53420-a249-476b-9fa8-f1c335aec2b5",
+  "authType" : "INBOUND",
+  "apiConfig" : null,
+  "vaultType" : "VAULT",
+  "authMethod" : "JWT",
+  "isVaultKey" : false,
+  "credentials" : [
+    {
+      "key" : "content",
+      "value" : "a-string-secret-at-least-256-bits-long",
+      "storeInVault" : true
+    },
+    {
+      "key" : "issuers",
+      "value" : "Test",
+      "storeInVault" : false
+    },
+    {
+      "key" : "audience",
+      "value" : "Test",
+      "storeInVault" : false
+    }
+  ]
+}

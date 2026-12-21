@@ -1,0 +1,15 @@
+{
+  "port" : 10255,
+  "label" : "MongoDbCustom24June",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "MongoDbCustom24June-PASSWORD-c624794d-9e92-4d26-a277-a9f0698105c0",
+  "username" : "MongoDbCustom24June-USERNAME-1ad2dc21-a460-4553-8576-1c3f634d163e",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "MONGODB",
+  "description" : "",
+  "cloudInstance" : true,
+  "testConnection" : false,
+  "connectionEndpoint" : "test.83whp.mongodb.net",
+  "connectionQueryParams" : ""
+}
