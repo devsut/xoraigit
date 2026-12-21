@@ -1,0 +1,14 @@
+{
+  "label" : "testmssqlforselected",
+  "description" : "",
+  "isVaultKey" : false,
+  "connectionEndpoint" : "mssql-rds-t3-micro.c4nluiwotxne.us-east-2.rds.amazonaws.com",
+  "port" : 1433,
+  "username" : "testmssqlforselected-USERNAME-6ac25796-7ca3-44de-8592-6d46b398ecf4",
+  "password" : "testmssqlforselected-PASSWORD-d0741c3e-433d-4721-91c4-eda8812a0ac8",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "MSSQL",
+  "testConnection" : false,
+  "connectionQueryParams" : "connectionQueryParam:encrypt=true;trustServerCertificate=true;"
+}

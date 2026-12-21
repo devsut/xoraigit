@@ -1,0 +1,13 @@
+{
+  "label" : "MssqlDS",
+  "description" : "",
+  "isVaultKey" : false,
+  "connectionEndpoint" : "mssql-rds-t3-micro.c4nluiwotxne.us-east-2.rds.amazonaws.com",
+  "port" : 1433,
+  "username" : "MssqlDS-USERNAME-8eee0873-ef65-4b68-8e71-d103c656e26b",
+  "password" : "MssqlDS-PASSWORD-8181470e-5a48-4048-8faa-cdcf5a182802",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "MSSQL",
+  "connectionQueryParams" : "connectionQueryParam:encrypt=true;trustServerCertificate=true;"
+}

@@ -1,0 +1,16 @@
+{
+  "uuid" : "81395407-6644-4b7a-85b2-7f0ca7187eea",
+  "label" : "MongoDB12Jan",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "test.83whp.mongodb.net",
+  "port" : 10255,
+  "username" : "MongoDB12Jan-USERNAME-45c8d207-f14c-42b2-a2b1-a4dd79071f10",
+  "password" : "MongoDB12Jan-PASSWORD-7f464a77-23a8-4178-b4c3-c60f368bcc90",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "MONGODB",
+  "testConnection" : false,
+  "connectionQueryParams" : "",
+  "cloudInstance" : true
+}

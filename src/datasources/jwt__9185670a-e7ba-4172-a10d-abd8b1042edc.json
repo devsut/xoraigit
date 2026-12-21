@@ -1,0 +1,22 @@
+{
+  "label" : "jwt",
+  "isVaultKey" : true,
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "API",
+  "testConnection" : false,
+  "authenticationMethod" : "JWT",
+  "url" : "http://antonyrin.com",
+  "method" : "GET",
+  "headers" : [ ],
+  "authHeader" : [ ],
+  "globalHeaders" : [ ],
+  "rejectUnauthorized" : false,
+  "extendedApiProperties" : {
+    "queryParams" : [ ],
+    "payload" : [ ],
+    "responseKeys" : [ ]
+  },
+  "xAuthHeader" : [ ],
+  "isMtlsEnabled" : false
+}

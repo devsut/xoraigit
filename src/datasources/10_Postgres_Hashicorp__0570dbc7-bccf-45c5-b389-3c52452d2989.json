@@ -1,0 +1,14 @@
+{
+  "uuid" : "0570dbc7-bccf-45c5-b389-3c52452d2989",
+  "label" : "10_Postgres_Hashicorp",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "10-Postgres-Hashicorp-USERNAME-982f298b-7e4a-486f-b52b-3efbd0b187a6",
+  "password" : "10-Postgres-Hashicorp-PASSWORD-a38e2e74-d76c-4f82-b8eb-d592a578a7eb",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false
+}

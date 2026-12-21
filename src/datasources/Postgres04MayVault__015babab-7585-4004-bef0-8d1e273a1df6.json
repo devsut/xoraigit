@@ -1,0 +1,13 @@
+{
+  "label" : "Postgres04MayVault",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "postgres_username",
+  "password" : "postgres_password",
+  "vaultId" : "66d4e7a8-9341-49fa-bf7f-300ccd0540bb",
+  "vaultType" : "VAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false
+}

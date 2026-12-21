@@ -1,0 +1,29 @@
+{
+  "uuid" : "aee78e98-2a4d-4851-88f5-905bf39a2c2b",
+  "label" : "AwsJune12",
+  "region" : {
+    "key" : "region",
+    "value" : "AwsJune12-REGION-1465acc2-2f6d-41fe-b5da-e29a2724d241",
+    "storeInVault" : true
+  },
+  "secretId" : {
+    "key" : "secretId",
+    "value" : "env.AWS_SECRETKEY",
+    "storeInVault" : true
+  },
+  "accessKey" : {
+    "key" : "accessKey",
+    "value" : "env.AWS_ACCESSKEY",
+    "storeInVault" : true
+  },
+  "vaultType" : "GLOBALVAULT",
+  "bucketName" : {
+    "key" : "bucketName",
+    "value" : "env.AWS_BUCKETNAME",
+    "storeInVault" : true
+  },
+  "isVaultKey" : true,
+  "sourceType" : "AWS_S3",
+  "description" : "ups",
+  "testConnection" : false
+}

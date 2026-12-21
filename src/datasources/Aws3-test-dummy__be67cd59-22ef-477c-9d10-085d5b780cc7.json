@@ -1,0 +1,29 @@
+{
+  "label" : "Aws3-test-dummy",
+  "description" : "",
+  "isVaultKey" : false,
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "AWS_S3",
+  "testConnection" : false,
+  "bucketName" : {
+    "key" : "Aws3-test-dummy-BUCKETNAME",
+    "value" : "Aws3-test-dummy-BUCKETNAME-1737b789-50ee-4193-aef5-e66adfdbbb89",
+    "storeInVault" : true
+  },
+  "region" : {
+    "key" : "Aws3-test-dummy-REGION",
+    "value" : "Aws3-test-dummy-REGION-40e7a0ae-595c-4efb-b641-7b3a3c112a24",
+    "storeInVault" : true
+  },
+  "accessKey" : {
+    "key" : "Aws3-test-dummy-ACCESSKEY",
+    "value" : "Aws3-test-dummy-ACCESSKEY-065ddc6b-4e5e-4f06-95a6-b5212204415f",
+    "storeInVault" : true
+  },
+  "secretId" : {
+    "key" : "Aws3-test-dummy-SECRETID",
+    "value" : "Aws3-test-dummy-SECRETID-a7312187-afbb-4890-933c-f1579fabbd5e",
+    "storeInVault" : true
+  }
+}

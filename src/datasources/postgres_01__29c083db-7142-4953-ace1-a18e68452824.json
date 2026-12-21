@@ -1,0 +1,13 @@
+{
+  "label" : "postgres_01",
+  "description" : "",
+  "isVaultKey" : false,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "postgres-01-USERNAME-b46e21a6-6f1f-4357-b1e6-b64bdcdffcde",
+  "password" : "postgres-01-PASSWORD-a5e51bc3-e19f-4055-ae48-531c9efda624",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false
+}

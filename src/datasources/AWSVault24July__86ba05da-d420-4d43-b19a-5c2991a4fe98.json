@@ -1,0 +1,30 @@
+{
+  "uuid" : "86ba05da-d420-4d43-b19a-5c2991a4fe98",
+  "label" : "AWSVault24July",
+  "region" : {
+    "key" : "region",
+    "value" : "Region",
+    "storeInVault" : true
+  },
+  "vaultId" : "4082eba1-45ce-4cf4-9a81-938a8320fc96",
+  "secretId" : {
+    "key" : "secretId",
+    "value" : "securityKey",
+    "storeInVault" : true
+  },
+  "accessKey" : {
+    "key" : "accessKey",
+    "value" : "accessKey",
+    "storeInVault" : true
+  },
+  "vaultType" : "VAULT",
+  "bucketName" : {
+    "key" : "bucketName",
+    "value" : "bucketName",
+    "storeInVault" : true
+  },
+  "isVaultKey" : true,
+  "sourceType" : "AWS_S3",
+  "description" : "",
+  "testConnection" : false
+}

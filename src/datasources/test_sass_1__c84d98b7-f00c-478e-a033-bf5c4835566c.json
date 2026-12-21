@@ -1,0 +1,53 @@
+{
+  "label" : "test_sass_1",
+  "isVaultKey" : true,
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "API",
+  "authenticationMethod" : "SASS",
+  "url" : "http://test.com",
+  "method" : "POST",
+  "headers" : [
+    {
+      "key" : "test",
+      "value" : "test",
+      "storeInVault" : false
+    }
+  ],
+  "authHeader" : [ ],
+  "globalHeaders" : [
+    {
+      "key" : "test",
+      "value" : "test",
+      "storeInVault" : false
+    }
+  ],
+  "modeSelection" : "PEM",
+  "clientCertificate" : "test-sass-1-ClientCertificate-50d7f1c4-30a9-4b26-8fec-a426307824e8",
+  "mtlsPrivateKey" : "test-sass-1-MtlsPrivateKey-8e87bd55-ad62-488c-9500-13e71b59450d",
+  "caCertificate" : "test",
+  "rejectUnauthorized" : false,
+  "extendedApiProperties" : {
+    "queryParams" : [
+      {
+        "key" : "test",
+        "value" : "test",
+        "storeInVault" : false
+      }
+    ],
+    "payload" : [
+      {
+        "key" : "test",
+        "value" : "test",
+        "storeInVault" : false
+      }
+    ],
+    "accessTokenJQuery" : {
+      "key" : "accessTokenJQuery",
+      "value" : "test",
+      "storeInVault" : false
+    }
+  },
+  "xAuthHeader" : [ ],
+  "isMtlsEnabled" : true
+}

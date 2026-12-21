@@ -1,0 +1,14 @@
+{
+  "port" : 3306,
+  "uuid" : "ea48076b-d307-40fd-8cfc-3825ecb20fae",
+  "label" : "MysqlCustom24June",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "MysqlCustom24June-PASSWORD-64bdce90-e2a1-4e61-a792-077d1311ec70",
+  "username" : "MysqlCustom24June-USERNAME-77c2572a-d763-497b-a5b9-85e0cf5a5b26",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : true,
+  "sourceType" : "MYSQL",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "mysql-agentic.xorai.com"
+}
