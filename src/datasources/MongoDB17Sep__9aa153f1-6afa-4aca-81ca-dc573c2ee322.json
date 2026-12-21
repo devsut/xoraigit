@@ -1,0 +1,15 @@
+{
+  "port" : 10255,
+  "label" : "MongoDB17Sep",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "MongoDB17Sep-PASSWORD-583c864d-26a9-4783-8b4d-249a85857dd0",
+  "username" : "MongoDB17Sep-USERNAME-ed5539a2-d12c-455a-aff1-bc580760d1eb",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "MONGODB",
+  "description" : "",
+  "cloudInstance" : true,
+  "testConnection" : false,
+  "connectionEndpoint" : "test.83whp.mongodb.net",
+  "connectionQueryParams" : ""
+}

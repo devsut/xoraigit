@@ -1,0 +1,23 @@
+{
+  "label" : "new_api_auth_2",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "OUTBOUND",
+  "apiConfig" : {
+    "extendedProperties" : {
+      "password" : {
+        "key" : "password",
+        "value" : "password-aef4ca50-104e-4978-815f-6eaf6d58dd3a",
+        "storeInVault" : true
+      },
+      "username" : {
+        "key" : "username",
+        "value" : "username-6a5d2845-2fe9-4aa9-a396-27319ad9a7b6",
+        "storeInVault" : true
+      }
+    }
+  },
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "BASIC",
+  "isVaultKey" : false,
+  "credentials" : null
+}

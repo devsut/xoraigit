@@ -1,0 +1,16 @@
+{
+  "label" : "Pk28MayVault",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "INBOUND",
+  "apiConfig" : null,
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "PUBLIC_KEY",
+  "isVaultKey" : false,
+  "credentials" : [
+    {
+      "key" : "content",
+      "value" : "Pk28MayVault-content-d3f3398e-b2ca-4ec5-9587-7e78f16de695",
+      "storeInVault" : true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "label" : "PK12Vault",
+  "vaultId" : "d5427c69-dca1-4a6d-be49-e75bd101e077",
+  "authType" : "INBOUND",
+  "apiConfig" : null,
+  "vaultType" : "VAULT",
+  "authMethod" : "PUBLIC_KEY",
+  "isVaultKey" : false,
+  "credentials" : [
+    {
+      "key" : "content",
+      "value" : "Inbound_PK",
+      "storeInVault" : true
+    }
+  ]
+}

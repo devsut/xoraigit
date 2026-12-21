@@ -1,0 +1,62 @@
+{
+  "label" : "auth-outbound-governed",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "OUTBOUND",
+  "apiConfig" : {
+    "url" : "https://agentic.xorai.com/workflow?pipelineId=3359f664-7e0a-4892-8c41-04f0fa1fbf6d&version=8",
+    "method" : "GET",
+    "extendedProperties" : {
+      "scope" : {
+        "key" : "scope",
+        "value" : "scope-a7fe9c17-2a14-4447-ab2b-2668b39dc4fa",
+        "storeInVault" : true
+      },
+      "payload" : [
+        {
+          "key" : "username",
+          "value" : "username-2579e593-1b39-4d42-95c5-ad84bd911929",
+          "storeInVault" : true
+        },
+        {
+          "key" : "password",
+          "value" : "password-70c4b97b-bca2-4aa0-8d70-12a0f1b2449b",
+          "storeInVault" : true
+        }
+      ],
+      "clientId" : {
+        "key" : "clientId",
+        "value" : "clientId-69b9a106-ca16-4a59-8efb-f95a3780c7c5",
+        "storeInVault" : true
+      },
+      "grandType" : {
+        "key" : "grandType",
+        "value" : "Client_credentials",
+        "storeInVault" : false
+      },
+      "clientSecret" : {
+        "key" : "clientSecret",
+        "value" : "clientSecret-8f94a10a-e237-4c79-9f1f-797a8f65b14d",
+        "storeInVault" : true
+      },
+      "tokenTTLinSec" : {
+        "key" : "tokenTTLinSec",
+        "value" : "3600",
+        "storeInVault" : false
+      },
+      "authenticationType" : {
+        "key" : "authenticationType",
+        "value" : "Client_secret",
+        "storeInVault" : false
+      },
+      "clientAssertionType" : {
+        "key" : "clientAssertionType",
+        "value" : "urn:ietf:params:oauth:client-assertion-type:jwt-bearer",
+        "storeInVault" : false
+      }
+    }
+  },
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "OAUTH",
+  "isVaultKey" : true,
+  "credentials" : null
+}

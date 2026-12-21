@@ -1,0 +1,29 @@
+{
+  "label" : "p-s3",
+  "region" : {
+    "key" : "p-s3-REGION",
+    "value" : "p-s3-REGION-04c2a90e-618c-4282-9bfe-bde66277d8fb",
+    "storeInVault" : true
+  },
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "secretId" : {
+    "key" : "p-s3-SECRETID",
+    "value" : "env.AWS_SECRETKEY",
+    "storeInVault" : false
+  },
+  "accessKey" : {
+    "key" : "p-s3-ACCESSKEY",
+    "value" : "env.AWS_ACCESSKEY",
+    "storeInVault" : false
+  },
+  "vaultType" : "GLOBALVAULT",
+  "bucketName" : {
+    "key" : "p-s3-BUCKETNAME",
+    "value" : "p-s3-BUCKETNAME-740b8cdc-a603-453d-bd0c-a8b63d3a5389",
+    "storeInVault" : true
+  },
+  "isVaultKey" : false,
+  "sourceType" : "AWS_S3",
+  "description" : "",
+  "testConnection" : false
+}

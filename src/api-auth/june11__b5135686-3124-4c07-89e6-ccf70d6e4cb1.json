@@ -1,0 +1,16 @@
+{
+  "label" : "june11",
+  "vaultId" : "ff624b2d-faa1-427f-922d-07fb65292626",
+  "authType" : "INBOUND",
+  "apiConfig" : null,
+  "vaultType" : "VAULT",
+  "authMethod" : "PUBLIC_KEY",
+  "isVaultKey" : false,
+  "credentials" : [
+    {
+      "key" : "content",
+      "value" : "Inbound_PublicKey",
+      "storeInVault" : true
+    }
+  ]
+}

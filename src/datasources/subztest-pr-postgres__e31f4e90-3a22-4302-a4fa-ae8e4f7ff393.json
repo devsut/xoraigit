@@ -1,0 +1,14 @@
+{
+  "port" : 5432,
+  "uuid" : "ec4e3ee5-6c9f-4bd9-94b4-26c23bce3eaf",
+  "label" : "subztest-pr-postgres",
+  "vaultId" : "d54502b0-7ac8-4b96-b617-29bed7041075",
+  "password" : "env.SUBZTEST_PR_PASSWORD",
+  "username" : "env.SUBZTEST_PR_USERNAME",
+  "vaultType" : "VAULT",
+  "isVaultKey" : true,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "env.XORAI_POSTGRES_HOST"
+}
