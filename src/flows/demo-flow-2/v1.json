@@ -1,0 +1,1780 @@
+{
+  "edges" : [
+    {
+      "id" : "XnZAKFTY8LnioIw5_rU7U",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "FlpJH3x_zMXJ5K2AOkFKt",
+      "target" : "csQR5Td-nFB8BfqmJ2_oL",
+      "animated" : true,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "FzyzJnI-LSPiiJbOfMDV0",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "csQR5Td-nFB8BfqmJ2_oL",
+      "target" : "w2_hmvQrKogkz808o1AX4",
+      "animated" : true,
+      "sourceHandle" : "success",
+      "targetHandle" : "success-input"
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "FlpJH3x_zMXJ5K2AOkFKt",
+      "data" : {
+        "name" : "Trigger",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "trigger_1",
+        "nodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+        "createdAt" : "2026-06-23T05:21:15.513Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : { },
+          "apiInfo" : {
+            "url" : "demo/pr/2",
+            "method" : "GET",
+            "headers" : [ ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "demo/pr/2",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "JPmRU9-ipEgfvEz4OC9ts"
+                }
+              ],
+              "fieldId" : "XlDtUEd-FU7Ho8qpdDc_i"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [ ],
+            "triggerMode" : "rest",
+            "originMethod" : "GET",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : { },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "schedulerConfig" : {
+              "enabled" : true,
+              "timezone" : "UTC",
+              "scheduleType" : "cron",
+              "schedulerName" : "scheduler_9Kh0FruU",
+              "cronExpression" : "0 0 9 * * 1-5"
+            },
+            "authenticationId" : "",
+            "isPathValidating" : false,
+            "originQueryParams" : [ ],
+            "authenticationName" : ""
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_headers",
+            "category" : "headers",
+            "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_method",
+            "category" : "method",
+            "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "demo/pr/2",
+            "schema" : { },
+            "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_url",
+            "category" : "url",
+            "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_payload",
+            "category" : "payload",
+            "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+            "sourceNodeName" : "trigger_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 66
+      },
+      "position" : {
+        "x" : 607.6923076923076,
+        "y" : 437.7136719532502
+      },
+      "selected" : false
+    },
+    {
+      "id" : "csQR5Td-nFB8BfqmJ2_oL",
+      "data" : {
+        "name" : "Database Query",
+        "note" : "",
+        "type" : "DatabaseQueryNode",
+        "error" : false,
+        "label" : "database_query_1",
+        "nodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+        "createdAt" : "2026-06-23T05:21:34.191Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_headers",
+                "category" : "headers",
+                "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_method",
+                "category" : "method",
+                "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "demo/pr/2",
+                "schema" : { },
+                "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_url",
+                "category" : "url",
+                "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_payload",
+                "category" : "payload",
+                "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+                "sourceNodeName" : "trigger_1"
+              }
+            ],
+            "source" : {
+              "id" : "FlpJH3x_zMXJ5K2AOkFKt",
+              "name" : "trigger_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "schema" : "public",
+          "columns" : [
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "integer",
+              "nullable" : false,
+              "columnName" : "id",
+              "valueFormat" : "fixed",
+              "columnDataType" : "int4",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "first_name",
+              "valueFormat" : "fixed",
+              "columnDataType" : "text",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "last_name",
+              "valueFormat" : "fixed",
+              "columnDataType" : "text",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "maiden_name",
+              "valueFormat" : "fixed",
+              "columnDataType" : "text",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "integer",
+              "nullable" : true,
+              "columnName" : "age",
+              "valueFormat" : "fixed",
+              "columnDataType" : "int4",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "gender",
+              "valueFormat" : "fixed",
+              "columnDataType" : "text",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "email",
+              "valueFormat" : "fixed",
+              "columnDataType" : "text",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "phone",
+              "valueFormat" : "fixed",
+              "columnDataType" : "text",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "username",
+              "valueFormat" : "fixed",
+              "columnDataType" : "text",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "password",
+              "valueFormat" : "fixed",
+              "columnDataType" : "text",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "birth_date",
+              "valueFormat" : "fixed",
+              "columnDataType" : "text",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "image",
+              "valueFormat" : "fixed",
+              "columnDataType" : "text",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "blood_group",
+              "valueFormat" : "fixed",
+              "columnDataType" : "text",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "integer",
+              "nullable" : true,
+              "columnName" : "height",
+              "valueFormat" : "fixed",
+              "columnDataType" : "numeric",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "integer",
+              "nullable" : true,
+              "columnName" : "weight",
+              "valueFormat" : "fixed",
+              "columnDataType" : "numeric",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "eye_color",
+              "valueFormat" : "fixed",
+              "columnDataType" : "text",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "json",
+              "nullable" : true,
+              "columnName" : "hair",
+              "valueFormat" : "fixed",
+              "columnDataType" : "jsonb",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "ip",
+              "valueFormat" : "fixed",
+              "columnDataType" : "text",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "json",
+              "nullable" : true,
+              "columnName" : "address",
+              "valueFormat" : "fixed",
+              "columnDataType" : "jsonb",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "mac_address",
+              "valueFormat" : "fixed",
+              "columnDataType" : "text",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "university",
+              "valueFormat" : "fixed",
+              "columnDataType" : "text",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "json",
+              "nullable" : true,
+              "columnName" : "bank",
+              "valueFormat" : "fixed",
+              "columnDataType" : "jsonb",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "json",
+              "nullable" : true,
+              "columnName" : "company",
+              "valueFormat" : "fixed",
+              "columnDataType" : "jsonb",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "ein",
+              "valueFormat" : "fixed",
+              "columnDataType" : "text",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "ssn",
+              "valueFormat" : "fixed",
+              "columnDataType" : "text",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "user_agent",
+              "valueFormat" : "fixed",
+              "columnDataType" : "text",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "json",
+              "nullable" : true,
+              "columnName" : "crypto",
+              "valueFormat" : "fixed",
+              "columnDataType" : "jsonb",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "role",
+              "valueFormat" : "fixed",
+              "columnDataType" : "text",
+              "autoIncremented" : false
+            }
+          ],
+          "timeout" : "10000",
+          "tableName" : "dummyusers",
+          "sourceType" : "POSTGRES",
+          "tableSchema" : [
+            {
+              "dataType" : "integer",
+              "nullable" : false,
+              "columnName" : "id",
+              "primaryKey" : true,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "int4",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "first_name",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "last_name",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "maiden_name",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "integer",
+              "nullable" : true,
+              "columnName" : "age",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "int4",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "gender",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "email",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "phone",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "username",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "password",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "birth_date",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "image",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "blood_group",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "integer",
+              "nullable" : true,
+              "columnName" : "height",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "numeric",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "integer",
+              "nullable" : true,
+              "columnName" : "weight",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "numeric",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "eye_color",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "json",
+              "nullable" : true,
+              "columnName" : "hair",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "jsonb",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "ip",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "json",
+              "nullable" : true,
+              "columnName" : "address",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "jsonb",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "mac_address",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "university",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "json",
+              "nullable" : true,
+              "columnName" : "bank",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "jsonb",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "json",
+              "nullable" : true,
+              "columnName" : "company",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "jsonb",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "ein",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "ssn",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "user_agent",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "json",
+              "nullable" : true,
+              "columnName" : "crypto",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "jsonb",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : true,
+              "columnName" : "role",
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "text",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            }
+          ],
+          "useSqlQuery" : false,
+          "connectionId" : "c4d52f88-0836-4a73-8395-47f95b39971a",
+          "databaseName" : "postgres",
+          "connectionLabel" : "PostgresVaultEnv19June",
+          "whereConditions" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "integer",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_id",
+            "category" : "id",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "first_name",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_first_name",
+            "category" : "first_name",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "last_name",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_last_name",
+            "category" : "last_name",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "maiden_name",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_maiden_name",
+            "category" : "maiden_name",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "age",
+            "type" : "integer",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_age",
+            "category" : "age",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "gender",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_gender",
+            "category" : "gender",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "email",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_email",
+            "category" : "email",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "phone",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_phone",
+            "category" : "phone",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "username",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_username",
+            "category" : "username",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "password",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_password",
+            "category" : "password",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "birth_date",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_birth_date",
+            "category" : "birth_date",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "image",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_image",
+            "category" : "image",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "blood_group",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_blood_group",
+            "category" : "blood_group",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "height",
+            "type" : "integer",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_height",
+            "category" : "height",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "weight",
+            "type" : "integer",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_weight",
+            "category" : "weight",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "eye_color",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_eye_color",
+            "category" : "eye_color",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "hair",
+            "type" : "json",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_hair",
+            "category" : "hair",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "ip",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_ip",
+            "category" : "ip",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "address",
+            "type" : "json",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_address",
+            "category" : "address",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "mac_address",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_mac_address",
+            "category" : "mac_address",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "university",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_university",
+            "category" : "university",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "bank",
+            "type" : "json",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_bank",
+            "category" : "bank",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "company",
+            "type" : "json",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_company",
+            "category" : "company",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "ein",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_ein",
+            "category" : "ein",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "ssn",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_ssn",
+            "category" : "ssn",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "user_agent",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_user_agent",
+            "category" : "user_agent",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "crypto",
+            "type" : "json",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_crypto",
+            "category" : "crypto",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "role",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_role",
+            "category" : "role",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_headers",
+            "category" : "headers",
+            "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_method",
+            "category" : "method",
+            "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "demo/pr/2",
+            "schema" : { },
+            "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_url",
+            "category" : "url",
+            "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_payload",
+            "category" : "payload",
+            "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+            "sourceNodeName" : "trigger_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "DatabaseQueryNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 224,
+        "height" : 66
+      },
+      "position" : {
+        "x" : 923.0769230769229,
+        "y" : 444.12392836350665
+      },
+      "selected" : false
+    },
+    {
+      "id" : "w2_hmvQrKogkz808o1AX4",
+      "data" : {
+        "name" : "Success",
+        "note" : "",
+        "type" : "SuccessNode",
+        "error" : false,
+        "label" : "success_1",
+        "nodeId" : "w2_hmvQrKogkz808o1AX4",
+        "createdAt" : "2026-06-23T05:24:18.973Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "id",
+                "type" : "integer",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_id",
+                "category" : "id",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "first_name",
+                "type" : "string",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_first_name",
+                "category" : "first_name",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "last_name",
+                "type" : "string",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_last_name",
+                "category" : "last_name",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "maiden_name",
+                "type" : "string",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_maiden_name",
+                "category" : "maiden_name",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "age",
+                "type" : "integer",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_age",
+                "category" : "age",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "gender",
+                "type" : "string",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_gender",
+                "category" : "gender",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "email",
+                "type" : "string",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_email",
+                "category" : "email",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "phone",
+                "type" : "string",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_phone",
+                "category" : "phone",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "username",
+                "type" : "string",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_username",
+                "category" : "username",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "password",
+                "type" : "string",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_password",
+                "category" : "password",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "birth_date",
+                "type" : "string",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_birth_date",
+                "category" : "birth_date",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "image",
+                "type" : "string",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_image",
+                "category" : "image",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "blood_group",
+                "type" : "string",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_blood_group",
+                "category" : "blood_group",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "height",
+                "type" : "integer",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_height",
+                "category" : "height",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "weight",
+                "type" : "integer",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_weight",
+                "category" : "weight",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "eye_color",
+                "type" : "string",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_eye_color",
+                "category" : "eye_color",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "hair",
+                "type" : "json",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_hair",
+                "category" : "hair",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "ip",
+                "type" : "string",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_ip",
+                "category" : "ip",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "address",
+                "type" : "json",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_address",
+                "category" : "address",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "mac_address",
+                "type" : "string",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_mac_address",
+                "category" : "mac_address",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "university",
+                "type" : "string",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_university",
+                "category" : "university",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "bank",
+                "type" : "json",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_bank",
+                "category" : "bank",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "company",
+                "type" : "json",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_company",
+                "category" : "company",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "ein",
+                "type" : "string",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_ein",
+                "category" : "ein",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "ssn",
+                "type" : "string",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_ssn",
+                "category" : "ssn",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "user_agent",
+                "type" : "string",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_user_agent",
+                "category" : "user_agent",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "crypto",
+                "type" : "json",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_crypto",
+                "category" : "crypto",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "role",
+                "type" : "string",
+                "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_role",
+                "category" : "role",
+                "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_headers",
+                "category" : "headers",
+                "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_method",
+                "category" : "method",
+                "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "demo/pr/2",
+                "schema" : { },
+                "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_url",
+                "category" : "url",
+                "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_payload",
+                "category" : "payload",
+                "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+                "sourceNodeName" : "trigger_1"
+              }
+            ],
+            "source" : {
+              "id" : "csQR5Td-nFB8BfqmJ2_oL",
+              "name" : "database_query_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "contentType" : "application/json",
+          "responseMode" : "columns",
+          "httpStatusCode" : "200",
+          "responseBodyMode" : "keyvalue",
+          "sendAllRowsAsArray" : false,
+          "responseBodyColumns" : [
+            {
+              "name" : "id",
+              "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_id"
+            },
+            {
+              "name" : "first_name",
+              "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_first_name"
+            },
+            {
+              "name" : "last_name",
+              "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_last_name"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "id",
+            "type" : "integer",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_id",
+            "category" : "id",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "first_name",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_first_name",
+            "category" : "first_name",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "last_name",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_last_name",
+            "category" : "last_name",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "maiden_name",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_maiden_name",
+            "category" : "maiden_name",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "age",
+            "type" : "integer",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_age",
+            "category" : "age",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "gender",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_gender",
+            "category" : "gender",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "email",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_email",
+            "category" : "email",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "phone",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_phone",
+            "category" : "phone",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "username",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_username",
+            "category" : "username",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "password",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_password",
+            "category" : "password",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "birth_date",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_birth_date",
+            "category" : "birth_date",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "image",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_image",
+            "category" : "image",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "blood_group",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_blood_group",
+            "category" : "blood_group",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "height",
+            "type" : "integer",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_height",
+            "category" : "height",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "weight",
+            "type" : "integer",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_weight",
+            "category" : "weight",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "eye_color",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_eye_color",
+            "category" : "eye_color",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "hair",
+            "type" : "json",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_hair",
+            "category" : "hair",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "ip",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_ip",
+            "category" : "ip",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "address",
+            "type" : "json",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_address",
+            "category" : "address",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "mac_address",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_mac_address",
+            "category" : "mac_address",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "university",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_university",
+            "category" : "university",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "bank",
+            "type" : "json",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_bank",
+            "category" : "bank",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "company",
+            "type" : "json",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_company",
+            "category" : "company",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "ein",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_ein",
+            "category" : "ein",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "ssn",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_ssn",
+            "category" : "ssn",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "user_agent",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_user_agent",
+            "category" : "user_agent",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "crypto",
+            "type" : "json",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_crypto",
+            "category" : "crypto",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "role",
+            "type" : "string",
+            "fieldId" : "csQR5Td-nFB8BfqmJ2_oL_role",
+            "category" : "role",
+            "sourceNodeId" : "csQR5Td-nFB8BfqmJ2_oL",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_headers",
+            "category" : "headers",
+            "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_method",
+            "category" : "method",
+            "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "demo/pr/2",
+            "schema" : { },
+            "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_url",
+            "category" : "url",
+            "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "FlpJH3x_zMXJ5K2AOkFKt_payload",
+            "category" : "payload",
+            "sourceNodeId" : "FlpJH3x_zMXJ5K2AOkFKt",
+            "sourceNodeName" : "trigger_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "SuccessNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 168,
+        "height" : 68
+      },
+      "position" : {
+        "x" : 1256.4102564102564,
+        "y" : 436.43162067119886
+      },
+      "selected" : true
+    }
+  ]
+}

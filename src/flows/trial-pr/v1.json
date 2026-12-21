@@ -1,0 +1,1944 @@
+{
+  "edges" : [
+    {
+      "id" : "0UG8DEU9sBRb8Pdw952du",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "0lxOFtJNefXOs1mnVVI2F",
+      "target" : "GlAd-_0-XQTLDyesPIaAf",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "RWk3v505oK6wvoZJqMVUC",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "GlAd-_0-XQTLDyesPIaAf",
+      "target" : "Wt-3n87rjkfNQooHklQIZ",
+      "animated" : false,
+      "sourceHandle" : null,
+      "targetHandle" : "success-input"
+    },
+    {
+      "id" : "wJHdXfqDfnirKuB3kaRiZ",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "k2m9_GnSoIHmXLfAYQJL5",
+      "target" : "0lxOFtJNefXOs1mnVVI2F",
+      "animated" : false,
+      "sourceHandle" : null,
+      "targetHandle" : null
+    },
+    {
+      "id" : "X2NVW6gBHRVtNm7b_95Ld",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "enxfJc56Go2WjyOnyLS3z",
+      "target" : "pu_kNbggrF0hB4w2OYF7e",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "223uQHF9OliMrU1CeQg4e",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "pu_kNbggrF0hB4w2OYF7e",
+      "target" : "VeywtbzA0xkC7iAv2izwS",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "BMqm4pZK1qshoan1KEi-M",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "VeywtbzA0xkC7iAv2izwS",
+      "target" : "q5KkAIvh2mW8nitmVyua6",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "BnrP9X9_9m-CzT_vP6Y7V",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "q5KkAIvh2mW8nitmVyua6",
+      "target" : "h3-u5eH3qK2z4E0Ibp0vl",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "R5AEVNxPd0Rj1lvyipSCN",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "h3-u5eH3qK2z4E0Ibp0vl",
+      "target" : "k2m9_GnSoIHmXLfAYQJL5",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "enxfJc56Go2WjyOnyLS3z",
+      "data" : {
+        "name" : "Web API",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "web_api_1",
+        "nodeId" : "enxfJc56Go2WjyOnyLS3z",
+        "createdAt" : "2026-04-20T09:33:34.639Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : {
+            "items" : [
+              {
+                "name" : "Laptop",
+                "price" : 899.99,
+                "quantity" : 1
+              },
+              {
+                "name" : "Wireless Mouse",
+                "price" : 24.5,
+                "quantity" : 2
+              },
+              {
+                "name" : "Mechanical Keyboard",
+                "price" : 79.99,
+                "quantity" : 1
+              },
+              {
+                "name" : "USB-C Hub",
+                "price" : 19.99,
+                "quantity" : 3
+              }
+            ],
+            "invoiceNumber" : "INV-2026-001"
+          },
+          "apiInfo" : {
+            "url" : "fileuploadprefix",
+            "method" : "GET",
+            "headers" : [ ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "demoTemplate1232",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "hU5-cShVBSsBoSajtikkA"
+                }
+              ],
+              "fieldId" : "7B7Ew1-bPkPfBBvyHroBz"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [ ],
+            "triggerMode" : "rest",
+            "originMethod" : "POST",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : {
+              "items" : [
+                {
+                  "name" : "Laptop",
+                  "price" : 899.99,
+                  "quantity" : 1
+                },
+                {
+                  "name" : "Wireless Mouse",
+                  "price" : 24.5,
+                  "quantity" : 2
+                },
+                {
+                  "name" : "Mechanical Keyboard",
+                  "price" : 79.99,
+                  "quantity" : 1
+                },
+                {
+                  "name" : "USB-C Hub",
+                  "price" : 19.99,
+                  "quantity" : 3
+                }
+              ],
+              "invoiceNumber" : "INV-2026-001"
+            },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "schedulerConfig" : {
+              "enabled" : true,
+              "timezone" : "UTC",
+              "scheduleType" : "cron",
+              "schedulerName" : "web_api_1",
+              "cronExpression" : "0 9 * * 1-5"
+            },
+            "authenticationId" : "",
+            "isPathValidating" : true,
+            "originQueryParams" : [ ],
+            "authenticationName" : ""
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "enxfJc56Go2WjyOnyLS3z_headers",
+            "category" : "headers",
+            "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "enxfJc56Go2WjyOnyLS3z_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "enxfJc56Go2WjyOnyLS3z_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "enxfJc56Go2WjyOnyLS3z_method",
+            "category" : "method",
+            "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "fileuploadprefix",
+            "schema" : { },
+            "fieldId" : "enxfJc56Go2WjyOnyLS3z_url",
+            "category" : "url",
+            "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : {
+              "items" : [
+                {
+                  "name" : "Laptop",
+                  "price" : 899.99,
+                  "quantity" : 1
+                },
+                {
+                  "name" : "Wireless Mouse",
+                  "price" : 24.5,
+                  "quantity" : 2
+                },
+                {
+                  "name" : "Mechanical Keyboard",
+                  "price" : 79.99,
+                  "quantity" : 1
+                },
+                {
+                  "name" : "USB-C Hub",
+                  "price" : 19.99,
+                  "quantity" : 3
+                }
+              ],
+              "invoiceNumber" : "INV-2026-001"
+            },
+            "fieldId" : "enxfJc56Go2WjyOnyLS3z_payload",
+            "category" : "payload",
+            "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+            "sourceNodeName" : "web_api_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 167,
+        "height" : 72
+      },
+      "position" : {
+        "x" : 158.72594463677032,
+        "y" : 81.94106009202162
+      },
+      "selected" : true
+    },
+    {
+      "id" : "0lxOFtJNefXOs1mnVVI2F",
+      "data" : {
+        "name" : "Filter",
+        "note" : "",
+        "type" : "FilterNode",
+        "error" : false,
+        "label" : "filter_1",
+        "nodeId" : "0lxOFtJNefXOs1mnVVI2F",
+        "createdAt" : "2026-05-29T06:47:26.081Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "itemsArray",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "DKB63LQFsw3bx4itMVN1C",
+                "category" : "itemsArray",
+                "jsonQuery" : "items",
+                "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+                "sourceNodeName" : "transform_1"
+              },
+              {
+                "name" : "invoiceNo",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "2VNO7LnSb6Jeft0eeYmtO",
+                "category" : "invoiceNo",
+                "jsonQuery" : "invoiceNumber",
+                "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "item",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "KXYf8hXdSBMuQJnMGeO5F",
+                "category" : "itemsArray",
+                "jsonQuery" : "items",
+                "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+                "sourceNodeName" : "transform_1"
+              },
+              {
+                "name" : "name",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "3ifYWRjTkwzNbsTDykhZD",
+                "category" : "name",
+                "jsonQuery" : "name",
+                "sourceNodeId" : "h3-u5eH3qK2z4E0Ibp0vl",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "payslip_generated",
+                "type" : "file",
+                "fieldId" : "k2m9_GnSoIHmXLfAYQJL5_templateRenderOutput",
+                "category" : "templateRenderNode",
+                "sourceNodeId" : "k2m9_GnSoIHmXLfAYQJL5",
+                "sourceNodeName" : "template_render_1"
+              }
+            ],
+            "source" : {
+              "id" : "k2m9_GnSoIHmXLfAYQJL5",
+              "name" : "template_render_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "rowFilters" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "filterQuery" : "",
+          "filteredData" : [
+            {
+              "name" : "generated_document",
+              "type" : "file",
+              "schema" : {
+                "templateId" : "738487f7-bf36-41f7-a3a4-f58306de86b5",
+                "outputFormat" : "PDF"
+              },
+              "fieldId" : "cb05cIZ6IEk7gHnUhHeoj_templateRenderOutput",
+              "category" : "templateRenderNode",
+              "sourceNodeId" : "cb05cIZ6IEk7gHnUhHeoj",
+              "sourceNodeName" : "template_render_1"
+            },
+            {
+              "name" : "outputfile",
+              "type" : "file",
+              "fieldId" : "DVp2P7bF9dM0uUd6lYUL__templateRenderOutput",
+              "category" : "templateRenderNode",
+              "sourceNodeId" : "DVp2P7bF9dM0uUd6lYUL_",
+              "sourceNodeName" : "template_render_1"
+            },
+            {
+              "name" : "payslip_generated",
+              "type" : "file",
+              "fieldId" : "k2m9_GnSoIHmXLfAYQJL5_templateRenderOutput",
+              "category" : "templateRenderNode",
+              "sourceNodeId" : "k2m9_GnSoIHmXLfAYQJL5",
+              "sourceNodeName" : "template_render_1"
+            },
+            {
+              "name" : "resItem",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "4QsIW7YjlU11GcSqbA5CJ",
+              "category" : "resItem",
+              "jsonQuery" : "items",
+              "sourceNodeId" : "HiLESFo5B0wsvguvewQLG",
+              "sourceNodeName" : "transform_1"
+            },
+            {
+              "name" : "itemObject",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "st6N78Bo9NM03BYc93oxj",
+              "category" : "resItem",
+              "jsonQuery" : "items",
+              "sourceNodeId" : "HiLESFo5B0wsvguvewQLG",
+              "sourceNodeName" : "transform_1"
+            },
+            {
+              "name" : "itemsArray",
+              "type" : "array",
+              "schema" : { },
+              "fieldId" : "DKB63LQFsw3bx4itMVN1C",
+              "category" : "itemsArray",
+              "jsonQuery" : "items",
+              "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+              "sourceNodeName" : "transform_1"
+            },
+            {
+              "name" : "invoiceNo",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "2VNO7LnSb6Jeft0eeYmtO",
+              "category" : "invoiceNo",
+              "jsonQuery" : "invoiceNumber",
+              "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "item",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "KXYf8hXdSBMuQJnMGeO5F",
+              "category" : "itemsArray",
+              "jsonQuery" : "items",
+              "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+              "sourceNodeName" : "transform_1"
+            },
+            {
+              "name" : "name",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "Lp94KdZH0DrH6ltQcwbo9",
+              "category" : "name",
+              "jsonQuery" : "items.name",
+              "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "name",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "3ifYWRjTkwzNbsTDykhZD",
+              "category" : "name",
+              "jsonQuery" : "name",
+              "sourceNodeId" : "h3-u5eH3qK2z4E0Ibp0vl",
+              "sourceNodeName" : "json_extract_2"
+            }
+          ],
+          "unFilteredData" : [
+            {
+              "name" : "headers",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "enxfJc56Go2WjyOnyLS3z_headers",
+              "category" : "headers",
+              "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "jwtClaims",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "enxfJc56Go2WjyOnyLS3z_jwtClaims",
+              "category" : "jwtClaims",
+              "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "queryParams",
+              "type" : "json",
+              "schema" : {
+                "testCompany" : "string"
+              },
+              "fieldId" : "enxfJc56Go2WjyOnyLS3z_queryParams",
+              "category" : "queryParams",
+              "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "method",
+              "type" : "string",
+              "value" : "GET",
+              "schema" : { },
+              "fieldId" : "enxfJc56Go2WjyOnyLS3z_method",
+              "category" : "method",
+              "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "url",
+              "type" : "string",
+              "value" : "fileuploadprefix",
+              "schema" : { },
+              "fieldId" : "enxfJc56Go2WjyOnyLS3z_url",
+              "category" : "url",
+              "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "payload",
+              "type" : "json",
+              "schema" : {
+                "resData" : [
+                  {
+                    "name" : "Solar Panel 200W",
+                    "price" : "250.00"
+                  },
+                  {
+                    "name" : "Mounting Brackets",
+                    "price" : "45.50"
+                  },
+                  {
+                    "name" : "Power Inverter 1000W",
+                    "price" : "120.00"
+                  },
+                  {
+                    "name" : "Consultation Fee",
+                    "price" : "0.00"
+                  }
+                ]
+              },
+              "fieldId" : "enxfJc56Go2WjyOnyLS3z_payload",
+              "category" : "payload",
+              "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+              "sourceNodeName" : "web_api_1"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "itemsArray",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "DKB63LQFsw3bx4itMVN1C",
+            "category" : "itemsArray",
+            "jsonQuery" : "items",
+            "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+            "sourceNodeName" : "transform_1"
+          },
+          {
+            "name" : "invoiceNo",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "2VNO7LnSb6Jeft0eeYmtO",
+            "category" : "invoiceNo",
+            "jsonQuery" : "invoiceNumber",
+            "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "item",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "KXYf8hXdSBMuQJnMGeO5F",
+            "category" : "itemsArray",
+            "jsonQuery" : "items",
+            "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+            "sourceNodeName" : "transform_1"
+          },
+          {
+            "name" : "name",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "3ifYWRjTkwzNbsTDykhZD",
+            "category" : "name",
+            "jsonQuery" : "name",
+            "sourceNodeId" : "h3-u5eH3qK2z4E0Ibp0vl",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "payslip_generated",
+            "type" : "file",
+            "fieldId" : "k2m9_GnSoIHmXLfAYQJL5_templateRenderOutput",
+            "category" : "templateRenderNode",
+            "sourceNodeId" : "k2m9_GnSoIHmXLfAYQJL5",
+            "sourceNodeName" : "template_render_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 7,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "FilterNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 70
+      },
+      "position" : {
+        "x" : 714.4969127832,
+        "y" : 81.57207511937199
+      },
+      "selected" : false
+    },
+    {
+      "id" : "Wt-3n87rjkfNQooHklQIZ",
+      "data" : {
+        "name" : "Success",
+        "note" : "",
+        "type" : "SuccessNode",
+        "error" : false,
+        "label" : "success_1",
+        "nodeId" : "Wt-3n87rjkfNQooHklQIZ",
+        "createdAt" : "2026-05-29T06:53:49.375Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "itemsArray",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "DKB63LQFsw3bx4itMVN1C",
+                "category" : "itemsArray",
+                "jsonQuery" : "items",
+                "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+                "sourceNodeName" : "transform_1"
+              },
+              {
+                "name" : "invoiceNo",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "2VNO7LnSb6Jeft0eeYmtO",
+                "category" : "invoiceNo",
+                "jsonQuery" : "invoiceNumber",
+                "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "item",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "KXYf8hXdSBMuQJnMGeO5F",
+                "category" : "itemsArray",
+                "jsonQuery" : "items",
+                "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+                "sourceNodeName" : "transform_1"
+              },
+              {
+                "name" : "name",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "3ifYWRjTkwzNbsTDykhZD",
+                "category" : "name",
+                "jsonQuery" : "name",
+                "sourceNodeId" : "h3-u5eH3qK2z4E0Ibp0vl",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "payslip_generated",
+                "type" : "file",
+                "fieldId" : "k2m9_GnSoIHmXLfAYQJL5_templateRenderOutput",
+                "category" : "templateRenderNode",
+                "sourceNodeId" : "k2m9_GnSoIHmXLfAYQJL5",
+                "sourceNodeName" : "template_render_1"
+              },
+              {
+                "name" : "uploadedFilePath",
+                "type" : "string",
+                "fieldId" : "GlAd-_0-XQTLDyesPIaAf_fileUpload",
+                "category" : "fileUploadNode",
+                "sourceNodeId" : "GlAd-_0-XQTLDyesPIaAf",
+                "sourceNodeName" : "upload_1"
+              }
+            ],
+            "source" : {
+              "id" : "GlAd-_0-XQTLDyesPIaAf",
+              "name" : "upload_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "contentType" : "application/json",
+          "responseBody" : "{\n  \"path\": \"{{uploadedFilePath}}\"\n}",
+          "responseMode" : "json",
+          "httpStatusCode" : "200",
+          "responseBodyMode" : "keyvalue",
+          "sendAllRowsAsArray" : false,
+          "responseBodyReferences" : [
+            {
+              "fieldId" : "GlAd-_0-XQTLDyesPIaAf_fileUpload",
+              "reference" : "{{uploadedFilePath}}"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "itemsArray",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "DKB63LQFsw3bx4itMVN1C",
+            "category" : "itemsArray",
+            "jsonQuery" : "items",
+            "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+            "sourceNodeName" : "transform_1"
+          },
+          {
+            "name" : "invoiceNo",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "2VNO7LnSb6Jeft0eeYmtO",
+            "category" : "invoiceNo",
+            "jsonQuery" : "invoiceNumber",
+            "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "item",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "KXYf8hXdSBMuQJnMGeO5F",
+            "category" : "itemsArray",
+            "jsonQuery" : "items",
+            "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+            "sourceNodeName" : "transform_1"
+          },
+          {
+            "name" : "name",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "3ifYWRjTkwzNbsTDykhZD",
+            "category" : "name",
+            "jsonQuery" : "name",
+            "sourceNodeId" : "h3-u5eH3qK2z4E0Ibp0vl",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "payslip_generated",
+            "type" : "file",
+            "fieldId" : "k2m9_GnSoIHmXLfAYQJL5_templateRenderOutput",
+            "category" : "templateRenderNode",
+            "sourceNodeId" : "k2m9_GnSoIHmXLfAYQJL5",
+            "sourceNodeName" : "template_render_1"
+          },
+          {
+            "name" : "uploadedFilePath",
+            "type" : "string",
+            "fieldId" : "GlAd-_0-XQTLDyesPIaAf_fileUpload",
+            "category" : "fileUploadNode",
+            "sourceNodeId" : "GlAd-_0-XQTLDyesPIaAf",
+            "sourceNodeName" : "upload_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 9,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "SuccessNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 166,
+        "height" : 70
+      },
+      "position" : {
+        "x" : 1342.2539155103498,
+        "y" : 54.790374520142876
+      },
+      "selected" : false
+    },
+    {
+      "id" : "GlAd-_0-XQTLDyesPIaAf",
+      "data" : {
+        "name" : "Upload",
+        "note" : "",
+        "type" : "FileUploadNode",
+        "error" : false,
+        "label" : "upload_1",
+        "nodeId" : "GlAd-_0-XQTLDyesPIaAf",
+        "createdAt" : "2026-05-29T08:12:00.495Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "itemsArray",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "DKB63LQFsw3bx4itMVN1C",
+                "category" : "itemsArray",
+                "jsonQuery" : "items",
+                "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+                "sourceNodeName" : "transform_1"
+              },
+              {
+                "name" : "invoiceNo",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "2VNO7LnSb6Jeft0eeYmtO",
+                "category" : "invoiceNo",
+                "jsonQuery" : "invoiceNumber",
+                "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "item",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "KXYf8hXdSBMuQJnMGeO5F",
+                "category" : "itemsArray",
+                "jsonQuery" : "items",
+                "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+                "sourceNodeName" : "transform_1"
+              },
+              {
+                "name" : "name",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "3ifYWRjTkwzNbsTDykhZD",
+                "category" : "name",
+                "jsonQuery" : "name",
+                "sourceNodeId" : "h3-u5eH3qK2z4E0Ibp0vl",
+                "sourceNodeName" : "json_extract_2"
+              },
+              {
+                "name" : "payslip_generated",
+                "type" : "file",
+                "fieldId" : "k2m9_GnSoIHmXLfAYQJL5_templateRenderOutput",
+                "category" : "templateRenderNode",
+                "sourceNodeId" : "k2m9_GnSoIHmXLfAYQJL5",
+                "sourceNodeName" : "template_render_1"
+              }
+            ],
+            "source" : {
+              "id" : "0lxOFtJNefXOs1mnVVI2F",
+              "name" : "filter_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "label" : "upload_1",
+          "timeout" : "30000",
+          "filePath" : "Murshid",
+          "hasAffix" : true,
+          "affixType" : "prefix",
+          "affixValue" : "invoice",
+          "sourceType" : "SFTP",
+          "connectionId" : "38590e0f-a3fb-487c-ae1d-c5bf7da45dd5",
+          "outputColumn" : {
+            "name" : "{{payslip_generated}}",
+            "fieldId" : "k2m9_GnSoIHmXLfAYQJL5_templateRenderOutput"
+          },
+          "connectionLabel" : "SFTP14May",
+          "uploadedFilePath" : "uploadedFilePath"
+        },
+        "outputData" : [
+          {
+            "name" : "itemsArray",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "DKB63LQFsw3bx4itMVN1C",
+            "category" : "itemsArray",
+            "jsonQuery" : "items",
+            "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+            "sourceNodeName" : "transform_1"
+          },
+          {
+            "name" : "invoiceNo",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "2VNO7LnSb6Jeft0eeYmtO",
+            "category" : "invoiceNo",
+            "jsonQuery" : "invoiceNumber",
+            "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "item",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "KXYf8hXdSBMuQJnMGeO5F",
+            "category" : "itemsArray",
+            "jsonQuery" : "items",
+            "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+            "sourceNodeName" : "transform_1"
+          },
+          {
+            "name" : "name",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "3ifYWRjTkwzNbsTDykhZD",
+            "category" : "name",
+            "jsonQuery" : "name",
+            "sourceNodeId" : "h3-u5eH3qK2z4E0Ibp0vl",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "payslip_generated",
+            "type" : "file",
+            "fieldId" : "k2m9_GnSoIHmXLfAYQJL5_templateRenderOutput",
+            "category" : "templateRenderNode",
+            "sourceNodeId" : "k2m9_GnSoIHmXLfAYQJL5",
+            "sourceNodeName" : "template_render_1"
+          },
+          {
+            "name" : "uploadedFilePath",
+            "type" : "string",
+            "fieldId" : "GlAd-_0-XQTLDyesPIaAf_fileUpload",
+            "category" : "fileUploadNode",
+            "sourceNodeId" : "GlAd-_0-XQTLDyesPIaAf",
+            "sourceNodeName" : "upload_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 8,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "FileUploadNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 70
+      },
+      "position" : {
+        "x" : 1035.7815433430162,
+        "y" : 50
+      },
+      "selected" : false
+    },
+    {
+      "id" : "k2m9_GnSoIHmXLfAYQJL5",
+      "data" : {
+        "name" : "Template Render",
+        "note" : "",
+        "type" : "template-render",
+        "error" : false,
+        "label" : "template_render_1",
+        "nodeId" : "k2m9_GnSoIHmXLfAYQJL5",
+        "createdAt" : "2026-05-29T12:58:52.620Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "itemsArray",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "DKB63LQFsw3bx4itMVN1C",
+                "category" : "itemsArray",
+                "jsonQuery" : "items",
+                "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+                "sourceNodeName" : "transform_1"
+              },
+              {
+                "name" : "invoiceNo",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "2VNO7LnSb6Jeft0eeYmtO",
+                "category" : "invoiceNo",
+                "jsonQuery" : "invoiceNumber",
+                "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "item",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "KXYf8hXdSBMuQJnMGeO5F",
+                "category" : "itemsArray",
+                "jsonQuery" : "items",
+                "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+                "sourceNodeName" : "transform_1"
+              },
+              {
+                "name" : "name",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "3ifYWRjTkwzNbsTDykhZD",
+                "category" : "name",
+                "jsonQuery" : "name",
+                "sourceNodeId" : "h3-u5eH3qK2z4E0Ibp0vl",
+                "sourceNodeName" : "json_extract_2"
+              }
+            ],
+            "source" : {
+              "id" : "h3-u5eH3qK2z4E0Ibp0vl",
+              "name" : "json_extract_2",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "fileName" : "invoice-{{name}}",
+          "templateId" : "b299d38f-3e91-478f-a5dc-d374f195e5da",
+          "outputFormat" : "PDF",
+          "templateName" : "Master Template",
+          "dynamicParams" : {
+            "itemJson" : "{{item}}",
+            "invoiceNumber" : "{{invoiceNo}}"
+          },
+          "outputColumnName" : "payslip_generated",
+          "processPerRecord" : true
+        },
+        "outputData" : [
+          {
+            "name" : "itemsArray",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "DKB63LQFsw3bx4itMVN1C",
+            "category" : "itemsArray",
+            "jsonQuery" : "items",
+            "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+            "sourceNodeName" : "transform_1"
+          },
+          {
+            "name" : "invoiceNo",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "2VNO7LnSb6Jeft0eeYmtO",
+            "category" : "invoiceNo",
+            "jsonQuery" : "invoiceNumber",
+            "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "item",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "KXYf8hXdSBMuQJnMGeO5F",
+            "category" : "itemsArray",
+            "jsonQuery" : "items",
+            "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+            "sourceNodeName" : "transform_1"
+          },
+          {
+            "name" : "name",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "3ifYWRjTkwzNbsTDykhZD",
+            "category" : "name",
+            "jsonQuery" : "name",
+            "sourceNodeId" : "h3-u5eH3qK2z4E0Ibp0vl",
+            "sourceNodeName" : "json_extract_2"
+          },
+          {
+            "name" : "payslip_generated",
+            "type" : "file",
+            "fieldId" : "k2m9_GnSoIHmXLfAYQJL5_templateRenderOutput",
+            "category" : "templateRenderNode",
+            "sourceNodeId" : "k2m9_GnSoIHmXLfAYQJL5",
+            "sourceNodeName" : "template_render_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 6,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "template-render",
+      "dragging" : false,
+      "measured" : {
+        "width" : 227,
+        "height" : 70
+      },
+      "position" : {
+        "x" : 440.97825605218077,
+        "y" : 82.58168709261545
+      },
+      "selected" : false
+    },
+    {
+      "id" : "q5KkAIvh2mW8nitmVyua6",
+      "data" : {
+        "name" : "Transform",
+        "note" : "",
+        "type" : "TransformNode",
+        "error" : false,
+        "label" : "transform_1",
+        "nodeId" : "q5KkAIvh2mW8nitmVyua6",
+        "createdAt" : "2026-06-11T11:13:17.024Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "itemsArray",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "DKB63LQFsw3bx4itMVN1C",
+                "category" : "itemsArray",
+                "jsonQuery" : "items",
+                "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "invoiceNo",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "2VNO7LnSb6Jeft0eeYmtO",
+                "category" : "invoiceNo",
+                "jsonQuery" : "invoiceNumber",
+                "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+                "sourceNodeName" : "json_extract_1"
+              }
+            ],
+            "source" : {
+              "id" : "VeywtbzA0xkC7iAv2izwS",
+              "name" : "filter_2",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "transformationOperations" : [
+            {
+              "id" : "KXYf8hXdSBMuQJnMGeO5F",
+              "alias" : "item",
+              "value" : "json",
+              "column" : "itemsArray",
+              "fieldId" : "DKB63LQFsw3bx4itMVN1C",
+              "operation" : "Explode"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "itemsArray",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "DKB63LQFsw3bx4itMVN1C",
+            "category" : "itemsArray",
+            "jsonQuery" : "items",
+            "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+            "sourceNodeName" : "transform_1"
+          },
+          {
+            "name" : "invoiceNo",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "2VNO7LnSb6Jeft0eeYmtO",
+            "category" : "invoiceNo",
+            "jsonQuery" : "invoiceNumber",
+            "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "item",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "KXYf8hXdSBMuQJnMGeO5F",
+            "category" : "itemsArray",
+            "jsonQuery" : "items",
+            "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+            "sourceNodeName" : "transform_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 4,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "TransformNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 177,
+        "height" : 70
+      },
+      "position" : {
+        "x" : 400.47393427245817,
+        "y" : 462.88795582385023
+      },
+      "selected" : false
+    },
+    {
+      "id" : "VeywtbzA0xkC7iAv2izwS",
+      "data" : {
+        "name" : "Filter",
+        "note" : "",
+        "type" : "FilterNode",
+        "error" : false,
+        "label" : "filter_2",
+        "nodeId" : "VeywtbzA0xkC7iAv2izwS",
+        "createdAt" : "2026-06-11T11:13:55.293Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "enxfJc56Go2WjyOnyLS3z_headers",
+                "category" : "headers",
+                "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "enxfJc56Go2WjyOnyLS3z_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "enxfJc56Go2WjyOnyLS3z_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "enxfJc56Go2WjyOnyLS3z_method",
+                "category" : "method",
+                "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "fileuploadprefix",
+                "schema" : { },
+                "fieldId" : "enxfJc56Go2WjyOnyLS3z_url",
+                "category" : "url",
+                "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : {
+                  "items" : [
+                    {
+                      "name" : "Laptop",
+                      "price" : 899.99,
+                      "quantity" : 1
+                    },
+                    {
+                      "name" : "Wireless Mouse",
+                      "price" : 24.5,
+                      "quantity" : 2
+                    },
+                    {
+                      "name" : "Mechanical Keyboard",
+                      "price" : 79.99,
+                      "quantity" : 1
+                    },
+                    {
+                      "name" : "USB-C Hub",
+                      "price" : 19.99,
+                      "quantity" : 3
+                    }
+                  ],
+                  "invoiceNumber" : "INV-2026-001"
+                },
+                "fieldId" : "enxfJc56Go2WjyOnyLS3z_payload",
+                "category" : "payload",
+                "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "itemsArray",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "DKB63LQFsw3bx4itMVN1C",
+                "category" : "itemsArray",
+                "jsonQuery" : "items",
+                "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "invoiceNo",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "2VNO7LnSb6Jeft0eeYmtO",
+                "category" : "invoiceNo",
+                "jsonQuery" : "invoiceNumber",
+                "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+                "sourceNodeName" : "json_extract_1"
+              }
+            ],
+            "source" : {
+              "id" : "pu_kNbggrF0hB4w2OYF7e",
+              "name" : "json_extract_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "rowFilters" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "filterQuery" : "",
+          "filteredData" : [
+            {
+              "name" : "itemsArray",
+              "type" : "array",
+              "schema" : { },
+              "fieldId" : "DKB63LQFsw3bx4itMVN1C",
+              "category" : "itemsArray",
+              "jsonQuery" : "items",
+              "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "invoiceNo",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "2VNO7LnSb6Jeft0eeYmtO",
+              "category" : "invoiceNo",
+              "jsonQuery" : "invoiceNumber",
+              "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+              "sourceNodeName" : "json_extract_1"
+            },
+            {
+              "name" : "name",
+              "type" : "string",
+              "schema" : { },
+              "fieldId" : "Lp94KdZH0DrH6ltQcwbo9",
+              "category" : "name",
+              "jsonQuery" : "items.name",
+              "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+              "sourceNodeName" : "json_extract_1"
+            }
+          ],
+          "unFilteredData" : [
+            {
+              "name" : "headers",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "enxfJc56Go2WjyOnyLS3z_headers",
+              "category" : "headers",
+              "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "jwtClaims",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "enxfJc56Go2WjyOnyLS3z_jwtClaims",
+              "category" : "jwtClaims",
+              "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "queryParams",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "enxfJc56Go2WjyOnyLS3z_queryParams",
+              "category" : "queryParams",
+              "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "method",
+              "type" : "string",
+              "value" : "GET",
+              "schema" : { },
+              "fieldId" : "enxfJc56Go2WjyOnyLS3z_method",
+              "category" : "method",
+              "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "url",
+              "type" : "string",
+              "value" : "fileuploadprefix",
+              "schema" : { },
+              "fieldId" : "enxfJc56Go2WjyOnyLS3z_url",
+              "category" : "url",
+              "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+              "sourceNodeName" : "web_api_1"
+            },
+            {
+              "name" : "payload",
+              "type" : "json",
+              "schema" : {
+                "items" : [
+                  {
+                    "name" : "Laptop",
+                    "price" : 899.99,
+                    "quantity" : 1
+                  },
+                  {
+                    "name" : "Wireless Mouse",
+                    "price" : 24.5,
+                    "quantity" : 2
+                  },
+                  {
+                    "name" : "Mechanical Keyboard",
+                    "price" : 79.99,
+                    "quantity" : 1
+                  },
+                  {
+                    "name" : "USB-C Hub",
+                    "price" : 19.99,
+                    "quantity" : 3
+                  }
+                ],
+                "invoiceNumber" : "INV-2026-001"
+              },
+              "fieldId" : "enxfJc56Go2WjyOnyLS3z_payload",
+              "category" : "payload",
+              "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+              "sourceNodeName" : "web_api_1"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "itemsArray",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "DKB63LQFsw3bx4itMVN1C",
+            "category" : "itemsArray",
+            "jsonQuery" : "items",
+            "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "invoiceNo",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "2VNO7LnSb6Jeft0eeYmtO",
+            "category" : "invoiceNo",
+            "jsonQuery" : "invoiceNumber",
+            "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+            "sourceNodeName" : "json_extract_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "FilterNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 70
+      },
+      "position" : {
+        "x" : 302.0065127156536,
+        "y" : 332.07634691160143
+      },
+      "selected" : false
+    },
+    {
+      "id" : "pu_kNbggrF0hB4w2OYF7e",
+      "data" : {
+        "name" : "Json Extract",
+        "note" : "",
+        "type" : "JsonExtract",
+        "error" : false,
+        "label" : "json_extract_1",
+        "nodeId" : "pu_kNbggrF0hB4w2OYF7e",
+        "createdAt" : "2026-06-11T11:14:15.310Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "enxfJc56Go2WjyOnyLS3z_headers",
+                "category" : "headers",
+                "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "enxfJc56Go2WjyOnyLS3z_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "enxfJc56Go2WjyOnyLS3z_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "enxfJc56Go2WjyOnyLS3z_method",
+                "category" : "method",
+                "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "fileuploadprefix",
+                "schema" : { },
+                "fieldId" : "enxfJc56Go2WjyOnyLS3z_url",
+                "category" : "url",
+                "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+                "sourceNodeName" : "web_api_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : {
+                  "items" : [
+                    {
+                      "name" : "Laptop",
+                      "price" : 899.99,
+                      "quantity" : 1
+                    },
+                    {
+                      "name" : "Wireless Mouse",
+                      "price" : 24.5,
+                      "quantity" : 2
+                    },
+                    {
+                      "name" : "Mechanical Keyboard",
+                      "price" : 79.99,
+                      "quantity" : 1
+                    },
+                    {
+                      "name" : "USB-C Hub",
+                      "price" : 19.99,
+                      "quantity" : 3
+                    }
+                  ],
+                  "invoiceNumber" : "INV-2026-001"
+                },
+                "fieldId" : "enxfJc56Go2WjyOnyLS3z_payload",
+                "category" : "payload",
+                "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+                "sourceNodeName" : "web_api_1"
+              }
+            ],
+            "source" : {
+              "id" : "enxfJc56Go2WjyOnyLS3z",
+              "name" : "web_api_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "jsonExtractConfig" : [
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : {
+                "items" : [
+                  {
+                    "name" : "Laptop",
+                    "price" : 899.99,
+                    "quantity" : 1
+                  },
+                  {
+                    "name" : "Wireless Mouse",
+                    "price" : 24.5,
+                    "quantity" : 2
+                  },
+                  {
+                    "name" : "Mechanical Keyboard",
+                    "price" : 79.99,
+                    "quantity" : 1
+                  },
+                  {
+                    "name" : "USB-C Hub",
+                    "price" : 19.99,
+                    "quantity" : 3
+                  }
+                ],
+                "invoiceNumber" : "INV-2026-001"
+              },
+              "fieldId" : "DKB63LQFsw3bx4itMVN1C",
+              "category" : "",
+              "dataType" : "array",
+              "jsonQuery" : "items",
+              "invalidJson" : false,
+              "outputColumn" : "itemsArray",
+              "columnFieldId" : "enxfJc56Go2WjyOnyLS3z_payload",
+              "jsonqueryFieldId" : ""
+            },
+            {
+              "value" : "",
+              "column" : "payload",
+              "schema" : {
+                "items" : [
+                  {
+                    "name" : "Laptop",
+                    "price" : 899.99,
+                    "quantity" : 1
+                  },
+                  {
+                    "name" : "Wireless Mouse",
+                    "price" : 24.5,
+                    "quantity" : 2
+                  },
+                  {
+                    "name" : "Mechanical Keyboard",
+                    "price" : 79.99,
+                    "quantity" : 1
+                  },
+                  {
+                    "name" : "USB-C Hub",
+                    "price" : 19.99,
+                    "quantity" : 3
+                  }
+                ],
+                "invoiceNumber" : "INV-2026-001"
+              },
+              "fieldId" : "2VNO7LnSb6Jeft0eeYmtO",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "invoiceNumber",
+              "invalidJson" : false,
+              "outputColumn" : "invoiceNo",
+              "columnFieldId" : "enxfJc56Go2WjyOnyLS3z_payload",
+              "jsonqueryFieldId" : ""
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "enxfJc56Go2WjyOnyLS3z_headers",
+            "category" : "headers",
+            "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "enxfJc56Go2WjyOnyLS3z_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "enxfJc56Go2WjyOnyLS3z_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "enxfJc56Go2WjyOnyLS3z_method",
+            "category" : "method",
+            "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "fileuploadprefix",
+            "schema" : { },
+            "fieldId" : "enxfJc56Go2WjyOnyLS3z_url",
+            "category" : "url",
+            "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : {
+              "items" : [
+                {
+                  "name" : "Laptop",
+                  "price" : 899.99,
+                  "quantity" : 1
+                },
+                {
+                  "name" : "Wireless Mouse",
+                  "price" : 24.5,
+                  "quantity" : 2
+                },
+                {
+                  "name" : "Mechanical Keyboard",
+                  "price" : 79.99,
+                  "quantity" : 1
+                },
+                {
+                  "name" : "USB-C Hub",
+                  "price" : 19.99,
+                  "quantity" : 3
+                }
+              ],
+              "invoiceNumber" : "INV-2026-001"
+            },
+            "fieldId" : "enxfJc56Go2WjyOnyLS3z_payload",
+            "category" : "payload",
+            "sourceNodeId" : "enxfJc56Go2WjyOnyLS3z",
+            "sourceNodeName" : "web_api_1"
+          },
+          {
+            "name" : "itemsArray",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "DKB63LQFsw3bx4itMVN1C",
+            "category" : "itemsArray",
+            "jsonQuery" : "items",
+            "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "invoiceNo",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "2VNO7LnSb6Jeft0eeYmtO",
+            "category" : "invoiceNo",
+            "jsonQuery" : "invoiceNumber",
+            "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+            "sourceNodeName" : "json_extract_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "JsonExtract",
+      "measured" : {
+        "width" : 195,
+        "height" : 70
+      },
+      "position" : {
+        "x" : 50,
+        "y" : 340.40714072038344
+      },
+      "selected" : false
+    },
+    {
+      "id" : "h3-u5eH3qK2z4E0Ibp0vl",
+      "data" : {
+        "name" : "Json Extract",
+        "note" : "",
+        "type" : "JsonExtract",
+        "error" : false,
+        "label" : "json_extract_2",
+        "nodeId" : "h3-u5eH3qK2z4E0Ibp0vl",
+        "createdAt" : "2026-06-11T12:01:05.624Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "itemsArray",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "DKB63LQFsw3bx4itMVN1C",
+                "category" : "itemsArray",
+                "jsonQuery" : "items",
+                "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+                "sourceNodeName" : "transform_1"
+              },
+              {
+                "name" : "invoiceNo",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "2VNO7LnSb6Jeft0eeYmtO",
+                "category" : "invoiceNo",
+                "jsonQuery" : "invoiceNumber",
+                "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+                "sourceNodeName" : "json_extract_1"
+              },
+              {
+                "name" : "item",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "KXYf8hXdSBMuQJnMGeO5F",
+                "category" : "itemsArray",
+                "jsonQuery" : "items",
+                "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+                "sourceNodeName" : "transform_1"
+              }
+            ],
+            "source" : {
+              "id" : "q5KkAIvh2mW8nitmVyua6",
+              "name" : "transform_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "jsonExtractConfig" : [
+            {
+              "value" : "",
+              "column" : "item",
+              "schema" : { },
+              "fieldId" : "3ifYWRjTkwzNbsTDykhZD",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "name",
+              "invalidJson" : false,
+              "outputColumn" : "name",
+              "columnFieldId" : "KXYf8hXdSBMuQJnMGeO5F",
+              "jsonqueryFieldId" : ""
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "itemsArray",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "DKB63LQFsw3bx4itMVN1C",
+            "category" : "itemsArray",
+            "jsonQuery" : "items",
+            "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+            "sourceNodeName" : "transform_1"
+          },
+          {
+            "name" : "invoiceNo",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "2VNO7LnSb6Jeft0eeYmtO",
+            "category" : "invoiceNo",
+            "jsonQuery" : "invoiceNumber",
+            "sourceNodeId" : "pu_kNbggrF0hB4w2OYF7e",
+            "sourceNodeName" : "json_extract_1"
+          },
+          {
+            "name" : "item",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "KXYf8hXdSBMuQJnMGeO5F",
+            "category" : "itemsArray",
+            "jsonQuery" : "items",
+            "sourceNodeId" : "q5KkAIvh2mW8nitmVyua6",
+            "sourceNodeName" : "transform_1"
+          },
+          {
+            "name" : "name",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "3ifYWRjTkwzNbsTDykhZD",
+            "category" : "name",
+            "jsonQuery" : "name",
+            "sourceNodeId" : "h3-u5eH3qK2z4E0Ibp0vl",
+            "sourceNodeName" : "json_extract_2"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 5,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "JsonExtract",
+      "dragging" : false,
+      "measured" : {
+        "width" : 200,
+        "height" : 70
+      },
+      "position" : {
+        "x" : 618.0700883782871,
+        "y" : 321.3778106024223
+      },
+      "selected" : false
+    }
+  ]
+}

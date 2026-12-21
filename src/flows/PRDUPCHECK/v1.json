@@ -1,0 +1,2096 @@
+{
+  "edges" : [
+    {
+      "id" : "dF41Gh_Eg11oW04edSmgC",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "pF9SWvUxD_UXNTtcGfOFE",
+      "target" : "LjzxZDEm55iVaIbMvQ_tz",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "bwuLvB9gBWq-rjKxg8FzW",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "LjzxZDEm55iVaIbMvQ_tz",
+      "target" : "k9_-GbDF7phznbUl9midD",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "JCm1O1cDAr5XEPwMGJ1e7",
+      "data" : {
+        "conditionId" : "else",
+        "isUnassigned" : false
+      },
+      "type" : "conditional",
+      "label" : "Else",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "k9_-GbDF7phznbUl9midD",
+      "target" : "gTYGtrY00TsK--5q_9yiJ",
+      "animated" : false,
+      "selected" : false,
+      "sourceHandle" : "xxE_th2MZ_4-8UXichVdr",
+      "targetHandle" : null
+    },
+    {
+      "id" : "dZkQixcpGMKcD1RVHY4tz",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "gTYGtrY00TsK--5q_9yiJ",
+      "target" : "Of4wdggBY8GxOuske9Bg9",
+      "animated" : false,
+      "sourceHandle" : null,
+      "targetHandle" : "success-input"
+    },
+    {
+      "id" : "QS0esi9PuyDu0WvDVLGWV",
+      "data" : {
+        "conditionId" : "xxE_th2MZ_4-8UXichVdr",
+        "isUnassigned" : false
+      },
+      "type" : "conditional",
+      "label" : "1. Condition 1",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "k9_-GbDF7phznbUl9midD",
+      "target" : "OTg9FemGJ0VEcylqdFf-h",
+      "animated" : false,
+      "selected" : false,
+      "sourceHandle" : "else",
+      "targetHandle" : null
+    },
+    {
+      "id" : "CXDPptZ1hH21tCnKZJ6T6",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "OTg9FemGJ0VEcylqdFf-h",
+      "target" : "AjimdVZYK7o0cVTW63oXm",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : "http-response-input"
+    },
+    {
+      "id" : "Y76FdNEO-kbxNePy8cik5",
+      "type" : "default",
+      "style" : {
+        "strokeWidth" : 4
+      },
+      "source" : "OTg9FemGJ0VEcylqdFf-h",
+      "target" : "MJBdnksqa_qgRzIwxzHiq-1781586632717",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : "http-response-input"
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "pF9SWvUxD_UXNTtcGfOFE",
+      "data" : {
+        "name" : "Trigger",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "trigger_1",
+        "nodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+        "createdAt" : "2026-06-16T05:01:33.729Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : { },
+          "apiInfo" : {
+            "url" : "prdupcheck",
+            "method" : "GET",
+            "headers" : [ ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "prdupcheck",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "EuKfJA-i6cvnSPlKwsu3g"
+                }
+              ],
+              "fieldId" : "vUJf-X95gq4QP638RaRv9"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [ ],
+            "triggerMode" : "rest",
+            "originMethod" : "GET",
+            "responseBody" : { },
+            "isAuthEnabled" : true,
+            "originHeaders" : [ ],
+            "originPayload" : { },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "schedulerConfig" : {
+              "enabled" : true,
+              "timezone" : "UTC",
+              "scheduleType" : "cron",
+              "schedulerName" : "scheduler_RHOhx9p_",
+              "cronExpression" : "0 0 9 * * 1-5"
+            },
+            "authenticationId" : "3a7b9641-2df2-4637-afa1-e3813be4758a",
+            "isPathValidating" : false,
+            "originQueryParams" : [ ],
+            "authenticationName" : "pR-dupcheck"
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_headers",
+            "category" : "headers",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_method",
+            "category" : "method",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "prdupcheck",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_url",
+            "category" : "url",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_payload",
+            "category" : "payload",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 71
+      },
+      "position" : {
+        "x" : 639.7536057692308,
+        "y" : 428.26522435897436
+      },
+      "selected" : false
+    },
+    {
+      "id" : "LjzxZDEm55iVaIbMvQ_tz",
+      "data" : {
+        "name" : "Business Entity",
+        "note" : "",
+        "type" : "BusinessEntityNode",
+        "error" : false,
+        "label" : "business_entity_1",
+        "nodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+        "createdAt" : "2026-06-16T05:02:24.138Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_headers",
+                "category" : "headers",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_method",
+                "category" : "method",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "prdupcheck",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_url",
+                "category" : "url",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_payload",
+                "category" : "payload",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              }
+            ],
+            "source" : {
+              "id" : "pF9SWvUxD_UXNTtcGfOFE",
+              "name" : "trigger_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "query" : "SELECT \"patients\".\"patient_id\", \"patients\".\"name\", \"patients\".\"age\", \"patients\".\"gender\", \"patients\".\"phone\", \"patients\".\"email\", \"patients\".\"created_at\" FROM \"patients\" WHERE \"patients\".\"name\" LIKE '%e%'",
+          "filters" : [
+            {
+              "id" : 0,
+              "type" : "string",
+              "logic" : "AND",
+              "value" : "e",
+              "column" : "patients.name",
+              "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.name",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "{column} LIKE '%{value}%'",
+              "valueFormat" : "fixed",
+              "valueFieldId" : ""
+            }
+          ],
+          "timeout" : "10000",
+          "entityId" : "4417f337-29f6-41cf-9cba-1642c4cc1a21",
+          "sourceType" : "POSTGRES",
+          "filterQuery" : "patients.name LIKE '%e%'",
+          "connectionId" : "1fcbb63e-da2e-495b-a1ce-b078f4fa19f4",
+          "renameMapping" : { },
+          "selectedEntity" : {
+            "id" : "4417f337-29f6-41cf-9cba-1642c4cc1a21",
+            "schema" : "public",
+            "database" : "hospital",
+            "createdAt" : "2026-06-16T04:53:57.36718",
+            "createdBy" : "Subramaniam C N S",
+            "isHealthy" : true,
+            "updatedAt" : "2026-06-16T04:53:57.367189",
+            "updatedBy" : "Subramaniam C N S",
+            "connection" : "pr-dupcheck",
+            "entityName" : "Pr-dupcheck",
+            "sourceType" : "POSTGRES",
+            "businessEntity" : {
+              "tables" : [
+                {
+                  "id" : "patients",
+                  "cid" : "1fcbb63e-da2e-495b-a1ce-b078f4fa19f4",
+                  "name" : "patients",
+                  "db_name" : "hospital"
+                }
+              ],
+              "basicInfo" : {
+                "schema" : "public",
+                "entityName" : "Pr-dupcheck",
+                "description" : ""
+              },
+              "databases" : [
+                {
+                  "id" : "hospital",
+                  "name" : "hospital"
+                }
+              ],
+              "joinQuery" : {
+                "from" : "patients",
+                "joins" : [ ],
+                "select" : [
+                  "patients.patient_id",
+                  "patients.name",
+                  "patients.age",
+                  "patients.gender",
+                  "patients.phone",
+                  "patients.email",
+                  "patients.created_at"
+                ],
+                "columns" : [
+                  {
+                    "name" : "patients.patient_id",
+                    "type" : "string"
+                  },
+                  {
+                    "name" : "patients.name",
+                    "type" : "string"
+                  },
+                  {
+                    "name" : "patients.age",
+                    "type" : "integer"
+                  },
+                  {
+                    "name" : "patients.gender",
+                    "type" : "string"
+                  },
+                  {
+                    "name" : "patients.phone",
+                    "type" : "string"
+                  },
+                  {
+                    "name" : "patients.email",
+                    "type" : "string"
+                  },
+                  {
+                    "name" : "patients.created_at",
+                    "type" : "datetime"
+                  }
+                ],
+                "joinType" : "visual",
+                "condition" : "",
+                "customQuery" : "",
+                "filterableColumns" : [
+                  {
+                    "name" : "patient_id",
+                    "dataType" : "string",
+                    "tableName" : "patients"
+                  },
+                  {
+                    "name" : "name",
+                    "dataType" : "string",
+                    "tableName" : "patients"
+                  },
+                  {
+                    "name" : "age",
+                    "dataType" : "integer",
+                    "tableName" : "patients"
+                  },
+                  {
+                    "name" : "gender",
+                    "dataType" : "string",
+                    "tableName" : "patients"
+                  },
+                  {
+                    "name" : "phone",
+                    "dataType" : "string",
+                    "tableName" : "patients"
+                  },
+                  {
+                    "name" : "email",
+                    "dataType" : "string",
+                    "tableName" : "patients"
+                  },
+                  {
+                    "name" : "created_at",
+                    "dataType" : "datetime",
+                    "tableName" : "patients"
+                  }
+                ]
+              },
+              "sourceType" : "POSTGRES",
+              "connections" : [
+                {
+                  "id" : "1fcbb63e-da2e-495b-a1ce-b078f4fa19f4",
+                  "name" : "pr-dupcheck"
+                }
+              ]
+            },
+            "associatedPipelines" : [ ]
+          },
+          "noSqlColumnName" : "",
+          "selectedColumns" : [
+            "patients.patient_id",
+            "patients.name",
+            "patients.age",
+            "patients.gender",
+            "patients.phone",
+            "patients.email",
+            "patients.created_at"
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "patient_id",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.patient_id",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "name",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.name",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "age",
+            "type" : "integer",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.age",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "gender",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.gender",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "phone",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.phone",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "email",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.email",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "created_at",
+            "type" : "datetime",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.created_at",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_headers",
+            "category" : "headers",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_method",
+            "category" : "method",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "prdupcheck",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_url",
+            "category" : "url",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_payload",
+            "category" : "payload",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "BusinessEntityNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 221,
+        "height" : 71
+      },
+      "position" : {
+        "x" : 894.8818108974358,
+        "y" : 191.0857371794872
+      },
+      "selected" : false
+    },
+    {
+      "id" : "k9_-GbDF7phznbUl9midD",
+      "data" : {
+        "name" : "Conditional",
+        "note" : "",
+        "type" : "ConditionalNode",
+        "error" : false,
+        "label" : "conditional_1",
+        "nodeId" : "k9_-GbDF7phznbUl9midD",
+        "createdAt" : "2026-06-16T05:03:32.702Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "patient_id",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.patient_id",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "name",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.name",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "age",
+                "type" : "integer",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.age",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "gender",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.gender",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "phone",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.phone",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "email",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.email",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "created_at",
+                "type" : "datetime",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.created_at",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_headers",
+                "category" : "headers",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_method",
+                "category" : "method",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "prdupcheck",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_url",
+                "category" : "url",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_payload",
+                "category" : "payload",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              }
+            ],
+            "source" : {
+              "id" : "LjzxZDEm55iVaIbMvQ_tz",
+              "name" : "business_entity_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "mode" : "if-else",
+          "hasElse" : true,
+          "conditions" : [
+            {
+              "id" : "xxE_th2MZ_4-8UXichVdr",
+              "filters" : [
+                {
+                  "id" : 0,
+                  "type" : "string",
+                  "logic" : "AND",
+                  "value" : "",
+                  "column" : "{{patient_id}}",
+                  "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.patient_id",
+                  "groupId" : 0,
+                  "parentId" : null,
+                  "operation" : "{column} != ''",
+                  "valueFormat" : "fixed"
+                }
+              ],
+              "outputName" : "Condition 1",
+              "filterQuery" : "{{patient_id}} != ''"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "patient_id",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.patient_id",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "name",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.name",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "age",
+            "type" : "integer",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.age",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "gender",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.gender",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "phone",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.phone",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "email",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.email",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "created_at",
+            "type" : "datetime",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.created_at",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_headers",
+            "category" : "headers",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_method",
+            "category" : "method",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "prdupcheck",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_url",
+            "category" : "url",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_payload",
+            "category" : "payload",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "ConditionalNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 188,
+        "height" : 71
+      },
+      "position" : {
+        "x" : 1185.3786887257238,
+        "y" : 460.77684912868335
+      },
+      "selected" : false
+    },
+    {
+      "id" : "gTYGtrY00TsK--5q_9yiJ",
+      "data" : {
+        "name" : "Error",
+        "note" : "",
+        "type" : "ErrorNode",
+        "error" : false,
+        "label" : "error_1",
+        "nodeId" : "gTYGtrY00TsK--5q_9yiJ",
+        "createdAt" : "2026-06-16T05:03:58.218Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "patient_id",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.patient_id",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "name",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.name",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "age",
+                "type" : "integer",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.age",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "gender",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.gender",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "phone",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.phone",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "email",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.email",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "created_at",
+                "type" : "datetime",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.created_at",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_headers",
+                "category" : "headers",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_method",
+                "category" : "method",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "prdupcheck",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_url",
+                "category" : "url",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_payload",
+                "category" : "payload",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              }
+            ],
+            "source" : {
+              "id" : "k9_-GbDF7phznbUl9midD",
+              "name" : "conditional_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "errorJson" : "{\r\n    \"error\":\"{{patient_id}} is empty\"\r\n}",
+          "errorColumnId" : "oeEgfoOx8Bp1b3sQVgAFU",
+          "terminateFlow" : false,
+          "httpStatusCode" : "500",
+          "errorColumnName" : "error_1",
+          "customJsonValueFieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.patient_id"
+        },
+        "outputData" : [
+          {
+            "name" : "patient_id",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.patient_id",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "name",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.name",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "age",
+            "type" : "integer",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.age",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "gender",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.gender",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "phone",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.phone",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "email",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.email",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "created_at",
+            "type" : "datetime",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.created_at",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_headers",
+            "category" : "headers",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_method",
+            "category" : "method",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "prdupcheck",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_url",
+            "category" : "url",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_payload",
+            "category" : "payload",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "error_1",
+            "type" : "object",
+            "value" : "{\r\n    \"error\":\"{{patient_id}} is empty\"\r\n}",
+            "fieldId" : "gTYGtrY00TsK--5q_9yiJ_error",
+            "category" : "ErrorOutput",
+            "sourceNodeId" : "gTYGtrY00TsK--5q_9yiJ",
+            "sourceNodeName" : "error_1"
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "value" : "500",
+            "fieldId" : "gTYGtrY00TsK--5q_9yiJ_statusCode",
+            "category" : "ErrorOutput",
+            "sourceNodeId" : "gTYGtrY00TsK--5q_9yiJ",
+            "sourceNodeName" : "error_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 5,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "ErrorNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 71
+      },
+      "position" : {
+        "x" : 1452.5741185897436,
+        "y" : 162.88060897435898
+      },
+      "selected" : false
+    },
+    {
+      "id" : "Of4wdggBY8GxOuske9Bg9",
+      "data" : {
+        "name" : "Success",
+        "note" : "",
+        "type" : "SuccessNode",
+        "error" : false,
+        "label" : "success_1",
+        "nodeId" : "Of4wdggBY8GxOuske9Bg9",
+        "createdAt" : "2026-06-16T05:05:20.290Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "patient_id",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.patient_id",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "name",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.name",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "age",
+                "type" : "integer",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.age",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "gender",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.gender",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "phone",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.phone",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "email",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.email",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "created_at",
+                "type" : "datetime",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.created_at",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_headers",
+                "category" : "headers",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_method",
+                "category" : "method",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "prdupcheck",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_url",
+                "category" : "url",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_payload",
+                "category" : "payload",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "error_1",
+                "type" : "object",
+                "value" : "{\r\n    \"error\":\"{{patient_id}} is empty\"\r\n}",
+                "fieldId" : "gTYGtrY00TsK--5q_9yiJ_error",
+                "category" : "ErrorOutput",
+                "sourceNodeId" : "gTYGtrY00TsK--5q_9yiJ",
+                "sourceNodeName" : "error_1"
+              },
+              {
+                "name" : "statusCode",
+                "type" : "integer",
+                "value" : "500",
+                "fieldId" : "gTYGtrY00TsK--5q_9yiJ_statusCode",
+                "category" : "ErrorOutput",
+                "sourceNodeId" : "gTYGtrY00TsK--5q_9yiJ",
+                "sourceNodeName" : "error_1"
+              }
+            ],
+            "source" : {
+              "id" : "gTYGtrY00TsK--5q_9yiJ",
+              "name" : "error_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "contentType" : "application/json",
+          "responseBody" : "{\n  \"message\": \"{{error_1}}\"\n}",
+          "responseMode" : "json",
+          "httpStatusCode" : "404",
+          "responseBodyMode" : "keyvalue",
+          "sendAllRowsAsArray" : false,
+          "responseBodyReferences" : [
+            {
+              "fieldId" : "gTYGtrY00TsK--5q_9yiJ_error",
+              "reference" : "{{error_1}}"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "patient_id",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.patient_id",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "name",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.name",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "age",
+            "type" : "integer",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.age",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "gender",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.gender",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "phone",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.phone",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "email",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.email",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "created_at",
+            "type" : "datetime",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.created_at",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_headers",
+            "category" : "headers",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_method",
+            "category" : "method",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "prdupcheck",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_url",
+            "category" : "url",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_payload",
+            "category" : "payload",
+            "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "error_1",
+            "type" : "object",
+            "value" : "{\r\n    \"error\":\"{{patient_id}} is empty\"\r\n}",
+            "fieldId" : "gTYGtrY00TsK--5q_9yiJ_error",
+            "category" : "ErrorOutput",
+            "sourceNodeId" : "gTYGtrY00TsK--5q_9yiJ",
+            "sourceNodeName" : "error_1"
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "value" : "500",
+            "fieldId" : "gTYGtrY00TsK--5q_9yiJ_statusCode",
+            "category" : "ErrorOutput",
+            "sourceNodeId" : "gTYGtrY00TsK--5q_9yiJ",
+            "sourceNodeName" : "error_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 8,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "SuccessNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 167,
+        "height" : 71
+      },
+      "position" : {
+        "x" : 1794.8818108974358,
+        "y" : 226.9831730769231
+      },
+      "selected" : false
+    },
+    {
+      "id" : "OTg9FemGJ0VEcylqdFf-h",
+      "data" : {
+        "name" : "Filter",
+        "note" : "",
+        "type" : "FilterNode",
+        "error" : false,
+        "label" : "filter_1",
+        "nodeId" : "OTg9FemGJ0VEcylqdFf-h",
+        "createdAt" : "2026-06-16T05:08:41.122Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "patient_id",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.patient_id",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "name",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.name",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "age",
+                "type" : "integer",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.age",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "gender",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.gender",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "phone",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.phone",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "email",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.email",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "created_at",
+                "type" : "datetime",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.created_at",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_headers",
+                "category" : "headers",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_method",
+                "category" : "method",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "prdupcheck",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_url",
+                "category" : "url",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_payload",
+                "category" : "payload",
+                "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+                "sourceNodeName" : "trigger_1"
+              }
+            ],
+            "source" : {
+              "id" : "k9_-GbDF7phznbUl9midD",
+              "name" : "conditional_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "rowFilters" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ],
+          "filterQuery" : "",
+          "filteredData" : [
+            {
+              "name" : "name",
+              "type" : "string",
+              "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.name",
+              "category" : "Pr-dupcheck",
+              "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+              "sourceNodeName" : "business_entity_1"
+            },
+            {
+              "name" : "age",
+              "type" : "integer",
+              "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.age",
+              "category" : "Pr-dupcheck",
+              "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+              "sourceNodeName" : "business_entity_1"
+            },
+            {
+              "name" : "gender",
+              "type" : "string",
+              "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.gender",
+              "category" : "Pr-dupcheck",
+              "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+              "sourceNodeName" : "business_entity_1"
+            },
+            {
+              "name" : "email",
+              "type" : "string",
+              "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.email",
+              "category" : "Pr-dupcheck",
+              "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+              "sourceNodeName" : "business_entity_1"
+            }
+          ],
+          "unFilteredData" : [
+            {
+              "name" : "patient_id",
+              "type" : "string",
+              "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.patient_id",
+              "category" : "Pr-dupcheck",
+              "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+              "sourceNodeName" : "business_entity_1"
+            },
+            {
+              "name" : "phone",
+              "type" : "string",
+              "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.phone",
+              "category" : "Pr-dupcheck",
+              "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+              "sourceNodeName" : "business_entity_1"
+            },
+            {
+              "name" : "created_at",
+              "type" : "datetime",
+              "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.created_at",
+              "category" : "Pr-dupcheck",
+              "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+              "sourceNodeName" : "business_entity_1"
+            },
+            {
+              "name" : "headers",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_headers",
+              "category" : "headers",
+              "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+              "sourceNodeName" : "trigger_1"
+            },
+            {
+              "name" : "jwtClaims",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_jwtClaims",
+              "category" : "jwtClaims",
+              "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+              "sourceNodeName" : "trigger_1"
+            },
+            {
+              "name" : "queryParams",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_queryParams",
+              "category" : "queryParams",
+              "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+              "sourceNodeName" : "trigger_1"
+            },
+            {
+              "name" : "method",
+              "type" : "string",
+              "value" : "GET",
+              "schema" : { },
+              "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_method",
+              "category" : "method",
+              "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+              "sourceNodeName" : "trigger_1"
+            },
+            {
+              "name" : "url",
+              "type" : "string",
+              "value" : "prdupcheck",
+              "schema" : { },
+              "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_url",
+              "category" : "url",
+              "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+              "sourceNodeName" : "trigger_1"
+            },
+            {
+              "name" : "payload",
+              "type" : "json",
+              "schema" : { },
+              "fieldId" : "pF9SWvUxD_UXNTtcGfOFE_payload",
+              "category" : "payload",
+              "sourceNodeId" : "pF9SWvUxD_UXNTtcGfOFE",
+              "sourceNodeName" : "trigger_1"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "name",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.name",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "age",
+            "type" : "integer",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.age",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "gender",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.gender",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "email",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.email",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 4,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "FilterNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 160,
+        "height" : 71
+      },
+      "position" : {
+        "x" : 1721.4540946195982,
+        "y" : 502.7158949245511
+      },
+      "selected" : false
+    },
+    {
+      "id" : "AjimdVZYK7o0cVTW63oXm",
+      "data" : {
+        "name" : "Http Response",
+        "note" : "",
+        "type" : "HttpResponseNode",
+        "error" : false,
+        "label" : "http_response_1",
+        "nodeId" : "AjimdVZYK7o0cVTW63oXm",
+        "createdAt" : "2026-06-16T05:09:56.907Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "name",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.name",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "age",
+                "type" : "integer",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.age",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "gender",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.gender",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "email",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.email",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              }
+            ],
+            "source" : {
+              "id" : "OTg9FemGJ0VEcylqdFf-h",
+              "name" : "filter_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "errorBody" : "{\"error\": \"Internal Server Error\"}",
+          "contentType" : "application/json",
+          "isVisualMode" : false,
+          "responseBody" : "{\n  \"name\": \"{{name}}\",\n  \"age\": \"{{age}}\"\n}",
+          "responseMode" : "successOnly",
+          "includeHeaders" : false,
+          "errorBodyFormat" : "json",
+          "errorStatusCode" : "500",
+          "responseAsArray" : false,
+          "conditionEnabled" : false,
+          "isErrorVisualMode" : false,
+          "successStatusCode" : "200",
+          "responseBodyFormat" : "column",
+          "useColumnNamesAsKeys" : false,
+          "responseBodyReferences" : [
+            {
+              "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.name",
+              "reference" : "name"
+            },
+            {
+              "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.age",
+              "reference" : "age"
+            }
+          ],
+          "conditionDefaultResponse" : "success",
+          "useColumnNamesAsKeysError" : false
+        },
+        "outputData" : [
+          {
+            "name" : "name",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.name",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "age",
+            "type" : "integer",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.age",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "gender",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.gender",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "email",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.email",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 6,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "HttpResponseNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 213,
+        "height" : 71
+      },
+      "position" : {
+        "x" : 2168.2526136600463,
+        "y" : 508.69271088342214
+      },
+      "selected" : true
+    },
+    {
+      "id" : "MJBdnksqa_qgRzIwxzHiq-1781586632717",
+      "data" : {
+        "name" : "Notification",
+        "note" : "",
+        "type" : "NotificationNode",
+        "error" : false,
+        "label" : "notification_1",
+        "nodeId" : "MJBdnksqa_qgRzIwxzHiq-1781586632717",
+        "createdAt" : "2026-06-16T05:07:23.897Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "name",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.name",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "age",
+                "type" : "integer",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.age",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "gender",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.gender",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              },
+              {
+                "name" : "email",
+                "type" : "string",
+                "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.email",
+                "category" : "Pr-dupcheck",
+                "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+                "sourceNodeName" : "business_entity_1"
+              }
+            ],
+            "source" : {
+              "id" : "OTg9FemGJ0VEcylqdFf-h",
+              "name" : "filter_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "processPerRecord" : true,
+          "notificationEntities" : [
+            {
+              "cc" : [ ],
+              "bcc" : [ ],
+              "params" : { },
+              "entityId" : "77f87f0c-aa5d-44e9-ac8d-08872bea68f8",
+              "entityName" : "PR-DEP-CHECK",
+              "recipients" : [
+                {
+                  "value" : "subramaniam.cns@xorai.com",
+                  "columnType" : "",
+                  "valueFormat" : "fixed",
+                  "valueFieldId" : ""
+                }
+              ],
+              "templateId" : "414b7ae1-200a-42ec-b2cd-ff621cd99d7b",
+              "attachments" : [ ],
+              "templateName" : "PR-depcheck",
+              "subjectParams" : { },
+              "addAttachments" : false,
+              "variableParams" : [ ],
+              "notificationType" : "EMAIL",
+              "attachmentColumns" : [ ]
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "name",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.name",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "age",
+            "type" : "integer",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.age",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "gender",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.gender",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          },
+          {
+            "name" : "email",
+            "type" : "string",
+            "fieldId" : "LjzxZDEm55iVaIbMvQ_tz_entity_patients.email",
+            "category" : "Pr-dupcheck",
+            "sourceNodeId" : "LjzxZDEm55iVaIbMvQ_tz",
+            "sourceNodeName" : "business_entity_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 7,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "NotificationNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 189,
+        "height" : 71
+      },
+      "position" : {
+        "x" : 1960.6677110209387,
+        "y" : 783.5504986370556
+      },
+      "selected" : false
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "edges" : [ ],
+  "nodes" : [
+    {
+      "id" : "u0GeyuK3KXIZID0kxwuI0",
+      "data" : {
+        "name" : "Trigger",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "trigger_1",
+        "nodeId" : "u0GeyuK3KXIZID0kxwuI0",
+        "createdAt" : "2026-06-09T08:26:18.334Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : { },
+          "apiInfo" : {
+            "url" : "SLAMonitoringFlow09June",
+            "method" : "POST",
+            "headers" : [ ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "SLAMonitoringFlow09June",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "sFULGg4rPq_Wvb7nErdNo"
+                }
+              ],
+              "fieldId" : "dZvN0v1pixDA7y8vuY_2a"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [ ],
+            "triggerMode" : "rest",
+            "originMethod" : "POST",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : { },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "schedulerConfig" : {
+              "enabled" : true,
+              "timezone" : "UTC",
+              "scheduleType" : "cron",
+              "schedulerName" : "scheduler_a3pZPw1s",
+              "cronExpression" : "0 0 9 * * 1-5"
+            },
+            "authenticationId" : "",
+            "isPathValidating" : false,
+            "originQueryParams" : [ ],
+            "authenticationName" : ""
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "u0GeyuK3KXIZID0kxwuI0_headers",
+            "category" : "headers",
+            "sourceNodeId" : "u0GeyuK3KXIZID0kxwuI0",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "u0GeyuK3KXIZID0kxwuI0_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "u0GeyuK3KXIZID0kxwuI0",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "u0GeyuK3KXIZID0kxwuI0_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "u0GeyuK3KXIZID0kxwuI0",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "u0GeyuK3KXIZID0kxwuI0_method",
+            "category" : "method",
+            "sourceNodeId" : "u0GeyuK3KXIZID0kxwuI0",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "SLAMonitoringFlow09June",
+            "schema" : { },
+            "fieldId" : "u0GeyuK3KXIZID0kxwuI0_url",
+            "category" : "url",
+            "sourceNodeId" : "u0GeyuK3KXIZID0kxwuI0",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "u0GeyuK3KXIZID0kxwuI0_payload",
+            "category" : "payload",
+            "sourceNodeId" : "u0GeyuK3KXIZID0kxwuI0",
+            "sourceNodeName" : "trigger_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "measured" : {
+        "width" : 160,
+        "height" : 72
+      },
+      "position" : {
+        "x" : 38.46153846153846,
+        "y" : 171.7948717948718
+      },
+      "selected" : true
+    }
+  ]
+}

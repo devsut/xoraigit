@@ -1,0 +1,1433 @@
+{
+  "edges" : [
+    {
+      "id" : "TLohW_vlhVNTkWXFsf5GY",
+      "type" : "default",
+      "source" : "KreQwBaH08lYlJ7IHESKf",
+      "target" : "Jl033mMculZp2YvIk3eWb",
+      "sourceHandle" : null,
+      "targetHandle" : null
+    },
+    {
+      "id" : "NgBxVY1BfJYsTMZjy7Pj3",
+      "type" : "default",
+      "source" : "Jl033mMculZp2YvIk3eWb",
+      "target" : "GkHlvKIzaTKSgoMHXsfE1",
+      "sourceHandle" : null,
+      "targetHandle" : null
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "KreQwBaH08lYlJ7IHESKf",
+      "data" : {
+        "name" : "Web API",
+        "note" : "",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "WebApiNode",
+        "nodeId" : "KreQwBaH08lYlJ7IHESKf",
+        "createdAt" : "2025-10-24T06:01:44.565Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : {
+            "id" : 1,
+            "sku" : "BEA-ESS-ESS-001",
+            "meta" : {
+              "qrCode" : "https://cdn.dummyjson.com/public/qr-code.png",
+              "barcode" : "5784719087687",
+              "createdAt" : "2025-10-09T14:47:01.588Z",
+              "updatedAt" : "2026-05-23T11:27:41.868Z"
+            },
+            "tags" : [
+              "beauty",
+              "mascara"
+            ],
+            "brand" : "Essence",
+            "price" : 9.99,
+            "stock" : 99,
+            "title" : "Essence Mascara Lash Princess",
+            "images" : [
+              "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp"
+            ],
+            "rating" : 2.56,
+            "weight" : 4,
+            "reviews" : [
+              {
+                "date" : "2025-04-30T09:41:02.053Z",
+                "rating" : 3,
+                "comment" : "Would not recommend!",
+                "reviewerName" : "Eleanor Collins",
+                "reviewerEmail" : "eleanor.collins@x.dummyjson.com"
+              },
+              {
+                "date" : "2025-04-30T09:41:02.053Z",
+                "rating" : 4,
+                "comment" : "Very satisfied!",
+                "reviewerName" : "Lucas Gordon",
+                "reviewerEmail" : "lucas.gordon@x.dummyjson.com"
+              },
+              {
+                "date" : "2025-04-30T09:41:02.053Z",
+                "rating" : 5,
+                "comment" : "Highly impressed!",
+                "reviewerName" : "Eleanor Collins",
+                "reviewerEmail" : "eleanor.collins@x.dummyjson.com"
+              }
+            ],
+            "category" : "beauty",
+            "thumbnail" : "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
+            "dimensions" : {
+              "depth" : 22.99,
+              "width" : 15.14,
+              "height" : 13.08
+            },
+            "description" : "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+            "returnPolicy" : "No return policy",
+            "availabilityStatus" : "In Stock",
+            "discountPercentage" : 10.48,
+            "shippingInformation" : "Ships in 3-5 business days",
+            "warrantyInformation" : "1 week warranty",
+            "minimumOrderQuantity" : 48
+          },
+          "apiInfo" : {
+            "url" : "api/test/dynamic",
+            "method" : "GET",
+            "headers" : [
+              {
+                "name" : "x-authorization",
+                "type" : "string",
+                "fieldId" : "suUuZ5QBOdW_0Nf2kg6Qs",
+                "defaultValue" : ""
+              },
+              {
+                "name" : "Content-Type",
+                "type" : "string",
+                "fieldId" : "OCJgE0yDGS_XFvkYSGz0k",
+                "defaultValue" : ""
+              },
+              {
+                "name" : "Authorization",
+                "type" : "string",
+                "fieldId" : "WfzE2CJqMxhP2MuIjur5W",
+                "defaultValue" : ""
+              },
+              {
+                "name" : "x-auth-originator",
+                "type" : "string",
+                "fieldId" : "BFLhC1o0K8CIMg5QkhSp4",
+                "defaultValue" : ""
+              }
+            ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "api/test/dynamic/1",
+            "fileSchema" : {
+              "key" : "",
+              "type" : "csv",
+              "column" : [
+                {
+                  "name" : "",
+                  "type" : "string",
+                  "fieldId" : "bZW4u27WitbaL6h8ROiyi"
+                }
+              ],
+              "fieldId" : "s3_q6j9HrUsP40spaVFlj"
+            },
+            "isPathUsed" : false,
+            "queryParams" : [
+              {
+                "name" : "role",
+                "type" : "string",
+                "fieldId" : "iZfCukJDn_86WW8ZOF2uV"
+              }
+            ],
+            "triggerMode" : "rest",
+            "originMethod" : "POST",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [
+              {
+                "name" : "x-authorization",
+                "type" : "string",
+                "fieldId" : "suUuZ5QBOdW_0Nf2kg6Qs",
+                "defaultValue" : ""
+              },
+              {
+                "name" : "Content-Type",
+                "type" : "string",
+                "fieldId" : "OCJgE0yDGS_XFvkYSGz0k",
+                "defaultValue" : ""
+              },
+              {
+                "name" : "Authorization",
+                "type" : "string",
+                "fieldId" : "WfzE2CJqMxhP2MuIjur5W",
+                "defaultValue" : ""
+              },
+              {
+                "name" : "x-auth-originator",
+                "type" : "string",
+                "fieldId" : "BFLhC1o0K8CIMg5QkhSp4",
+                "defaultValue" : ""
+              }
+            ],
+            "originPayload" : {
+              "id" : 1,
+              "sku" : "BEA-ESS-ESS-001",
+              "meta" : {
+                "qrCode" : "https://cdn.dummyjson.com/public/qr-code.png",
+                "barcode" : "5784719087687",
+                "createdAt" : "2025-10-09T14:47:01.588Z",
+                "updatedAt" : "2026-05-23T11:27:41.868Z"
+              },
+              "tags" : [
+                "beauty",
+                "mascara"
+              ],
+              "brand" : "Essence",
+              "price" : 9.99,
+              "stock" : 99,
+              "title" : "Essence Mascara Lash Princess",
+              "images" : [
+                "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp"
+              ],
+              "rating" : 2.56,
+              "weight" : 4,
+              "reviews" : [
+                {
+                  "date" : "2025-04-30T09:41:02.053Z",
+                  "rating" : 3,
+                  "comment" : "Would not recommend!",
+                  "reviewerName" : "Eleanor Collins",
+                  "reviewerEmail" : "eleanor.collins@x.dummyjson.com"
+                },
+                {
+                  "date" : "2025-04-30T09:41:02.053Z",
+                  "rating" : 4,
+                  "comment" : "Very satisfied!",
+                  "reviewerName" : "Lucas Gordon",
+                  "reviewerEmail" : "lucas.gordon@x.dummyjson.com"
+                },
+                {
+                  "date" : "2025-04-30T09:41:02.053Z",
+                  "rating" : 5,
+                  "comment" : "Highly impressed!",
+                  "reviewerName" : "Eleanor Collins",
+                  "reviewerEmail" : "eleanor.collins@x.dummyjson.com"
+                }
+              ],
+              "category" : "beauty",
+              "thumbnail" : "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
+              "dimensions" : {
+                "depth" : 22.99,
+                "width" : 15.14,
+                "height" : 13.08
+              },
+              "description" : "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+              "returnPolicy" : "No return policy",
+              "availabilityStatus" : "In Stock",
+              "discountPercentage" : 10.48,
+              "shippingInformation" : "Ships in 3-5 business days",
+              "warrantyInformation" : "1 week warranty",
+              "minimumOrderQuantity" : 48
+            },
+            "fileValidation" : {
+              "size" : "",
+              "type" : "",
+              "unit" : "kb"
+            },
+            "schedulerConfig" : {
+              "enabled" : true,
+              "timezone" : "UTC",
+              "scheduleType" : "cron",
+              "schedulerName" : "scheduler_H1379jO6",
+              "cronExpression" : "0 0 9 * * 1-5"
+            },
+            "authenticationId" : "",
+            "isPathValidating" : false,
+            "originQueryParams" : [
+              {
+                "name" : "role",
+                "type" : "string",
+                "fieldId" : "iZfCukJDn_86WW8ZOF2uV"
+              }
+            ],
+            "authenticationName" : ""
+          },
+          "ajvSchema" : {
+            "type" : "object",
+            "properties" : {
+              "0" : {
+                "type" : "string"
+              }
+            }
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : {
+              "Content-Type" : "string",
+              "Authorization" : "string",
+              "x-authorization" : "string",
+              "x-auth-originator" : "string"
+            },
+            "fieldId" : "KreQwBaH08lYlJ7IHESKf_headers",
+            "category" : "headers",
+            "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+            "sourceNodeName" : "WebApiNode"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "KreQwBaH08lYlJ7IHESKf_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+            "sourceNodeName" : "WebApiNode"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : {
+              "role" : "string"
+            },
+            "fieldId" : "KreQwBaH08lYlJ7IHESKf_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+            "sourceNodeName" : "WebApiNode"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "KreQwBaH08lYlJ7IHESKf_method",
+            "category" : "method",
+            "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+            "sourceNodeName" : "WebApiNode"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "api/test/dynamic",
+            "schema" : { },
+            "fieldId" : "KreQwBaH08lYlJ7IHESKf_url",
+            "category" : "url",
+            "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+            "sourceNodeName" : "WebApiNode"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : {
+              "id" : 1,
+              "sku" : "BEA-ESS-ESS-001",
+              "meta" : {
+                "qrCode" : "https://cdn.dummyjson.com/public/qr-code.png",
+                "barcode" : "5784719087687",
+                "createdAt" : "2025-10-09T14:47:01.588Z",
+                "updatedAt" : "2026-05-23T11:27:41.868Z"
+              },
+              "tags" : [
+                "beauty",
+                "mascara"
+              ],
+              "brand" : "Essence",
+              "price" : 9.99,
+              "stock" : 99,
+              "title" : "Essence Mascara Lash Princess",
+              "images" : [
+                "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp"
+              ],
+              "rating" : 2.56,
+              "weight" : 4,
+              "reviews" : [
+                {
+                  "date" : "2025-04-30T09:41:02.053Z",
+                  "rating" : 3,
+                  "comment" : "Would not recommend!",
+                  "reviewerName" : "Eleanor Collins",
+                  "reviewerEmail" : "eleanor.collins@x.dummyjson.com"
+                },
+                {
+                  "date" : "2025-04-30T09:41:02.053Z",
+                  "rating" : 4,
+                  "comment" : "Very satisfied!",
+                  "reviewerName" : "Lucas Gordon",
+                  "reviewerEmail" : "lucas.gordon@x.dummyjson.com"
+                },
+                {
+                  "date" : "2025-04-30T09:41:02.053Z",
+                  "rating" : 5,
+                  "comment" : "Highly impressed!",
+                  "reviewerName" : "Eleanor Collins",
+                  "reviewerEmail" : "eleanor.collins@x.dummyjson.com"
+                }
+              ],
+              "category" : "beauty",
+              "thumbnail" : "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
+              "dimensions" : {
+                "depth" : 22.99,
+                "width" : 15.14,
+                "height" : 13.08
+              },
+              "description" : "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+              "returnPolicy" : "No return policy",
+              "availabilityStatus" : "In Stock",
+              "discountPercentage" : 10.48,
+              "shippingInformation" : "Ships in 3-5 business days",
+              "warrantyInformation" : "1 week warranty",
+              "minimumOrderQuantity" : 48
+            },
+            "fieldId" : "KreQwBaH08lYlJ7IHESKf_payload",
+            "category" : "payload",
+            "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+            "sourceNodeName" : "WebApiNode"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "outputHistory" : [
+          [
+            {
+              "name" : "originHeaders",
+              "type" : "object",
+              "fieldId" : "originHeaders",
+              "category" : "originHeaders"
+            },
+            {
+              "name" : "x-authorization",
+              "type" : "string",
+              "fieldId" : "suUuZ5QBOdW_0Nf2kg6Qs",
+              "category" : "originHeaders",
+              "defaultValue" : ""
+            },
+            {
+              "name" : "Content-Type",
+              "type" : "string",
+              "fieldId" : "OCJgE0yDGS_XFvkYSGz0k",
+              "category" : "originHeaders",
+              "defaultValue" : ""
+            },
+            {
+              "name" : "Authorization",
+              "type" : "string",
+              "fieldId" : "WfzE2CJqMxhP2MuIjur5W",
+              "category" : "originHeaders",
+              "defaultValue" : ""
+            },
+            {
+              "name" : "x-auth-originator",
+              "type" : "string",
+              "fieldId" : "BFLhC1o0K8CIMg5QkhSp4",
+              "category" : "originHeaders",
+              "defaultValue" : ""
+            },
+            {
+              "name" : "originQueryParams",
+              "type" : "object",
+              "fieldId" : "originQueryParams",
+              "category" : "originQueryParams"
+            },
+            {
+              "name" : "originPayload",
+              "type" : "object",
+              "fieldId" : "originPayload",
+              "category" : "originPayload"
+            },
+            {
+              "name" : "originMethod",
+              "type" : "string",
+              "value" : "GET",
+              "fieldId" : "originMethod",
+              "category" : "originMethod"
+            },
+            {
+              "name" : "originUrl",
+              "type" : "string",
+              "value" : "api/test/dynamic",
+              "fieldId" : "originUrl",
+              "category" : "originUrl"
+            }
+          ],
+          [
+            {
+              "name" : "originHeaders",
+              "type" : "object",
+              "fieldId" : "originHeaders",
+              "category" : "originHeaders"
+            },
+            {
+              "name" : "x-authorization",
+              "type" : "string",
+              "fieldId" : "suUuZ5QBOdW_0Nf2kg6Qs",
+              "category" : "originHeaders",
+              "defaultValue" : ""
+            },
+            {
+              "name" : "Content-Type",
+              "type" : "string",
+              "fieldId" : "OCJgE0yDGS_XFvkYSGz0k",
+              "category" : "originHeaders",
+              "defaultValue" : ""
+            },
+            {
+              "name" : "Authorization",
+              "type" : "string",
+              "fieldId" : "WfzE2CJqMxhP2MuIjur5W",
+              "category" : "originHeaders",
+              "defaultValue" : ""
+            },
+            {
+              "name" : "x-auth-originator",
+              "type" : "string",
+              "fieldId" : "BFLhC1o0K8CIMg5QkhSp4",
+              "category" : "originHeaders",
+              "defaultValue" : ""
+            },
+            {
+              "name" : "originQueryParams",
+              "type" : "object",
+              "fieldId" : "originQueryParams",
+              "category" : "originQueryParams"
+            },
+            {
+              "name" : "originPayload",
+              "type" : "object",
+              "fieldId" : "originPayload",
+              "category" : "originPayload"
+            },
+            {
+              "name" : "test",
+              "type" : "string",
+              "fieldId" : "fxeUphl6RQwPfbRqeDMar",
+              "category" : "originPayload",
+              "defaultValue" : ""
+            },
+            {
+              "name" : "originMethod",
+              "type" : "string",
+              "value" : "GET",
+              "fieldId" : "originMethod",
+              "category" : "originMethod"
+            },
+            {
+              "name" : "originUrl",
+              "type" : "string",
+              "value" : "api/test/dynamic",
+              "fieldId" : "originUrl",
+              "category" : "originUrl"
+            }
+          ]
+        ],
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "dragging" : false,
+      "measured" : {
+        "width" : 100,
+        "height" : 46
+      },
+      "position" : {
+        "x" : 50,
+        "y" : 50
+      },
+      "selected" : false
+    },
+    {
+      "id" : "Jl033mMculZp2YvIk3eWb",
+      "data" : {
+        "name" : "Database Query",
+        "note" : "",
+        "type" : "DatabaseQueryNode",
+        "error" : false,
+        "label" : "database_query_1",
+        "nodeId" : "Jl033mMculZp2YvIk3eWb",
+        "createdAt" : "2026-10-27T07:23:40.562Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : {
+                  "Content-Type" : "string",
+                  "Authorization" : "string",
+                  "x-authorization" : "string",
+                  "x-auth-originator" : "string"
+                },
+                "fieldId" : "KreQwBaH08lYlJ7IHESKf_headers",
+                "category" : "headers",
+                "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+                "sourceNodeName" : "WebApiNode"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "KreQwBaH08lYlJ7IHESKf_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+                "sourceNodeName" : "WebApiNode"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : {
+                  "role" : "string"
+                },
+                "fieldId" : "KreQwBaH08lYlJ7IHESKf_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+                "sourceNodeName" : "WebApiNode"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "KreQwBaH08lYlJ7IHESKf_method",
+                "category" : "method",
+                "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+                "sourceNodeName" : "WebApiNode"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "api/test/dynamic",
+                "schema" : { },
+                "fieldId" : "KreQwBaH08lYlJ7IHESKf_url",
+                "category" : "url",
+                "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+                "sourceNodeName" : "WebApiNode"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : {
+                  "id" : 1,
+                  "sku" : "BEA-ESS-ESS-001",
+                  "meta" : {
+                    "qrCode" : "https://cdn.dummyjson.com/public/qr-code.png",
+                    "barcode" : "5784719087687",
+                    "createdAt" : "2025-10-09T14:47:01.588Z",
+                    "updatedAt" : "2026-05-23T11:27:41.868Z"
+                  },
+                  "tags" : [
+                    "beauty",
+                    "mascara"
+                  ],
+                  "brand" : "Essence",
+                  "price" : 9.99,
+                  "stock" : 99,
+                  "title" : "Essence Mascara Lash Princess",
+                  "images" : [
+                    "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp"
+                  ],
+                  "rating" : 2.56,
+                  "weight" : 4,
+                  "reviews" : [
+                    {
+                      "date" : "2025-04-30T09:41:02.053Z",
+                      "rating" : 3,
+                      "comment" : "Would not recommend!",
+                      "reviewerName" : "Eleanor Collins",
+                      "reviewerEmail" : "eleanor.collins@x.dummyjson.com"
+                    },
+                    {
+                      "date" : "2025-04-30T09:41:02.053Z",
+                      "rating" : 4,
+                      "comment" : "Very satisfied!",
+                      "reviewerName" : "Lucas Gordon",
+                      "reviewerEmail" : "lucas.gordon@x.dummyjson.com"
+                    },
+                    {
+                      "date" : "2025-04-30T09:41:02.053Z",
+                      "rating" : 5,
+                      "comment" : "Highly impressed!",
+                      "reviewerName" : "Eleanor Collins",
+                      "reviewerEmail" : "eleanor.collins@x.dummyjson.com"
+                    }
+                  ],
+                  "category" : "beauty",
+                  "thumbnail" : "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
+                  "dimensions" : {
+                    "depth" : 22.99,
+                    "width" : 15.14,
+                    "height" : 13.08
+                  },
+                  "description" : "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+                  "returnPolicy" : "No return policy",
+                  "availabilityStatus" : "In Stock",
+                  "discountPercentage" : 10.48,
+                  "shippingInformation" : "Ships in 3-5 business days",
+                  "warrantyInformation" : "1 week warranty",
+                  "minimumOrderQuantity" : 48
+                },
+                "fieldId" : "KreQwBaH08lYlJ7IHESKf_payload",
+                "category" : "payload",
+                "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+                "sourceNodeName" : "WebApiNode"
+              }
+            ],
+            "source" : {
+              "id" : "KreQwBaH08lYlJ7IHESKf",
+              "name" : "WebApiNode",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "schema" : "public",
+          "columns" : [
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "account_number",
+              "valueFormat" : "fixed",
+              "columnDataType" : "varchar",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "double",
+              "nullable" : false,
+              "columnName" : "balance",
+              "valueFormat" : "fixed",
+              "columnDataType" : "numeric",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "status",
+              "valueFormat" : "fixed",
+              "columnDataType" : "varchar",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "created_at",
+              "valueFormat" : "fixed",
+              "columnDataType" : "timestamp",
+              "autoIncremented" : false
+            },
+            {
+              "value" : "",
+              "enabled" : true,
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "updated_at",
+              "valueFormat" : "fixed",
+              "columnDataType" : "timestamp",
+              "autoIncremented" : false
+            }
+          ],
+          "sorting" : {
+            "sortBy" : "",
+            "sortDirection" : ""
+          },
+          "timeout" : "10000",
+          "tableName" : "env.ACCOUNTS",
+          "pagination" : {
+            "pageSize" : "",
+            "pageNumber" : ""
+          },
+          "sourceType" : "POSTGRES",
+          "enableCount" : false,
+          "tableSchema" : [
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "account_number",
+              "externalId" : false,
+              "primaryKey" : true,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "double",
+              "nullable" : false,
+              "columnName" : "balance",
+              "externalId" : false,
+              "primaryKey" : false,
+              "defaultValue" : "0",
+              "autoGenerated" : false,
+              "columnDataType" : "numeric",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "string",
+              "nullable" : false,
+              "columnName" : "status",
+              "externalId" : false,
+              "primaryKey" : false,
+              "defaultValue" : null,
+              "autoGenerated" : false,
+              "columnDataType" : "varchar",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "created_at",
+              "externalId" : false,
+              "primaryKey" : false,
+              "defaultValue" : "CURRENT_TIMESTAMP",
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            },
+            {
+              "dataType" : "datetime",
+              "nullable" : true,
+              "columnName" : "updated_at",
+              "externalId" : false,
+              "primaryKey" : false,
+              "defaultValue" : "CURRENT_TIMESTAMP",
+              "autoGenerated" : false,
+              "columnDataType" : "timestamp",
+              "isNonUpdatable" : false,
+              "autoIncremented" : false
+            }
+          ],
+          "useSqlQuery" : false,
+          "connectionId" : "606f51d1-6a0f-4668-bff9-9231320cfbc4",
+          "databaseName" : "env.POSTGRES",
+          "columnFieldIds" : {
+            "status" : "Jl033mMculZp2YvIk3eWb_status",
+            "balance" : "Jl033mMculZp2YvIk3eWb_balance",
+            "created_at" : "Jl033mMculZp2YvIk3eWb_created_at",
+            "updated_at" : "Jl033mMculZp2YvIk3eWb_updated_at",
+            "account_number" : "Jl033mMculZp2YvIk3eWb_account_number"
+          },
+          "connectionLabel" : "PostgresNewCredential",
+          "countColumnName" : "",
+          "whereConditions" : [
+            {
+              "id" : 0,
+              "type" : "",
+              "logic" : "",
+              "value" : "",
+              "column" : "",
+              "fieldId" : "",
+              "groupId" : 0,
+              "parentId" : null,
+              "operation" : "",
+              "valueFormat" : "fixed"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "account_number",
+            "type" : "string",
+            "fieldId" : "Jl033mMculZp2YvIk3eWb_account_number",
+            "category" : "account_number",
+            "sourceNodeId" : "Jl033mMculZp2YvIk3eWb",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "balance",
+            "type" : "double",
+            "fieldId" : "Jl033mMculZp2YvIk3eWb_balance",
+            "category" : "balance",
+            "sourceNodeId" : "Jl033mMculZp2YvIk3eWb",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "status",
+            "type" : "string",
+            "fieldId" : "Jl033mMculZp2YvIk3eWb_status",
+            "category" : "status",
+            "sourceNodeId" : "Jl033mMculZp2YvIk3eWb",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "created_at",
+            "type" : "datetime",
+            "fieldId" : "Jl033mMculZp2YvIk3eWb_created_at",
+            "category" : "created_at",
+            "sourceNodeId" : "Jl033mMculZp2YvIk3eWb",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "updated_at",
+            "type" : "datetime",
+            "fieldId" : "Jl033mMculZp2YvIk3eWb_updated_at",
+            "category" : "updated_at",
+            "sourceNodeId" : "Jl033mMculZp2YvIk3eWb",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "dbError",
+            "type" : "string",
+            "fieldId" : "Jl033mMculZp2YvIk3eWb_dbError",
+            "category" : "DatabaseQuery",
+            "sourceNodeId" : "Jl033mMculZp2YvIk3eWb",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : {
+              "Content-Type" : "string",
+              "Authorization" : "string",
+              "x-authorization" : "string",
+              "x-auth-originator" : "string"
+            },
+            "fieldId" : "KreQwBaH08lYlJ7IHESKf_headers",
+            "category" : "headers",
+            "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+            "sourceNodeName" : "WebApiNode"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "KreQwBaH08lYlJ7IHESKf_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+            "sourceNodeName" : "WebApiNode"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : {
+              "role" : "string"
+            },
+            "fieldId" : "KreQwBaH08lYlJ7IHESKf_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+            "sourceNodeName" : "WebApiNode"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "KreQwBaH08lYlJ7IHESKf_method",
+            "category" : "method",
+            "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+            "sourceNodeName" : "WebApiNode"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "api/test/dynamic",
+            "schema" : { },
+            "fieldId" : "KreQwBaH08lYlJ7IHESKf_url",
+            "category" : "url",
+            "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+            "sourceNodeName" : "WebApiNode"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : {
+              "id" : 1,
+              "sku" : "BEA-ESS-ESS-001",
+              "meta" : {
+                "qrCode" : "https://cdn.dummyjson.com/public/qr-code.png",
+                "barcode" : "5784719087687",
+                "createdAt" : "2025-10-09T14:47:01.588Z",
+                "updatedAt" : "2026-05-23T11:27:41.868Z"
+              },
+              "tags" : [
+                "beauty",
+                "mascara"
+              ],
+              "brand" : "Essence",
+              "price" : 9.99,
+              "stock" : 99,
+              "title" : "Essence Mascara Lash Princess",
+              "images" : [
+                "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp"
+              ],
+              "rating" : 2.56,
+              "weight" : 4,
+              "reviews" : [
+                {
+                  "date" : "2025-04-30T09:41:02.053Z",
+                  "rating" : 3,
+                  "comment" : "Would not recommend!",
+                  "reviewerName" : "Eleanor Collins",
+                  "reviewerEmail" : "eleanor.collins@x.dummyjson.com"
+                },
+                {
+                  "date" : "2025-04-30T09:41:02.053Z",
+                  "rating" : 4,
+                  "comment" : "Very satisfied!",
+                  "reviewerName" : "Lucas Gordon",
+                  "reviewerEmail" : "lucas.gordon@x.dummyjson.com"
+                },
+                {
+                  "date" : "2025-04-30T09:41:02.053Z",
+                  "rating" : 5,
+                  "comment" : "Highly impressed!",
+                  "reviewerName" : "Eleanor Collins",
+                  "reviewerEmail" : "eleanor.collins@x.dummyjson.com"
+                }
+              ],
+              "category" : "beauty",
+              "thumbnail" : "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
+              "dimensions" : {
+                "depth" : 22.99,
+                "width" : 15.14,
+                "height" : 13.08
+              },
+              "description" : "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+              "returnPolicy" : "No return policy",
+              "availabilityStatus" : "In Stock",
+              "discountPercentage" : 10.48,
+              "shippingInformation" : "Ships in 3-5 business days",
+              "warrantyInformation" : "1 week warranty",
+              "minimumOrderQuantity" : 48
+            },
+            "fieldId" : "KreQwBaH08lYlJ7IHESKf_payload",
+            "category" : "payload",
+            "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+            "sourceNodeName" : "WebApiNode"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "DatabaseQueryNode",
+      "measured" : {
+        "width" : 134,
+        "height" : 46
+      },
+      "position" : {
+        "x" : 400,
+        "y" : 50
+      },
+      "selected" : false
+    },
+    {
+      "id" : "GkHlvKIzaTKSgoMHXsfE1",
+      "data" : {
+        "name" : "Success",
+        "note" : "",
+        "type" : "SuccessNode",
+        "error" : false,
+        "label" : "success_1",
+        "nodeId" : "GkHlvKIzaTKSgoMHXsfE1",
+        "createdAt" : "2026-10-27T07:38:44.223Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "account_number",
+                "type" : "string",
+                "fieldId" : "Jl033mMculZp2YvIk3eWb_account_number",
+                "category" : "account_number",
+                "sourceNodeId" : "Jl033mMculZp2YvIk3eWb",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "balance",
+                "type" : "double",
+                "fieldId" : "Jl033mMculZp2YvIk3eWb_balance",
+                "category" : "balance",
+                "sourceNodeId" : "Jl033mMculZp2YvIk3eWb",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "status",
+                "type" : "string",
+                "fieldId" : "Jl033mMculZp2YvIk3eWb_status",
+                "category" : "status",
+                "sourceNodeId" : "Jl033mMculZp2YvIk3eWb",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "created_at",
+                "type" : "datetime",
+                "fieldId" : "Jl033mMculZp2YvIk3eWb_created_at",
+                "category" : "created_at",
+                "sourceNodeId" : "Jl033mMculZp2YvIk3eWb",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "updated_at",
+                "type" : "datetime",
+                "fieldId" : "Jl033mMculZp2YvIk3eWb_updated_at",
+                "category" : "updated_at",
+                "sourceNodeId" : "Jl033mMculZp2YvIk3eWb",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "dbError",
+                "type" : "string",
+                "fieldId" : "Jl033mMculZp2YvIk3eWb_dbError",
+                "category" : "DatabaseQuery",
+                "sourceNodeId" : "Jl033mMculZp2YvIk3eWb",
+                "sourceNodeName" : "database_query_1"
+              },
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : {
+                  "Content-Type" : "string",
+                  "Authorization" : "string",
+                  "x-authorization" : "string",
+                  "x-auth-originator" : "string"
+                },
+                "fieldId" : "KreQwBaH08lYlJ7IHESKf_headers",
+                "category" : "headers",
+                "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+                "sourceNodeName" : "WebApiNode"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "KreQwBaH08lYlJ7IHESKf_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+                "sourceNodeName" : "WebApiNode"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : {
+                  "role" : "string"
+                },
+                "fieldId" : "KreQwBaH08lYlJ7IHESKf_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+                "sourceNodeName" : "WebApiNode"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "KreQwBaH08lYlJ7IHESKf_method",
+                "category" : "method",
+                "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+                "sourceNodeName" : "WebApiNode"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "api/test/dynamic",
+                "schema" : { },
+                "fieldId" : "KreQwBaH08lYlJ7IHESKf_url",
+                "category" : "url",
+                "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+                "sourceNodeName" : "WebApiNode"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : {
+                  "id" : 1,
+                  "sku" : "BEA-ESS-ESS-001",
+                  "meta" : {
+                    "qrCode" : "https://cdn.dummyjson.com/public/qr-code.png",
+                    "barcode" : "5784719087687",
+                    "createdAt" : "2025-10-09T14:47:01.588Z",
+                    "updatedAt" : "2026-05-23T11:27:41.868Z"
+                  },
+                  "tags" : [
+                    "beauty",
+                    "mascara"
+                  ],
+                  "brand" : "Essence",
+                  "price" : 9.99,
+                  "stock" : 99,
+                  "title" : "Essence Mascara Lash Princess",
+                  "images" : [
+                    "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp"
+                  ],
+                  "rating" : 2.56,
+                  "weight" : 4,
+                  "reviews" : [
+                    {
+                      "date" : "2025-04-30T09:41:02.053Z",
+                      "rating" : 3,
+                      "comment" : "Would not recommend!",
+                      "reviewerName" : "Eleanor Collins",
+                      "reviewerEmail" : "eleanor.collins@x.dummyjson.com"
+                    },
+                    {
+                      "date" : "2025-04-30T09:41:02.053Z",
+                      "rating" : 4,
+                      "comment" : "Very satisfied!",
+                      "reviewerName" : "Lucas Gordon",
+                      "reviewerEmail" : "lucas.gordon@x.dummyjson.com"
+                    },
+                    {
+                      "date" : "2025-04-30T09:41:02.053Z",
+                      "rating" : 5,
+                      "comment" : "Highly impressed!",
+                      "reviewerName" : "Eleanor Collins",
+                      "reviewerEmail" : "eleanor.collins@x.dummyjson.com"
+                    }
+                  ],
+                  "category" : "beauty",
+                  "thumbnail" : "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
+                  "dimensions" : {
+                    "depth" : 22.99,
+                    "width" : 15.14,
+                    "height" : 13.08
+                  },
+                  "description" : "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+                  "returnPolicy" : "No return policy",
+                  "availabilityStatus" : "In Stock",
+                  "discountPercentage" : 10.48,
+                  "shippingInformation" : "Ships in 3-5 business days",
+                  "warrantyInformation" : "1 week warranty",
+                  "minimumOrderQuantity" : 48
+                },
+                "fieldId" : "KreQwBaH08lYlJ7IHESKf_payload",
+                "category" : "payload",
+                "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+                "sourceNodeName" : "WebApiNode"
+              }
+            ],
+            "source" : {
+              "id" : "Jl033mMculZp2YvIk3eWb",
+              "name" : "database_query_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "contentType" : "application/json",
+          "responseMode" : "columns",
+          "httpStatusCode" : "200",
+          "responseBodyMode" : "keyvalue",
+          "statusCodeFieldId" : null,
+          "sendAllRowsAsArray" : true,
+          "responseBodyColumns" : [
+            {
+              "name" : "account_number",
+              "fieldId" : "Jl033mMculZp2YvIk3eWb_account_number"
+            },
+            {
+              "name" : "balance",
+              "fieldId" : "Jl033mMculZp2YvIk3eWb_balance"
+            },
+            {
+              "name" : "status",
+              "fieldId" : "Jl033mMculZp2YvIk3eWb_status"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "account_number",
+            "type" : "string",
+            "fieldId" : "Jl033mMculZp2YvIk3eWb_account_number",
+            "category" : "account_number",
+            "sourceNodeId" : "Jl033mMculZp2YvIk3eWb",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "balance",
+            "type" : "double",
+            "fieldId" : "Jl033mMculZp2YvIk3eWb_balance",
+            "category" : "balance",
+            "sourceNodeId" : "Jl033mMculZp2YvIk3eWb",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "status",
+            "type" : "string",
+            "fieldId" : "Jl033mMculZp2YvIk3eWb_status",
+            "category" : "status",
+            "sourceNodeId" : "Jl033mMculZp2YvIk3eWb",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "created_at",
+            "type" : "datetime",
+            "fieldId" : "Jl033mMculZp2YvIk3eWb_created_at",
+            "category" : "created_at",
+            "sourceNodeId" : "Jl033mMculZp2YvIk3eWb",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "updated_at",
+            "type" : "datetime",
+            "fieldId" : "Jl033mMculZp2YvIk3eWb_updated_at",
+            "category" : "updated_at",
+            "sourceNodeId" : "Jl033mMculZp2YvIk3eWb",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "dbError",
+            "type" : "string",
+            "fieldId" : "Jl033mMculZp2YvIk3eWb_dbError",
+            "category" : "DatabaseQuery",
+            "sourceNodeId" : "Jl033mMculZp2YvIk3eWb",
+            "sourceNodeName" : "database_query_1"
+          },
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : {
+              "Content-Type" : "string",
+              "Authorization" : "string",
+              "x-authorization" : "string",
+              "x-auth-originator" : "string"
+            },
+            "fieldId" : "KreQwBaH08lYlJ7IHESKf_headers",
+            "category" : "headers",
+            "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+            "sourceNodeName" : "WebApiNode"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "KreQwBaH08lYlJ7IHESKf_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+            "sourceNodeName" : "WebApiNode"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : {
+              "role" : "string"
+            },
+            "fieldId" : "KreQwBaH08lYlJ7IHESKf_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+            "sourceNodeName" : "WebApiNode"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "KreQwBaH08lYlJ7IHESKf_method",
+            "category" : "method",
+            "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+            "sourceNodeName" : "WebApiNode"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "api/test/dynamic",
+            "schema" : { },
+            "fieldId" : "KreQwBaH08lYlJ7IHESKf_url",
+            "category" : "url",
+            "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+            "sourceNodeName" : "WebApiNode"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : {
+              "id" : 1,
+              "sku" : "BEA-ESS-ESS-001",
+              "meta" : {
+                "qrCode" : "https://cdn.dummyjson.com/public/qr-code.png",
+                "barcode" : "5784719087687",
+                "createdAt" : "2025-10-09T14:47:01.588Z",
+                "updatedAt" : "2026-05-23T11:27:41.868Z"
+              },
+              "tags" : [
+                "beauty",
+                "mascara"
+              ],
+              "brand" : "Essence",
+              "price" : 9.99,
+              "stock" : 99,
+              "title" : "Essence Mascara Lash Princess",
+              "images" : [
+                "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp"
+              ],
+              "rating" : 2.56,
+              "weight" : 4,
+              "reviews" : [
+                {
+                  "date" : "2025-04-30T09:41:02.053Z",
+                  "rating" : 3,
+                  "comment" : "Would not recommend!",
+                  "reviewerName" : "Eleanor Collins",
+                  "reviewerEmail" : "eleanor.collins@x.dummyjson.com"
+                },
+                {
+                  "date" : "2025-04-30T09:41:02.053Z",
+                  "rating" : 4,
+                  "comment" : "Very satisfied!",
+                  "reviewerName" : "Lucas Gordon",
+                  "reviewerEmail" : "lucas.gordon@x.dummyjson.com"
+                },
+                {
+                  "date" : "2025-04-30T09:41:02.053Z",
+                  "rating" : 5,
+                  "comment" : "Highly impressed!",
+                  "reviewerName" : "Eleanor Collins",
+                  "reviewerEmail" : "eleanor.collins@x.dummyjson.com"
+                }
+              ],
+              "category" : "beauty",
+              "thumbnail" : "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
+              "dimensions" : {
+                "depth" : 22.99,
+                "width" : 15.14,
+                "height" : 13.08
+              },
+              "description" : "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+              "returnPolicy" : "No return policy",
+              "availabilityStatus" : "In Stock",
+              "discountPercentage" : 10.48,
+              "shippingInformation" : "Ships in 3-5 business days",
+              "warrantyInformation" : "1 week warranty",
+              "minimumOrderQuantity" : 48
+            },
+            "fieldId" : "KreQwBaH08lYlJ7IHESKf_payload",
+            "category" : "payload",
+            "sourceNodeId" : "KreQwBaH08lYlJ7IHESKf",
+            "sourceNodeName" : "WebApiNode"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : "Selected response column \"id\" was deleted.; Selected response column \"addressline1\" was deleted.; Selected response column \"street\" was deleted.; Selected response column \"city\" was deleted.; Selected response column \"zipcode\" was deleted.",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "SuccessNode",
+      "measured" : {
+        "width" : 80,
+        "height" : 50
+      },
+      "position" : {
+        "x" : 750,
+        "y" : 50
+      },
+      "selected" : true
+    }
+  ]
+}
