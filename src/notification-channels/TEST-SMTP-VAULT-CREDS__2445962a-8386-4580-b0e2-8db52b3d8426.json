@@ -1,0 +1,12 @@
+{
+  "ssl" : false,
+  "tls" : true,
+  "from" : null,
+  "host" : "smtp.gmail.com",
+  "port" : "587",
+  "apiKey" : null,
+  "region" : "",
+  "password" : "EmailAlertPassword",
+  "provider" : "SMTP",
+  "username" : "EmailAlertUsername"
+}

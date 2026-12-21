@@ -1,0 +1,16 @@
+{
+  "label" : "promo-auth1",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "INBOUND",
+  "apiConfig" : null,
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "JWT",
+  "isVaultKey" : false,
+  "credentials" : [
+    {
+      "key" : "content",
+      "value" : "promo-auth1-content-060fdc2e-f078-4a8c-b1d2-30ea756b34ed",
+      "storeInVault" : true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ssl" : false,
+  "tls" : true,
+  "from" : "SMTPAlert06April-USERNAME-82893b8b-e035-42be-9df5-b2bbe57d1acf",
+  "host" : "smtp.gmail.com",
+  "port" : "588",
+  "apiKey" : "SMTPAlert06April-APIKEY-3bcb07f7-cd73-4e78-a46c-10255fad3388",
+  "region" : "us-east",
+  "password" : null,
+  "provider" : "SMTP",
+  "username" : "SMTPAlert06April-USERNAME-82893b8b-e035-42be-9df5-b2bbe57d1acf"
+}

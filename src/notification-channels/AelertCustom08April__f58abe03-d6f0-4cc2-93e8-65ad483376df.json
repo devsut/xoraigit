@@ -1,0 +1,12 @@
+{
+  "ssl" : false,
+  "tls" : true,
+  "from" : "AelertCustom08April-USERNAME-e0fcb227-1906-45b5-8b52-f21108f6ab9c",
+  "host" : "smtp.gmail.com",
+  "port" : "587",
+  "apiKey" : null,
+  "region" : "us-east",
+  "password" : "AelertCustom08April-PASSWORD-ca6dc7ee-f947-4e4d-bf8b-546b0ab8f467",
+  "provider" : "SMTP",
+  "username" : "AelertCustom08April-USERNAME-e0fcb227-1906-45b5-8b52-f21108f6ab9c"
+}

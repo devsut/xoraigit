@@ -1,0 +1,12 @@
+{
+  "ssl" : false,
+  "tls" : false,
+  "from" : "weqrwtw-USERNAME-3270bcad-e799-442f-a30b-6047f027d176",
+  "host" : "smtp.gmail.com",
+  "port" : "5432",
+  "apiKey" : null,
+  "region" : "",
+  "password" : "weqrwtw-PASSWORD-601380ec-6645-4faa-8e06-2ee2dd3eec14",
+  "provider" : "SMTP",
+  "username" : "weqrwtw-USERNAME-3270bcad-e799-442f-a30b-6047f027d176"
+}

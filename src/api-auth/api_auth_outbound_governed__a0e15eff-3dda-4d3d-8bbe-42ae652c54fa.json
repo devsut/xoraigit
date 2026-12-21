@@ -1,0 +1,31 @@
+{
+  "label" : "api_auth_outbound_governed",
+  "vaultId" : "1bd719c7-a47b-42ec-95ad-2c4c09865a85",
+  "authType" : "OUTBOUND",
+  "apiConfig" : {
+    "url" : "https://agentic.xorai.com/workflow?pipelineId=3359f664-7e0a-4892-8c41-04f0fa1fbf6d&version=8",
+    "method" : "GET",
+    "extendedProperties" : {
+      "headers" : [ ],
+      "payload" : [
+        {
+          "key" : "username",
+          "value" : "Outbound_username",
+          "storeInVault" : true
+        },
+        {
+          "key" : "password",
+          "value" : "Outbound_password",
+          "storeInVault" : true
+        }
+      ],
+      "authHeaders" : [ ],
+      "queryParams" : [ ],
+      "responseKeys" : [ ]
+    }
+  },
+  "vaultType" : "VAULT",
+  "authMethod" : "JWT",
+  "isVaultKey" : true,
+  "credentials" : null
+}

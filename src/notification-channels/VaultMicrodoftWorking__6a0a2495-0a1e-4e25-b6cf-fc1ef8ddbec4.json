@@ -1,0 +1,7 @@
+{
+  "from" : "web@tigmaminds.com",
+  "clientId" : "microsoft_CLIENT_ID",
+  "provider" : "MICROSOFT_GRAPH",
+  "tenantId" : "microsoft_TENANT_ID",
+  "clientSecret" : "microsoft_CLIENT_SECRET"
+}

@@ -1,0 +1,7 @@
+{
+  "from" : "MicrosoftCustom10April-FROM-b92f965e-8fc2-4bab-9ce1-b57fe352b4bd",
+  "clientId" : "MicrosoftCustom10April-CLIENTID-2df44910-6ca7-4de1-93d1-9a121d9e0a6b",
+  "provider" : "MICROSOFT_GRAPH",
+  "tenantId" : "MicrosoftCustom10April-TENANTID-fed41c60-1a0e-4509-9509-c94b0cb2f55f",
+  "clientSecret" : "MicrosoftCustom10April-CLIENTSECRET-75984452-171e-4af1-acc9-bdd6cd97a9e3"
+}

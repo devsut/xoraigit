@@ -1,0 +1,12 @@
+{
+  "ssl" : false,
+  "tls" : true,
+  "from" : "AlertCustom10April-USERNAME-a0a9e70b-b172-4fe6-a8c2-9a57b691b658",
+  "host" : "smtp.gmail.com",
+  "port" : "587",
+  "apiKey" : null,
+  "region" : "",
+  "password" : "AlertCustom10April-PASSWORD-78eb8b26-30e1-4ad6-83d2-bee9d861451a",
+  "provider" : "SMTP",
+  "username" : "AlertCustom10April-USERNAME-a0a9e70b-b172-4fe6-a8c2-9a57b691b658"
+}
