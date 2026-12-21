@@ -1,0 +1,13 @@
+{
+  "label" : "PostGresInner",
+  "description" : "",
+  "isVaultKey" : false,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "PostGresInner-USERNAME-958787c6-9114-44d8-ab3d-e975b7f7eb1d",
+  "password" : "PostGresInner-PASSWORD-172aa95b-2e5e-4b8f-9ae3-18e32fd8d464",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false
+}

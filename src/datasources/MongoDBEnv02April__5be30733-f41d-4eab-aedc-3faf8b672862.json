@@ -1,0 +1,16 @@
+{
+  "uuid" : "5be30733-f41d-4eab-aedc-3faf8b672862",
+  "label" : "MongoDBEnv02April",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "test.83whp.mongodb.net",
+  "port" : 10255,
+  "username" : "env.QA_MONGODB_USERNAME",
+  "password" : "env.QA_MONGODB_PASSWORD",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "MONGODB",
+  "testConnection" : false,
+  "connectionQueryParams" : "",
+  "cloudInstance" : true
+}

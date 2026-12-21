@@ -1,0 +1,15 @@
+{
+  "uuid" : "d66c8cf0-6b6d-4f8e-9225-f690ef928bb2",
+  "label" : "SFTPENV06April",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "18.216.222.93",
+  "port" : 2222,
+  "username" : "env.QA_SFTP_USERNAME_VAULT",
+  "password" : "env.QA_SFTP_PASSWORD_VAULT",
+  "vaultId" : "27391ed5-a0b0-4ad6-92bb-c6b43d38ba33",
+  "vaultType" : "VAULT",
+  "sourceType" : "SFTP",
+  "testConnection" : false,
+  "privateKey" : false
+}

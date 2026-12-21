@@ -1,0 +1,16 @@
+{
+  "uuid" : "23d383d9-2c1e-437c-8936-a5a1551d3975",
+  "label" : "MongoDB06April",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "test.83whp.mongodb.net",
+  "port" : 10255,
+  "username" : "MongoDB06April-USERNAME-f98597ba-b4c9-4d64-a090-e8d68fd658d3",
+  "password" : "MongoDB06April-PASSWORD-5818d695-4295-4962-b81d-d651c465b285",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "MONGODB",
+  "testConnection" : false,
+  "connectionQueryParams" : "",
+  "cloudInstance" : true
+}

@@ -1,0 +1,15 @@
+{
+  "keyId" : {
+    "key" : "keyId",
+    "value" : "rzp_test_TchI1D9Xspvk69",
+    "storeInVault" : false
+  },
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "keySecret" : {
+    "key" : "keySecret",
+    "value" : "razor-tma-RAZORPAY-KEYSECRET-44cd2638-de64-4c1f-9098-dba7335bb3b1",
+    "storeInVault" : true
+  },
+  "vaultType" : "GLOBALVAULT",
+  "description" : "testing"
+}
