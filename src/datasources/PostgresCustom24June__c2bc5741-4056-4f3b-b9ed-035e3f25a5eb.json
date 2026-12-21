@@ -1,0 +1,13 @@
+{
+  "port" : 5432,
+  "label" : "PostgresCustom24June",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "PostgresCustom24June-PASSWORD-9d7533c5-7772-4825-9afb-b07d327159b1",
+  "username" : "PostgresCustom24June-USERNAME-cddd5e9d-332a-4c0e-8dcb-cf086e5e4bc8",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "52.66.124.250"
+}

@@ -1,0 +1,16 @@
+{
+  "port" : 32010,
+  "uuid" : "4e496dc3-6f05-472b-bea2-1f1860387465",
+  "label" : "Dremio08June",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "Dremio08June-PASSWORD-b2013042-1ec9-49d8-9dfa-cbbc8b35ad88",
+  "username" : "Dremio08June-USERNAME-350e5eea-b02a-4500-8eda-f491ec2ed20b",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : true,
+  "sourceType" : "DREMIO",
+  "description" : "",
+  "cloudInstance" : false,
+  "testConnection" : false,
+  "connectionEndpoint" : "k8s-xoraidev-dremioar-3d78ea2644-3a6352d41dc2e551.elb.ap-south-1.amazonaws.com",
+  "connectionQueryParams" : ""
+}

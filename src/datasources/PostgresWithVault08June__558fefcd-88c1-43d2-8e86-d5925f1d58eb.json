@@ -1,0 +1,13 @@
+{
+  "port" : 5432,
+  "label" : "PostgresWithVault08June",
+  "vaultId" : "1f5b805d-e0b6-4d89-9019-104de86557b8",
+  "password" : "env.QA_POSTGRES_PASSWORD_VAULT",
+  "username" : "env.QA_POSTGRES_USERNAME_VAULT",
+  "vaultType" : "VAULT",
+  "isVaultKey" : true,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "env.QA_ENV_POSTGRES_URL"
+}

@@ -1,0 +1,14 @@
+{
+  "port" : 5432,
+  "uuid" : "b92ad094-2832-4e52-9c6a-2571a29b4f47",
+  "label" : "trial-dup-check",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "env.POSTGRESVAULTPASSWORD",
+  "username" : "env.POSTGRESVAULTUSERNAME",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : true,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "52.66.124.250"
+}

@@ -1,0 +1,16 @@
+{
+  "uuid" : "a6e91683-2149-4fc7-b493-cae47001df8d",
+  "label" : "MongoDB24March",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "test.83whp.mongodb.net",
+  "port" : 10255,
+  "username" : "MongoDB24March-USERNAME-c7005112-4ddd-4c0d-b27e-b4bf1bcbb7d5",
+  "password" : "MongoDB24March-PASSWORD-5ae9b64b-1b49-469f-82c5-df8d11209ca5",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "MONGODB",
+  "testConnection" : false,
+  "connectionQueryParams" : "",
+  "cloudInstance" : true
+}

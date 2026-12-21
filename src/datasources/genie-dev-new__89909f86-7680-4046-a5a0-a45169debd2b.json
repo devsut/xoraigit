@@ -1,0 +1,13 @@
+{
+  "port" : 3306,
+  "label" : "genie-dev-new",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "genie-dev-new-PASSWORD-8f271417-9963-4e82-afb5-2044d354f572",
+  "username" : "genie-dev-new-USERNAME-ac78cf27-a174-4025-b0ec-cbf4043bf9c3",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "MYSQL",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "13.126.179.239"
+}

@@ -1,0 +1,15 @@
+{
+  "uuid" : "2a33ab4d-62c6-4b62-a30b-67b15f2f4e89",
+  "label" : "MSSQLEnv20April",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "env.QA_MSSQL_URL",
+  "port" : 1433,
+  "username" : "env.QA_MSSQL_USERNAME",
+  "password" : "env.QA_MSSQL_PASSWORD",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "MSSQL",
+  "testConnection" : false,
+  "connectionQueryParams" : ""
+}

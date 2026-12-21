@@ -1,0 +1,29 @@
+{
+  "uuid" : "77b9512a-6b47-4ca4-a60a-b4f992804c3c",
+  "label" : "AWS10April",
+  "description" : "",
+  "isVaultKey" : true,
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "AWS_S3",
+  "testConnection" : false,
+  "bucketName" : {
+    "key" : "bucketName",
+    "value" : "AWS10April-BUCKETNAME-ca476355-2517-4a1c-8f0b-4aee5a1534f3",
+    "storeInVault" : true
+  },
+  "region" : {
+    "key" : "region",
+    "value" : "AWS10April-REGION-9f531fd7-0ad8-40d1-a550-c3831b524b7f",
+    "storeInVault" : true
+  },
+  "accessKey" : {
+    "key" : "accessKey",
+    "value" : "AWS10April-ACCESSKEY-4dbdd591-cd15-4aa7-b859-85583410fef2",
+    "storeInVault" : true
+  },
+  "secretId" : {
+    "key" : "secretId",
+    "value" : "AWS10April-SECRETID-03da4324-3212-430a-bf59-652a602644e9",
+    "storeInVault" : true
+  }
+}

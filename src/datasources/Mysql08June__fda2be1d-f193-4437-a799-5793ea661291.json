@@ -1,0 +1,13 @@
+{
+  "port" : 3306,
+  "label" : "Mysql08June",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "Mysql08June-PASSWORD-6889b30a-7afd-4653-af76-cf7a5bcb32e2",
+  "username" : "Mysql08June-USERNAME-ef26d041-b333-491d-895c-671fe685f1c7",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "MYSQL",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "mysql-agentic.xorai.com"
+}
