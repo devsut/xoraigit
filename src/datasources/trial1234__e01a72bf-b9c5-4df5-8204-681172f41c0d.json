@@ -1,0 +1,13 @@
+{
+  "label" : "trial1234",
+  "description" : "",
+  "isVaultKey" : false,
+  "connectionEndpoint" : "env.XORAI_POSTGRES_HOST",
+  "port" : 5432,
+  "username" : "trial1234-USERNAME-9968e527-7abf-4a59-b198-76f85fa194d2",
+  "password" : "trial1234-PASSWORD-9d2d9951-3f03-43ee-b4a3-a607761ecb58",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false
+}

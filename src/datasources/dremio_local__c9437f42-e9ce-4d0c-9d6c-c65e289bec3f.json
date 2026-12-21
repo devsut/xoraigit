@@ -1,0 +1,15 @@
+{
+  "label" : "dremio_local",
+  "description" : "",
+  "isVaultKey" : false,
+  "connectionEndpoint" : "k8s-xoraidev-dremioar-3d78ea2644-3a6352d41dc2e551.elb.ap-south-1.amazonaws.com",
+  "port" : 32010,
+  "username" : "dremio-local-USERNAME-168c6252-5105-41a8-9cd1-cdd0c73e48af",
+  "password" : "dremio-local-PASSWORD-1a7adfb4-39ea-430c-904d-5e74170e6f0c",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "DREMIO",
+  "testConnection" : false,
+  "connectionQueryParams" : "useEncryption=false",
+  "cloudInstance" : false
+}

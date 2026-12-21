@@ -1,0 +1,47 @@
+{
+  "uuid" : "a34fb652-71c0-41a5-ac8c-0c862d523eed",
+  "label" : "ajith-out",
+  "isVaultKey" : true,
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "API",
+  "testConnection" : false,
+  "authenticationMethod" : "JWT",
+  "url" : "https://dev-lms-api.tigmaminds.com/api/v1/auth",
+  "method" : "POST",
+  "headers" : [ ],
+  "authHeader" : [
+    {
+      "key" : "Authorization",
+      "value" : "{{token}}",
+      "storeInVault" : false
+    }
+  ],
+  "globalHeaders" : [ ],
+  "rejectUnauthorized" : false,
+  "extendedApiProperties" : {
+    "queryParams" : [ ],
+    "payload" : [
+      {
+        "key" : "username",
+        "value" : "TESTLMS005",
+        "storeInVault" : false
+      },
+      {
+        "key" : "password",
+        "value" : "Crystalbi123@",
+        "storeInVault" : false
+      }
+    ],
+    "responseKeys" : [
+      {
+        "key" : "token",
+        "value" : "token",
+        "storeInVault" : false,
+        "prefix" : "Bearer "
+      }
+    ]
+  },
+  "xAuthHeader" : [ ],
+  "isMtlsEnabled" : false
+}

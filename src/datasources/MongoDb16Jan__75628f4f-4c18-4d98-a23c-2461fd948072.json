@@ -1,0 +1,16 @@
+{
+  "port" : 10255,
+  "uuid" : "2df82e92-3e49-4ebc-96ea-71b40b90f6ba",
+  "label" : "MongoDb16Jan_",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "MongoDb16Jan-PASSWORD-d718042a-5bfe-4854-8d4f-573a447f13a0",
+  "username" : "MongoDb16Jan-USERNAME-78b36b18-269d-436d-a883-45cae42600da",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : true,
+  "sourceType" : "MONGODB",
+  "description" : "",
+  "cloudInstance" : true,
+  "testConnection" : false,
+  "connectionEndpoint" : "test.83whp.mongodb.net",
+  "connectionQueryParams" : "DEsc"
+}

@@ -1,0 +1,14 @@
+{
+  "uuid" : "7a3effb1-d4a0-4edc-b473-cc6130eb8c55",
+  "label" : "trila",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "env.XORAI_POSTGRES_HOST",
+  "port" : 5432,
+  "username" : "env.PLAYGROUND_TESTING_USERNAME",
+  "password" : "env.SUBZTEST_PR_PASSWORD",
+  "vaultId" : "d54502b0-7ac8-4b96-b617-29bed7041075",
+  "vaultType" : "VAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false
+}

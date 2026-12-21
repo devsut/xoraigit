@@ -1,0 +1,14 @@
+{
+  "label" : "dremio_cloud",
+  "description" : "",
+  "isVaultKey" : false,
+  "connectionEndpoint" : "data.dremio.cloud",
+  "port" : 443,
+  "password" : "dremio-cloud-PASSWORD-1df56b36-f7c4-49a3-8abe-0426c1de1f5f",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "DREMIO",
+  "testConnection" : false,
+  "connectionQueryParams" : "useEncryption=true&CATALOG=d50bd60e-307a-4f0a-b6f3-23d3bba2750a",
+  "cloudInstance" : true
+}

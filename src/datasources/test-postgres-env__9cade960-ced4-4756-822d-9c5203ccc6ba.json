@@ -1,0 +1,15 @@
+{
+  "uuid" : "9cade960-ced4-4756-822d-9c5203ccc6ba",
+  "label" : "test-postgres-env",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "env.XORAI_POSTGRES_HOST",
+  "port" : 5432,
+  "username" : "env.XORAI_POSTGRES_USERNAME",
+  "password" : "env.XORAI_POSTGRES_PASSWORD",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false,
+  "maxConnections" : 6
+}

@@ -1,0 +1,15 @@
+{
+  "port" : 9042,
+  "uuid" : "6bb2a19c-0b96-4a2a-a5f5-c34ed030cfe2",
+  "label" : "CassandraEnv17July",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "env.CASSANDRAPASSWORD",
+  "username" : "env.CASSANDRAUSERNAME",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : true,
+  "sourceType" : "CASSANDRA",
+  "description" : "",
+  "maxConnections" : 6,
+  "testConnection" : false,
+  "connectionEndpoint" : "env.CASSANDRAENDPOINT"
+}
