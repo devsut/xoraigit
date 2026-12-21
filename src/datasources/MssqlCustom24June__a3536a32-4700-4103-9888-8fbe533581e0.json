@@ -1,0 +1,14 @@
+{
+  "port" : 1433,
+  "label" : "MssqlCustom24June",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "MssqlCustom24June-PASSWORD-1f3f394f-f685-4a56-a1d3-e2c1a9e76692",
+  "username" : "MssqlCustom24June-USERNAME-cefa2337-d2ad-4085-979c-e7e7e522e9c4",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "MSSQL",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "mssql-rds-t3-micro.c4nluiwotxne.us-east-2.rds.amazonaws.com",
+  "connectionQueryParams" : ""
+}

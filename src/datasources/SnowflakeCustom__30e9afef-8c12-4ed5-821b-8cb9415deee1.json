@@ -1,0 +1,13 @@
+{
+  "uuid" : "75d6a0ee-f76f-44c0-ba0f-322dd6b7b84a",
+  "label" : "SnowflakeCustom",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "Snowflake-Prod-DB-PASSWORD-879c6684-412b-4084-96f3-4852e83d77e9",
+  "username" : "Snowflake-Prod-DB-USERNAME-c5e0c355-52ed-413f-9db7-42bf4774d86c",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : true,
+  "sourceType" : "SNOWFLAKE",
+  "description" : "Lorem Ipsum is simply dummy text of the printing and typesetting industry. ",
+  "testConnection" : false,
+  "connectionEndpoint" : "hngiwqb-wj70039.snowflakecomputing.com"
+}

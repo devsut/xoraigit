@@ -1,0 +1,14 @@
+{
+  "port" : 3306,
+  "uuid" : "06f9c6bd-0f97-4546-86cb-8fdf086529fd",
+  "label" : "MysqlVault24June",
+  "vaultId" : "4bbde860-c929-4e59-b644-973310bc0993",
+  "password" : "passwordMysql",
+  "username" : "usernameMysql",
+  "vaultType" : "VAULT",
+  "isVaultKey" : true,
+  "sourceType" : "MYSQL",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "mysql-agentic.xorai.com"
+}

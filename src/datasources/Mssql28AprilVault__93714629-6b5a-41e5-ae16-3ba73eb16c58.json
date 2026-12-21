@@ -1,0 +1,15 @@
+{
+  "uuid" : "93714629-6b5a-41e5-ae16-3ba73eb16c58",
+  "label" : "Mssql28AprilVault",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "env.QA_MSSQL_URL",
+  "port" : 1433,
+  "username" : "env.QA_MSSSQL_USERNAME_VAULT",
+  "password" : "env.QA_MSSQL_PASSWORD_VAULT",
+  "vaultId" : "469b01cf-ee9e-45b9-a92c-8bbbc70fe2ce",
+  "vaultType" : "VAULT",
+  "sourceType" : "MSSQL",
+  "testConnection" : false,
+  "connectionQueryParams" : ""
+}

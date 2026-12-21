@@ -1,0 +1,14 @@
+{
+  "uuid" : "ddf67914-6a6c-4e97-b4a8-3249c066ed02",
+  "label" : "Postgres28VaultEnv",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "env.QA_ENV_POSTGRES_URL",
+  "port" : 5432,
+  "username" : "env.QA_POSTGRES_USERNAME_VAULT",
+  "password" : "env.QA_POSTGRES_PASSWORD_VAULT",
+  "vaultId" : "469b01cf-ee9e-45b9-a92c-8bbbc70fe2ce",
+  "vaultType" : "VAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false
+}

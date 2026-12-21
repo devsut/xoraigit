@@ -1,0 +1,29 @@
+{
+  "label" : "AWSWithEnv08June",
+  "region" : {
+    "key" : "region",
+    "value" : "env.QA_AWS_REGION_VAULT",
+    "storeInVault" : true
+  },
+  "vaultId" : "1f5b805d-e0b6-4d89-9019-104de86557b8",
+  "secretId" : {
+    "key" : "secretId",
+    "value" : "env.QA_AWS_SECURITYKEY_VAULT",
+    "storeInVault" : true
+  },
+  "accessKey" : {
+    "key" : "accessKey",
+    "value" : "env.QA_AWS_ACCESSKEY_VAULT",
+    "storeInVault" : true
+  },
+  "vaultType" : "VAULT",
+  "bucketName" : {
+    "key" : "bucketName",
+    "value" : "env.QA_AWS_BUCKETNAME_VAULT",
+    "storeInVault" : true
+  },
+  "isVaultKey" : true,
+  "sourceType" : "AWS_S3",
+  "description" : "",
+  "testConnection" : false
+}

@@ -1,0 +1,13 @@
+{
+  "uuid" : "d2ac503e-df0f-4151-a67d-f7be3320808a",
+  "label" : "SnowflakeVault",
+  "vaultId" : "4bbde860-c929-4e59-b644-973310bc0993",
+  "password" : "SnowflakePassword",
+  "username" : "SnowflakeUsername",
+  "vaultType" : "VAULT",
+  "isVaultKey" : true,
+  "sourceType" : "SNOWFLAKE",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "hngiwqb-wj70039.snowflakecomputing.com"
+}

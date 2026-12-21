@@ -1,0 +1,14 @@
+{
+  "uuid" : "a5d867be-6f9b-4c14-ad66-8357e8702310",
+  "label" : "PostgresCustom",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "PostgresCustom-USERNAME-d8d44780-3167-4d03-a057-e25289145727",
+  "password" : "PostgresCustom-PASSWORD-7b18419b-4fa1-49ff-91a0-312e39a1ed6a",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false
+}

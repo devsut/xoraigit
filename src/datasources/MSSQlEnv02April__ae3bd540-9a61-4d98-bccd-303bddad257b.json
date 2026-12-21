@@ -1,0 +1,15 @@
+{
+  "uuid" : "ae3bd540-9a61-4d98-bccd-303bddad257b",
+  "label" : "MSSQlEnv02April",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "mssql-rds-t3-micro.c4nluiwotxne.us-east-2.rds.amazonaws.com",
+  "port" : 1433,
+  "username" : "env.QA_MSSQL_USERNAME",
+  "password" : "env.QA_MSSQL_PASSWORD",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "MSSQL",
+  "testConnection" : false,
+  "connectionQueryParams" : ""
+}

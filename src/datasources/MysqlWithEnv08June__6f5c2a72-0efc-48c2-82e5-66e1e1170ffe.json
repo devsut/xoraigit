@@ -1,0 +1,14 @@
+{
+  "port" : 3306,
+  "uuid" : "6f5c2a72-0efc-48c2-82e5-66e1e1170ffe",
+  "label" : "MysqlWithEnv08June",
+  "vaultId" : "1f5b805d-e0b6-4d89-9019-104de86557b8",
+  "password" : "env.QA_MYSQL_PASSWORD_VAULT",
+  "username" : "env.QA_MYSQL_USERNAME_VAULT",
+  "vaultType" : "VAULT",
+  "isVaultKey" : true,
+  "sourceType" : "MYSQL",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "env.QA_MYSQL_URL"
+}
