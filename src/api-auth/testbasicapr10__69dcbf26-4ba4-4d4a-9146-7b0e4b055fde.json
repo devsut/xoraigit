@@ -1,0 +1,30 @@
+{
+  "label" : "testbasicapr10",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "OUTBOUND",
+  "apiConfig" : {
+    "extendedProperties" : {
+      "payload" : [
+        {
+          "key" : "test",
+          "value" : "test",
+          "storeInVault" : false
+        }
+      ],
+      "password" : {
+        "key" : "password",
+        "value" : "password-b15539fd-9695-4c85-86ae-355eb6daecde",
+        "storeInVault" : true
+      },
+      "username" : {
+        "key" : "username",
+        "value" : "username-6497ad1f-2dc1-46a5-a336-552c1cd30898",
+        "storeInVault" : true
+      }
+    }
+  },
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "BASIC",
+  "isVaultKey" : false,
+  "credentials" : null
+}

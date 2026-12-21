@@ -1,0 +1,31 @@
+{
+  "label" : "JWTEnv24June",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "OUTBOUND",
+  "apiConfig" : {
+    "url" : "https://agentic.xorai.com/workflow?pipelineId=e2eb1f58-a6f7-4c85-891f-1b77268b1737&version=2",
+    "method" : "GET",
+    "extendedProperties" : {
+      "headers" : [ ],
+      "payload" : [
+        {
+          "key" : "username",
+          "value" : "env.OUTBOUND_USERNAME",
+          "storeInVault" : false
+        },
+        {
+          "key" : "password",
+          "value" : "env.OUTBOUND_PASSWORD",
+          "storeInVault" : false
+        }
+      ],
+      "authHeaders" : [ ],
+      "queryParams" : [ ],
+      "responseKeys" : [ ]
+    }
+  },
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "JWT",
+  "isVaultKey" : true,
+  "credentials" : null
+}

@@ -1,0 +1,20 @@
+{
+  "label" : "TESTOutboundJWTQA",
+  "vaultId" : "69a8b43a-3873-4a6b-af95-2a5009f7b5c3",
+  "authType" : "OUTBOUND",
+  "apiConfig" : {
+    "url" : "env.QA_ENV_POSTGRES_URL",
+    "method" : "POST",
+    "extendedProperties" : {
+      "headers" : [ ],
+      "payload" : [ ],
+      "authHeaders" : [ ],
+      "queryParams" : [ ],
+      "responseKeys" : [ ]
+    }
+  },
+  "vaultType" : "VAULT",
+  "authMethod" : "JWT",
+  "isVaultKey" : false,
+  "credentials" : null
+}

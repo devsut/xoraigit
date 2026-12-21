@@ -1,0 +1,23 @@
+{
+  "label" : "Basic24June",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "OUTBOUND",
+  "apiConfig" : {
+    "extendedProperties" : {
+      "password" : {
+        "key" : "password",
+        "value" : "password-4d815cdc-f366-4bf8-b1bd-2c8cadd42b8e",
+        "storeInVault" : true
+      },
+      "username" : {
+        "key" : "username",
+        "value" : "username-9e375af5-e70a-495e-88cd-b63e4647f5a1",
+        "storeInVault" : true
+      }
+    }
+  },
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "BASIC",
+  "isVaultKey" : false,
+  "credentials" : null
+}

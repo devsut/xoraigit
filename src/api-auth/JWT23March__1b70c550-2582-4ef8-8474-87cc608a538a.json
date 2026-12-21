@@ -1,0 +1,52 @@
+{
+  "label" : "JWT23March",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "OUTBOUND",
+  "apiConfig" : {
+    "url" : "https://api.positrarx.com/api/v2/positrarx/fetchAllCategory",
+    "method" : "POST",
+    "extendedProperties" : {
+      "headers" : [
+        {
+          "key" : "Testing",
+          "value" : "Testing",
+          "storeInVault" : false
+        }
+      ],
+      "payload" : [
+        {
+          "key" : "Testing",
+          "value" : "Testing",
+          "storeInVault" : false
+        }
+      ],
+      "authHeaders" : [
+        {
+          "key" : "Testing",
+          "value" : "Testing",
+          "prefix" : null,
+          "storeInVault" : false
+        }
+      ],
+      "queryParams" : [
+        {
+          "key" : "Testing",
+          "value" : "Testing",
+          "storeInVault" : false
+        }
+      ],
+      "responseKeys" : [
+        {
+          "key" : "Testing",
+          "value" : "Testing",
+          "prefix" : null,
+          "storeInVault" : false
+        }
+      ]
+    }
+  },
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "JWT",
+  "isVaultKey" : true,
+  "credentials" : null
+}

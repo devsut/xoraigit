@@ -1,0 +1,16 @@
+{
+  "label" : "JWtVault24June",
+  "vaultId" : "4bbde860-c929-4e59-b644-973310bc0993",
+  "authType" : "INBOUND",
+  "apiConfig" : null,
+  "vaultType" : "VAULT",
+  "authMethod" : "JWT",
+  "isVaultKey" : false,
+  "credentials" : [
+    {
+      "key" : "content",
+      "value" : "Inbound_JWT",
+      "storeInVault" : true
+    }
+  ]
+}

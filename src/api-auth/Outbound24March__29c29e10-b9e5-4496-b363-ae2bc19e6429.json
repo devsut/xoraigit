@@ -1,0 +1,45 @@
+{
+  "label" : "Outbound24March",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "OUTBOUND",
+  "apiConfig" : {
+    "url" : "https://dev-lms-api.tigmaminds.com/api/v1/auth",
+    "method" : "POST",
+    "extendedProperties" : {
+      "headers" : [ ],
+      "payload" : [
+        {
+          "key" : "username",
+          "value" : "env.QA_OUTBOUND_JWT_POST_USERNAME",
+          "storeInVault" : false
+        },
+        {
+          "key" : "password",
+          "value" : "env.QA_OUTBOUND_JWT_POST_PASSWORD",
+          "storeInVault" : false
+        }
+      ],
+      "authHeaders" : [
+        {
+          "key" : "authorization",
+          "value" : "env.QA_OUTBOUND_API_RREQUEST_KEY_PASSWORD",
+          "prefix" : null,
+          "storeInVault" : false
+        }
+      ],
+      "queryParams" : [ ],
+      "responseKeys" : [
+        {
+          "key" : "token",
+          "value" : "env.QA_OUTBOUND_RESPONSE_KEY_PASSWORD",
+          "prefix" : null,
+          "storeInVault" : false
+        }
+      ]
+    }
+  },
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "JWT",
+  "isVaultKey" : true,
+  "credentials" : null
+}

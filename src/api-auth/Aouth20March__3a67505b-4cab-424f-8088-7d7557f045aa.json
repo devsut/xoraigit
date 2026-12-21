@@ -1,0 +1,107 @@
+{
+  "label" : "Aouth20March",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "OUTBOUND",
+  "apiConfig" : {
+    "url" : "https://api.positrarx.com/api/v2/positrarx/fetchAllCategory",
+    "method" : "POST",
+    "extendedProperties" : {
+      "scope" : {
+        "key" : "scope",
+        "value" : "scope-2ce8a9a5-f97e-4806-870d-284517afaa69",
+        "storeInVault" : true
+      },
+      "headers" : [
+        {
+          "key" : "test",
+          "value" : "test",
+          "storeInVault" : false
+        }
+      ],
+      "issuers" : {
+        "key" : "issuers",
+        "value" : "issuers-e146b211-5601-42cd-9f13-0d9eecd1d434",
+        "storeInVault" : true
+      },
+      "payload" : [
+        {
+          "key" : "test",
+          "value" : "test",
+          "storeInVault" : false
+        }
+      ],
+      "audience" : {
+        "key" : "audience",
+        "value" : "audience-673e5153-76e7-4881-9b3f-1aa6ff7c0324",
+        "storeInVault" : true
+      },
+      "clientId" : {
+        "key" : "clientId",
+        "value" : "clientId-347ad301-e2a9-48db-b6a9-9bfb380efd35",
+        "storeInVault" : true
+      },
+      "grandType" : {
+        "key" : "grandType",
+        "value" : "Client_credentials",
+        "storeInVault" : false
+      },
+      "authHeaders" : [
+        {
+          "key" : "test",
+          "value" : "test",
+          "prefix" : null,
+          "storeInVault" : false
+        }
+      ],
+      "certificate" : {
+        "key" : "certificate",
+        "value" : "env.QA_ENV_POSTGRES_PASSWORD",
+        "storeInVault" : false
+      },
+      "queryParams" : [
+        {
+          "key" : "test",
+          "value" : "test",
+          "storeInVault" : false
+        }
+      ],
+      "responseKeys" : [
+        {
+          "key" : "test",
+          "value" : "test",
+          "prefix" : null,
+          "storeInVault" : false
+        }
+      ],
+      "tokenTTLinSec" : {
+        "key" : "tokenTTLinSec",
+        "value" : "3600",
+        "storeInVault" : false
+      },
+      "signingAlgorithm" : {
+        "key" : "signingAlgorithm",
+        "value" : "PS256",
+        "storeInVault" : false
+      },
+      "authenticationType" : {
+        "key" : "authenticationType",
+        "value" : "Client_assertion",
+        "storeInVault" : false
+      },
+      "clientAssertionType" : {
+        "key" : "clientAssertionType",
+        "value" : "urn:ietf:params:oauth:client-assertion-type:jwt-bearer",
+        "storeInVault" : false
+      },
+      "thumbprintHashAlgorithm" : {
+        "key" : "thumbprintHashAlgorithm",
+        "value" : "SHA-256",
+        "storeInVault" : false
+      }
+    }
+  },
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "OAUTH",
+  "isVaultKey" : true,
+  "credentials" : null
+}

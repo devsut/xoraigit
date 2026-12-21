@@ -1,0 +1,16 @@
+{
+  "label" : "PKVault24June",
+  "vaultId" : "4bbde860-c929-4e59-b644-973310bc0993",
+  "authType" : "INBOUND",
+  "apiConfig" : null,
+  "vaultType" : "VAULT",
+  "authMethod" : "PUBLIC_KEY",
+  "isVaultKey" : false,
+  "credentials" : [
+    {
+      "key" : "content",
+      "value" : "Inbound_PK",
+      "storeInVault" : true
+    }
+  ]
+}

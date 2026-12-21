@@ -1,0 +1,23 @@
+{
+  "label" : "BasicVault24june",
+  "vaultId" : "7a595f5e-4006-414d-b180-b61d732c8034",
+  "authType" : "OUTBOUND",
+  "apiConfig" : {
+    "extendedProperties" : {
+      "password" : {
+        "key" : "password",
+        "value" : "Outbound_password",
+        "storeInVault" : true
+      },
+      "username" : {
+        "key" : "username",
+        "value" : "Outbound_username",
+        "storeInVault" : true
+      }
+    }
+  },
+  "vaultType" : "VAULT",
+  "authMethod" : "BASIC",
+  "isVaultKey" : false,
+  "credentials" : null
+}
