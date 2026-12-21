@@ -1,0 +1,13 @@
+{
+  "uuid" : "a33af2b5-ee31-4fdb-bbac-048b548f7940",
+  "label" : "Postgres03",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "Postgres03-USERNAME-71ac0d85-42db-4473-a19e-3ac537af9c36",
+  "password" : "Postgres03-PASSWORD-d648bb2b-83f9-4eb7-9ec4-2d959c594f38",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES"
+}

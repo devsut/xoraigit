@@ -1,0 +1,13 @@
+{
+  "uuid" : "b96840f2-9c8c-4465-b6bb-515aeb9cf49a",
+  "label" : "PostgresDS",
+  "description" : "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s ...",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "PostgresDS-USERNAME-322d1e2c-1c3b-48d5-964c-435796ef768e",
+  "password" : "PostgresDS-PASSWORD-d522ba16-9b3e-4c5f-9115-2139a7c67940",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES"
+}

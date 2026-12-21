@@ -1,0 +1,15 @@
+{
+  "uuid" : "dc40b91c-dfac-43cc-9ba1-f59a03917e1f",
+  "label" : "asdfasdf",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "mssql-rds-t3-micro.c4nluiwotxne.us-east-2.rds.amazonaws.com",
+  "port" : 1433,
+  "username" : "asdf-USERNAME-13b84088-8782-4241-b21a-e125bc79a06c",
+  "password" : "asdf-PASSWORD-a5384766-4f65-483e-ab05-c41412b04db8",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "MSSQL",
+  "databaseName" : "master",
+  "connectionQueryParams" : "encrypt=true;trustServerCertificate=true"
+}

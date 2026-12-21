@@ -1,0 +1,15 @@
+{
+  "port" : 443,
+  "uuid" : "ab8e1cd7-b2b0-43e4-b0ad-79288315573e",
+  "label" : "Dremio14JulyCloude",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "Dremio14JulyCloude-PASSWORD-24352c50-2e70-4df0-93f4-cd35f86cbe21",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : true,
+  "sourceType" : "DREMIO",
+  "description" : "",
+  "cloudInstance" : true,
+  "testConnection" : false,
+  "connectionEndpoint" : "data.dremio.cloud",
+  "connectionQueryParams" : ""
+}

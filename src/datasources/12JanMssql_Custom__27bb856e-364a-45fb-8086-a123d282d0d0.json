@@ -1,0 +1,15 @@
+{
+  "uuid" : "27bb856e-364a-45fb-8086-a123d282d0d0",
+  "label" : "12JanMssql_Custom",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "mssql-rds-t3-micro.c4nluiwotxne.us-east-2.rds.amazonaws.com",
+  "port" : 1433,
+  "username" : "12JanMssql-Custom-USERNAME-1645b7de-68de-47dd-b220-bf8974833df6",
+  "password" : "12JanMssql-Custom-PASSWORD-76405796-5e23-4256-a35e-9b7699f4fbec",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "MSSQL",
+  "testConnection" : false,
+  "connectionQueryParams" : ""
+}

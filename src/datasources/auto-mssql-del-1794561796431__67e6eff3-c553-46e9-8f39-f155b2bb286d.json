@@ -1,0 +1,14 @@
+{
+  "port" : 1433,
+  "label" : "auto-mssql-del-1794561796431",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "auto-mssql-del-1794561796431-PASSWORD-132ddfac-d710-4ab3-bcec-116ab126142b",
+  "username" : "auto-mssql-del-1794561796431-USERNAME-bef5b9e3-ab31-463c-b7da-db43e67d3385",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "MSSQL",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "mssql-rds-t3-micro.c4nluiwotxne.us-east-2.rds.amazonaws.com",
+  "connectionQueryParams" : "encrypt=true;trustServerCertificate=true;"
+}

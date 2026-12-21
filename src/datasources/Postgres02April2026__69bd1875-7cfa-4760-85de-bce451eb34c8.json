@@ -1,0 +1,15 @@
+{
+  "uuid" : "69bd1875-7cfa-4760-85de-bce451eb34c8",
+  "label" : "Postgres02April2026",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "Postgres02April2026-USERNAME-85bc3ff9-ece1-4245-8e5c-2f978f393060",
+  "password" : "Postgres02April2026-PASSWORD-c26d5600-ad26-464c-96f0-2b9699fe06e6",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false,
+  "maxConnections" : 400
+}

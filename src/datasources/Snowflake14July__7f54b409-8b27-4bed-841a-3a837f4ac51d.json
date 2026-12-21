@@ -1,0 +1,14 @@
+{
+  "uuid" : "7f54b409-8b27-4bed-841a-3a837f4ac51d",
+  "label" : "Snowflake14July",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "Snowflake14July-PASSWORD-862fe544-311a-4c05-8211-382a8ab2d9ad",
+  "username" : "Snowflake14July-USERNAME-00607114-0da7-407a-9a6b-dfd002afeb1d",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : true,
+  "sourceType" : "SNOWFLAKE",
+  "description" : "",
+  "maxConnections" : 6,
+  "testConnection" : false,
+  "connectionEndpoint" : "hngiwqb-wj70039.snowflakecomputing.com"
+}

@@ -1,0 +1,15 @@
+{
+  "uuid" : "b6e4091e-1d7a-46a3-ac6a-526686d45887",
+  "label" : "Postgres05March",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "Postgres05March-USERNAME-820bc322-844d-4943-87af-af1906d152d2",
+  "password" : "Postgres05March-PASSWORD-94f557ee-88e3-40d3-b112-2878c7d2387a",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false,
+  "maxConnections" : 10
+}

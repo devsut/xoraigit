@@ -1,0 +1,13 @@
+{
+  "label" : "12JanPostgres_Vault",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "postgres_username",
+  "password" : "postgres_password",
+  "vaultId" : "b9db7d41-5497-49ea-bdb3-7b97f7c602e9",
+  "vaultType" : "VAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : true
+}

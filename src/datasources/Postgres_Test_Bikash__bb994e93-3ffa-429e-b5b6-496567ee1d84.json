@@ -1,0 +1,13 @@
+{
+  "port" : 5432,
+  "label" : "Postgres_Test_Bikash",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "Postgres-Test-Bikash-PASSWORD-da6b1167-70af-4717-916d-ede93c2be7f0",
+  "username" : "Postgres-Test-Bikash-USERNAME-8b76fbdf-a748-43bd-a8db-3ceada47dd93",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "52.66.124.250"
+}

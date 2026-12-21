@@ -1,0 +1,32 @@
+{
+  "label" : "test",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "API",
+  "authenticationMethod" : "OAUTH",
+  "url" : "https://test.com",
+  "method" : "POST",
+  "headers" : [ ],
+  "authHeader" : [ ],
+  "globalHeaders" : [ ],
+  "rejectUnauthorized" : false,
+  "extendedApiProperties" : {
+    "queryParams" : [ ],
+    "payload" : [ ],
+    "responseKeys" : [ ],
+    "grandType" : "Client_credentials",
+    "authenticationType" : "Client_assertion",
+    "clientAssertionType" : "urn:ietf:params:oauth:client-assertion-type:jwt-bearer",
+    "signingAlgorithm" : "RS256",
+    "thumbprintHashAlgorithm" : "SHA-1",
+    "TokenTTLinSec" : 3600,
+    "scope" : "test",
+    "certificate" : "test-Certificate-cc18557d-a083-4e91-b1d9-ecb861608109",
+    "clientId" : "test-ClientId-f647c018-bf3a-4d65-adf9-652b977832bf",
+    "enablePrivateKey" : true,
+    "privateKey" : "test-PrivateKey-09a3ab3e-2909-4fb9-9474-8515a06d7980",
+    "passphrase" : "test-Passphrase-1bb97b40-506f-4ca0-8194-0e4f38241223"
+  },
+  "xAuthHeader" : [ ],
+  "isMtlsEnabled" : false
+}

@@ -1,0 +1,15 @@
+{
+  "port" : 1433,
+  "uuid" : "fbfbc3c4-5e21-4a51-98b9-71bac648bdec",
+  "label" : "MssqlVault14July",
+  "vaultId" : "d6944375-c497-4c83-9f18-cb6b56a71d9b",
+  "password" : "mssql_password",
+  "username" : "mssql_username",
+  "vaultType" : "VAULT",
+  "isVaultKey" : true,
+  "sourceType" : "MSSQL",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "mssql-rds-t3-micro.c4nluiwotxne.us-east-2.rds.amazonaws.com",
+  "connectionQueryParams" : ""
+}

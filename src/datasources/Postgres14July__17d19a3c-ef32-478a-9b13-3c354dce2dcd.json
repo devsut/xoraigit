@@ -1,0 +1,14 @@
+{
+  "port" : 5432,
+  "uuid" : "17d19a3c-ef32-478a-9b13-3c354dce2dcd",
+  "label" : "Postgres14July",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "Postgres14July-PASSWORD-112e9253-31f0-4906-876f-d7574ffb9b63",
+  "username" : "Postgres14July-USERNAME-861ac8a0-4338-49f7-8e02-54aeb9745d62",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : true,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "52.66.124.250"
+}

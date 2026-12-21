@@ -1,0 +1,13 @@
+{
+  "label" : "Mysql27FebVault",
+  "description" : "",
+  "isVaultKey" : false,
+  "connectionEndpoint" : "mysql-agentic.xorai.com",
+  "port" : 3306,
+  "username" : "Mysql27FebVault-USERNAME-d576725a-45d8-404d-9f66-a9de41350860",
+  "password" : "Mysql27FebVault-PASSWORD-55429066-0ce7-4070-9296-e9b05533ec8b",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "MYSQL",
+  "testConnection" : false
+}

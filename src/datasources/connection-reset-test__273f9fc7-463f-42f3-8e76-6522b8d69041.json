@@ -1,0 +1,14 @@
+{
+  "label" : "connection-reset-test",
+  "description" : "",
+  "isVaultKey" : false,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "connection-reset-test-USERNAME-5cbb7de4-fedf-4293-8cf9-1a0e54334763",
+  "password" : "connection-reset-test-PASSWORD-86212129-248a-4420-b230-63c84fca7c13",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false,
+  "maxConnections" : 6
+}

@@ -1,0 +1,14 @@
+{
+  "uuid" : "f6e73ebf-a705-48b4-92c1-9be9c76a3efc",
+  "label" : "Postgres20FebVault",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "postgresusername",
+  "password" : "postgrespassword",
+  "vaultId" : "fc2e953e-add2-475e-a42f-1b4ec6b031e2",
+  "vaultType" : "VAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false
+}

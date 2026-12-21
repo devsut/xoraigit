@@ -1,0 +1,14 @@
+{
+  "port" : 9042,
+  "uuid" : "d1feb5be-2c47-40ab-a664-0bfeb01855cd",
+  "label" : "testfromnextjspagess",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "testfromnextjspage-PASSWORD-677bcadd-b74f-41a5-96fd-0f8098f981a1",
+  "username" : "testfromnextjspage-USERNAME-e407f988-5d87-4116-8f35-c8241d2ed931",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : true,
+  "sourceType" : "CASSANDRA",
+  "description" : "testfromnextjspage",
+  "testConnection" : false,
+  "connectionEndpoint" : "k8s-xoraidev-cassandr-3d3275fe79-fcade5a836cea5e4.elb.ap-south-1.amazonaws.com"
+}
