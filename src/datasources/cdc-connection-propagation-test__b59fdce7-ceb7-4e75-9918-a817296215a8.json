@@ -1,0 +1,13 @@
+{
+  "port" : 5432,
+  "label" : "cdc-connection-propagation-test",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "cdc-connection-propagation-test-PASSWORD-c075fd0a-64b2-48b9-8145-4d7be3cee672",
+  "username" : "cdc-connection-propagation-test-USERNAME-5354762f-298a-470e-94ff-18543ca5468f",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "52.66.124.250"
+}

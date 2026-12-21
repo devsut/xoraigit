@@ -1,0 +1,129 @@
+{
+  "uuid" : "a0e6b467-424e-475f-aef7-0ef619126cc4",
+  "label" : "test_OAuth_1",
+  "isVaultKey" : true,
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "API",
+  "testConnection" : false,
+  "authenticationMethod" : "OAUTH",
+  "url" : "https://test.com",
+  "method" : "POST",
+  "headers" : [
+    {
+      "key" : "test",
+      "value" : "test-OAuth-1-test-6553eb73-f6c0-46e7-a271-898cd417448f",
+      "storeInVault" : true
+    }
+  ],
+  "authHeader" : [
+    {
+      "key" : "testing",
+      "value" : "test-OAuth-1-test-74ea3774-fa65-4978-8dda-1e5684440443",
+      "storeInVault" : false
+    }
+  ],
+  "globalHeaders" : [ ],
+  "rejectUnauthorized" : false,
+  "extendedApiProperties" : {
+    "queryParams" : [
+      {
+        "key" : "test",
+        "value" : "test-OAuth-1-queryParams-test-3a5624ad-bdd4-4b62-affa-ce09a2954f03",
+        "storeInVault" : true
+      }
+    ],
+    "payload" : [
+      {
+        "key" : "test",
+        "value" : "test",
+        "storeInVault" : false
+      }
+    ],
+    "responseKeys" : [
+      {
+        "key" : "test",
+        "value" : "test-OAuth-1-responseKeys-test-7f6aa9bb-cc86-4c37-ab70-8ce364c6c006",
+        "storeInVault" : true,
+        "prefix" : "test"
+      }
+    ],
+    "grandType" : {
+      "key" : "grandType",
+      "value" : "Client_credentials",
+      "storeInVault" : false
+    },
+    "authenticationType" : {
+      "key" : "authenticationType",
+      "value" : "Client_assertion",
+      "storeInVault" : false
+    },
+    "clientAssertionType" : {
+      "key" : "clientAssertionType",
+      "value" : "urn:ietf:params:oauth:client-assertion-type:jwt-bearer",
+      "storeInVault" : false
+    },
+    "signingAlgorithm" : {
+      "key" : "signingAlgorithm",
+      "value" : "RS256",
+      "storeInVault" : false
+    },
+    "thumbprintHashAlgorithm" : {
+      "key" : "thumbprintHashAlgorithm",
+      "value" : "SHA-1",
+      "storeInVault" : false
+    },
+    "TokenTTLinSec" : {
+      "key" : "TokenTTLinSec",
+      "value" : "3600",
+      "storeInVault" : false
+    },
+    "scope" : {
+      "key" : "scope",
+      "value" : "test",
+      "storeInVault" : false
+    },
+    "certificate" : {
+      "key" : "certificate",
+      "value" : "test-OAuth-1-Certificate-80b0089b-9d39-430f-89b7-02aa7ebd6544",
+      "storeInVault" : true
+    },
+    "clientId" : {
+      "key" : "clientId",
+      "value" : "test-OAuth-1-ClientId-30713283-efe6-4010-8943-1df5e669d167",
+      "storeInVault" : true
+    },
+    "enablePrivateKey" : {
+      "key" : "enablePrivateKey",
+      "value" : "false",
+      "storeInVault" : false
+    },
+    "privateKey" : {
+      "key" : "privateKey",
+      "value" : "",
+      "storeInVault" : false
+    },
+    "passphrase" : {
+      "key" : "passphrase",
+      "value" : "",
+      "storeInVault" : false
+    },
+    "audience" : {
+      "key" : "audience",
+      "value" : "test-OAuth-1-Audience-b69f5f2d-649a-45ad-8bfe-52535b963abb",
+      "storeInVault" : true
+    },
+    "issuers" : {
+      "key" : "issuers",
+      "value" : "U2FsdGVkX1+IvvYJY5E6pf2LvWTaaiJggNmQplRq8X/WxFAYhMef2Ts+5IP8VPQeQggm1qx8+A9W/qFMggaeiA==",
+      "storeInVault" : false
+    },
+    "clientSecret" : {
+      "key" : "clientSecret",
+      "value" : "",
+      "storeInVault" : false
+    }
+  },
+  "xAuthHeader" : [ ],
+  "isMtlsEnabled" : false
+}

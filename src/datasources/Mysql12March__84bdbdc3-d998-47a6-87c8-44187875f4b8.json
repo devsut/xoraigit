@@ -1,0 +1,14 @@
+{
+  "uuid" : "84bdbdc3-d998-47a6-87c8-44187875f4b8",
+  "label" : "Mysql12March",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "mysql-agentic.xorai.com",
+  "port" : 3306,
+  "username" : "env.DEV_MYSQL_USERNAME",
+  "password" : "env.DEV_MYSQL_PASSWORD",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "MYSQL",
+  "testConnection" : false
+}

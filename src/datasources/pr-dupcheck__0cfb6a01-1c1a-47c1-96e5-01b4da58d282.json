@@ -1,0 +1,13 @@
+{
+  "port" : 5432,
+  "label" : "pr-dupcheck",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "env.END_SUBZ",
+  "username" : "pr-dupcheck-USERNAME-535b0b9c-7cab-4e5a-8270-cb66163a4fad",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "env.PR_DUP_CHECK_POSTGRES"
+}

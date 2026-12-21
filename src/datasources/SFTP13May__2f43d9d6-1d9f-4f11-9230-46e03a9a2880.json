@@ -1,0 +1,15 @@
+{
+  "uuid" : "2f43d9d6-1d9f-4f11-9230-46e03a9a2880",
+  "label" : "SFTP13May",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "18.216.222.93",
+  "port" : 2222,
+  "username" : "SFTP13May-USERNAME-1ed0ad88-3d21-47d0-9909-420f41278577",
+  "password" : "SFTP13May-PASSWORD-d76b0b7e-adcd-4a22-9cfe-f9bd847e392e",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "SFTP",
+  "testConnection" : false,
+  "privateKey" : false
+}

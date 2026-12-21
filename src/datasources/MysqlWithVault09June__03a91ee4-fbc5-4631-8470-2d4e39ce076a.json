@@ -1,0 +1,13 @@
+{
+  "port" : 3306,
+  "label" : "MysqlWithVault09June",
+  "vaultId" : "14656aa7-12fb-42f9-98b6-6fd19635212d",
+  "password" : "passwordMysql",
+  "username" : "usernameMysql",
+  "vaultType" : "VAULT",
+  "isVaultKey" : true,
+  "sourceType" : "MYSQL",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "mysql-agentic.xorai.com"
+}

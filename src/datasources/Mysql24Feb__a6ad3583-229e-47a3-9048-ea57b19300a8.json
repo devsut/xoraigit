@@ -1,0 +1,14 @@
+{
+  "uuid" : "a6ad3583-229e-47a3-9048-ea57b19300a8",
+  "label" : "Mysql24Feb",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "mysql-agentic.xorai.com",
+  "port" : 3306,
+  "username" : "Mysql24Feb-USERNAME-9abaf34f-ef51-4f4b-893e-1e754e95ceac",
+  "password" : "Mysql24Feb-PASSWORD-3065a2f5-17ee-49fd-83c3-e3cc4d48bd83",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "MYSQL",
+  "testConnection" : false
+}

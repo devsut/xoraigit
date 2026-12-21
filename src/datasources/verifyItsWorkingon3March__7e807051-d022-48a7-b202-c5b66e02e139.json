@@ -1,0 +1,14 @@
+{
+  "uuid" : "7e807051-d022-48a7-b202-c5b66e02e139",
+  "label" : "verifyItsWorkingon3March",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "verifyItsWorkingon3March-USERNAME-2f1dda30-beac-4084-acd6-141ad1d3d362",
+  "password" : "verifyItsWorkingon3March-PASSWORD-120631bd-e371-4f4a-862f-560b9d5a5b42",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false
+}

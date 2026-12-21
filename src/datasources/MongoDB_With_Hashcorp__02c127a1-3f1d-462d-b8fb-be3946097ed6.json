@@ -1,0 +1,14 @@
+{
+  "label" : "MongoDB_With_Hashcorp",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "test.83whp.mongodb.net",
+  "port" : 1707,
+  "username" : "mongoDB_username",
+  "password" : "mongoDB_password",
+  "vaultId" : "b9db7d41-5497-49ea-bdb3-7b97f7c602e9",
+  "vaultType" : "VAULT",
+  "sourceType" : "MONGODB",
+  "connectionQueryParams" : "",
+  "cloudInstance" : false
+}

@@ -1,0 +1,14 @@
+{
+  "uuid" : "f3139ecc-a443-4d4e-8494-68da2f14acf0",
+  "label" : "Postgres18March12",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "Postgres18March-USERNAME-4dce8ac7-797e-43d7-994d-eb5155884104",
+  "password" : "Postgres18March-PASSWORD-ec9a8457-fa37-4476-bb98-9d72a5fe2db1",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false
+}

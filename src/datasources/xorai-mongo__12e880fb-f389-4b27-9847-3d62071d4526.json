@@ -1,0 +1,15 @@
+{
+  "port" : 27017,
+  "label" : "xorai-mongo",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "xorai-mongo-PASSWORD-7f313b58-e5f3-483a-adbd-90b15a170a2d",
+  "username" : "xorai-mongo-USERNAME-f379f04c-6b06-4aaf-8308-54c2db9937b4",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "MONGODB",
+  "description" : "",
+  "cloudInstance" : true,
+  "testConnection" : true,
+  "connectionEndpoint" : "test.83whp.mongodb.net",
+  "connectionQueryParams" : ""
+}

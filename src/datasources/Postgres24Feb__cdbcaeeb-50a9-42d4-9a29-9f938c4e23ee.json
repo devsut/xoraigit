@@ -1,0 +1,14 @@
+{
+  "uuid" : "cdbcaeeb-50a9-42d4-9a29-9f938c4e23ee",
+  "label" : "Postgres24Feb",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "Postgres24Feb-USERNAME-dc56a4bf-14b5-4c96-b205-d3d19ec54823",
+  "password" : "Postgres24Feb-PASSWORD-81f83716-29d6-4b14-b1c1-2da4377c179a",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false
+}
