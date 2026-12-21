@@ -1,0 +1,12 @@
+{
+  "ssl" : false,
+  "tls" : true,
+  "from" : "Working-Email-USERNAME-f91f2160-8b14-4bd6-90f2-694d69deeaa3",
+  "host" : "smtp.gmail.com",
+  "port" : "587",
+  "apiKey" : null,
+  "region" : "",
+  "password" : "Working-Email-PASSWORD-56ec0991-6439-419d-81ec-6426806f47da",
+  "provider" : "SMTP",
+  "username" : "Working-Email-USERNAME-f91f2160-8b14-4bd6-90f2-694d69deeaa3"
+}

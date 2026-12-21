@@ -1,0 +1,6 @@
+{
+  "text" : "<p>Customer&nbsp;provided&nbsp;low&nbsp;rating&nbsp;and&nbsp;requires&nbsp;follow-up.</p>",
+  "title" : "Customer Complaint Alert",
+  "destination_type" : "TEAMS",
+  "sub_notification_type" : "WEBHOOK"
+}

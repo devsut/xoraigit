@@ -1,0 +1,6 @@
+{
+  "content" : "<p>Inventory&nbsp;sync&nbsp;completed&nbsp;successfully.&nbsp;1&nbsp;records&nbsp;updated.</p>",
+  "subject" : "Inventory Sync Completed",
+  "destination_type" : "EMAIL",
+  "sub_notification_type" : "EMAIL"
+}

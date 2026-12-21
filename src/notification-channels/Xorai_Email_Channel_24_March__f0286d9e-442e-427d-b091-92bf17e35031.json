@@ -1,0 +1,10 @@
+{
+  "ssl" : false,
+  "tls" : true,
+  "host" : "smtp.gmail.com",
+  "port" : "587",
+  "apiKey" : null,
+  "region" : "us-east",
+  "password" : "Xorai-Email-Channel-24-March-PASSWORD-bce023e6-e0a3-4098-a908-80763a25094b",
+  "username" : "Xorai-Email-Channel-24-March-USERNAME-0097bca4-bde1-44f1-b04b-091dcb26b32c"
+}

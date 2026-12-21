@@ -1,0 +1,12 @@
+{
+  "ssl" : false,
+  "tls" : true,
+  "from" : "SMTPWithEnv08June-USERNAME-a10a2d36-cb82-4723-af46-43a9d0f77743",
+  "host" : "smtp.gmail.com",
+  "port" : "585",
+  "apiKey" : null,
+  "region" : "us-east",
+  "password" : "SMTPWithEnv08June-PASSWORD-fef8ec33-7545-433b-9bb5-d7ae76b77486",
+  "provider" : "SMTP",
+  "username" : "SMTPWithEnv08June-USERNAME-a10a2d36-cb82-4723-af46-43a9d0f77743"
+}

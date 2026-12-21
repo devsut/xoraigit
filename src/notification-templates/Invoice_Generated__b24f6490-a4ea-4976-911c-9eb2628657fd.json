@@ -1,0 +1,6 @@
+{
+  "content" : "<p>Invoice&nbsp;INV10001&nbsp;generated&nbsp;successfully.</p>",
+  "subject" : "Invoice Generated",
+  "destination_type" : "EMAIL",
+  "sub_notification_type" : "EMAIL"
+}

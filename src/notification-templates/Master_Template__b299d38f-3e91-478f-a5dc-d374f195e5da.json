@@ -1,0 +1,6 @@
+{
+  "content" : "<p>Master&nbsp;Template</p>",
+  "subject" : "Master Template",
+  "destination_type" : "EMAIL",
+  "sub_notification_type" : "EMAIL"
+}

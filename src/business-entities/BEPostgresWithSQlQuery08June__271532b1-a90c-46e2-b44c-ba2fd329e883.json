@@ -1,0 +1,227 @@
+{
+  "tables" : [ ],
+  "basicInfo" : {
+    "schema" : "public",
+    "entityName" : "BEPostgresWithSQlQuery08June",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "ecommerce",
+      "name" : "ecommerce"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "",
+    "joins" : [ ],
+    "select" : [
+      "customer_id",
+      "user_id",
+      "customer_name",
+      "email",
+      "phone",
+      "membership",
+      "city",
+      "country",
+      "status",
+      "created_at",
+      "order_id",
+      "user_id",
+      "total_amount",
+      "currency",
+      "status",
+      "payment_status",
+      "address",
+      "created_at",
+      "updated_at"
+    ],
+    "columns" : [
+      {
+        "name" : "customer_id",
+        "type" : "string"
+      },
+      {
+        "name" : "user_id",
+        "type" : "string",
+        "alias" : "uid"
+      },
+      {
+        "name" : "customer_name",
+        "type" : "string"
+      },
+      {
+        "name" : "email",
+        "type" : "string"
+      },
+      {
+        "name" : "phone",
+        "type" : "string"
+      },
+      {
+        "name" : "membership",
+        "type" : "string"
+      },
+      {
+        "name" : "city",
+        "type" : "string"
+      },
+      {
+        "name" : "country",
+        "type" : "string"
+      },
+      {
+        "name" : "status",
+        "type" : "string",
+        "alias" : "sta"
+      },
+      {
+        "name" : "created_at",
+        "type" : "datetime",
+        "alias" : "cat"
+      },
+      {
+        "name" : "order_id",
+        "type" : "string"
+      },
+      {
+        "name" : "user_id",
+        "type" : "integer"
+      },
+      {
+        "name" : "total_amount",
+        "type" : "double"
+      },
+      {
+        "name" : "currency",
+        "type" : "string"
+      },
+      {
+        "name" : "status",
+        "type" : "string"
+      },
+      {
+        "name" : "payment_status",
+        "type" : "string"
+      },
+      {
+        "name" : "address",
+        "type" : "string"
+      },
+      {
+        "name" : "created_at",
+        "type" : "datetime"
+      },
+      {
+        "name" : "updated_at",
+        "type" : "datetime"
+      }
+    ],
+    "joinType" : "query",
+    "condition" : "",
+    "customQuery" : "SELECT customers.customer_id, customers.user_id as uid, customers.customer_name, customers.email, customers.phone, customers.membership, customers.city, customers.country, customers.status as sta, customers.created_at as cat, orders.order_id, orders.user_id, orders.total_amount, orders.currency, orders.status, orders.payment_status, orders.address, orders.created_at, orders.updated_at FROM customers FULL OUTER JOIN orders ON customers.user_id::text = orders.user_id::text",
+    "filterableColumns" : [
+      {
+        "name" : "customer_id",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "user_id",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "customer_name",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "email",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "phone",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "membership",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "city",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "country",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "status",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "created_at",
+        "dataType" : "datetime",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "order_id",
+        "dataType" : "string",
+        "tableName" : "orders"
+      },
+      {
+        "name" : "user_id",
+        "dataType" : "integer",
+        "tableName" : "orders"
+      },
+      {
+        "name" : "total_amount",
+        "dataType" : "double",
+        "tableName" : "orders"
+      },
+      {
+        "name" : "currency",
+        "dataType" : "string",
+        "tableName" : "orders"
+      },
+      {
+        "name" : "status",
+        "dataType" : "string",
+        "tableName" : "orders"
+      },
+      {
+        "name" : "payment_status",
+        "dataType" : "string",
+        "tableName" : "orders"
+      },
+      {
+        "name" : "address",
+        "dataType" : "string",
+        "tableName" : "orders"
+      },
+      {
+        "name" : "created_at",
+        "dataType" : "datetime",
+        "tableName" : "orders"
+      },
+      {
+        "name" : "updated_at",
+        "dataType" : "datetime",
+        "tableName" : "orders"
+      }
+    ]
+  },
+  "sourceType" : "POSTGRES",
+  "connections" : [
+    {
+      "id" : "558fefcd-88c1-43d2-8e86-d5925f1d58eb",
+      "name" : "PostgresWithVault08June"
+    }
+  ]
+}

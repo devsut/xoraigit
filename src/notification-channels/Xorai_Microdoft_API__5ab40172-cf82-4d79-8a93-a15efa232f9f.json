@@ -1,0 +1,7 @@
+{
+  "from" : "U2FsdGVkX18uUewjZA+FFIsr/BqCVm1VFufod94RajTFNPLYwwq/ab4QV+BsoWKR",
+  "clientId" : "Xorai-Microdoft-API-CLIENTID-c9dc45a6-af33-454e-bc5c-d3d96f063fec",
+  "provider" : "MICROSOFT_GRAPH",
+  "tenantId" : "Xorai-Microdoft-API-TENANTID-01033877-82fc-4d8e-9b5a-020e801b7ae6",
+  "clientSecret" : "Xorai-Microdoft-API-CLIENTSECRET-7b7f7937-7eb5-497f-b5c4-5ae14b647daf"
+}

@@ -1,0 +1,6 @@
+{
+  "content" : "<p>Dear&nbsp;Customer,</p><p></p><p>Thank&nbsp;you&nbsp;for&nbsp;sharing&nbsp;your&nbsp;feedback&nbsp;with&nbsp;us.&nbsp;We&nbsp;value&nbsp;your&nbsp;opinion&nbsp;and&nbsp;appreciate&nbsp;the&nbsp;time&nbsp;you&nbsp;took&nbsp;to&nbsp;help&nbsp;us&nbsp;improve&nbsp;our&nbsp;services.</p><p></p><p>Your&nbsp;feedback&nbsp;is&nbsp;important&nbsp;to&nbsp;us&nbsp;and&nbsp;helps&nbsp;us&nbsp;deliver&nbsp;a&nbsp;better&nbsp;experience&nbsp;for&nbsp;all&nbsp;our&nbsp;customers.</p><p></p><p>Thank&nbsp;you&nbsp;for&nbsp;your&nbsp;continued&nbsp;trust&nbsp;and&nbsp;support.</p><p></p><p>Best&nbsp;Regards,</p><p>Customer&nbsp;Support&nbsp;Team</p>",
+  "subject" : "Thank You for Your Valuable Feedback",
+  "destination_type" : "EMAIL",
+  "sub_notification_type" : "EMAIL"
+}

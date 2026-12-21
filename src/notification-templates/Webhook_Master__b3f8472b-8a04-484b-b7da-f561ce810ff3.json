@@ -1,0 +1,6 @@
+{
+  "text" : "<p>Webhook_Master</p>",
+  "title" : "Webhook_Master",
+  "destination_type" : "TEAMS",
+  "sub_notification_type" : "WEBHOOK"
+}
