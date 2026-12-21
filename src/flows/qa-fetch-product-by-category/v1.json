@@ -1,0 +1,4069 @@
+{
+  "edges" : [
+    {
+      "id" : "tg7fWI9LYfpb3jdMn0gBp",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "xr6Q8Re4TmOQHvB2kDgbH",
+      "target" : "oErNdp00OwQP-vDqyMEeo",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "SS9h-mYgV0uNtK_XsvVqk",
+      "data" : {
+        "conditionId" : "Ky3VAgLeuXiBj2Tfz1CM2",
+        "isUnassigned" : false
+      },
+      "type" : "conditional",
+      "label" : "1. categoryId missing/empty",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "oErNdp00OwQP-vDqyMEeo",
+      "target" : "J9x-gdcDLyFxCa0XYtCSN",
+      "animated" : false,
+      "sourceHandle" : "Ky3VAgLeuXiBj2Tfz1CM2",
+      "targetHandle" : null
+    },
+    {
+      "id" : "_8B3oSfWuUQugcb5VWGIL",
+      "data" : {
+        "conditionId" : "6FLmSqiHJNhSScYhvBE89",
+        "isUnassigned" : false
+      },
+      "type" : "conditional",
+      "label" : "2. categoryId not valid ObjectId format",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "oErNdp00OwQP-vDqyMEeo",
+      "target" : "XlcIiQr_rLTeGfdapMXDw",
+      "animated" : false,
+      "sourceHandle" : "6FLmSqiHJNhSScYhvBE89",
+      "targetHandle" : null
+    },
+    {
+      "id" : "P1At3sRNsX5WIWMshhAjH",
+      "data" : {
+        "conditionId" : "oy_9czslUdydwtgexMHLw",
+        "isUnassigned" : false
+      },
+      "type" : "conditional",
+      "label" : "3. page or pageSize invalid",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "oErNdp00OwQP-vDqyMEeo",
+      "target" : "zVJyyzyAYYurKUZtaxrc0",
+      "animated" : false,
+      "sourceHandle" : "oy_9czslUdydwtgexMHLw",
+      "targetHandle" : null
+    },
+    {
+      "id" : "_XhSlT1hH-J68rvjukKFV",
+      "data" : {
+        "conditionId" : "else",
+        "isUnassigned" : false
+      },
+      "type" : "conditional",
+      "label" : "Else",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "oErNdp00OwQP-vDqyMEeo",
+      "target" : "DQouzsVw51A0Je4cXaWXY",
+      "animated" : false,
+      "sourceHandle" : "else",
+      "targetHandle" : null
+    },
+    {
+      "id" : "OK5FPL5rzYOHzOvHISzab",
+      "data" : {
+        "conditionId" : "KS5TAIwrQ7tb0heA-LbOv",
+        "isUnassigned" : false
+      },
+      "type" : "conditional",
+      "label" : "1. dbError present",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "PPSD3KCZlpcG_DtbbIwpt",
+      "target" : "dQkamTlV2binIIaydK-Ww",
+      "animated" : false,
+      "sourceHandle" : "KS5TAIwrQ7tb0heA-LbOv",
+      "targetHandle" : null
+    },
+    {
+      "id" : "XO466odT2UjpICtB2mXIK",
+      "data" : {
+        "conditionId" : "else",
+        "isUnassigned" : false
+      },
+      "type" : "conditional",
+      "label" : "Else",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "PPSD3KCZlpcG_DtbbIwpt",
+      "target" : "r5W30WraSpzXfsDo_sBKF",
+      "animated" : false,
+      "sourceHandle" : "else",
+      "targetHandle" : null
+    },
+    {
+      "id" : "ej9UpUPC8p3hYJlKLP8Tf",
+      "data" : {
+        "conditionId" : "Y1xC-k2qGA24pz1MMKkyi",
+        "isUnassigned" : false
+      },
+      "type" : "conditional",
+      "label" : "1. dbError present",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "kpUrdYx7ZTCwC13rKFsx2",
+      "target" : "2AIhYutW6DRNNGBu75ozs",
+      "animated" : false,
+      "sourceHandle" : "Y1xC-k2qGA24pz1MMKkyi",
+      "targetHandle" : null
+    },
+    {
+      "id" : "oqdwgetEii2bENEgOdnQV",
+      "data" : {
+        "conditionId" : "else",
+        "isUnassigned" : false
+      },
+      "type" : "conditional",
+      "label" : "Else",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "kpUrdYx7ZTCwC13rKFsx2",
+      "target" : "MEF5QPKNXVuFk-6fCDlio",
+      "animated" : false,
+      "sourceHandle" : "else",
+      "targetHandle" : null
+    },
+    {
+      "id" : "HylYxSXIO43FzF_ThTK_7",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "MEF5QPKNXVuFk-6fCDlio",
+      "target" : "1kGQ-7brElDCCnWtaNj6k",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "FAO82J24_anHV83yL0iGA",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "J5ZhruXa-rbsQ4OHQDGS8",
+      "target" : "gGRuYfMJwm7fj-bPihUL3",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "QJrUNv5yQJlM8jPzt3ULj",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "gGRuYfMJwm7fj-bPihUL3",
+      "target" : "L2pIa2JXCCLo5zRq60hN7",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "5Ia9G0GXMAMfe61_MVLT2",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "L2pIa2JXCCLo5zRq60hN7",
+      "target" : "Gl9cBP_FBlVR77vlILNWF",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "DiAD-BVLnFpLr9wDKiQT9",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "Gl9cBP_FBlVR77vlILNWF",
+      "target" : "xr6Q8Re4TmOQHvB2kDgbH",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "2nZWXlohOhUSg_nTY52Mj",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "DQouzsVw51A0Je4cXaWXY",
+      "target" : "B728QDOY2LPP_hdyiO4Vj",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "c8vA6dfnQZIQrrxlo_dRU",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "B728QDOY2LPP_hdyiO4Vj",
+      "target" : "PPSD3KCZlpcG_DtbbIwpt",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "4K98d_Lw9yECsE9B7MTKR",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "r5W30WraSpzXfsDo_sBKF",
+      "target" : "Zh1xDdMNzcPSB_VA5gXht",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "tAVPj_RljYAgfkfQtfl6R",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "Zh1xDdMNzcPSB_VA5gXht",
+      "target" : "kpUrdYx7ZTCwC13rKFsx2",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "J5ZhruXa-rbsQ4OHQDGS8",
+      "data" : {
+        "name" : "Trigger",
+        "note" : "A GET request arrives at qa-fetch-product-by-category with query string parameters categoryId (required), page (optional) and pageSize (optional); no authentication required. The WebApiNode exposes queryParams.",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "trigger_1",
+        "nodeId" : "J5ZhruXa-rbsQ4OHQDGS8",
+        "createdAt" : "2026-10-30T09:11:07.405Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : { },
+          "apiInfo" : {
+            "url" : "qa-fetch-product-by-category",
+            "method" : "GET",
+            "headers" : [ ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "qa-fetch-product-by-category",
+            "queryParams" : [
+              {
+                "name" : "categoryId",
+                "type" : "string",
+                "required" : true
+              },
+              {
+                "name" : "page",
+                "type" : "number",
+                "required" : false
+              },
+              {
+                "name" : "pageSize",
+                "type" : "number",
+                "required" : false
+              }
+            ],
+            "originMethod" : "GET",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : { },
+            "authenticationId" : "",
+            "originQueryParams" : [
+              {
+                "name" : "categoryId",
+                "type" : "string",
+                "required" : true
+              },
+              {
+                "name" : "page",
+                "type" : "number",
+                "required" : false
+              },
+              {
+                "name" : "pageSize",
+                "type" : "number",
+                "required" : false
+              }
+            ]
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_headers",
+            "category" : "headers",
+            "sourceNodeId" : "J5ZhruXa-rbsQ4OHQDGS8",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "J5ZhruXa-rbsQ4OHQDGS8",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : {
+              "page" : "number",
+              "pageSize" : "number",
+              "categoryId" : "string"
+            },
+            "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "J5ZhruXa-rbsQ4OHQDGS8",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "GET",
+            "schema" : { },
+            "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_method",
+            "category" : "method",
+            "sourceNodeId" : "J5ZhruXa-rbsQ4OHQDGS8",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "qa-fetch-product-by-category",
+            "schema" : { },
+            "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_url",
+            "category" : "url",
+            "sourceNodeId" : "J5ZhruXa-rbsQ4OHQDGS8",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_payload",
+            "category" : "payload",
+            "sourceNodeId" : "J5ZhruXa-rbsQ4OHQDGS8",
+            "sourceNodeName" : "trigger_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "position" : {
+        "x" : 80,
+        "y" : 160
+      }
+    },
+    {
+      "id" : "gGRuYfMJwm7fj-bPihUL3",
+      "data" : {
+        "name" : "Keep only needed fields",
+        "note" : "Passes on only queryParams — everything else stops here, since no later step uses it.",
+        "type" : "FilterNode",
+        "error" : false,
+        "label" : "keep_only_needed_fields_1",
+        "nodeId" : "gGRuYfMJwm7fj-bPihUL3",
+        "createdAt" : "2026-10-30T09:11:07.419Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_headers",
+                "category" : "headers",
+                "sourceNodeId" : "J5ZhruXa-rbsQ4OHQDGS8",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "J5ZhruXa-rbsQ4OHQDGS8",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : {
+                  "page" : "number",
+                  "pageSize" : "number",
+                  "categoryId" : "string"
+                },
+                "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "J5ZhruXa-rbsQ4OHQDGS8",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "GET",
+                "schema" : { },
+                "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_method",
+                "category" : "method",
+                "sourceNodeId" : "J5ZhruXa-rbsQ4OHQDGS8",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "qa-fetch-product-by-category",
+                "schema" : { },
+                "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_url",
+                "category" : "url",
+                "sourceNodeId" : "J5ZhruXa-rbsQ4OHQDGS8",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_payload",
+                "category" : "payload",
+                "sourceNodeId" : "J5ZhruXa-rbsQ4OHQDGS8",
+                "sourceNodeName" : "trigger_1"
+              }
+            ],
+            "source" : {
+              "id" : "J5ZhruXa-rbsQ4OHQDGS8",
+              "name" : "trigger_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "rowFilters" : [ ],
+          "filterQuery" : "",
+          "filteredData" : [
+            {
+              "name" : "queryParams",
+              "type" : "json",
+              "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_queryParams",
+              "category" : "queryParams",
+              "sourceNodeName" : "trigger_1"
+            }
+          ],
+          "unFilteredData" : [
+            {
+              "name" : "headers",
+              "type" : "json",
+              "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_headers",
+              "category" : "headers"
+            },
+            {
+              "name" : "jwtClaims",
+              "type" : "json",
+              "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_jwtClaims",
+              "category" : "jwtClaims"
+            },
+            {
+              "name" : "method",
+              "type" : "string",
+              "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_method",
+              "category" : "method"
+            },
+            {
+              "name" : "payload",
+              "type" : "json",
+              "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_payload",
+              "category" : "payload"
+            },
+            {
+              "name" : "url",
+              "type" : "string",
+              "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_url",
+              "category" : "url"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : {
+              "page" : "number",
+              "pageSize" : "number",
+              "categoryId" : "string"
+            },
+            "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "J5ZhruXa-rbsQ4OHQDGS8",
+            "sourceNodeName" : "trigger_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 16,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "FilterNode",
+      "position" : {
+        "x" : 500,
+        "y" : 160
+      }
+    },
+    {
+      "id" : "L2pIa2JXCCLo5zRq60hN7",
+      "data" : {
+        "name" : "Extract query params with defaults",
+        "note" : "Pull categoryId, page and pageSize out of queryParams, defaulting page to '1' and pageSize to '8' when absent (jsonQuery e.g. \"categoryId\", \"page || '1'\", \"pageSize || '8'\").",
+        "type" : "JsonExtract",
+        "error" : false,
+        "label" : "extract_query_params_with_defaults_1",
+        "nodeId" : "L2pIa2JXCCLo5zRq60hN7",
+        "createdAt" : "2026-10-30T09:11:07.406Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : {
+                  "page" : "number",
+                  "pageSize" : "number",
+                  "categoryId" : "string"
+                },
+                "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "J5ZhruXa-rbsQ4OHQDGS8",
+                "sourceNodeName" : "trigger_1"
+              }
+            ],
+            "source" : {
+              "id" : "gGRuYfMJwm7fj-bPihUL3",
+              "name" : "keep_only_needed_fields_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "jsonExtractConfig" : [
+            {
+              "value" : "",
+              "column" : "queryParams",
+              "schema" : {
+                "page" : "number",
+                "pageSize" : "number",
+                "categoryId" : "string"
+              },
+              "fieldId" : "LhgZkegXnoYl686BeOKKT",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "categoryId",
+              "sourceType" : "json",
+              "invalidJson" : false,
+              "outputColumn" : "categoryId",
+              "columnFieldId" : "J5ZhruXa-rbsQ4OHQDGS8_queryParams"
+            },
+            {
+              "value" : "",
+              "column" : "queryParams",
+              "schema" : {
+                "page" : "number",
+                "pageSize" : "number",
+                "categoryId" : "string"
+              },
+              "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "page || '1'",
+              "sourceType" : "json",
+              "invalidJson" : false,
+              "outputColumn" : "page",
+              "columnFieldId" : "J5ZhruXa-rbsQ4OHQDGS8_queryParams"
+            },
+            {
+              "value" : "",
+              "column" : "queryParams",
+              "schema" : {
+                "page" : "number",
+                "pageSize" : "number",
+                "categoryId" : "string"
+              },
+              "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+              "category" : "",
+              "dataType" : "string",
+              "jsonQuery" : "pageSize || '8'",
+              "sourceType" : "json",
+              "invalidJson" : false,
+              "outputColumn" : "pageSize",
+              "columnFieldId" : "J5ZhruXa-rbsQ4OHQDGS8_queryParams"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : {
+              "page" : "number",
+              "pageSize" : "number",
+              "categoryId" : "string"
+            },
+            "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "J5ZhruXa-rbsQ4OHQDGS8",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "categoryId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LhgZkegXnoYl686BeOKKT",
+            "category" : "categoryId",
+            "jsonQuery" : "categoryId",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "page",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+            "category" : "page",
+            "jsonQuery" : "page || '1'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "pageSize",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+            "category" : "pageSize",
+            "jsonQuery" : "pageSize || '8'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "JsonExtract",
+      "position" : {
+        "x" : 920,
+        "y" : 160
+      }
+    },
+    {
+      "id" : "Gl9cBP_FBlVR77vlILNWF",
+      "data" : {
+        "name" : "Keep only needed fields",
+        "note" : "Passes on only categoryId, page, pageSize — everything else stops here, since no later step uses it.",
+        "type" : "FilterNode",
+        "error" : false,
+        "label" : "keep_only_needed_fields_2",
+        "nodeId" : "Gl9cBP_FBlVR77vlILNWF",
+        "createdAt" : "2026-10-30T09:11:07.419Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : {
+                  "page" : "number",
+                  "pageSize" : "number",
+                  "categoryId" : "string"
+                },
+                "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "J5ZhruXa-rbsQ4OHQDGS8",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "categoryId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LhgZkegXnoYl686BeOKKT",
+                "category" : "categoryId",
+                "jsonQuery" : "categoryId",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "page",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+                "category" : "page",
+                "jsonQuery" : "page || '1'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "pageSize",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+                "category" : "pageSize",
+                "jsonQuery" : "pageSize || '8'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              }
+            ],
+            "source" : {
+              "id" : "L2pIa2JXCCLo5zRq60hN7",
+              "name" : "extract_query_params_with_defaults_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "rowFilters" : [ ],
+          "filterQuery" : "",
+          "filteredData" : [
+            {
+              "name" : "categoryId",
+              "type" : "string",
+              "fieldId" : "LhgZkegXnoYl686BeOKKT",
+              "category" : "categoryId",
+              "sourceNodeName" : "extract_query_params_with_defaults_1"
+            },
+            {
+              "name" : "page",
+              "type" : "string",
+              "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+              "category" : "page",
+              "sourceNodeName" : "extract_query_params_with_defaults_1"
+            },
+            {
+              "name" : "pageSize",
+              "type" : "string",
+              "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+              "category" : "pageSize",
+              "sourceNodeName" : "extract_query_params_with_defaults_1"
+            }
+          ],
+          "unFilteredData" : [
+            {
+              "name" : "queryParams",
+              "type" : "json",
+              "fieldId" : "J5ZhruXa-rbsQ4OHQDGS8_queryParams",
+              "category" : "queryParams"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "categoryId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LhgZkegXnoYl686BeOKKT",
+            "category" : "categoryId",
+            "jsonQuery" : "categoryId",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "page",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+            "category" : "page",
+            "jsonQuery" : "page || '1'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "pageSize",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+            "category" : "pageSize",
+            "jsonQuery" : "pageSize || '8'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 17,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "FilterNode",
+      "position" : {
+        "x" : 1407,
+        "y" : 160
+      }
+    },
+    {
+      "id" : "xr6Q8Re4TmOQHvB2kDgbH",
+      "data" : {
+        "name" : "Validate inputs",
+        "note" : "One Validation step with a row per field: categoryId isNotEmptyString (required), categoryId matches a 24-char hex ObjectId shape via a JSON Schema pattern-free check is not possible with simple ops so categoryId's hex-24 format is enforced by a Custom-Schema row (string, pattern-free length/charset isn't expressible without regex, so this row only enforces type/length; see notes), page isPositiveInteger, pageSize isPositiveInteger, and a JSON Schema row enforcing pageSize <= 50.",
+        "type" : "ValidationNode",
+        "error" : false,
+        "label" : "validate_inputs_1",
+        "nodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+        "createdAt" : "2026-10-30T09:11:07.406Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "categoryId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LhgZkegXnoYl686BeOKKT",
+                "category" : "categoryId",
+                "jsonQuery" : "categoryId",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "page",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+                "category" : "page",
+                "jsonQuery" : "page || '1'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "pageSize",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+                "category" : "pageSize",
+                "jsonQuery" : "pageSize || '8'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              }
+            ],
+            "source" : {
+              "id" : "Gl9cBP_FBlVR77vlILNWF",
+              "name" : "keep_only_needed_fields_2",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "validations" : [
+            {
+              "id" : "WdkFh4j5rvWNK3Gnd9w_u",
+              "type" : "string",
+              "column" : "{{categoryId}}",
+              "fieldId" : "LhgZkegXnoYl686BeOKKT",
+              "jsonSchema" : null,
+              "operations" : "isNotEmptyString",
+              "errorSchema" : "{\n  \"code\": \"ERR-001\",\n  \"userMessage\": \"categoryId is required\",\n  \"systemMessage\": \"Bad Request\"\n}",
+              "outputColumn" : "categoryIdRequiredError"
+            },
+            {
+              "id" : "3xpa8yO5veEDBKE-TWboP",
+              "type" : "string",
+              "column" : "{{page}}",
+              "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+              "jsonSchema" : null,
+              "operations" : "isPositiveInteger",
+              "errorSchema" : "{\n  \"code\": \"ERR-002\",\n  \"userMessage\": \"page/pageSize is invalid\",\n  \"systemMessage\": \"Bad Request\"\n}",
+              "outputColumn" : "pageInvalidError"
+            },
+            {
+              "id" : "Zz6gik_-BMLg5bILY_mR4",
+              "type" : "string",
+              "column" : "{{pageSize}}",
+              "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+              "jsonSchema" : null,
+              "operations" : "isPositiveInteger",
+              "errorSchema" : "{\n  \"code\": \"ERR-003\",\n  \"userMessage\": \"page/pageSize is invalid\",\n  \"systemMessage\": \"Bad Request\"\n}",
+              "outputColumn" : "pageSizeInvalidError"
+            },
+            {
+              "id" : "IBRbc3qn6nhvkCzMH0tJS",
+              "type" : "string",
+              "column" : "{{categoryId}}",
+              "fieldId" : "LhgZkegXnoYl686BeOKKT",
+              "jsonSchema" : "{\n  \"type\": \"string\",\n  \"minLength\": 24,\n  \"maxLength\": 24\n}",
+              "operations" : "Custom-Schema",
+              "errorSchema" : "{\n  \"required\": {\n    \"code\": \"ERR-004\",\n    \"userMessage\": \"Missing Attribute: categoryId\",\n    \"systemMessage\": \"Bad Request\"\n  },\n  \"type\": {\n    \"code\": \"ERR-005\",\n    \"userMessage\": \"categoryId is invalid\",\n    \"systemMessage\": \"Bad Request\"\n  },\n  \"minLength\": {\n    \"code\": \"ERR-006\",\n    \"userMessage\": \"categoryId is invalid\",\n    \"systemMessage\": \"Bad Request\"\n  },\n  \"maxLength\": {\n    \"code\": \"ERR-007\",\n    \"userMessage\": \"categoryId is invalid\",\n    \"systemMessage\": \"Bad Request\"\n  }\n}",
+              "outputColumn" : "categoryIdInvalidError"
+            },
+            {
+              "id" : "70qLIurUhAzBtBP0-6qX3",
+              "type" : "string",
+              "column" : "{{pageSize}}",
+              "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+              "jsonSchema" : "{\n  \"type\": \"integer\",\n  \"maximum\": 50\n}",
+              "operations" : "Custom-Schema",
+              "errorSchema" : "{\n  \"required\": {\n    \"code\": \"ERR-008\",\n    \"userMessage\": \"Missing Attribute: pageSize\",\n    \"systemMessage\": \"Bad Request\"\n  },\n  \"type\": {\n    \"code\": \"ERR-009\",\n    \"userMessage\": \"pageSize must be an integer\",\n    \"systemMessage\": \"Bad Request\"\n  },\n  \"maximum\": {\n    \"code\": \"ERR-010\",\n    \"userMessage\": \"page/pageSize is invalid\",\n    \"systemMessage\": \"Bad Request\"\n  }\n}",
+              "outputColumn" : "pageSizeMaxError"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "categoryId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LhgZkegXnoYl686BeOKKT",
+            "category" : "categoryId",
+            "jsonQuery" : "categoryId",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "page",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+            "category" : "page",
+            "jsonQuery" : "page || '1'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "pageSize",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+            "category" : "pageSize",
+            "jsonQuery" : "pageSize || '8'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "categoryIdRequiredError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_WdkFh4j5rvWNK3Gnd9w_u",
+            "category" : "categoryIdRequiredError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "pageInvalidError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_gkFkHNvOUNQCaor4n1Ebe_3xpa8yO5veEDBKE-TWboP",
+            "category" : "pageInvalidError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "pageSizeInvalidError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__Zz6gik_-BMLg5bILY_mR4",
+            "category" : "pageSizeInvalidError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "categoryIdInvalidError",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_IBRbc3qn6nhvkCzMH0tJS",
+            "category" : "categoryIdInvalidError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "pageSizeMaxError",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__70qLIurUhAzBtBP0-6qX3",
+            "category" : "pageSizeMaxError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "ValidationNode",
+      "position" : {
+        "x" : 1827,
+        "y" : 160
+      }
+    },
+    {
+      "id" : "oErNdp00OwQP-vDqyMEeo",
+      "data" : {
+        "name" : "Route on validation result",
+        "note" : "If any validation check's result IS NOT NULL the input is invalid and must be rejected with the matching message; otherwise continue.",
+        "type" : "ConditionalNode",
+        "error" : false,
+        "label" : "route_on_validation_result_1",
+        "nodeId" : "oErNdp00OwQP-vDqyMEeo",
+        "createdAt" : "2026-10-30T09:11:07.406Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "categoryId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LhgZkegXnoYl686BeOKKT",
+                "category" : "categoryId",
+                "jsonQuery" : "categoryId",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "page",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+                "category" : "page",
+                "jsonQuery" : "page || '1'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "pageSize",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+                "category" : "pageSize",
+                "jsonQuery" : "pageSize || '8'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "categoryIdRequiredError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_WdkFh4j5rvWNK3Gnd9w_u",
+                "category" : "categoryIdRequiredError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "pageInvalidError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_gkFkHNvOUNQCaor4n1Ebe_3xpa8yO5veEDBKE-TWboP",
+                "category" : "pageInvalidError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "pageSizeInvalidError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__Zz6gik_-BMLg5bILY_mR4",
+                "category" : "pageSizeInvalidError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "categoryIdInvalidError",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_IBRbc3qn6nhvkCzMH0tJS",
+                "category" : "categoryIdInvalidError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "pageSizeMaxError",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__70qLIurUhAzBtBP0-6qX3",
+                "category" : "pageSizeMaxError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              }
+            ],
+            "source" : {
+              "id" : "xr6Q8Re4TmOQHvB2kDgbH",
+              "name" : "validate_inputs_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "mode" : "if-else",
+          "hasElse" : true,
+          "elseName" : "Else",
+          "conditions" : [
+            {
+              "id" : "Ky3VAgLeuXiBj2Tfz1CM2",
+              "filters" : [
+                {
+                  "id" : 0,
+                  "type" : "json",
+                  "logic" : "",
+                  "value" : "",
+                  "column" : "{{categoryIdRequiredError}}",
+                  "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_WdkFh4j5rvWNK3Gnd9w_u",
+                  "groupId" : 0,
+                  "parentId" : null,
+                  "operation" : "{column} IS NOT NULL",
+                  "valueFormat" : "fixed"
+                }
+              ],
+              "outputName" : "categoryId missing/empty",
+              "filterQuery" : "{{categoryIdRequiredError}} IS NOT NULL"
+            },
+            {
+              "id" : "6FLmSqiHJNhSScYhvBE89",
+              "filters" : [
+                {
+                  "id" : 0,
+                  "type" : "array",
+                  "logic" : "",
+                  "value" : "",
+                  "column" : "{{categoryIdInvalidError}}",
+                  "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_IBRbc3qn6nhvkCzMH0tJS",
+                  "groupId" : 0,
+                  "parentId" : null,
+                  "operation" : "{column} IS NOT NULL",
+                  "valueFormat" : "fixed"
+                }
+              ],
+              "outputName" : "categoryId not valid ObjectId format",
+              "filterQuery" : "{{categoryIdInvalidError}} IS NOT NULL"
+            },
+            {
+              "id" : "oy_9czslUdydwtgexMHLw",
+              "filters" : [
+                {
+                  "id" : 0,
+                  "type" : "json",
+                  "logic" : "",
+                  "value" : "",
+                  "column" : "{{pageInvalidError}}",
+                  "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_gkFkHNvOUNQCaor4n1Ebe_3xpa8yO5veEDBKE-TWboP",
+                  "groupId" : 0,
+                  "parentId" : null,
+                  "operation" : "{column} IS NOT NULL",
+                  "valueFormat" : "fixed"
+                },
+                {
+                  "id" : 1,
+                  "type" : "json",
+                  "logic" : "OR",
+                  "value" : "",
+                  "column" : "{{pageSizeInvalidError}}",
+                  "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__Zz6gik_-BMLg5bILY_mR4",
+                  "groupId" : 0,
+                  "parentId" : null,
+                  "operation" : "{column} IS NOT NULL",
+                  "valueFormat" : "fixed"
+                },
+                {
+                  "id" : 2,
+                  "type" : "array",
+                  "logic" : "OR",
+                  "value" : "",
+                  "column" : "{{pageSizeMaxError}}",
+                  "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__70qLIurUhAzBtBP0-6qX3",
+                  "groupId" : 0,
+                  "parentId" : null,
+                  "operation" : "{column} IS NOT NULL",
+                  "valueFormat" : "fixed"
+                }
+              ],
+              "outputName" : "page or pageSize invalid",
+              "filterQuery" : "{{pageInvalidError}} IS NOT NULL OR {{pageSizeInvalidError}} IS NOT NULL OR {{pageSizeMaxError}} IS NOT NULL"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "categoryId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LhgZkegXnoYl686BeOKKT",
+            "category" : "categoryId",
+            "jsonQuery" : "categoryId",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "page",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+            "category" : "page",
+            "jsonQuery" : "page || '1'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "pageSize",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+            "category" : "pageSize",
+            "jsonQuery" : "pageSize || '8'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "categoryIdRequiredError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_WdkFh4j5rvWNK3Gnd9w_u",
+            "category" : "categoryIdRequiredError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "pageInvalidError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_gkFkHNvOUNQCaor4n1Ebe_3xpa8yO5veEDBKE-TWboP",
+            "category" : "pageInvalidError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "pageSizeInvalidError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__Zz6gik_-BMLg5bILY_mR4",
+            "category" : "pageSizeInvalidError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "categoryIdInvalidError",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_IBRbc3qn6nhvkCzMH0tJS",
+            "category" : "categoryIdInvalidError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "pageSizeMaxError",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__70qLIurUhAzBtBP0-6qX3",
+            "category" : "pageSizeMaxError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 4,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "ConditionalNode",
+      "position" : {
+        "x" : 2247,
+        "y" : 160
+      }
+    },
+    {
+      "id" : "DQouzsVw51A0Je4cXaWXY",
+      "data" : {
+        "name" : "Count matching medicines",
+        "note" : "Run a MongoDB count on medicineMaster (connection PSTR_MONGODB, db africa) with filter {categories._id: ObjectId(categoryId), isDeleted: 'N'} to get the total record count for pagination.",
+        "type" : "DatabaseQueryNode",
+        "error" : false,
+        "label" : "count_matching_medicines_1",
+        "nodeId" : "DQouzsVw51A0Je4cXaWXY",
+        "createdAt" : "2026-10-30T09:11:07.407Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "categoryId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LhgZkegXnoYl686BeOKKT",
+                "category" : "categoryId",
+                "jsonQuery" : "categoryId",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "page",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+                "category" : "page",
+                "jsonQuery" : "page || '1'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "pageSize",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+                "category" : "pageSize",
+                "jsonQuery" : "pageSize || '8'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "categoryIdRequiredError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_WdkFh4j5rvWNK3Gnd9w_u",
+                "category" : "categoryIdRequiredError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "pageInvalidError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_gkFkHNvOUNQCaor4n1Ebe_3xpa8yO5veEDBKE-TWboP",
+                "category" : "pageInvalidError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "pageSizeInvalidError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__Zz6gik_-BMLg5bILY_mR4",
+                "category" : "pageSizeInvalidError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "categoryIdInvalidError",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_IBRbc3qn6nhvkCzMH0tJS",
+                "category" : "categoryIdInvalidError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "pageSizeMaxError",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__70qLIurUhAzBtBP0-6qX3",
+                "category" : "pageSizeMaxError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              }
+            ],
+            "source" : {
+              "id" : "oErNdp00OwQP-vDqyMEeo",
+              "name" : "route_on_validation_result_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "timeout" : "10000",
+          "sqlQuery" : "{\"count\":\"medicineMaster\",\"query\":{\"categories._id\":{\"$oid\":\"{{categoryId}}\"},\"isDeleted\":\"N\"}}",
+          "tableName" : "medicineMaster",
+          "sourceType" : "MONGODB",
+          "useSqlQuery" : true,
+          "connectionId" : "3c1647d7-29cd-401a-bc1e-47d568319351",
+          "databaseName" : "africa",
+          "connectionLabel" : "PSTR_MONGODB",
+          "whereConditions" : [ ],
+          "outputColumnName" : "totalCount",
+          "outputColumnSchema" : {
+            "totalCount" : "number"
+          }
+        },
+        "outputData" : [
+          {
+            "name" : "categoryId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LhgZkegXnoYl686BeOKKT",
+            "category" : "categoryId",
+            "jsonQuery" : "categoryId",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "page",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+            "category" : "page",
+            "jsonQuery" : "page || '1'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "pageSize",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+            "category" : "pageSize",
+            "jsonQuery" : "pageSize || '8'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "categoryIdRequiredError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_WdkFh4j5rvWNK3Gnd9w_u",
+            "category" : "categoryIdRequiredError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "pageInvalidError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_gkFkHNvOUNQCaor4n1Ebe_3xpa8yO5veEDBKE-TWboP",
+            "category" : "pageInvalidError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "pageSizeInvalidError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__Zz6gik_-BMLg5bILY_mR4",
+            "category" : "pageSizeInvalidError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "categoryIdInvalidError",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_IBRbc3qn6nhvkCzMH0tJS",
+            "category" : "categoryIdInvalidError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "pageSizeMaxError",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__70qLIurUhAzBtBP0-6qX3",
+            "category" : "pageSizeMaxError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "totalCount",
+            "type" : "json",
+            "schema" : {
+              "totalCount" : "number"
+            },
+            "fieldId" : "DQouzsVw51A0Je4cXaWXY_DbQueryResult",
+            "category" : "totalCount",
+            "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+            "sourceNodeName" : "count_matching_medicines_1"
+          },
+          {
+            "name" : "dbError",
+            "type" : "string",
+            "fieldId" : "DQouzsVw51A0Je4cXaWXY_dbError",
+            "category" : "DatabaseQuery",
+            "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+            "sourceNodeName" : "count_matching_medicines_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 9,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "DatabaseQueryNode",
+      "position" : {
+        "x" : 2749,
+        "y" : 160
+      }
+    },
+    {
+      "id" : "J9x-gdcDLyFxCa0XYtCSN",
+      "data" : {
+        "name" : "Error: categoryId required",
+        "note" : "categoryId was missing or empty.",
+        "type" : "ErrorNode",
+        "error" : false,
+        "label" : "error_categoryid_required_1",
+        "nodeId" : "J9x-gdcDLyFxCa0XYtCSN",
+        "createdAt" : "2026-10-30T09:11:07.406Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "categoryId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LhgZkegXnoYl686BeOKKT",
+                "category" : "categoryId",
+                "jsonQuery" : "categoryId",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "page",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+                "category" : "page",
+                "jsonQuery" : "page || '1'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "pageSize",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+                "category" : "pageSize",
+                "jsonQuery" : "pageSize || '8'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "categoryIdRequiredError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_WdkFh4j5rvWNK3Gnd9w_u",
+                "category" : "categoryIdRequiredError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "pageInvalidError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_gkFkHNvOUNQCaor4n1Ebe_3xpa8yO5veEDBKE-TWboP",
+                "category" : "pageInvalidError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "pageSizeInvalidError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__Zz6gik_-BMLg5bILY_mR4",
+                "category" : "pageSizeInvalidError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "categoryIdInvalidError",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_IBRbc3qn6nhvkCzMH0tJS",
+                "category" : "categoryIdInvalidError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "pageSizeMaxError",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__70qLIurUhAzBtBP0-6qX3",
+                "category" : "pageSizeMaxError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              }
+            ],
+            "source" : {
+              "id" : "oErNdp00OwQP-vDqyMEeo",
+              "name" : "route_on_validation_result_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "errorJson" : "{\"error\": \"categoryId is required\"}",
+          "terminateFlow" : true,
+          "httpStatusCode" : "400",
+          "errorColumnName" : "error_4",
+          "customJsonValueFieldId" : null,
+          "customStatusCodeFieldId" : null
+        },
+        "outputData" : [
+          {
+            "name" : "categoryId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LhgZkegXnoYl686BeOKKT",
+            "category" : "categoryId",
+            "jsonQuery" : "categoryId",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "page",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+            "category" : "page",
+            "jsonQuery" : "page || '1'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "pageSize",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+            "category" : "pageSize",
+            "jsonQuery" : "pageSize || '8'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "categoryIdRequiredError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_WdkFh4j5rvWNK3Gnd9w_u",
+            "category" : "categoryIdRequiredError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "pageInvalidError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_gkFkHNvOUNQCaor4n1Ebe_3xpa8yO5veEDBKE-TWboP",
+            "category" : "pageInvalidError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "pageSizeInvalidError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__Zz6gik_-BMLg5bILY_mR4",
+            "category" : "pageSizeInvalidError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "categoryIdInvalidError",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_IBRbc3qn6nhvkCzMH0tJS",
+            "category" : "categoryIdInvalidError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "pageSizeMaxError",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__70qLIurUhAzBtBP0-6qX3",
+            "category" : "pageSizeMaxError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "error_4",
+            "type" : "object",
+            "value" : "{\"error\": \"categoryId is required\"}",
+            "fieldId" : "J9x-gdcDLyFxCa0XYtCSN_error",
+            "category" : "ErrorOutput",
+            "sourceNodeId" : "J9x-gdcDLyFxCa0XYtCSN",
+            "sourceNodeName" : "error_categoryid_required_1"
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "value" : "400",
+            "fieldId" : "J9x-gdcDLyFxCa0XYtCSN_statusCode",
+            "category" : "ErrorOutput",
+            "sourceNodeId" : "J9x-gdcDLyFxCa0XYtCSN",
+            "sourceNodeName" : "error_categoryid_required_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 5,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "ErrorNode",
+      "position" : {
+        "x" : 2749,
+        "y" : 376
+      }
+    },
+    {
+      "id" : "XlcIiQr_rLTeGfdapMXDw",
+      "data" : {
+        "name" : "Error: categoryId invalid",
+        "note" : "categoryId was not a valid 24-char hex ObjectId.",
+        "type" : "ErrorNode",
+        "error" : false,
+        "label" : "error_categoryid_invalid_1",
+        "nodeId" : "XlcIiQr_rLTeGfdapMXDw",
+        "createdAt" : "2026-10-30T09:11:07.406Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "categoryId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LhgZkegXnoYl686BeOKKT",
+                "category" : "categoryId",
+                "jsonQuery" : "categoryId",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "page",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+                "category" : "page",
+                "jsonQuery" : "page || '1'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "pageSize",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+                "category" : "pageSize",
+                "jsonQuery" : "pageSize || '8'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "categoryIdRequiredError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_WdkFh4j5rvWNK3Gnd9w_u",
+                "category" : "categoryIdRequiredError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "pageInvalidError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_gkFkHNvOUNQCaor4n1Ebe_3xpa8yO5veEDBKE-TWboP",
+                "category" : "pageInvalidError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "pageSizeInvalidError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__Zz6gik_-BMLg5bILY_mR4",
+                "category" : "pageSizeInvalidError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "categoryIdInvalidError",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_IBRbc3qn6nhvkCzMH0tJS",
+                "category" : "categoryIdInvalidError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "pageSizeMaxError",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__70qLIurUhAzBtBP0-6qX3",
+                "category" : "pageSizeMaxError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              }
+            ],
+            "source" : {
+              "id" : "oErNdp00OwQP-vDqyMEeo",
+              "name" : "route_on_validation_result_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "errorJson" : "{\"error\": \"categoryId is invalid\"}",
+          "terminateFlow" : true,
+          "httpStatusCode" : "400",
+          "errorColumnName" : "error_5",
+          "customJsonValueFieldId" : null,
+          "customStatusCodeFieldId" : null
+        },
+        "outputData" : [
+          {
+            "name" : "categoryId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LhgZkegXnoYl686BeOKKT",
+            "category" : "categoryId",
+            "jsonQuery" : "categoryId",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "page",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+            "category" : "page",
+            "jsonQuery" : "page || '1'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "pageSize",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+            "category" : "pageSize",
+            "jsonQuery" : "pageSize || '8'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "categoryIdRequiredError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_WdkFh4j5rvWNK3Gnd9w_u",
+            "category" : "categoryIdRequiredError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "pageInvalidError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_gkFkHNvOUNQCaor4n1Ebe_3xpa8yO5veEDBKE-TWboP",
+            "category" : "pageInvalidError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "pageSizeInvalidError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__Zz6gik_-BMLg5bILY_mR4",
+            "category" : "pageSizeInvalidError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "categoryIdInvalidError",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_IBRbc3qn6nhvkCzMH0tJS",
+            "category" : "categoryIdInvalidError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "pageSizeMaxError",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__70qLIurUhAzBtBP0-6qX3",
+            "category" : "pageSizeMaxError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "error_5",
+            "type" : "object",
+            "value" : "{\"error\": \"categoryId is invalid\"}",
+            "fieldId" : "XlcIiQr_rLTeGfdapMXDw_error",
+            "category" : "ErrorOutput",
+            "sourceNodeId" : "XlcIiQr_rLTeGfdapMXDw",
+            "sourceNodeName" : "error_categoryid_invalid_1"
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "value" : "400",
+            "fieldId" : "XlcIiQr_rLTeGfdapMXDw_statusCode",
+            "category" : "ErrorOutput",
+            "sourceNodeId" : "XlcIiQr_rLTeGfdapMXDw",
+            "sourceNodeName" : "error_categoryid_invalid_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 6,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "ErrorNode",
+      "position" : {
+        "x" : 2749,
+        "y" : 596
+      }
+    },
+    {
+      "id" : "zVJyyzyAYYurKUZtaxrc0",
+      "data" : {
+        "name" : "Error: page/pageSize invalid",
+        "note" : "page or pageSize was not a positive integer, or pageSize exceeded 50.",
+        "type" : "ErrorNode",
+        "error" : false,
+        "label" : "error_page_pagesize_invalid_1",
+        "nodeId" : "zVJyyzyAYYurKUZtaxrc0",
+        "createdAt" : "2026-10-30T09:11:07.407Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "categoryId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LhgZkegXnoYl686BeOKKT",
+                "category" : "categoryId",
+                "jsonQuery" : "categoryId",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "page",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+                "category" : "page",
+                "jsonQuery" : "page || '1'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "pageSize",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+                "category" : "pageSize",
+                "jsonQuery" : "pageSize || '8'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "categoryIdRequiredError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_WdkFh4j5rvWNK3Gnd9w_u",
+                "category" : "categoryIdRequiredError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "pageInvalidError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_gkFkHNvOUNQCaor4n1Ebe_3xpa8yO5veEDBKE-TWboP",
+                "category" : "pageInvalidError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "pageSizeInvalidError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__Zz6gik_-BMLg5bILY_mR4",
+                "category" : "pageSizeInvalidError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "categoryIdInvalidError",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_IBRbc3qn6nhvkCzMH0tJS",
+                "category" : "categoryIdInvalidError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "pageSizeMaxError",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__70qLIurUhAzBtBP0-6qX3",
+                "category" : "pageSizeMaxError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              }
+            ],
+            "source" : {
+              "id" : "oErNdp00OwQP-vDqyMEeo",
+              "name" : "route_on_validation_result_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "errorJson" : "{\"error\": \"page/pageSize is invalid\"}",
+          "terminateFlow" : true,
+          "httpStatusCode" : "400",
+          "errorColumnName" : "error_6",
+          "customJsonValueFieldId" : null,
+          "customStatusCodeFieldId" : null
+        },
+        "outputData" : [
+          {
+            "name" : "categoryId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LhgZkegXnoYl686BeOKKT",
+            "category" : "categoryId",
+            "jsonQuery" : "categoryId",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "page",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+            "category" : "page",
+            "jsonQuery" : "page || '1'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "pageSize",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+            "category" : "pageSize",
+            "jsonQuery" : "pageSize || '8'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "categoryIdRequiredError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_WdkFh4j5rvWNK3Gnd9w_u",
+            "category" : "categoryIdRequiredError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "pageInvalidError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_gkFkHNvOUNQCaor4n1Ebe_3xpa8yO5veEDBKE-TWboP",
+            "category" : "pageInvalidError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "pageSizeInvalidError",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__Zz6gik_-BMLg5bILY_mR4",
+            "category" : "pageSizeInvalidError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "categoryIdInvalidError",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_IBRbc3qn6nhvkCzMH0tJS",
+            "category" : "categoryIdInvalidError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "pageSizeMaxError",
+            "type" : "array",
+            "schema" : { },
+            "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__70qLIurUhAzBtBP0-6qX3",
+            "category" : "pageSizeMaxError",
+            "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+            "sourceNodeName" : "validate_inputs_1"
+          },
+          {
+            "name" : "error_6",
+            "type" : "object",
+            "value" : "{\"error\": \"page/pageSize is invalid\"}",
+            "fieldId" : "zVJyyzyAYYurKUZtaxrc0_error",
+            "category" : "ErrorOutput",
+            "sourceNodeId" : "zVJyyzyAYYurKUZtaxrc0",
+            "sourceNodeName" : "error_page_pagesize_invalid_1"
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "value" : "400",
+            "fieldId" : "zVJyyzyAYYurKUZtaxrc0_statusCode",
+            "category" : "ErrorOutput",
+            "sourceNodeId" : "zVJyyzyAYYurKUZtaxrc0",
+            "sourceNodeName" : "error_page_pagesize_invalid_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 7,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "ErrorNode",
+      "position" : {
+        "x" : 2749,
+        "y" : 816
+      }
+    },
+    {
+      "id" : "B728QDOY2LPP_hdyiO4Vj",
+      "data" : {
+        "name" : "Keep only needed fields",
+        "note" : "Passes on only categoryId, dbError, page, pageSize, totalCount — everything else stops here, since no later step uses it.",
+        "type" : "FilterNode",
+        "error" : false,
+        "label" : "keep_only_needed_fields_3",
+        "nodeId" : "B728QDOY2LPP_hdyiO4Vj",
+        "createdAt" : "2026-10-30T09:11:07.420Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "categoryId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LhgZkegXnoYl686BeOKKT",
+                "category" : "categoryId",
+                "jsonQuery" : "categoryId",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "page",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+                "category" : "page",
+                "jsonQuery" : "page || '1'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "pageSize",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+                "category" : "pageSize",
+                "jsonQuery" : "pageSize || '8'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "categoryIdRequiredError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_WdkFh4j5rvWNK3Gnd9w_u",
+                "category" : "categoryIdRequiredError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "pageInvalidError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_gkFkHNvOUNQCaor4n1Ebe_3xpa8yO5veEDBKE-TWboP",
+                "category" : "pageInvalidError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "pageSizeInvalidError",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__Zz6gik_-BMLg5bILY_mR4",
+                "category" : "pageSizeInvalidError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "categoryIdInvalidError",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_IBRbc3qn6nhvkCzMH0tJS",
+                "category" : "categoryIdInvalidError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "pageSizeMaxError",
+                "type" : "array",
+                "schema" : { },
+                "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__70qLIurUhAzBtBP0-6qX3",
+                "category" : "pageSizeMaxError",
+                "sourceNodeId" : "xr6Q8Re4TmOQHvB2kDgbH",
+                "sourceNodeName" : "validate_inputs_1"
+              },
+              {
+                "name" : "totalCount",
+                "type" : "json",
+                "schema" : {
+                  "totalCount" : "number"
+                },
+                "fieldId" : "DQouzsVw51A0Je4cXaWXY_DbQueryResult",
+                "category" : "totalCount",
+                "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+                "sourceNodeName" : "count_matching_medicines_1"
+              },
+              {
+                "name" : "dbError",
+                "type" : "string",
+                "fieldId" : "DQouzsVw51A0Je4cXaWXY_dbError",
+                "category" : "DatabaseQuery",
+                "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+                "sourceNodeName" : "count_matching_medicines_1"
+              }
+            ],
+            "source" : {
+              "id" : "DQouzsVw51A0Je4cXaWXY",
+              "name" : "count_matching_medicines_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "rowFilters" : [ ],
+          "filterQuery" : "",
+          "filteredData" : [
+            {
+              "name" : "categoryId",
+              "type" : "string",
+              "fieldId" : "LhgZkegXnoYl686BeOKKT",
+              "category" : "categoryId",
+              "sourceNodeName" : "extract_query_params_with_defaults_1"
+            },
+            {
+              "name" : "dbError",
+              "type" : "string",
+              "fieldId" : "DQouzsVw51A0Je4cXaWXY_dbError",
+              "category" : "dbError",
+              "sourceNodeName" : "count_matching_medicines_1"
+            },
+            {
+              "name" : "page",
+              "type" : "string",
+              "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+              "category" : "page",
+              "sourceNodeName" : "extract_query_params_with_defaults_1"
+            },
+            {
+              "name" : "pageSize",
+              "type" : "string",
+              "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+              "category" : "pageSize",
+              "sourceNodeName" : "extract_query_params_with_defaults_1"
+            },
+            {
+              "name" : "totalCount",
+              "type" : "json",
+              "fieldId" : "DQouzsVw51A0Je4cXaWXY_DbQueryResult",
+              "category" : "totalCount",
+              "sourceNodeName" : "count_matching_medicines_1"
+            }
+          ],
+          "unFilteredData" : [
+            {
+              "name" : "categoryIdInvalidError",
+              "type" : "array",
+              "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_IBRbc3qn6nhvkCzMH0tJS",
+              "category" : "categoryIdInvalidError"
+            },
+            {
+              "name" : "categoryIdRequiredError",
+              "type" : "json",
+              "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_LhgZkegXnoYl686BeOKKT_WdkFh4j5rvWNK3Gnd9w_u",
+              "category" : "categoryIdRequiredError"
+            },
+            {
+              "name" : "pageInvalidError",
+              "type" : "json",
+              "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_gkFkHNvOUNQCaor4n1Ebe_3xpa8yO5veEDBKE-TWboP",
+              "category" : "pageInvalidError"
+            },
+            {
+              "name" : "pageSizeInvalidError",
+              "type" : "json",
+              "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__Zz6gik_-BMLg5bILY_mR4",
+              "category" : "pageSizeInvalidError"
+            },
+            {
+              "name" : "pageSizeMaxError",
+              "type" : "array",
+              "fieldId" : "xr6Q8Re4TmOQHvB2kDgbH_nWlxUbNhYbmFvUoUhjUk__70qLIurUhAzBtBP0-6qX3",
+              "category" : "pageSizeMaxError"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "categoryId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LhgZkegXnoYl686BeOKKT",
+            "category" : "categoryId",
+            "jsonQuery" : "categoryId",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "page",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+            "category" : "page",
+            "jsonQuery" : "page || '1'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "pageSize",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+            "category" : "pageSize",
+            "jsonQuery" : "pageSize || '8'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "totalCount",
+            "type" : "json",
+            "schema" : {
+              "totalCount" : "number"
+            },
+            "fieldId" : "DQouzsVw51A0Je4cXaWXY_DbQueryResult",
+            "category" : "totalCount",
+            "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+            "sourceNodeName" : "count_matching_medicines_1"
+          },
+          {
+            "name" : "dbError",
+            "type" : "string",
+            "fieldId" : "DQouzsVw51A0Je4cXaWXY_dbError",
+            "category" : "DatabaseQuery",
+            "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+            "sourceNodeName" : "count_matching_medicines_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 18,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "FilterNode",
+      "position" : {
+        "x" : 3229,
+        "y" : 160
+      }
+    },
+    {
+      "id" : "PPSD3KCZlpcG_DtbbIwpt",
+      "data" : {
+        "name" : "Check count query error",
+        "note" : "{{dbError}} IS NOT NULL means the count query itself failed (bad connection, syntax, etc.) and must be reported as an upstream failure before using its result.",
+        "type" : "ConditionalNode",
+        "error" : false,
+        "label" : "check_count_query_error_1",
+        "nodeId" : "PPSD3KCZlpcG_DtbbIwpt",
+        "createdAt" : "2026-10-30T09:11:07.407Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "categoryId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LhgZkegXnoYl686BeOKKT",
+                "category" : "categoryId",
+                "jsonQuery" : "categoryId",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "page",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+                "category" : "page",
+                "jsonQuery" : "page || '1'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "pageSize",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+                "category" : "pageSize",
+                "jsonQuery" : "pageSize || '8'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "totalCount",
+                "type" : "json",
+                "schema" : {
+                  "totalCount" : "number"
+                },
+                "fieldId" : "DQouzsVw51A0Je4cXaWXY_DbQueryResult",
+                "category" : "totalCount",
+                "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+                "sourceNodeName" : "count_matching_medicines_1"
+              },
+              {
+                "name" : "dbError",
+                "type" : "string",
+                "fieldId" : "DQouzsVw51A0Je4cXaWXY_dbError",
+                "category" : "DatabaseQuery",
+                "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+                "sourceNodeName" : "count_matching_medicines_1"
+              }
+            ],
+            "source" : {
+              "id" : "B728QDOY2LPP_hdyiO4Vj",
+              "name" : "keep_only_needed_fields_3",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "mode" : "if-else",
+          "hasElse" : true,
+          "elseName" : "Else",
+          "conditions" : [
+            {
+              "id" : "KS5TAIwrQ7tb0heA-LbOv",
+              "filters" : [
+                {
+                  "id" : 0,
+                  "type" : "string",
+                  "logic" : "",
+                  "value" : "",
+                  "column" : "{{dbError}}",
+                  "fieldId" : "DQouzsVw51A0Je4cXaWXY_dbError",
+                  "groupId" : 0,
+                  "parentId" : null,
+                  "operation" : "{column} IS NOT NULL",
+                  "valueFormat" : "fixed"
+                }
+              ],
+              "outputName" : "dbError present",
+              "filterQuery" : "{{dbError}} IS NOT NULL"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "categoryId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LhgZkegXnoYl686BeOKKT",
+            "category" : "categoryId",
+            "jsonQuery" : "categoryId",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "page",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+            "category" : "page",
+            "jsonQuery" : "page || '1'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "pageSize",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+            "category" : "pageSize",
+            "jsonQuery" : "pageSize || '8'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "totalCount",
+            "type" : "json",
+            "schema" : {
+              "totalCount" : "number"
+            },
+            "fieldId" : "DQouzsVw51A0Je4cXaWXY_DbQueryResult",
+            "category" : "totalCount",
+            "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+            "sourceNodeName" : "count_matching_medicines_1"
+          },
+          {
+            "name" : "dbError",
+            "type" : "string",
+            "fieldId" : "DQouzsVw51A0Je4cXaWXY_dbError",
+            "category" : "DatabaseQuery",
+            "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+            "sourceNodeName" : "count_matching_medicines_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 10,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "ConditionalNode",
+      "position" : {
+        "x" : 3649,
+        "y" : 160
+      }
+    },
+    {
+      "id" : "r5W30WraSpzXfsDo_sBKF",
+      "data" : {
+        "name" : "Fetch paginated products with manufacturer lookup",
+        "note" : "Run the MongoDB aggregation on medicineMaster (connection PSTR_MONGODB, db africa): $match {categories._id: ObjectId(categoryId), isDeleted:'N'} -> $lookup manufacturer (localField manufacturerId, foreignField _id, as manufacturerInfo) -> $sort {_id:1} -> $project the response fields (including categories._id and _id as strings, manufacturerInfo.manufacturer, brand fallback fields, mrp, discount, stock, markAsOutOfStock, retailPackage, medicineType, imageUrl, description, howToUse, productUses, productIngredients). Pagination (page, pageSize), sort and the step's own total-count setting are configured on this step; the query itself carries no skip/limit/sort/count stage beyond the required $match/$lookup/$project pipeline stages.",
+        "type" : "DatabaseQueryNode",
+        "error" : false,
+        "label" : "fetch_paginated_products_with_manufacturer_lookup_1",
+        "nodeId" : "r5W30WraSpzXfsDo_sBKF",
+        "createdAt" : "2026-10-30T09:11:07.407Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "categoryId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LhgZkegXnoYl686BeOKKT",
+                "category" : "categoryId",
+                "jsonQuery" : "categoryId",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "page",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+                "category" : "page",
+                "jsonQuery" : "page || '1'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "pageSize",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+                "category" : "pageSize",
+                "jsonQuery" : "pageSize || '8'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "totalCount",
+                "type" : "json",
+                "schema" : {
+                  "totalCount" : "number"
+                },
+                "fieldId" : "DQouzsVw51A0Je4cXaWXY_DbQueryResult",
+                "category" : "totalCount",
+                "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+                "sourceNodeName" : "count_matching_medicines_1"
+              },
+              {
+                "name" : "dbError",
+                "type" : "string",
+                "fieldId" : "DQouzsVw51A0Je4cXaWXY_dbError",
+                "category" : "DatabaseQuery",
+                "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+                "sourceNodeName" : "count_matching_medicines_1"
+              }
+            ],
+            "source" : {
+              "id" : "PPSD3KCZlpcG_DtbbIwpt",
+              "name" : "check_count_query_error_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "sorting" : {
+            "sortBy" : "_id",
+            "sortDirection" : "ASC"
+          },
+          "timeout" : "10000",
+          "sqlQuery" : "{\"aggregate\": \"medicineMaster\", \"pipeline\": [{\"$match\": {\"categories._id\": {\"$oid\": \"{{categoryId}}\"}, \"isDeleted\": \"N\"}}, {\"$lookup\": {\"from\": \"manufacturer\", \"localField\": \"manufacturerId\", \"foreignField\": \"_id\", \"as\": \"manufacturerInfo\"}}, {\"$unwind\": {\"path\": \"$manufacturerInfo\", \"preserveNullAndEmptyArrays\": true}}, {\"$project\": {\"_id\": {\"$toString\": \"$_id\"}, \"productName\": 1, \"brand\": {\"$ifNull\": [\"$manufacturerInfo.manufacturer\", \"$brand\"]}, \"mrp\": 1, \"discount\": 1, \"stock\": 1, \"markAsOutOfStock\": 1, \"retailPackage\": 1, \"medicineType\": 1, \"categories\": {\"$map\": {\"input\": \"$categories\", \"as\": \"c\", \"in\": {\"$toString\": \"$$c._id\"}}}, \"imageUrl\": 1, \"description\": 1, \"howToUse\": 1, \"productUses\": 1, \"productIngredients\": 1}}], \"cursor\": {}}",
+          "tableName" : "medicineMaster",
+          "pagination" : {
+            "pageSize" : "{{pageSize}}",
+            "pageNumber" : "{{page}}"
+          },
+          "sourceType" : "MONGODB",
+          "enableCount" : true,
+          "useSqlQuery" : true,
+          "connectionId" : "3c1647d7-29cd-401a-bc1e-47d568319351",
+          "databaseName" : "africa",
+          "connectionLabel" : "PSTR_MONGODB",
+          "countColumnName" : "totalElements",
+          "whereConditions" : [ ],
+          "outputColumnName" : "products",
+          "outputColumnSchema" : [
+            {
+              "_id" : "string",
+              "mrp" : "number",
+              "brand" : "string",
+              "stock" : "number",
+              "discount" : "number",
+              "howToUse" : "string",
+              "imageUrl" : [
+                "string"
+              ],
+              "categories" : [
+                "string"
+              ],
+              "description" : "string",
+              "productName" : "string",
+              "productUses" : "string",
+              "medicineType" : "string",
+              "retailPackage" : "string",
+              "markAsOutOfStock" : "string",
+              "productIngredients" : [
+                "string"
+              ]
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "categoryId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LhgZkegXnoYl686BeOKKT",
+            "category" : "categoryId",
+            "jsonQuery" : "categoryId",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "page",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+            "category" : "page",
+            "jsonQuery" : "page || '1'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "pageSize",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+            "category" : "pageSize",
+            "jsonQuery" : "pageSize || '8'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "totalCount",
+            "type" : "json",
+            "schema" : {
+              "totalCount" : "number"
+            },
+            "fieldId" : "DQouzsVw51A0Je4cXaWXY_DbQueryResult",
+            "category" : "totalCount",
+            "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+            "sourceNodeName" : "count_matching_medicines_1"
+          },
+          {
+            "name" : "products",
+            "type" : "array",
+            "schema" : [
+              {
+                "_id" : "string",
+                "mrp" : "number",
+                "brand" : "string",
+                "stock" : "number",
+                "discount" : "number",
+                "howToUse" : "string",
+                "imageUrl" : [
+                  "string"
+                ],
+                "categories" : [
+                  "string"
+                ],
+                "description" : "string",
+                "productName" : "string",
+                "productUses" : "string",
+                "medicineType" : "string",
+                "retailPackage" : "string",
+                "markAsOutOfStock" : "string",
+                "productIngredients" : [
+                  "string"
+                ]
+              }
+            ],
+            "fieldId" : "r5W30WraSpzXfsDo_sBKF_DbQueryResult",
+            "category" : "products",
+            "sourceNodeId" : "r5W30WraSpzXfsDo_sBKF",
+            "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+          },
+          {
+            "name" : "dbError",
+            "type" : "string",
+            "fieldId" : "r5W30WraSpzXfsDo_sBKF_dbError",
+            "category" : "DatabaseQuery",
+            "sourceNodeId" : "r5W30WraSpzXfsDo_sBKF",
+            "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 12,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "DatabaseQueryNode",
+      "position" : {
+        "x" : 4109,
+        "y" : 160
+      }
+    },
+    {
+      "id" : "dQkamTlV2binIIaydK-Ww",
+      "data" : {
+        "name" : "Error: count query failed",
+        "note" : "The count query against medicineMaster failed.",
+        "type" : "ErrorNode",
+        "error" : false,
+        "label" : "error_count_query_failed_1",
+        "nodeId" : "dQkamTlV2binIIaydK-Ww",
+        "createdAt" : "2026-10-30T09:11:07.407Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "categoryId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LhgZkegXnoYl686BeOKKT",
+                "category" : "categoryId",
+                "jsonQuery" : "categoryId",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "page",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+                "category" : "page",
+                "jsonQuery" : "page || '1'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "pageSize",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+                "category" : "pageSize",
+                "jsonQuery" : "pageSize || '8'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "totalCount",
+                "type" : "json",
+                "schema" : {
+                  "totalCount" : "number"
+                },
+                "fieldId" : "DQouzsVw51A0Je4cXaWXY_DbQueryResult",
+                "category" : "totalCount",
+                "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+                "sourceNodeName" : "count_matching_medicines_1"
+              },
+              {
+                "name" : "dbError",
+                "type" : "string",
+                "fieldId" : "DQouzsVw51A0Je4cXaWXY_dbError",
+                "category" : "DatabaseQuery",
+                "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+                "sourceNodeName" : "count_matching_medicines_1"
+              }
+            ],
+            "source" : {
+              "id" : "PPSD3KCZlpcG_DtbbIwpt",
+              "name" : "check_count_query_error_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "errorJson" : "{\"error\": \"internal server error\"}",
+          "terminateFlow" : true,
+          "httpStatusCode" : "500",
+          "errorColumnName" : "error_10",
+          "customJsonValueFieldId" : null,
+          "customStatusCodeFieldId" : null
+        },
+        "outputData" : [
+          {
+            "name" : "categoryId",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "LhgZkegXnoYl686BeOKKT",
+            "category" : "categoryId",
+            "jsonQuery" : "categoryId",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "page",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+            "category" : "page",
+            "jsonQuery" : "page || '1'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "pageSize",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+            "category" : "pageSize",
+            "jsonQuery" : "pageSize || '8'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "totalCount",
+            "type" : "json",
+            "schema" : {
+              "totalCount" : "number"
+            },
+            "fieldId" : "DQouzsVw51A0Je4cXaWXY_DbQueryResult",
+            "category" : "totalCount",
+            "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+            "sourceNodeName" : "count_matching_medicines_1"
+          },
+          {
+            "name" : "dbError",
+            "type" : "string",
+            "fieldId" : "DQouzsVw51A0Je4cXaWXY_dbError",
+            "category" : "DatabaseQuery",
+            "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+            "sourceNodeName" : "count_matching_medicines_1"
+          },
+          {
+            "name" : "error_10",
+            "type" : "object",
+            "value" : "{\"error\": \"internal server error\"}",
+            "fieldId" : "dQkamTlV2binIIaydK-Ww_error",
+            "category" : "ErrorOutput",
+            "sourceNodeId" : "dQkamTlV2binIIaydK-Ww",
+            "sourceNodeName" : "error_count_query_failed_1"
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "value" : "500",
+            "fieldId" : "dQkamTlV2binIIaydK-Ww_statusCode",
+            "category" : "ErrorOutput",
+            "sourceNodeId" : "dQkamTlV2binIIaydK-Ww",
+            "sourceNodeName" : "error_count_query_failed_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 11,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "ErrorNode",
+      "position" : {
+        "x" : 4109,
+        "y" : 484
+      }
+    },
+    {
+      "id" : "Zh1xDdMNzcPSB_VA5gXht",
+      "data" : {
+        "name" : "Keep only needed fields",
+        "note" : "Passes on only dbError, page, pageSize, products, totalCount, totalElements — everything else stops here, since no later step uses it.",
+        "type" : "FilterNode",
+        "error" : false,
+        "label" : "keep_only_needed_fields_4",
+        "nodeId" : "Zh1xDdMNzcPSB_VA5gXht",
+        "createdAt" : "2026-10-30T09:11:07.421Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "categoryId",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "LhgZkegXnoYl686BeOKKT",
+                "category" : "categoryId",
+                "jsonQuery" : "categoryId",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "page",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+                "category" : "page",
+                "jsonQuery" : "page || '1'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "pageSize",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+                "category" : "pageSize",
+                "jsonQuery" : "pageSize || '8'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "totalCount",
+                "type" : "json",
+                "schema" : {
+                  "totalCount" : "number"
+                },
+                "fieldId" : "DQouzsVw51A0Je4cXaWXY_DbQueryResult",
+                "category" : "totalCount",
+                "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+                "sourceNodeName" : "count_matching_medicines_1"
+              },
+              {
+                "name" : "products",
+                "type" : "array",
+                "schema" : [
+                  {
+                    "_id" : "string",
+                    "mrp" : "number",
+                    "brand" : "string",
+                    "stock" : "number",
+                    "discount" : "number",
+                    "howToUse" : "string",
+                    "imageUrl" : [
+                      "string"
+                    ],
+                    "categories" : [
+                      "string"
+                    ],
+                    "description" : "string",
+                    "productName" : "string",
+                    "productUses" : "string",
+                    "medicineType" : "string",
+                    "retailPackage" : "string",
+                    "markAsOutOfStock" : "string",
+                    "productIngredients" : [
+                      "string"
+                    ]
+                  }
+                ],
+                "fieldId" : "r5W30WraSpzXfsDo_sBKF_DbQueryResult",
+                "category" : "products",
+                "sourceNodeId" : "r5W30WraSpzXfsDo_sBKF",
+                "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+              },
+              {
+                "name" : "dbError",
+                "type" : "string",
+                "fieldId" : "r5W30WraSpzXfsDo_sBKF_dbError",
+                "category" : "DatabaseQuery",
+                "sourceNodeId" : "r5W30WraSpzXfsDo_sBKF",
+                "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+              }
+            ],
+            "source" : {
+              "id" : "r5W30WraSpzXfsDo_sBKF",
+              "name" : "fetch_paginated_products_with_manufacturer_lookup_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "rowFilters" : [ ],
+          "filterQuery" : "",
+          "filteredData" : [
+            {
+              "name" : "dbError",
+              "type" : "string",
+              "fieldId" : "r5W30WraSpzXfsDo_sBKF_dbError",
+              "category" : "dbError",
+              "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+            },
+            {
+              "name" : "page",
+              "type" : "string",
+              "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+              "category" : "page",
+              "sourceNodeName" : "extract_query_params_with_defaults_1"
+            },
+            {
+              "name" : "pageSize",
+              "type" : "string",
+              "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+              "category" : "pageSize",
+              "sourceNodeName" : "extract_query_params_with_defaults_1"
+            },
+            {
+              "name" : "products",
+              "type" : "json",
+              "fieldId" : "r5W30WraSpzXfsDo_sBKF_DbQueryResult",
+              "category" : "products",
+              "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+            },
+            {
+              "name" : "totalCount",
+              "type" : "json",
+              "fieldId" : "DQouzsVw51A0Je4cXaWXY_DbQueryResult",
+              "category" : "totalCount",
+              "sourceNodeName" : "count_matching_medicines_1"
+            },
+            {
+              "name" : "totalElements",
+              "type" : "integer",
+              "fieldId" : "r5W30WraSpzXfsDo_sBKF_totalElements",
+              "category" : "totalElements"
+            }
+          ],
+          "unFilteredData" : [
+            {
+              "name" : "categoryId",
+              "type" : "string",
+              "fieldId" : "LhgZkegXnoYl686BeOKKT",
+              "category" : "categoryId"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "page",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+            "category" : "page",
+            "jsonQuery" : "page || '1'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "pageSize",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+            "category" : "pageSize",
+            "jsonQuery" : "pageSize || '8'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "totalCount",
+            "type" : "json",
+            "schema" : {
+              "totalCount" : "number"
+            },
+            "fieldId" : "DQouzsVw51A0Je4cXaWXY_DbQueryResult",
+            "category" : "totalCount",
+            "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+            "sourceNodeName" : "count_matching_medicines_1"
+          },
+          {
+            "name" : "products",
+            "type" : "array",
+            "schema" : [
+              {
+                "_id" : "string",
+                "mrp" : "number",
+                "brand" : "string",
+                "stock" : "number",
+                "discount" : "number",
+                "howToUse" : "string",
+                "imageUrl" : [
+                  "string"
+                ],
+                "categories" : [
+                  "string"
+                ],
+                "description" : "string",
+                "productName" : "string",
+                "productUses" : "string",
+                "medicineType" : "string",
+                "retailPackage" : "string",
+                "markAsOutOfStock" : "string",
+                "productIngredients" : [
+                  "string"
+                ]
+              }
+            ],
+            "fieldId" : "r5W30WraSpzXfsDo_sBKF_DbQueryResult",
+            "category" : "products",
+            "sourceNodeId" : "r5W30WraSpzXfsDo_sBKF",
+            "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+          },
+          {
+            "name" : "dbError",
+            "type" : "string",
+            "fieldId" : "r5W30WraSpzXfsDo_sBKF_dbError",
+            "category" : "DatabaseQuery",
+            "sourceNodeId" : "r5W30WraSpzXfsDo_sBKF",
+            "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 19,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "FilterNode",
+      "position" : {
+        "x" : 4708.5,
+        "y" : 160
+      }
+    },
+    {
+      "id" : "kpUrdYx7ZTCwC13rKFsx2",
+      "data" : {
+        "name" : "Check fetch query error",
+        "note" : "{{dbError}} IS NOT NULL means the aggregate query itself failed and must be reported as an upstream failure; this is a list read so no further 'not found' branch is needed — an empty list is a valid result.",
+        "type" : "ConditionalNode",
+        "error" : false,
+        "label" : "check_fetch_query_error_1",
+        "nodeId" : "kpUrdYx7ZTCwC13rKFsx2",
+        "createdAt" : "2026-10-30T09:11:07.407Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "page",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+                "category" : "page",
+                "jsonQuery" : "page || '1'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "pageSize",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+                "category" : "pageSize",
+                "jsonQuery" : "pageSize || '8'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "totalCount",
+                "type" : "json",
+                "schema" : {
+                  "totalCount" : "number"
+                },
+                "fieldId" : "DQouzsVw51A0Je4cXaWXY_DbQueryResult",
+                "category" : "totalCount",
+                "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+                "sourceNodeName" : "count_matching_medicines_1"
+              },
+              {
+                "name" : "products",
+                "type" : "array",
+                "schema" : [
+                  {
+                    "_id" : "string",
+                    "mrp" : "number",
+                    "brand" : "string",
+                    "stock" : "number",
+                    "discount" : "number",
+                    "howToUse" : "string",
+                    "imageUrl" : [
+                      "string"
+                    ],
+                    "categories" : [
+                      "string"
+                    ],
+                    "description" : "string",
+                    "productName" : "string",
+                    "productUses" : "string",
+                    "medicineType" : "string",
+                    "retailPackage" : "string",
+                    "markAsOutOfStock" : "string",
+                    "productIngredients" : [
+                      "string"
+                    ]
+                  }
+                ],
+                "fieldId" : "r5W30WraSpzXfsDo_sBKF_DbQueryResult",
+                "category" : "products",
+                "sourceNodeId" : "r5W30WraSpzXfsDo_sBKF",
+                "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+              },
+              {
+                "name" : "dbError",
+                "type" : "string",
+                "fieldId" : "r5W30WraSpzXfsDo_sBKF_dbError",
+                "category" : "DatabaseQuery",
+                "sourceNodeId" : "r5W30WraSpzXfsDo_sBKF",
+                "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+              }
+            ],
+            "source" : {
+              "id" : "Zh1xDdMNzcPSB_VA5gXht",
+              "name" : "keep_only_needed_fields_4",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "mode" : "if-else",
+          "hasElse" : true,
+          "elseName" : "Else",
+          "conditions" : [
+            {
+              "id" : "Y1xC-k2qGA24pz1MMKkyi",
+              "filters" : [
+                {
+                  "id" : 0,
+                  "type" : "string",
+                  "logic" : "",
+                  "value" : "",
+                  "column" : "{{dbError}}",
+                  "fieldId" : "r5W30WraSpzXfsDo_sBKF_dbError",
+                  "groupId" : 0,
+                  "parentId" : null,
+                  "operation" : "{column} IS NOT NULL",
+                  "valueFormat" : "fixed"
+                }
+              ],
+              "outputName" : "dbError present",
+              "filterQuery" : "{{dbError}} IS NOT NULL"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "page",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+            "category" : "page",
+            "jsonQuery" : "page || '1'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "pageSize",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+            "category" : "pageSize",
+            "jsonQuery" : "pageSize || '8'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "totalCount",
+            "type" : "json",
+            "schema" : {
+              "totalCount" : "number"
+            },
+            "fieldId" : "DQouzsVw51A0Je4cXaWXY_DbQueryResult",
+            "category" : "totalCount",
+            "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+            "sourceNodeName" : "count_matching_medicines_1"
+          },
+          {
+            "name" : "products",
+            "type" : "array",
+            "schema" : [
+              {
+                "_id" : "string",
+                "mrp" : "number",
+                "brand" : "string",
+                "stock" : "number",
+                "discount" : "number",
+                "howToUse" : "string",
+                "imageUrl" : [
+                  "string"
+                ],
+                "categories" : [
+                  "string"
+                ],
+                "description" : "string",
+                "productName" : "string",
+                "productUses" : "string",
+                "medicineType" : "string",
+                "retailPackage" : "string",
+                "markAsOutOfStock" : "string",
+                "productIngredients" : [
+                  "string"
+                ]
+              }
+            ],
+            "fieldId" : "r5W30WraSpzXfsDo_sBKF_DbQueryResult",
+            "category" : "products",
+            "sourceNodeId" : "r5W30WraSpzXfsDo_sBKF",
+            "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+          },
+          {
+            "name" : "dbError",
+            "type" : "string",
+            "fieldId" : "r5W30WraSpzXfsDo_sBKF_dbError",
+            "category" : "DatabaseQuery",
+            "sourceNodeId" : "r5W30WraSpzXfsDo_sBKF",
+            "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 13,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "ConditionalNode",
+      "position" : {
+        "x" : 5128.5,
+        "y" : 160
+      }
+    },
+    {
+      "id" : "MEF5QPKNXVuFk-6fCDlio",
+      "data" : {
+        "name" : "Build success response",
+        "note" : "Assemble the final response object {success: true, data: {{products}} (with computed price, rating 0 and reviews 0 already set on each item), total: {{total}}, page: {{page}}, pageSize: {{pageSize}}, totalPages: {{totalPages}}} where totalPages was computed just before this step.",
+        "type" : "JsonTransformerNode",
+        "error" : true,
+        "label" : "build_success_response_1",
+        "nodeId" : "MEF5QPKNXVuFk-6fCDlio",
+        "createdAt" : "2026-10-30T09:11:07.408Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "page",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+                "category" : "page",
+                "jsonQuery" : "page || '1'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "pageSize",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+                "category" : "pageSize",
+                "jsonQuery" : "pageSize || '8'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "totalCount",
+                "type" : "json",
+                "schema" : {
+                  "totalCount" : "number"
+                },
+                "fieldId" : "DQouzsVw51A0Je4cXaWXY_DbQueryResult",
+                "category" : "totalCount",
+                "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+                "sourceNodeName" : "count_matching_medicines_1"
+              },
+              {
+                "name" : "products",
+                "type" : "array",
+                "schema" : [
+                  {
+                    "_id" : "string",
+                    "mrp" : "number",
+                    "brand" : "string",
+                    "stock" : "number",
+                    "discount" : "number",
+                    "howToUse" : "string",
+                    "imageUrl" : [
+                      "string"
+                    ],
+                    "categories" : [
+                      "string"
+                    ],
+                    "description" : "string",
+                    "productName" : "string",
+                    "productUses" : "string",
+                    "medicineType" : "string",
+                    "retailPackage" : "string",
+                    "markAsOutOfStock" : "string",
+                    "productIngredients" : [
+                      "string"
+                    ]
+                  }
+                ],
+                "fieldId" : "r5W30WraSpzXfsDo_sBKF_DbQueryResult",
+                "category" : "products",
+                "sourceNodeId" : "r5W30WraSpzXfsDo_sBKF",
+                "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+              },
+              {
+                "name" : "dbError",
+                "type" : "string",
+                "fieldId" : "r5W30WraSpzXfsDo_sBKF_dbError",
+                "category" : "DatabaseQuery",
+                "sourceNodeId" : "r5W30WraSpzXfsDo_sBKF",
+                "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+              }
+            ],
+            "source" : {
+              "id" : "kpUrdYx7ZTCwC13rKFsx2",
+              "name" : "check_fetch_query_error_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "json" : "{\n  \"success\": true,\n  \"data\": \"{{products}}\",\n  \"total\": \"{{totalCount}}\",\n  \"page\": \"{{page}}\",\n  \"pageSize\": \"{{pageSize}}\",\n  \"totalPages\": \"{{totalElements}}\"\n}",
+          "columnId" : "0jds-xbN1dPGlW-s4hvsb",
+          "columnName" : "response",
+          "removeNull" : false
+        },
+        "outputData" : [
+          {
+            "name" : "page",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+            "category" : "page",
+            "jsonQuery" : "page || '1'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "pageSize",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+            "category" : "pageSize",
+            "jsonQuery" : "pageSize || '8'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "totalCount",
+            "type" : "json",
+            "schema" : {
+              "totalCount" : "number"
+            },
+            "fieldId" : "DQouzsVw51A0Je4cXaWXY_DbQueryResult",
+            "category" : "totalCount",
+            "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+            "sourceNodeName" : "count_matching_medicines_1"
+          },
+          {
+            "name" : "products",
+            "type" : "array",
+            "schema" : [
+              {
+                "_id" : "string",
+                "mrp" : "number",
+                "brand" : "string",
+                "stock" : "number",
+                "discount" : "number",
+                "howToUse" : "string",
+                "imageUrl" : [
+                  "string"
+                ],
+                "categories" : [
+                  "string"
+                ],
+                "description" : "string",
+                "productName" : "string",
+                "productUses" : "string",
+                "medicineType" : "string",
+                "retailPackage" : "string",
+                "markAsOutOfStock" : "string",
+                "productIngredients" : [
+                  "string"
+                ]
+              }
+            ],
+            "fieldId" : "r5W30WraSpzXfsDo_sBKF_DbQueryResult",
+            "category" : "products",
+            "sourceNodeId" : "r5W30WraSpzXfsDo_sBKF",
+            "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+          },
+          {
+            "name" : "dbError",
+            "type" : "string",
+            "fieldId" : "r5W30WraSpzXfsDo_sBKF_dbError",
+            "category" : "DatabaseQuery",
+            "sourceNodeId" : "r5W30WraSpzXfsDo_sBKF",
+            "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+          },
+          {
+            "name" : "response",
+            "type" : "json",
+            "schema" : {
+              "data" : "array",
+              "page" : "string",
+              "total" : "json",
+              "success" : "boolean",
+              "pageSize" : "string",
+              "totalPages" : "{{totalElements}}"
+            },
+            "fieldId" : "0jds-xbN1dPGlW-s4hvsb",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "MEF5QPKNXVuFk-6fCDlio",
+            "sourceNodeName" : "build_success_response_1"
+          }
+        ],
+        "errorColumns" : [
+          {
+            "column" : "",
+            "fieldId" : "",
+            "errorType" : "removed",
+            "errorStatement" : "Missing input values for \"totalElements\" used in Json Builder."
+          }
+        ],
+        "serialNumber" : 16,
+        "errorStatement" : "Missing input values for \"totalElements\" used in Json Builder.",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "JsonTransformerNode",
+      "position" : {
+        "x" : 5588.5,
+        "y" : 160
+      }
+    },
+    {
+      "id" : "2AIhYutW6DRNNGBu75ozs",
+      "data" : {
+        "name" : "Error: fetch query failed",
+        "note" : "The aggregate query against medicineMaster failed.",
+        "type" : "ErrorNode",
+        "error" : false,
+        "label" : "error_fetch_query_failed_1",
+        "nodeId" : "2AIhYutW6DRNNGBu75ozs",
+        "createdAt" : "2026-10-30T09:11:07.407Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "page",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+                "category" : "page",
+                "jsonQuery" : "page || '1'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "pageSize",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+                "category" : "pageSize",
+                "jsonQuery" : "pageSize || '8'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "totalCount",
+                "type" : "json",
+                "schema" : {
+                  "totalCount" : "number"
+                },
+                "fieldId" : "DQouzsVw51A0Je4cXaWXY_DbQueryResult",
+                "category" : "totalCount",
+                "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+                "sourceNodeName" : "count_matching_medicines_1"
+              },
+              {
+                "name" : "products",
+                "type" : "array",
+                "schema" : [
+                  {
+                    "_id" : "string",
+                    "mrp" : "number",
+                    "brand" : "string",
+                    "stock" : "number",
+                    "discount" : "number",
+                    "howToUse" : "string",
+                    "imageUrl" : [
+                      "string"
+                    ],
+                    "categories" : [
+                      "string"
+                    ],
+                    "description" : "string",
+                    "productName" : "string",
+                    "productUses" : "string",
+                    "medicineType" : "string",
+                    "retailPackage" : "string",
+                    "markAsOutOfStock" : "string",
+                    "productIngredients" : [
+                      "string"
+                    ]
+                  }
+                ],
+                "fieldId" : "r5W30WraSpzXfsDo_sBKF_DbQueryResult",
+                "category" : "products",
+                "sourceNodeId" : "r5W30WraSpzXfsDo_sBKF",
+                "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+              },
+              {
+                "name" : "dbError",
+                "type" : "string",
+                "fieldId" : "r5W30WraSpzXfsDo_sBKF_dbError",
+                "category" : "DatabaseQuery",
+                "sourceNodeId" : "r5W30WraSpzXfsDo_sBKF",
+                "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+              }
+            ],
+            "source" : {
+              "id" : "kpUrdYx7ZTCwC13rKFsx2",
+              "name" : "check_fetch_query_error_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "errorJson" : "{\"error\": \"internal server error\"}",
+          "terminateFlow" : true,
+          "httpStatusCode" : "500",
+          "errorColumnName" : "error_13",
+          "customJsonValueFieldId" : null,
+          "customStatusCodeFieldId" : null
+        },
+        "outputData" : [
+          {
+            "name" : "page",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+            "category" : "page",
+            "jsonQuery" : "page || '1'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "pageSize",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+            "category" : "pageSize",
+            "jsonQuery" : "pageSize || '8'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "totalCount",
+            "type" : "json",
+            "schema" : {
+              "totalCount" : "number"
+            },
+            "fieldId" : "DQouzsVw51A0Je4cXaWXY_DbQueryResult",
+            "category" : "totalCount",
+            "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+            "sourceNodeName" : "count_matching_medicines_1"
+          },
+          {
+            "name" : "products",
+            "type" : "array",
+            "schema" : [
+              {
+                "_id" : "string",
+                "mrp" : "number",
+                "brand" : "string",
+                "stock" : "number",
+                "discount" : "number",
+                "howToUse" : "string",
+                "imageUrl" : [
+                  "string"
+                ],
+                "categories" : [
+                  "string"
+                ],
+                "description" : "string",
+                "productName" : "string",
+                "productUses" : "string",
+                "medicineType" : "string",
+                "retailPackage" : "string",
+                "markAsOutOfStock" : "string",
+                "productIngredients" : [
+                  "string"
+                ]
+              }
+            ],
+            "fieldId" : "r5W30WraSpzXfsDo_sBKF_DbQueryResult",
+            "category" : "products",
+            "sourceNodeId" : "r5W30WraSpzXfsDo_sBKF",
+            "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+          },
+          {
+            "name" : "dbError",
+            "type" : "string",
+            "fieldId" : "r5W30WraSpzXfsDo_sBKF_dbError",
+            "category" : "DatabaseQuery",
+            "sourceNodeId" : "r5W30WraSpzXfsDo_sBKF",
+            "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+          },
+          {
+            "name" : "error_13",
+            "type" : "object",
+            "value" : "{\"error\": \"internal server error\"}",
+            "fieldId" : "2AIhYutW6DRNNGBu75ozs_error",
+            "category" : "ErrorOutput",
+            "sourceNodeId" : "2AIhYutW6DRNNGBu75ozs",
+            "sourceNodeName" : "error_fetch_query_failed_1"
+          },
+          {
+            "name" : "statusCode",
+            "type" : "integer",
+            "value" : "500",
+            "fieldId" : "2AIhYutW6DRNNGBu75ozs_statusCode",
+            "category" : "ErrorOutput",
+            "sourceNodeId" : "2AIhYutW6DRNNGBu75ozs",
+            "sourceNodeName" : "error_fetch_query_failed_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 14,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "ErrorNode",
+      "position" : {
+        "x" : 5588.5,
+        "y" : 380
+      }
+    },
+    {
+      "id" : "1kGQ-7brElDCCnWtaNj6k",
+      "data" : {
+        "name" : "Return product list",
+        "note" : "Return HTTP 200 with the assembled JSON body (success, data, total, page, pageSize, totalPages).",
+        "type" : "SuccessNode",
+        "error" : false,
+        "label" : "return_product_list_1",
+        "nodeId" : "1kGQ-7brElDCCnWtaNj6k",
+        "createdAt" : "2026-10-30T09:11:07.408Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "page",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+                "category" : "page",
+                "jsonQuery" : "page || '1'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "pageSize",
+                "type" : "string",
+                "schema" : { },
+                "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+                "category" : "pageSize",
+                "jsonQuery" : "pageSize || '8'",
+                "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+                "sourceNodeName" : "extract_query_params_with_defaults_1"
+              },
+              {
+                "name" : "totalCount",
+                "type" : "json",
+                "schema" : {
+                  "totalCount" : "number"
+                },
+                "fieldId" : "DQouzsVw51A0Je4cXaWXY_DbQueryResult",
+                "category" : "totalCount",
+                "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+                "sourceNodeName" : "count_matching_medicines_1"
+              },
+              {
+                "name" : "products",
+                "type" : "array",
+                "schema" : [
+                  {
+                    "_id" : "string",
+                    "mrp" : "number",
+                    "brand" : "string",
+                    "stock" : "number",
+                    "discount" : "number",
+                    "howToUse" : "string",
+                    "imageUrl" : [
+                      "string"
+                    ],
+                    "categories" : [
+                      "string"
+                    ],
+                    "description" : "string",
+                    "productName" : "string",
+                    "productUses" : "string",
+                    "medicineType" : "string",
+                    "retailPackage" : "string",
+                    "markAsOutOfStock" : "string",
+                    "productIngredients" : [
+                      "string"
+                    ]
+                  }
+                ],
+                "fieldId" : "r5W30WraSpzXfsDo_sBKF_DbQueryResult",
+                "category" : "products",
+                "sourceNodeId" : "r5W30WraSpzXfsDo_sBKF",
+                "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+              },
+              {
+                "name" : "dbError",
+                "type" : "string",
+                "fieldId" : "r5W30WraSpzXfsDo_sBKF_dbError",
+                "category" : "DatabaseQuery",
+                "sourceNodeId" : "r5W30WraSpzXfsDo_sBKF",
+                "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+              },
+              {
+                "name" : "response",
+                "type" : "json",
+                "schema" : {
+                  "data" : "array",
+                  "page" : "string",
+                  "total" : "json",
+                  "success" : "boolean",
+                  "pageSize" : "string",
+                  "totalPages" : "{{totalElements}}"
+                },
+                "fieldId" : "0jds-xbN1dPGlW-s4hvsb",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "MEF5QPKNXVuFk-6fCDlio",
+                "sourceNodeName" : "build_success_response_1"
+              }
+            ],
+            "source" : {
+              "id" : "MEF5QPKNXVuFk-6fCDlio",
+              "name" : "build_success_response_1",
+              "error" : true,
+              "schema" : { },
+              "errorColumns" : [
+                {
+                  "column" : "",
+                  "fieldId" : "",
+                  "errorType" : "removed",
+                  "errorStatement" : "Missing input values for \"totalElements\" used in Json Builder."
+                }
+              ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "contentType" : "application/json",
+          "responseMode" : "columns",
+          "httpStatusCode" : "200",
+          "responseBodyMode" : "keyvalue",
+          "sendAllRowsAsArray" : false,
+          "responseBodyColumns" : [
+            {
+              "name" : "response",
+              "fieldId" : "0jds-xbN1dPGlW-s4hvsb"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "page",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "gkFkHNvOUNQCaor4n1Ebe",
+            "category" : "page",
+            "jsonQuery" : "page || '1'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "pageSize",
+            "type" : "string",
+            "schema" : { },
+            "fieldId" : "nWlxUbNhYbmFvUoUhjUk_",
+            "category" : "pageSize",
+            "jsonQuery" : "pageSize || '8'",
+            "sourceNodeId" : "L2pIa2JXCCLo5zRq60hN7",
+            "sourceNodeName" : "extract_query_params_with_defaults_1"
+          },
+          {
+            "name" : "totalCount",
+            "type" : "json",
+            "schema" : {
+              "totalCount" : "number"
+            },
+            "fieldId" : "DQouzsVw51A0Je4cXaWXY_DbQueryResult",
+            "category" : "totalCount",
+            "sourceNodeId" : "DQouzsVw51A0Je4cXaWXY",
+            "sourceNodeName" : "count_matching_medicines_1"
+          },
+          {
+            "name" : "products",
+            "type" : "array",
+            "schema" : [
+              {
+                "_id" : "string",
+                "mrp" : "number",
+                "brand" : "string",
+                "stock" : "number",
+                "discount" : "number",
+                "howToUse" : "string",
+                "imageUrl" : [
+                  "string"
+                ],
+                "categories" : [
+                  "string"
+                ],
+                "description" : "string",
+                "productName" : "string",
+                "productUses" : "string",
+                "medicineType" : "string",
+                "retailPackage" : "string",
+                "markAsOutOfStock" : "string",
+                "productIngredients" : [
+                  "string"
+                ]
+              }
+            ],
+            "fieldId" : "r5W30WraSpzXfsDo_sBKF_DbQueryResult",
+            "category" : "products",
+            "sourceNodeId" : "r5W30WraSpzXfsDo_sBKF",
+            "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+          },
+          {
+            "name" : "dbError",
+            "type" : "string",
+            "fieldId" : "r5W30WraSpzXfsDo_sBKF_dbError",
+            "category" : "DatabaseQuery",
+            "sourceNodeId" : "r5W30WraSpzXfsDo_sBKF",
+            "sourceNodeName" : "fetch_paginated_products_with_manufacturer_lookup_1"
+          },
+          {
+            "name" : "response",
+            "type" : "json",
+            "schema" : {
+              "data" : "array",
+              "page" : "string",
+              "total" : "json",
+              "success" : "boolean",
+              "pageSize" : "string",
+              "totalPages" : "{{totalElements}}"
+            },
+            "fieldId" : "0jds-xbN1dPGlW-s4hvsb",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "MEF5QPKNXVuFk-6fCDlio",
+            "sourceNodeName" : "build_success_response_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 17,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "SuccessNode",
+      "position" : {
+        "x" : 6173.5,
+        "y" : 160
+      }
+    }
+  ]
+}

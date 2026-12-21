@@ -1,0 +1,494 @@
+{
+  "edges" : [
+    {
+      "id" : "BPfHu_vNly6_cLo__SLX6",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "4jNPDHwz3DcCazImeJYYa",
+      "target" : "aYarpRHbb8xE0EzSl55Xz",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    },
+    {
+      "id" : "UfPF3iozhgYpZRCOqlfmk",
+      "type" : "default",
+      "style" : {
+        "stroke" : "#ccc",
+        "strokeWidth" : 1.5
+      },
+      "source" : "aYarpRHbb8xE0EzSl55Xz",
+      "target" : "VqxqDe5FKytZNKhF4VOkX",
+      "animated" : false,
+      "sourceHandle" : "success",
+      "targetHandle" : null
+    }
+  ],
+  "nodes" : [
+    {
+      "id" : "4jNPDHwz3DcCazImeJYYa",
+      "data" : {
+        "name" : "Trigger",
+        "note" : "A request arrives at POST demo/ping, which starts the flow.",
+        "type" : "WebApiNode",
+        "error" : false,
+        "label" : "trigger_1",
+        "nodeId" : "4jNPDHwz3DcCazImeJYYa",
+        "createdAt" : "2026-10-05T14:27:59.711Z",
+        "inputData" : [ ],
+        "nodeConfig" : {
+          "schema" : {
+            "message" : "string"
+          },
+          "apiInfo" : {
+            "url" : "demo/ping",
+            "method" : "POST",
+            "headers" : [ ],
+            "payload" : { },
+            "bodyType" : "raw",
+            "originUrl" : "demo/ping",
+            "queryParams" : [ ],
+            "originMethod" : "POST",
+            "responseBody" : { },
+            "isAuthEnabled" : false,
+            "originHeaders" : [ ],
+            "originPayload" : { },
+            "authenticationId" : "",
+            "originQueryParams" : [ ]
+          },
+          "textEditorInput" : ""
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "4jNPDHwz3DcCazImeJYYa_headers",
+            "category" : "headers",
+            "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "4jNPDHwz3DcCazImeJYYa_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "4jNPDHwz3DcCazImeJYYa_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "4jNPDHwz3DcCazImeJYYa_method",
+            "category" : "method",
+            "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "demo/ping",
+            "schema" : { },
+            "fieldId" : "4jNPDHwz3DcCazImeJYYa_url",
+            "category" : "url",
+            "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : {
+              "message" : "string"
+            },
+            "fieldId" : "4jNPDHwz3DcCazImeJYYa_payload",
+            "category" : "payload",
+            "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+            "sourceNodeName" : "trigger_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 1,
+        "errorStatement" : null
+      },
+      "type" : "WebApiNode",
+      "position" : {
+        "x" : 80,
+        "y" : 160
+      }
+    },
+    {
+      "id" : "aYarpRHbb8xE0EzSl55Xz",
+      "data" : {
+        "name" : "Build Dummy Response",
+        "note" : "Assemble a dummy success payload as the result column.",
+        "type" : "JsonTransformerNode",
+        "error" : false,
+        "label" : "build_dummy_response_1",
+        "nodeId" : "aYarpRHbb8xE0EzSl55Xz",
+        "createdAt" : "2026-10-05T14:27:59.712Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "4jNPDHwz3DcCazImeJYYa_headers",
+                "category" : "headers",
+                "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "4jNPDHwz3DcCazImeJYYa_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "4jNPDHwz3DcCazImeJYYa_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "4jNPDHwz3DcCazImeJYYa_method",
+                "category" : "method",
+                "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "demo/ping",
+                "schema" : { },
+                "fieldId" : "4jNPDHwz3DcCazImeJYYa_url",
+                "category" : "url",
+                "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : {
+                  "message" : "string"
+                },
+                "fieldId" : "4jNPDHwz3DcCazImeJYYa_payload",
+                "category" : "payload",
+                "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+                "sourceNodeName" : "trigger_1"
+              }
+            ],
+            "source" : {
+              "id" : "4jNPDHwz3DcCazImeJYYa",
+              "name" : "trigger_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "json" : "{\n  \"status\": \"ok\",\n  \"message\": \"Hello from XORAI, this is dummy data\"\n}",
+          "columnId" : "XgeVIDNlTetrehIHPF-sz",
+          "columnName" : "result",
+          "removeNull" : false
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "4jNPDHwz3DcCazImeJYYa_headers",
+            "category" : "headers",
+            "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "4jNPDHwz3DcCazImeJYYa_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "4jNPDHwz3DcCazImeJYYa_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "4jNPDHwz3DcCazImeJYYa_method",
+            "category" : "method",
+            "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "demo/ping",
+            "schema" : { },
+            "fieldId" : "4jNPDHwz3DcCazImeJYYa_url",
+            "category" : "url",
+            "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : {
+              "message" : "string"
+            },
+            "fieldId" : "4jNPDHwz3DcCazImeJYYa_payload",
+            "category" : "payload",
+            "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "result",
+            "type" : "json",
+            "schema" : {
+              "status" : "ok",
+              "message" : "Hello from XORAI, this is dummy data"
+            },
+            "fieldId" : "XgeVIDNlTetrehIHPF-sz",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "aYarpRHbb8xE0EzSl55Xz",
+            "sourceNodeName" : "build_dummy_response_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 2,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "JsonTransformerNode",
+      "position" : {
+        "x" : 460,
+        "y" : 160
+      }
+    },
+    {
+      "id" : "VqxqDe5FKytZNKhF4VOkX",
+      "data" : {
+        "name" : "Success",
+        "note" : "Return the dummy result as a 200 success response.",
+        "type" : "SuccessNode",
+        "error" : false,
+        "label" : "success_1",
+        "nodeId" : "VqxqDe5FKytZNKhF4VOkX",
+        "createdAt" : "2026-10-05T14:27:59.712Z",
+        "inputData" : [
+          {
+            "data" : [
+              {
+                "name" : "headers",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "4jNPDHwz3DcCazImeJYYa_headers",
+                "category" : "headers",
+                "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "jwtClaims",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "4jNPDHwz3DcCazImeJYYa_jwtClaims",
+                "category" : "jwtClaims",
+                "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "queryParams",
+                "type" : "json",
+                "schema" : { },
+                "fieldId" : "4jNPDHwz3DcCazImeJYYa_queryParams",
+                "category" : "queryParams",
+                "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "method",
+                "type" : "string",
+                "value" : "POST",
+                "schema" : { },
+                "fieldId" : "4jNPDHwz3DcCazImeJYYa_method",
+                "category" : "method",
+                "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "url",
+                "type" : "string",
+                "value" : "demo/ping",
+                "schema" : { },
+                "fieldId" : "4jNPDHwz3DcCazImeJYYa_url",
+                "category" : "url",
+                "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "payload",
+                "type" : "json",
+                "schema" : {
+                  "message" : "string"
+                },
+                "fieldId" : "4jNPDHwz3DcCazImeJYYa_payload",
+                "category" : "payload",
+                "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+                "sourceNodeName" : "trigger_1"
+              },
+              {
+                "name" : "result",
+                "type" : "json",
+                "schema" : {
+                  "status" : "ok",
+                  "message" : "Hello from XORAI, this is dummy data"
+                },
+                "fieldId" : "XgeVIDNlTetrehIHPF-sz",
+                "category" : "JsonBuilderOutput",
+                "sourceNodeId" : "aYarpRHbb8xE0EzSl55Xz",
+                "sourceNodeName" : "build_dummy_response_1"
+              }
+            ],
+            "source" : {
+              "id" : "aYarpRHbb8xE0EzSl55Xz",
+              "name" : "build_dummy_response_1",
+              "error" : false,
+              "schema" : { },
+              "errorColumns" : [ ]
+            }
+          }
+        ],
+        "nodeConfig" : {
+          "contentType" : "application/json",
+          "responseMode" : "columns",
+          "httpStatusCode" : "200",
+          "responseBodyMode" : "editor",
+          "sendAllRowsAsArray" : false,
+          "responseBodyColumns" : [
+            {
+              "name" : "result",
+              "fieldId" : "XgeVIDNlTetrehIHPF-sz"
+            }
+          ]
+        },
+        "outputData" : [
+          {
+            "name" : "headers",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "4jNPDHwz3DcCazImeJYYa_headers",
+            "category" : "headers",
+            "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "jwtClaims",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "4jNPDHwz3DcCazImeJYYa_jwtClaims",
+            "category" : "jwtClaims",
+            "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "queryParams",
+            "type" : "json",
+            "schema" : { },
+            "fieldId" : "4jNPDHwz3DcCazImeJYYa_queryParams",
+            "category" : "queryParams",
+            "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "method",
+            "type" : "string",
+            "value" : "POST",
+            "schema" : { },
+            "fieldId" : "4jNPDHwz3DcCazImeJYYa_method",
+            "category" : "method",
+            "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "url",
+            "type" : "string",
+            "value" : "demo/ping",
+            "schema" : { },
+            "fieldId" : "4jNPDHwz3DcCazImeJYYa_url",
+            "category" : "url",
+            "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "payload",
+            "type" : "json",
+            "schema" : {
+              "message" : "string"
+            },
+            "fieldId" : "4jNPDHwz3DcCazImeJYYa_payload",
+            "category" : "payload",
+            "sourceNodeId" : "4jNPDHwz3DcCazImeJYYa",
+            "sourceNodeName" : "trigger_1"
+          },
+          {
+            "name" : "result",
+            "type" : "json",
+            "schema" : {
+              "status" : "ok",
+              "message" : "Hello from XORAI, this is dummy data"
+            },
+            "fieldId" : "XgeVIDNlTetrehIHPF-sz",
+            "category" : "JsonBuilderOutput",
+            "sourceNodeId" : "aYarpRHbb8xE0EzSl55Xz",
+            "sourceNodeName" : "build_dummy_response_1"
+          }
+        ],
+        "errorColumns" : [ ],
+        "serialNumber" : 3,
+        "errorStatement" : "",
+        "duplicateColumns" : [ ]
+      },
+      "type" : "SuccessNode",
+      "position" : {
+        "x" : 940,
+        "y" : 160
+      }
+    }
+  ]
+}
