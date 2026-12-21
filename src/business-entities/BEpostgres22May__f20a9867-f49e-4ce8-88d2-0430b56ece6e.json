@@ -1,0 +1,92 @@
+{
+  "tables" : [
+    {
+      "id" : "customers",
+      "cid" : "8c178fc9-3343-4863-97cf-1c4cccf2e17b",
+      "name" : "customers",
+      "db_name" : "Payments"
+    },
+    {
+      "id" : "payments",
+      "cid" : "8c178fc9-3343-4863-97cf-1c4cccf2e17b",
+      "name" : "payments",
+      "db_name" : "Payments"
+    }
+  ],
+  "basicInfo" : {
+    "schema" : "public",
+    "entityName" : "BEpostgres22May",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "Payments",
+      "name" : "Payments"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "customers",
+    "joins" : [
+      {
+        "on" : [
+          "customers.customer_id = payments.customer_id"
+        ],
+        "type" : "INNER",
+        "table" : "payments",
+        "visualJoin" : {
+          "table1" : "customers",
+          "table2" : "payments",
+          "column1" : "customer_id",
+          "column2" : "customer_id",
+          "joinType" : "INNER",
+          "operator" : "="
+        }
+      }
+    ],
+    "select" : [
+      "customers.customer_id as cid",
+      "customers.customer_code",
+      "customers.customer_name",
+      "customers.email",
+      "customers.mobile",
+      "customers.created_date"
+    ],
+    "columns" : [
+      {
+        "name" : "customers.customer_id",
+        "type" : "string",
+        "alias" : "cid"
+      },
+      {
+        "name" : "customers.customer_code",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.customer_name",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.email",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.mobile",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.created_date",
+        "type" : "datetime"
+      }
+    ],
+    "joinType" : "visual",
+    "condition" : "",
+    "customQuery" : "SELECT customers.customer_id as cid, customers.customer_code, customers.customer_name, customers.email, customers.mobile, customers.created_date FROM customers INNER JOIN payments ON customers.customer_id::text = payments.customer_id::text"
+  },
+  "sourceType" : "POSTGRES",
+  "connections" : [
+    {
+      "id" : "8c178fc9-3343-4863-97cf-1c4cccf2e17b",
+      "name" : "Postgres19MayVault"
+    }
+  ]
+}

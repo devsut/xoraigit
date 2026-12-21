@@ -1,0 +1,111 @@
+{
+  "tables" : [
+    {
+      "id" : "patients",
+      "cid" : "0cfb6a01-1c1a-47c1-96e5-01b4da58d282",
+      "name" : "patients",
+      "db_name" : "hospital"
+    }
+  ],
+  "basicInfo" : {
+    "schema" : "public",
+    "entityName" : "Pr-dupcheck",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "hospital",
+      "name" : "hospital"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "patients",
+    "joins" : [ ],
+    "select" : [
+      "patients.patient_id",
+      "patients.name",
+      "patients.age",
+      "patients.gender",
+      "patients.phone",
+      "patients.email",
+      "patients.created_at"
+    ],
+    "columns" : [
+      {
+        "name" : "patients.patient_id",
+        "type" : "string"
+      },
+      {
+        "name" : "patients.name",
+        "type" : "string"
+      },
+      {
+        "name" : "patients.age",
+        "type" : "integer"
+      },
+      {
+        "name" : "patients.gender",
+        "type" : "string"
+      },
+      {
+        "name" : "patients.phone",
+        "type" : "string"
+      },
+      {
+        "name" : "patients.email",
+        "type" : "string"
+      },
+      {
+        "name" : "patients.created_at",
+        "type" : "datetime"
+      }
+    ],
+    "joinType" : "visual",
+    "condition" : "",
+    "customQuery" : "",
+    "filterableColumns" : [
+      {
+        "name" : "patient_id",
+        "dataType" : "string",
+        "tableName" : "patients"
+      },
+      {
+        "name" : "name",
+        "dataType" : "string",
+        "tableName" : "patients"
+      },
+      {
+        "name" : "age",
+        "dataType" : "integer",
+        "tableName" : "patients"
+      },
+      {
+        "name" : "gender",
+        "dataType" : "string",
+        "tableName" : "patients"
+      },
+      {
+        "name" : "phone",
+        "dataType" : "string",
+        "tableName" : "patients"
+      },
+      {
+        "name" : "email",
+        "dataType" : "string",
+        "tableName" : "patients"
+      },
+      {
+        "name" : "created_at",
+        "dataType" : "datetime",
+        "tableName" : "patients"
+      }
+    ]
+  },
+  "sourceType" : "POSTGRES",
+  "connections" : [
+    {
+      "id" : "0cfb6a01-1c1a-47c1-96e5-01b4da58d282",
+      "name" : "pr-dupcheck"
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "tables" : [
+    {
+      "id" : "NotificationEntity",
+      "cid" : "1506b000-05f5-4d54-8b6b-0cc4972c4c47",
+      "name" : "NotificationEntity",
+      "db_name" : "agentic_dev"
+    }
+  ],
+  "basicInfo" : {
+    "schema" : "public",
+    "entityName" : "env_mapping_test_business_entity",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "agentic_dev",
+      "name" : "agentic_dev"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "NotificationEntity",
+    "joins" : [ ],
+    "select" : [
+      "NotificationEntity.id",
+      "NotificationEntity.vault_id",
+      "NotificationEntity.type",
+      "NotificationEntity.name",
+      "NotificationEntity.config",
+      "NotificationEntity.deleted",
+      "NotificationEntity.createdAt",
+      "NotificationEntity.updatedAt",
+      "NotificationEntity.created_by",
+      "NotificationEntity.vault_type",
+      "NotificationEntity.updated_by",
+      "NotificationEntity.created_by_id",
+      "NotificationEntity.updated_by_id",
+      "NotificationEntity.workspace_id",
+      "NotificationEntity.hashed"
+    ],
+    "columns" : [
+      {
+        "name" : "NotificationEntity.id",
+        "type" : "uuid"
+      },
+      {
+        "name" : "NotificationEntity.vault_id",
+        "type" : "uuid"
+      },
+      {
+        "name" : "NotificationEntity.type",
+        "type" : "string"
+      },
+      {
+        "name" : "NotificationEntity.name",
+        "type" : "string"
+      },
+      {
+        "name" : "NotificationEntity.config",
+        "type" : "json"
+      },
+      {
+        "name" : "NotificationEntity.deleted",
+        "type" : "boolean"
+      },
+      {
+        "name" : "NotificationEntity.createdAt",
+        "type" : "datetime"
+      },
+      {
+        "name" : "NotificationEntity.updatedAt",
+        "type" : "datetime"
+      },
+      {
+        "name" : "NotificationEntity.created_by",
+        "type" : "string"
+      },
+      {
+        "name" : "NotificationEntity.vault_type",
+        "type" : "string"
+      },
+      {
+        "name" : "NotificationEntity.updated_by",
+        "type" : "string"
+      },
+      {
+        "name" : "NotificationEntity.created_by_id",
+        "type" : "uuid"
+      },
+      {
+        "name" : "NotificationEntity.updated_by_id",
+        "type" : "uuid"
+      },
+      {
+        "name" : "NotificationEntity.workspace_id",
+        "type" : "uuid"
+      },
+      {
+        "name" : "NotificationEntity.hashed",
+        "type" : "string"
+      }
+    ],
+    "joinType" : "visual",
+    "condition" : "",
+    "customQuery" : "",
+    "filterableColumns" : [
+      {
+        "name" : "id",
+        "dataType" : "uuid",
+        "tableName" : "NotificationEntity"
+      },
+      {
+        "name" : "vault_id",
+        "dataType" : "uuid",
+        "tableName" : "NotificationEntity"
+      },
+      {
+        "name" : "type",
+        "dataType" : "string",
+        "tableName" : "NotificationEntity"
+      },
+      {
+        "name" : "name",
+        "dataType" : "string",
+        "tableName" : "NotificationEntity"
+      },
+      {
+        "name" : "config",
+        "dataType" : "json",
+        "tableName" : "NotificationEntity"
+      },
+      {
+        "name" : "deleted",
+        "dataType" : "boolean",
+        "tableName" : "NotificationEntity"
+      },
+      {
+        "name" : "createdAt",
+        "dataType" : "datetime",
+        "tableName" : "NotificationEntity"
+      },
+      {
+        "name" : "updatedAt",
+        "dataType" : "datetime",
+        "tableName" : "NotificationEntity"
+      },
+      {
+        "name" : "created_by",
+        "dataType" : "string",
+        "tableName" : "NotificationEntity"
+      },
+      {
+        "name" : "vault_type",
+        "dataType" : "string",
+        "tableName" : "NotificationEntity"
+      },
+      {
+        "name" : "updated_by",
+        "dataType" : "string",
+        "tableName" : "NotificationEntity"
+      },
+      {
+        "name" : "created_by_id",
+        "dataType" : "uuid",
+        "tableName" : "NotificationEntity"
+      },
+      {
+        "name" : "updated_by_id",
+        "dataType" : "uuid",
+        "tableName" : "NotificationEntity"
+      },
+      {
+        "name" : "workspace_id",
+        "dataType" : "uuid",
+        "tableName" : "NotificationEntity"
+      },
+      {
+        "name" : "hashed",
+        "dataType" : "string",
+        "tableName" : "NotificationEntity"
+      }
+    ]
+  },
+  "sourceType" : "POSTGRES",
+  "connections" : [
+    {
+      "id" : "1506b000-05f5-4d54-8b6b-0cc4972c4c47",
+      "name" : "env_mapping_delete_test_connection"
+    }
+  ]
+}

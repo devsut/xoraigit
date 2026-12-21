@@ -1,0 +1,134 @@
+{
+  "tables" : [
+    {
+      "id" : "users",
+      "cid" : "dbcbe705-4513-434b-a076-0eb9576598e2",
+      "name" : "users",
+      "db_name" : "genie"
+    },
+    {
+      "id" : "bank_accounts",
+      "cid" : "dbcbe705-4513-434b-a076-0eb9576598e2",
+      "name" : "bank_accounts",
+      "db_name" : "genie"
+    }
+  ],
+  "basicInfo" : {
+    "entityName" : "genie_entity",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "genie",
+      "name" : "genie"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "users",
+    "joins" : [
+      {
+        "on" : [
+          "users.id = bank_accounts.emp_UID"
+        ],
+        "type" : "INNER",
+        "table" : "bank_accounts",
+        "visualJoin" : {
+          "table1" : "users",
+          "table2" : "bank_accounts",
+          "column1" : "id",
+          "column2" : "emp_UID",
+          "joinType" : "INNER",
+          "operator" : "="
+        }
+      }
+    ],
+    "select" : [
+      "users.id",
+      "users.password",
+      "users.emp_id",
+      "users.email",
+      "users.role",
+      "users.name",
+      "bank_accounts.account_id",
+      "bank_accounts.full_name",
+      "bank_accounts.bank_name",
+      "bank_accounts.account_number",
+      "bank_accounts.ifsc_code",
+      "bank_accounts.created_date",
+      "bank_accounts.last_modified_date",
+      "bank_accounts.emp_UID",
+      "bank_accounts.selected"
+    ],
+    "columns" : [
+      {
+        "name" : "users.id",
+        "type" : "integer"
+      },
+      {
+        "name" : "users.password",
+        "type" : "string"
+      },
+      {
+        "name" : "users.emp_id",
+        "type" : "string"
+      },
+      {
+        "name" : "users.email",
+        "type" : "string"
+      },
+      {
+        "name" : "users.role",
+        "type" : "string"
+      },
+      {
+        "name" : "users.name",
+        "type" : "string"
+      },
+      {
+        "name" : "bank_accounts.account_id",
+        "type" : "integer"
+      },
+      {
+        "name" : "bank_accounts.full_name",
+        "type" : "string"
+      },
+      {
+        "name" : "bank_accounts.bank_name",
+        "type" : "string"
+      },
+      {
+        "name" : "bank_accounts.account_number",
+        "type" : "string"
+      },
+      {
+        "name" : "bank_accounts.ifsc_code",
+        "type" : "string"
+      },
+      {
+        "name" : "bank_accounts.created_date",
+        "type" : "datetime"
+      },
+      {
+        "name" : "bank_accounts.last_modified_date",
+        "type" : "datetime"
+      },
+      {
+        "name" : "bank_accounts.emp_UID",
+        "type" : "integer"
+      },
+      {
+        "name" : "bank_accounts.selected",
+        "type" : "string"
+      }
+    ],
+    "condition" : "",
+    "customQuery" : ""
+  },
+  "sourceType" : "POSTGRES",
+  "connections" : [
+    {
+      "id" : "dbcbe705-4513-434b-a076-0eb9576598e2",
+      "name" : "Postgres16Feb"
+    }
+  ]
+}

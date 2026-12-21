@@ -1,0 +1,6 @@
+{
+  "text" : "<p>Flow&nbsp;alert&nbsp;triggered</p>",
+  "title" : "Flow alert Webhook",
+  "destination_type" : "TEAMS",
+  "sub_notification_type" : "WEBHOOK"
+}

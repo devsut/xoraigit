@@ -1,0 +1,160 @@
+{
+  "tables" : [ ],
+  "basicInfo" : {
+    "schema" : "public",
+    "entityName" : "BE_0206",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "postgres",
+      "name" : "postgres"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "",
+    "joins" : [ ],
+    "select" : [
+      "student_id",
+      "first_name",
+      "last_name",
+      "email",
+      "marks",
+      "subject_name"
+    ],
+    "columns" : [
+      {
+        "name" : "student_id",
+        "type" : "string"
+      },
+      {
+        "name" : "first_name",
+        "type" : "string"
+      },
+      {
+        "name" : "last_name",
+        "type" : "string"
+      },
+      {
+        "name" : "email",
+        "type" : "string"
+      },
+      {
+        "name" : "marks",
+        "type" : "integer"
+      },
+      {
+        "name" : "subject_name",
+        "type" : "string"
+      }
+    ],
+    "joinType" : "query",
+    "condition" : "",
+    "customQuery" : "select s1.student_id, s1.first_name, s1.last_name,s1.email,s2.marks,s2.subject_name from student_dummy s1  inner join student_marks s2 on s1.student_id = s2.student_id",
+    "filterableColumns" : [
+      {
+        "name" : "student_id",
+        "dataType" : "string",
+        "tableName" : "student_dummy",
+        "tableAlias" : "s1"
+      },
+      {
+        "name" : "first_name",
+        "dataType" : "string",
+        "tableName" : "student_dummy",
+        "tableAlias" : "s1"
+      },
+      {
+        "name" : "last_name",
+        "dataType" : "string",
+        "tableName" : "student_dummy",
+        "tableAlias" : "s1"
+      },
+      {
+        "name" : "gender",
+        "dataType" : "string",
+        "tableName" : "student_dummy",
+        "tableAlias" : "s1"
+      },
+      {
+        "name" : "date_of_birth",
+        "dataType" : "datetime",
+        "tableName" : "student_dummy",
+        "tableAlias" : "s1"
+      },
+      {
+        "name" : "city",
+        "dataType" : "string",
+        "tableName" : "student_dummy",
+        "tableAlias" : "s1"
+      },
+      {
+        "name" : "course",
+        "dataType" : "string",
+        "tableName" : "student_dummy",
+        "tableAlias" : "s1"
+      },
+      {
+        "name" : "gpa",
+        "dataType" : "double",
+        "tableName" : "student_dummy",
+        "tableAlias" : "s1"
+      },
+      {
+        "name" : "grade",
+        "dataType" : "string",
+        "tableName" : "student_dummy",
+        "tableAlias" : "s1"
+      },
+      {
+        "name" : "email",
+        "dataType" : "string",
+        "tableName" : "student_dummy",
+        "tableAlias" : "s1"
+      },
+      {
+        "name" : "mark_id",
+        "dataType" : "string",
+        "tableName" : "student_marks",
+        "tableAlias" : "s2"
+      },
+      {
+        "name" : "student_id",
+        "dataType" : "string",
+        "tableName" : "student_marks",
+        "tableAlias" : "s2"
+      },
+      {
+        "name" : "subject_name",
+        "dataType" : "string",
+        "tableName" : "student_marks",
+        "tableAlias" : "s2"
+      },
+      {
+        "name" : "marks",
+        "dataType" : "integer",
+        "tableName" : "student_marks",
+        "tableAlias" : "s2"
+      },
+      {
+        "name" : "exam_type",
+        "dataType" : "string",
+        "tableName" : "student_marks",
+        "tableAlias" : "s2"
+      },
+      {
+        "name" : "created_at",
+        "dataType" : "datetime",
+        "tableName" : "student_marks",
+        "tableAlias" : "s2"
+      }
+    ]
+  },
+  "sourceType" : "POSTGRES",
+  "connections" : [
+    {
+      "id" : "b2f06d40-f2be-4bab-b6b4-cf9b5ae09b91",
+      "name" : "flow_prop_test"
+    }
+  ]
+}

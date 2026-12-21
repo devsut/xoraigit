@@ -1,0 +1,52 @@
+{
+  "tables" : [
+    {
+      "id" : "test_auto_inc",
+      "cid" : "f8353988-1684-4d45-9665-839ef6be6850",
+      "name" : "test_auto_inc",
+      "db_name" : "xorai"
+    }
+  ],
+  "basicInfo" : {
+    "entityName" : "testetstestets",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "xorai",
+      "name" : "xorai"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "test_auto_inc",
+    "joins" : [ ],
+    "select" : [
+      "test_auto_inc.id",
+      "test_auto_inc.username",
+      "test_auto_inc.score"
+    ],
+    "columns" : [
+      {
+        "name" : "test_auto_inc.id",
+        "type" : "integer"
+      },
+      {
+        "name" : "test_auto_inc.username",
+        "type" : "string"
+      },
+      {
+        "name" : "test_auto_inc.score",
+        "type" : "integer"
+      }
+    ],
+    "condition" : "",
+    "customQuery" : ""
+  },
+  "sourceType" : "MYSQL",
+  "connections" : [
+    {
+      "id" : "f8353988-1684-4d45-9665-839ef6be6850",
+      "name" : "MysqlVault24Feb"
+    }
+  ]
+}

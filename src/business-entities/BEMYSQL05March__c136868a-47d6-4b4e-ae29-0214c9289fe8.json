@@ -1,0 +1,48 @@
+{
+  "tables" : [
+    {
+      "id" : "departments",
+      "cid" : "a312280c-0c5e-4e22-b3f9-7666cb6e8b62",
+      "name" : "departments",
+      "db_name" : "xorai"
+    }
+  ],
+  "basicInfo" : {
+    "entityName" : "BEMYSQL05March",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "xorai",
+      "name" : "xorai"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "departments",
+    "joins" : [ ],
+    "select" : [
+      "departments.dept_id as deptid",
+      "departments.dept_name"
+    ],
+    "columns" : [
+      {
+        "name" : "departments.dept_id",
+        "type" : "integer",
+        "alias" : "deptid"
+      },
+      {
+        "name" : "departments.dept_name",
+        "type" : "string"
+      }
+    ],
+    "condition" : "",
+    "customQuery" : ""
+  },
+  "sourceType" : "MYSQL",
+  "connections" : [
+    {
+      "id" : "a312280c-0c5e-4e22-b3f9-7666cb6e8b62",
+      "name" : "MYSQL05MarchCustom"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "content" : "<p>Hi&nbsp;<span style=\"color: rgb(59, 130, 246);\">{{name}}</span>,</p><p>Test&nbsp;message&nbsp;form&nbsp;xorai.&nbsp;</p><p><span style=\"color: rgb(59, 130, 246);\">{{file}}</span></p>",
+  "subject" : "notification Test",
+  "destination_type" : "EMAIL",
+  "sub_notification_type" : "EMAIL"
+}

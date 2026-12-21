@@ -1,0 +1,97 @@
+{
+  "tables" : [
+    {
+      "id" : "accounts",
+      "cid" : "f8be1a5a-9742-4ca5-b4cf-980cdb0cd296",
+      "name" : "accounts",
+      "db_name" : "postgres"
+    }
+  ],
+  "basicInfo" : {
+    "schema" : "public",
+    "entityName" : "busEntityGit",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "postgres",
+      "name" : "postgres"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "accounts",
+    "joins" : [ ],
+    "select" : [
+      "accounts.account_number",
+      "accounts.balance",
+      "accounts.status",
+      "accounts.created_at",
+      "accounts.updated_at"
+    ],
+    "columns" : [
+      {
+        "name" : "accounts.account_number",
+        "type" : "string",
+        "alias" : null
+      },
+      {
+        "name" : "accounts.balance",
+        "type" : "double",
+        "alias" : null
+      },
+      {
+        "name" : "accounts.status",
+        "type" : "string",
+        "alias" : null
+      },
+      {
+        "name" : "accounts.created_at",
+        "type" : "datetime",
+        "alias" : null
+      },
+      {
+        "name" : "accounts.updated_at",
+        "type" : "datetime",
+        "alias" : null
+      }
+    ],
+    "joinType" : "visual",
+    "condition" : "",
+    "customQuery" : "",
+    "filterableColumns" : [
+      {
+        "name" : "account_number",
+        "dataType" : "string",
+        "tableName" : "accounts"
+      },
+      {
+        "name" : "balance",
+        "dataType" : "double",
+        "tableName" : "accounts"
+      },
+      {
+        "name" : "status",
+        "dataType" : "string",
+        "tableName" : "accounts"
+      },
+      {
+        "name" : "created_at",
+        "dataType" : "datetime",
+        "tableName" : "accounts"
+      },
+      {
+        "name" : "updated_at",
+        "dataType" : "datetime",
+        "tableName" : "accounts"
+      }
+    ]
+  },
+  "row-filter" : null,
+  "sourceType" : "POSTGRES",
+  "connections" : [
+    {
+      "id" : "f8be1a5a-9742-4ca5-b4cf-980cdb0cd296",
+      "name" : "postgresTes"
+    }
+  ]
+}

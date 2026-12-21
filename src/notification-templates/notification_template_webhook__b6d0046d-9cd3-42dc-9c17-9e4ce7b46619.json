@@ -1,0 +1,6 @@
+{
+  "text" : "this is a test message form xorai",
+  "title" : "test message",
+  "destination_type" : "TEAMS",
+  "sub_notification_type" : "WEBHOOK"
+}

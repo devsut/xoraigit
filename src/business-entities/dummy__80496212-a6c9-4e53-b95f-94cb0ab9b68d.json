@@ -1,0 +1,171 @@
+{
+  "tables" : [
+    {
+      "id" : "student_marks",
+      "cid" : "9663b2fb-d8ce-4365-939e-d7e4eaef039d",
+      "name" : "student_marks",
+      "db_name" : "postgres"
+    },
+    {
+      "id" : "student_attendance",
+      "cid" : "9663b2fb-d8ce-4365-939e-d7e4eaef039d",
+      "name" : "student_attendance",
+      "db_name" : "postgres"
+    }
+  ],
+  "basicInfo" : {
+    "schema" : "public",
+    "entityName" : "dummy"
+  },
+  "databases" : [
+    {
+      "name" : "postgres"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "student_marks",
+    "joins" : [
+      {
+        "on" : [
+          "student_marks.student_id = student_attendance.stud_id"
+        ],
+        "type" : "INNER",
+        "table" : "student_attendance",
+        "visualJoin" : {
+          "table1" : "student_marks",
+          "table2" : "student_attendance",
+          "column1" : "student_id",
+          "column2" : "stud_id",
+          "joinType" : "INNER",
+          "operator" : "="
+        }
+      }
+    ],
+    "select" : [
+      "student_marks.mark_id",
+      "student_marks.student_id",
+      "student_marks.subject_name",
+      "student_marks.marks",
+      "student_marks.exam_type",
+      "student_marks.created_at",
+      "student_attendance.attendance_id",
+      "student_attendance.stud_id",
+      "student_attendance.sub_name",
+      "student_attendance.attendance_date"
+    ],
+    "columns" : [
+      {
+        "name" : "student_marks.mark_id",
+        "type" : "string"
+      },
+      {
+        "name" : "student_marks.student_id",
+        "type" : "string"
+      },
+      {
+        "name" : "student_marks.subject_name",
+        "type" : "string"
+      },
+      {
+        "name" : "student_marks.marks",
+        "type" : "integer"
+      },
+      {
+        "name" : "student_marks.exam_type",
+        "type" : "string"
+      },
+      {
+        "name" : "student_marks.created_at",
+        "type" : "datetime"
+      },
+      {
+        "name" : "student_attendance.attendance_id",
+        "type" : "string"
+      },
+      {
+        "name" : "student_attendance.stud_id",
+        "type" : "string"
+      },
+      {
+        "name" : "student_attendance.sub_name",
+        "type" : "string"
+      },
+      {
+        "name" : "student_attendance.attendance_date",
+        "type" : "datetime"
+      }
+    ],
+    "joinType" : "visual",
+    "condition" : "",
+    "customQuery" : "",
+    "filterableColumns" : [
+      {
+        "name" : "mark_id",
+        "dataType" : "string",
+        "tableName" : "student_marks"
+      },
+      {
+        "name" : "student_id",
+        "dataType" : "string",
+        "tableName" : "student_marks"
+      },
+      {
+        "name" : "subject_name",
+        "dataType" : "string",
+        "tableName" : "student_marks"
+      },
+      {
+        "name" : "marks",
+        "dataType" : "integer",
+        "tableName" : "student_marks"
+      },
+      {
+        "name" : "exam_type",
+        "dataType" : "string",
+        "tableName" : "student_marks"
+      },
+      {
+        "name" : "created_at",
+        "dataType" : "datetime",
+        "tableName" : "student_marks"
+      },
+      {
+        "name" : "attendance_id",
+        "dataType" : "string",
+        "tableName" : "student_attendance"
+      },
+      {
+        "name" : "stud_id",
+        "dataType" : "string",
+        "tableName" : "student_attendance"
+      },
+      {
+        "name" : "sub_name",
+        "dataType" : "string",
+        "tableName" : "student_attendance"
+      },
+      {
+        "name" : "attendance_date",
+        "dataType" : "datetime",
+        "tableName" : "student_attendance"
+      },
+      {
+        "name" : "status",
+        "dataType" : "string",
+        "tableName" : "student_attendance"
+      },
+      {
+        "name" : "created_at",
+        "dataType" : "datetime",
+        "tableName" : "student_attendance"
+      }
+    ]
+  },
+  "row-filter" : null,
+  "sourceType" : "POSTGRES",
+  "connections" : [
+    {
+      "id" : "9663b2fb-d8ce-4365-939e-d7e4eaef039d"
+    }
+  ]
+}

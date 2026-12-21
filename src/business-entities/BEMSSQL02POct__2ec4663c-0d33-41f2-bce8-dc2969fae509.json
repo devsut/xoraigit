@@ -1,0 +1,129 @@
+{
+  "tables" : [
+    {
+      "id" : "csv_leads",
+      "cid" : "4d12448e-c887-4a3a-8983-5d03c6035534",
+      "name" : "csv_leads",
+      "db_name" : "etl_demo"
+    },
+    {
+      "id" : "customers",
+      "cid" : "4d12448e-c887-4a3a-8983-5d03c6035534",
+      "name" : "customers",
+      "db_name" : "etl_demo"
+    }
+  ],
+  "basicInfo" : {
+    "schema" : "",
+    "entityName" : "BEMSSQL02POct",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "etl_demo",
+      "name" : "etl_demo"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "csv_leads",
+    "joins" : [
+      {
+        "on" : [
+          "csv_leads.Index = customers.idx"
+        ],
+        "type" : "INNER",
+        "table" : "customers",
+        "visualJoin" : {
+          "table1" : "csv_leads",
+          "table2" : "customers",
+          "column1" : "Index",
+          "column2" : "idx",
+          "joinType" : "INNER",
+          "operator" : "="
+        }
+      }
+    ],
+    "select" : [
+      "customers.customer_id",
+      "customers.first_name",
+      "customers.last_name",
+      "customers.company",
+      "customers.city",
+      "customers.country",
+      "customers.phone_1",
+      "customers.phone_2",
+      "customers.email",
+      "customers.subscription_date",
+      "customers.website"
+    ],
+    "columns" : [
+      {
+        "name" : "customers.customer_id",
+        "type" : "string",
+        "alias" : null
+      },
+      {
+        "name" : "customers.first_name",
+        "type" : "string",
+        "alias" : null
+      },
+      {
+        "name" : "customers.last_name",
+        "type" : "string",
+        "alias" : null
+      },
+      {
+        "name" : "customers.company",
+        "type" : "string",
+        "alias" : null
+      },
+      {
+        "name" : "customers.city",
+        "type" : "string",
+        "alias" : null
+      },
+      {
+        "name" : "customers.country",
+        "type" : "string",
+        "alias" : null
+      },
+      {
+        "name" : "customers.phone_1",
+        "type" : "string",
+        "alias" : null
+      },
+      {
+        "name" : "customers.phone_2",
+        "type" : "string",
+        "alias" : null
+      },
+      {
+        "name" : "customers.email",
+        "type" : "string",
+        "alias" : null
+      },
+      {
+        "name" : "customers.subscription_date",
+        "type" : "string",
+        "alias" : null
+      },
+      {
+        "name" : "customers.website",
+        "type" : "string",
+        "alias" : null
+      }
+    ],
+    "joinType" : "visual",
+    "condition" : "",
+    "customQuery" : "",
+    "filterableColumns" : [ ]
+  },
+  "row-filter" : null,
+  "sourceType" : "MSSQL",
+  "connections" : [
+    {
+      "id" : "4d12448e-c887-4a3a-8983-5d03c6035534",
+      "name" : "Mssql02Oct"
+    }
+  ]
+}

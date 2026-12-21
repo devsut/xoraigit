@@ -1,0 +1,6 @@
+{
+  "content" : "<p>testabc123</p>",
+  "subject" : "test123",
+  "destination_type" : "EMAIL",
+  "sub_notification_type" : "EMAIL"
+}

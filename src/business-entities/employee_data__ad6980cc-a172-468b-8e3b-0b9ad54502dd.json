@@ -1,0 +1,117 @@
+{
+  "tables" : [
+    {
+      "id" : "employee_data",
+      "cid" : "571ae8df-e9a3-412b-8140-fc691e2f4761",
+      "name" : "employee_data",
+      "db_name" : "postgres"
+    }
+  ],
+  "basicInfo" : {
+    "entityName" : "employee_data",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "postgres",
+      "name" : "postgres"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "employee_data",
+    "joins" : [ ],
+    "select" : [
+      "employee_data.employee_id",
+      "employee_data.name",
+      "employee_data.email",
+      "employee_data.phone_number",
+      "employee_data.address_line1",
+      "employee_data.city",
+      "employee_data.state",
+      "employee_data.country",
+      "employee_data.salary",
+      "employee_data.dob",
+      "employee_data.gender",
+      "employee_data.skills",
+      "employee_data.designation",
+      "employee_data.department",
+      "employee_data.manager_name",
+      "employee_data.status"
+    ],
+    "columns" : [
+      {
+        "name" : "employee_data.employee_id",
+        "type" : "string"
+      },
+      {
+        "name" : "employee_data.name",
+        "type" : "string"
+      },
+      {
+        "name" : "employee_data.email",
+        "type" : "string"
+      },
+      {
+        "name" : "employee_data.phone_number",
+        "type" : "string"
+      },
+      {
+        "name" : "employee_data.address_line1",
+        "type" : "string"
+      },
+      {
+        "name" : "employee_data.city",
+        "type" : "string"
+      },
+      {
+        "name" : "employee_data.state",
+        "type" : "string"
+      },
+      {
+        "name" : "employee_data.country",
+        "type" : "string"
+      },
+      {
+        "name" : "employee_data.salary",
+        "type" : "double"
+      },
+      {
+        "name" : "employee_data.dob",
+        "type" : "datetime"
+      },
+      {
+        "name" : "employee_data.gender",
+        "type" : "string"
+      },
+      {
+        "name" : "employee_data.skills",
+        "type" : "string"
+      },
+      {
+        "name" : "employee_data.designation",
+        "type" : "string"
+      },
+      {
+        "name" : "employee_data.department",
+        "type" : "string"
+      },
+      {
+        "name" : "employee_data.manager_name",
+        "type" : "string"
+      },
+      {
+        "name" : "employee_data.status",
+        "type" : "string"
+      }
+    ],
+    "condition" : "",
+    "customQuery" : ""
+  },
+  "sourceType" : "POSTGRES",
+  "connections" : [
+    {
+      "id" : "571ae8df-e9a3-412b-8140-fc691e2f4761",
+      "name" : "Postgres28April"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "tables" : [ ],
+  "basicInfo" : {
+    "schema" : "",
+    "entityName" : "BEmongoDb02Oct",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "business-entity",
+      "name" : "business-entity"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "",
+    "joins" : [ ],
+    "select" : [ ],
+    "columns" : [ ],
+    "joinType" : "query",
+    "condition" : "",
+    "customQuery" : "",
+    "filterableColumns" : [ ]
+  },
+  "row-filter" : null,
+  "sourceType" : "MONGODB",
+  "connections" : [
+    {
+      "id" : "c180d8d3-8ea5-4ef5-a565-5117c1ab1d95",
+      "name" : "MongoDB02Oct"
+    }
+  ]
+}

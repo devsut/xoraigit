@@ -1,0 +1,57 @@
+{
+  "tables" : [
+    {
+      "id" : "employees",
+      "cid" : "981fcc9f-cbc2-4e5f-8462-3ec6430fc95f",
+      "name" : "employees",
+      "db_name" : "xorai"
+    }
+  ],
+  "basicInfo" : {
+    "entityName" : "BEMSSQL05Vault",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "xorai",
+      "name" : "xorai"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "employees",
+    "joins" : [ ],
+    "select" : [
+      "employees.emp_id",
+      "employees.emp_name",
+      "employees.dept_id",
+      "employees.salary"
+    ],
+    "columns" : [
+      {
+        "name" : "employees.emp_id",
+        "type" : "integer"
+      },
+      {
+        "name" : "employees.emp_name",
+        "type" : "string"
+      },
+      {
+        "name" : "employees.dept_id",
+        "type" : "integer"
+      },
+      {
+        "name" : "employees.salary",
+        "type" : "double"
+      }
+    ],
+    "condition" : "",
+    "customQuery" : ""
+  },
+  "sourceType" : "MYSQL",
+  "connections" : [
+    {
+      "id" : "981fcc9f-cbc2-4e5f-8462-3ec6430fc95f",
+      "name" : "MYSQL05MarchVault"
+    }
+  ]
+}

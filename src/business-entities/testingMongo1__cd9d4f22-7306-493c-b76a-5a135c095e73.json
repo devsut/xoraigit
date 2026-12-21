@@ -1,0 +1,32 @@
+{
+  "tables" : [ ],
+  "basicInfo" : {
+    "schema" : "",
+    "entityName" : "testingMongo1",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "testdb",
+      "name" : "testdb"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "",
+    "joins" : [ ],
+    "select" : [ ],
+    "columns" : [ ],
+    "joinType" : "query",
+    "condition" : "",
+    "customQuery" : "",
+    "filterableColumns" : [ ]
+  },
+  "row-filter" : null,
+  "sourceType" : "MONGODB",
+  "connections" : [
+    {
+      "id" : "9dd11975-b9e9-4ea2-b673-2fd12da16946",
+      "name" : "MongoDBEnv17Sep"
+    }
+  ]
+}
