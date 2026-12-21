@@ -1,0 +1,16 @@
+{
+  "label" : "NONO",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "INBOUND",
+  "apiConfig" : null,
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "JWT",
+  "isVaultKey" : false,
+  "credentials" : [
+    {
+      "key" : "content",
+      "value" : "NONO-content-c63579f1-e711-45fa-baf0-5f7efad88506",
+      "storeInVault" : true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ssl" : false,
+  "tls" : false,
+  "from" : "test-create-USERNAME-ef92b391-0622-49df-a7e3-0d532b2c1ef0",
+  "host" : "smtp.example.com",
+  "port" : "587",
+  "apiKey" : "",
+  "region" : "",
+  "password" : "test-create-PASSWORD-ca889a88-577b-4e85-90e1-0d332eed2caf",
+  "provider" : "SMTP",
+  "username" : "test-create-USERNAME-ef92b391-0622-49df-a7e3-0d532b2c1ef0"
+}

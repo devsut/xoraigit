@@ -1,0 +1,16 @@
+{
+  "label" : "dup-check",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "INBOUND",
+  "apiConfig" : null,
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "JWT",
+  "isVaultKey" : false,
+  "credentials" : [
+    {
+      "key" : "content",
+      "value" : "dup-check-content-41eec1e0-54c1-40bf-9b5f-3d163360ebc6",
+      "storeInVault" : true
+    }
+  ]
+}

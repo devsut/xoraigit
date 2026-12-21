@@ -1,0 +1,16 @@
+{
+  "label" : "derma22",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "INBOUND",
+  "apiConfig" : null,
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "JWT",
+  "isVaultKey" : false,
+  "credentials" : [
+    {
+      "key" : "content",
+      "value" : "derma22-content-ede8bebe-a437-484d-8f2a-8c6876e7506a",
+      "storeInVault" : true
+    }
+  ]
+}

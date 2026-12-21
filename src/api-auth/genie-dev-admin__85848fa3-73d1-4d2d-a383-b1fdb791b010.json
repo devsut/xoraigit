@@ -1,0 +1,45 @@
+{
+  "label" : "genie-dev-admin",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "OUTBOUND",
+  "apiConfig" : {
+    "url" : "https://dev-lms-api.tigmaminds.com/api/v1/auth",
+    "method" : "POST",
+    "extendedProperties" : {
+      "headers" : [ ],
+      "payload" : [
+        {
+          "key" : "username",
+          "value" : "TESTLMS005",
+          "storeInVault" : false
+        },
+        {
+          "key" : "password",
+          "value" : "Crystalbi123@",
+          "storeInVault" : false
+        }
+      ],
+      "authHeaders" : [
+        {
+          "key" : "Authorization",
+          "value" : "{{token}}",
+          "prefix" : null,
+          "storeInVault" : false
+        }
+      ],
+      "queryParams" : [ ],
+      "responseKeys" : [
+        {
+          "key" : "token",
+          "value" : "token",
+          "prefix" : "Bearer ",
+          "storeInVault" : false
+        }
+      ]
+    }
+  },
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "JWT",
+  "isVaultKey" : true,
+  "credentials" : null
+}

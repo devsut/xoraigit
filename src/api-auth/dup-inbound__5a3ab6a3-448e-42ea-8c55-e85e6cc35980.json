@@ -1,0 +1,16 @@
+{
+  "label" : "dup-inbound",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "INBOUND",
+  "apiConfig" : null,
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "JWT",
+  "isVaultKey" : false,
+  "credentials" : [
+    {
+      "key" : "content",
+      "value" : "dup-inbound-content-f65dbe13-e1d1-4b28-846d-c72971d47209",
+      "storeInVault" : true
+    }
+  ]
+}

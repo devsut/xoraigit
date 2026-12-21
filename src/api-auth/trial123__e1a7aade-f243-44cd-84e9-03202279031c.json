@@ -1,0 +1,16 @@
+{
+  "label" : "trial123",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "INBOUND",
+  "apiConfig" : null,
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "JWT",
+  "isVaultKey" : false,
+  "credentials" : [
+    {
+      "key" : "content",
+      "value" : "trial123-content-f3a42d21-3af8-43a5-b904-48da08bba9be",
+      "storeInVault" : true
+    }
+  ]
+}

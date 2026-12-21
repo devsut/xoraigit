@@ -1,0 +1,12 @@
+{
+  "ssl" : false,
+  "tls" : true,
+  "from" : "Success-Email-Channel-USERNAME-1b0417f4-0c47-4934-be30-c61ba22ea9b6",
+  "host" : "smtp.gmail.com",
+  "port" : "587",
+  "apiKey" : "",
+  "region" : "us-east-1",
+  "password" : "Success-Email-Channel-PASSWORD-d88cfad3-0168-42f0-ad54-3cc4f17365f2",
+  "provider" : "SMTP",
+  "username" : "Success-Email-Channel-USERNAME-1b0417f4-0c47-4934-be30-c61ba22ea9b6"
+}

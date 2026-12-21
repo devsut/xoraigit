@@ -1,0 +1,26 @@
+{
+  "label" : "new_env_api_auth",
+  "vaultId" : "cd7f7425-abd2-4046-8bda-5b7b7927573a",
+  "authType" : "INBOUND",
+  "apiConfig" : null,
+  "vaultType" : "VAULT",
+  "authMethod" : "JWT",
+  "isVaultKey" : false,
+  "credentials" : [
+    {
+      "key" : "content",
+      "value" : "env.ABHI_KAFKA_ENDPOINT",
+      "storeInVault" : false
+    },
+    {
+      "key" : "issuers",
+      "value" : "zh",
+      "storeInVault" : false
+    },
+    {
+      "key" : "audience",
+      "value" : "zdth",
+      "storeInVault" : false
+    }
+  ]
+}

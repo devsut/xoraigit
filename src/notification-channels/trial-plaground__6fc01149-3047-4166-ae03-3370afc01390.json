@@ -1,0 +1,12 @@
+{
+  "ssl" : false,
+  "tls" : false,
+  "from" : "trial-plaground-USERNAME-7e01bc7c-0575-4c4a-9a3b-82894f729629",
+  "host" : "smtp.example.com",
+  "port" : "587",
+  "apiKey" : "",
+  "region" : "",
+  "password" : "trial-plaground-PASSWORD-583a53d1-9f13-44d0-bc87-c4d52d397a51",
+  "provider" : "SMTP",
+  "username" : "trial-plaground-USERNAME-7e01bc7c-0575-4c4a-9a3b-82894f729629"
+}

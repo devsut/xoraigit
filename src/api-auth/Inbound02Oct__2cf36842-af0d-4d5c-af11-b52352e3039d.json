@@ -1,0 +1,16 @@
+{
+  "label" : "Inbound02Oct",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "INBOUND",
+  "apiConfig" : null,
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "JWT",
+  "isVaultKey" : true,
+  "credentials" : [
+    {
+      "key" : "content",
+      "value" : "Inbound02Oct-content-f59d0717-ebea-424a-99ec-e8e63407b1a4",
+      "storeInVault" : true
+    }
+  ]
+}

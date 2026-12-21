@@ -1,0 +1,12 @@
+{
+  "ssl" : false,
+  "tls" : true,
+  "from" : "su-channel-123-USERNAME-54678836-98ee-4298-9ed9-73264362f3d4",
+  "host" : "smtp.gmail.com",
+  "port" : "587",
+  "apiKey" : "",
+  "region" : "",
+  "password" : "su-channel-123-PASSWORD-863883ad-67c0-4676-a7ec-d1ff514fe9e3",
+  "provider" : "SMTP",
+  "username" : "su-channel-123-USERNAME-54678836-98ee-4298-9ed9-73264362f3d4"
+}

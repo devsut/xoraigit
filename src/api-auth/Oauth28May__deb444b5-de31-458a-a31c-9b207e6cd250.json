@@ -1,0 +1,50 @@
+{
+  "label" : "Oauth28May",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "authType" : "OUTBOUND",
+  "apiConfig" : {
+    "url" : "https://splunk-lab.xorai.com",
+    "method" : "POST",
+    "extendedProperties" : {
+      "scope" : {
+        "key" : "scope",
+        "value" : "scope-aea860eb-a7ff-44b6-9b11-6a9963e935e5",
+        "storeInVault" : true
+      },
+      "clientId" : {
+        "key" : "clientId",
+        "value" : "clientId-6c13d449-6de4-43fe-8f0d-a5d3fb6a1277",
+        "storeInVault" : true
+      },
+      "grandType" : {
+        "key" : "grandType",
+        "value" : "Client_credentials",
+        "storeInVault" : false
+      },
+      "clientSecret" : {
+        "key" : "clientSecret",
+        "value" : "clientSecret-6adc2e8e-38e1-404b-b54d-14e11dd556c8",
+        "storeInVault" : true
+      },
+      "tokenTTLinSec" : {
+        "key" : "tokenTTLinSec",
+        "value" : "3600",
+        "storeInVault" : false
+      },
+      "authenticationType" : {
+        "key" : "authenticationType",
+        "value" : "Client_secret",
+        "storeInVault" : false
+      },
+      "clientAssertionType" : {
+        "key" : "clientAssertionType",
+        "value" : "urn:ietf:params:oauth:client-assertion-type:jwt-bearer",
+        "storeInVault" : false
+      }
+    }
+  },
+  "vaultType" : "GLOBALVAULT",
+  "authMethod" : "OAUTH",
+  "isVaultKey" : true,
+  "credentials" : null
+}
