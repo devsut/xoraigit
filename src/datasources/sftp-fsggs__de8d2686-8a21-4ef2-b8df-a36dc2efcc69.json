@@ -1,0 +1,13 @@
+{
+  "label" : "sftp-fsggs",
+  "description" : "",
+  "isVaultKey" : false,
+  "connectionEndpoint" : "18.216.222.93",
+  "port" : 2222,
+  "username" : "sftp-fsggs-USERNAME-4a647bd1-1496-4527-91bf-0417d1f28cc8",
+  "password" : "sftp-fsggs-PASSWORD-ff9e1b8f-e856-4557-98d4-23e60d225ed5",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "SFTP",
+  "testConnection" : false,
+  "privateKey" : false
+}

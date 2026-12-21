@@ -1,0 +1,15 @@
+{
+  "uuid" : "90549f77-c7dd-4644-a725-89dd42746a02",
+  "label" : "DreamIo28MayCloude",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "data.dremio.cloud",
+  "port" : 443,
+  "password" : "DreamIo28MayCloude-PASSWORD-0a7077d6-2439-401f-9248-abff1ca9f121",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "DREMIO",
+  "testConnection" : false,
+  "connectionQueryParams" : "useEncryption=true&CATALOG=d50bd60e-307a-4f0a-b6f3-23d3bba2750a",
+  "cloudInstance" : true
+}

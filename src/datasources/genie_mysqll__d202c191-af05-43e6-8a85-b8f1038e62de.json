@@ -1,0 +1,14 @@
+{
+  "port" : 3306,
+  "uuid" : "d202c191-af05-43e6-8a85-b8f1038e62de",
+  "label" : "genie_mysql",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "env.GENIE_PASSWORD_DEV",
+  "username" : "env.GENIE_USERNAME_DEV",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : true,
+  "sourceType" : "MYSQL",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "env.GENIE_HOST_DEV"
+}

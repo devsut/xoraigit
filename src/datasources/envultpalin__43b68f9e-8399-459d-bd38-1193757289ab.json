@@ -1,0 +1,14 @@
+{
+  "port" : 5432,
+  "uuid" : "43b68f9e-8399-459d-bd38-1193757289ab",
+  "label" : "envultpalin",
+  "vaultId" : "97b7250d-1bfd-40ae-9bb7-677da54fb56e",
+  "password" : "postgrespassword",
+  "username" : "postgresusername",
+  "vaultType" : "VAULT",
+  "isVaultKey" : true,
+  "sourceType" : "POSTGRES",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "52.66.124.250"
+}

@@ -1,0 +1,14 @@
+{
+  "uuid" : "88aa25cb-433b-44fc-b451-f9577b35aec9",
+  "label" : "test-mongo",
+  "connectionEndpoint" : "test.83whp.mongodb.net",
+  "port" : 10255,
+  "username" : "test-mongo-USERNAME-c31f842c-4770-4a70-9b62-145939b471ad",
+  "password" : "test-mongo-PASSWORD-d4777bb0-b7e8-4b0b-9c42-d29e8d99b366",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "MONGODB",
+  "databaseName" : "testdb",
+  "connectionQueryParams" : "",
+  "cloudInstance" : true
+}

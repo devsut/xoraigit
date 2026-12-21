@@ -1,0 +1,14 @@
+{
+  "uuid" : "46d62052-b3ef-4c75-82e1-190a8284aabc",
+  "label" : "MySQL02MarCustom",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "mysql-agentic.xorai.com",
+  "port" : 3306,
+  "username" : "MySQL02MarCustom-USERNAME-146d78a1-4a21-4585-a85e-ab1495d099c6",
+  "password" : "MySQL02MarCustom-PASSWORD-256d9120-9259-4419-9d7c-698dccbbc5fd",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "MYSQL",
+  "testConnection" : false
+}

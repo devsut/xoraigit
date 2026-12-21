@@ -1,0 +1,14 @@
+{
+  "uuid" : "27dd5e9f-5f2b-419a-b37a-31eb93a3b054",
+  "label" : "Postgres26Feb",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "Postgres26Feb-USERNAME-867f56f7-7254-4e5e-b1f1-04d1e5815b1d",
+  "password" : "Postgres26Feb-PASSWORD-843952e9-e5ce-4b76-95c7-65987efb8b23",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false
+}
