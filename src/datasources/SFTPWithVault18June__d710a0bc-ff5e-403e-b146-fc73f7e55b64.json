@@ -1,0 +1,14 @@
+{
+  "port" : 2222,
+  "label" : "SFTPWithVault18June",
+  "vaultId" : "d2e4a5d8-3b30-4b94-9e15-647ff0aa2a17",
+  "password" : "sftpPassword",
+  "username" : "sftpUsername",
+  "vaultType" : "VAULT",
+  "isVaultKey" : true,
+  "privateKey" : false,
+  "sourceType" : "SFTP",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "18.216.222.93"
+}

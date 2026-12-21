@@ -1,0 +1,14 @@
+{
+  "port" : 1433,
+  "label" : "MSSQLDesignTime",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "MSSQLDesignTime-PASSWORD-eedfbd03-8110-4ca4-a843-88bc2a5541b1",
+  "username" : "MSSQLDesignTime-USERNAME-c52da522-b0c8-48ed-b59c-25a320b76880",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "MSSQL",
+  "description" : "",
+  "testConnection" : false,
+  "connectionEndpoint" : "mssql-rds-t3-micro.c4nluiwotxne.us-east-2.rds.amazonaws.com",
+  "connectionQueryParams" : "connectionQueryParam:encrypt=true;trustServerCertificate=true;"
+}

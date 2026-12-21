@@ -1,0 +1,15 @@
+{
+  "uuid" : "321f4983-c06c-49b7-9e90-f0d6b686fa97",
+  "label" : "SFTP06MarchVault",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "18.216.222.93",
+  "port" : 2222,
+  "username" : "sftpUsername",
+  "password" : "sftpPassword",
+  "vaultId" : "88abbdf1-fc6b-4a86-9a60-568f813286d9",
+  "vaultType" : "VAULT",
+  "sourceType" : "SFTP",
+  "testConnection" : false,
+  "privateKey" : false
+}

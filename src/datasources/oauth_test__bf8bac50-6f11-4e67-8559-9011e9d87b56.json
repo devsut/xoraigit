@@ -1,0 +1,32 @@
+{
+  "label" : "oauth_test",
+  "vaultId" : "faf37690-438b-458d-b3a0-c9ddfbf29c12",
+  "vaultType" : "VAULT",
+  "sourceType" : "API",
+  "authenticationMethod" : "OAUTH",
+  "url" : "http://123.com",
+  "method" : "GET",
+  "headers" : [ ],
+  "authHeader" : [ ],
+  "globalHeaders" : [ ],
+  "rejectUnauthorized" : false,
+  "extendedApiProperties" : {
+    "queryParams" : [ ],
+    "payload" : [ ],
+    "responseKeys" : [ ],
+    "grandType" : "Authorization_code",
+    "authenticationType" : "Client_secret",
+    "clientAssertionType" : "urn:ietf:params:oauth:client-assertion-type:jwt-bearer",
+    "signingAlgorithm" : "RS256",
+    "thumbprintHashAlgorithm" : "SHA-1",
+    "TokenTTLinSec" : 3600,
+    "scope" : "",
+    "certificate" : "",
+    "clientId" : "",
+    "enablePrivateKey" : false,
+    "privateKey" : "",
+    "passphrase" : ""
+  },
+  "xAuthHeader" : [ ],
+  "isMtlsEnabled" : false
+}

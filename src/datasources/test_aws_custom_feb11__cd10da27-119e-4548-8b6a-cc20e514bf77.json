@@ -1,0 +1,29 @@
+{
+  "label" : "test_aws_custom_feb11",
+  "description" : "",
+  "isVaultKey" : true,
+  "vaultId" : "7ac86ed3-6b57-40ea-83f7-d9df0c797c82",
+  "vaultType" : "VAULT",
+  "sourceType" : "AWS_S3",
+  "testConnection" : false,
+  "bucketName" : {
+    "key" : "bucketName",
+    "value" : "bucketName",
+    "storeInVault" : true
+  },
+  "region" : {
+    "key" : "region",
+    "value" : "Region",
+    "storeInVault" : true
+  },
+  "accessKey" : {
+    "key" : "accessKey",
+    "value" : "accessKey",
+    "storeInVault" : true
+  },
+  "secretId" : {
+    "key" : "secretId",
+    "value" : "securityKey",
+    "storeInVault" : true
+  }
+}

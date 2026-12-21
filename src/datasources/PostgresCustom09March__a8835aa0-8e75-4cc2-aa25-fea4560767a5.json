@@ -1,0 +1,14 @@
+{
+  "uuid" : "a8835aa0-8e75-4cc2-aa25-fea4560767a5",
+  "label" : "PostgresCustom09March",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "PostgresCustom09March-USERNAME-0df4d422-12e5-4fb7-b7ec-562d36cf50e8",
+  "password" : "PostgresCustom09March-PASSWORD-7e8c5ac2-35b3-4112-894d-fe2beb11f338",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false
+}

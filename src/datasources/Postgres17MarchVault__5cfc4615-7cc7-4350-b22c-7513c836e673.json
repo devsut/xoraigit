@@ -1,0 +1,14 @@
+{
+  "uuid" : "5cfc4615-7cc7-4350-b22c-7513c836e673",
+  "label" : "Postgres17MarchVault",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "postgres_username",
+  "password" : "postgres_password",
+  "vaultId" : "b6a9bec6-c7fb-496b-86f8-405f16398e15",
+  "vaultType" : "VAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false
+}

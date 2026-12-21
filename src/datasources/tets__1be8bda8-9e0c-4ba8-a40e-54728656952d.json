@@ -1,0 +1,103 @@
+{
+  "uuid" : "1be8bda8-9e0c-4ba8-a40e-54728656952d",
+  "label" : "tets",
+  "isVaultKey" : true,
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "API",
+  "authenticationMethod" : "OAUTH",
+  "url" : "https://ltest.com",
+  "method" : "POST",
+  "headers" : [ ],
+  "authHeader" : [
+    {
+      "key" : "headerpleasework",
+      "value" : "pleasework",
+      "storeInVault" : false
+    }
+  ],
+  "globalHeaders" : [ ],
+  "rejectUnauthorized" : false,
+  "extendedApiProperties" : {
+    "queryParams" : [ ],
+    "payload" : [ ],
+    "responseKeys" : [ ],
+    "grandType" : {
+      "key" : "grandType",
+      "value" : "Client_credentials",
+      "storeInVault" : false
+    },
+    "authenticationType" : {
+      "key" : "authenticationType",
+      "value" : "Client_assertion",
+      "storeInVault" : false
+    },
+    "clientAssertionType" : {
+      "key" : "clientAssertionType",
+      "value" : "urn:ietf:params:oauth:client-assertion-type:jwt-bearer",
+      "storeInVault" : false
+    },
+    "signingAlgorithm" : {
+      "key" : "signingAlgorithm",
+      "value" : "RS256",
+      "storeInVault" : false
+    },
+    "thumbprintHashAlgorithm" : {
+      "key" : "thumbprintHashAlgorithm",
+      "value" : "SHA-1",
+      "storeInVault" : false
+    },
+    "TokenTTLinSec" : {
+      "key" : "TokenTTLinSec",
+      "value" : "3598",
+      "storeInVault" : false
+    },
+    "scope" : {
+      "key" : "scope",
+      "value" : "",
+      "storeInVault" : false
+    },
+    "certificate" : {
+      "key" : "certificate",
+      "value" : "tets-Certificate-0b674efb-d2f8-4aed-89df-077c006dd825",
+      "storeInVault" : true
+    },
+    "clientId" : {
+      "key" : "clientId",
+      "value" : "tets-ClientId-d99843ab-26f6-479f-ae4b-5bfa11c5f50b",
+      "storeInVault" : true
+    },
+    "enablePrivateKey" : {
+      "key" : "enablePrivateKey",
+      "value" : "false",
+      "storeInVault" : false
+    },
+    "privateKey" : {
+      "key" : "privateKey",
+      "value" : "",
+      "storeInVault" : false
+    },
+    "passphrase" : {
+      "key" : "passphrase",
+      "value" : "",
+      "storeInVault" : false
+    },
+    "audience" : {
+      "key" : "audience",
+      "value" : "",
+      "storeInVault" : false
+    },
+    "issuers" : {
+      "key" : "issuers",
+      "value" : "",
+      "storeInVault" : false
+    },
+    "clientSecret" : {
+      "key" : "clientSecret",
+      "value" : "tets-ClientSecret-f77777cd-3f7e-4c78-ab43-8434c1016e0b",
+      "storeInVault" : true
+    }
+  },
+  "xAuthHeader" : [ ],
+  "isMtlsEnabled" : false
+}

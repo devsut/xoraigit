@@ -1,0 +1,15 @@
+{
+  "uuid" : "73e74de8-1db7-4f97-a7f1-3d741c7eac7c",
+  "label" : "MSSQL20",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "mssql-rds-t3-micro.c4nluiwotxne.us-east-2.rds.amazonaws.com",
+  "port" : 1433,
+  "username" : "mssqlusername",
+  "password" : "mssqlpassword",
+  "vaultId" : "46a0996f-3357-432e-b039-d262614238a5",
+  "vaultType" : "VAULT",
+  "sourceType" : "MSSQL",
+  "testConnection" : false,
+  "connectionQueryParams" : ""
+}

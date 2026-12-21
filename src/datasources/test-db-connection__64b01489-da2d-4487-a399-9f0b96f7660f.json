@@ -1,0 +1,14 @@
+{
+  "uuid" : "64b01489-da2d-4487-a399-9f0b96f7660f",
+  "label" : "test-db-connection",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "test-db-connection-USERNAME-dbbb50a5-fb5f-4617-9259-783bc1876f0a",
+  "password" : "test-db-connection-PASSWORD-fbbf5d9a-72ba-4b5b-820e-2490dc7adeeb",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES",
+  "testConnection" : false
+}

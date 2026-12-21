@@ -1,0 +1,15 @@
+{
+  "uuid" : "8309f19e-f64f-4f14-ae3d-5a10935c10db",
+  "label" : "SFTP26Feb",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "18.216.222.93",
+  "port" : 2222,
+  "username" : "SFTP26Feb-USERNAME-030b4a90-aa92-4b6d-9dc1-5e5a77adeabb",
+  "password" : "SFTP26Feb-PASSWORD-228382ab-99b0-42c0-8600-5d6f41549e5d",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "SFTP",
+  "testConnection" : false,
+  "privateKey" : false
+}

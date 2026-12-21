@@ -1,0 +1,13 @@
+{
+  "uuid" : "87795f28-221a-4fb6-a520-854ff29acba8",
+  "label" : "postgres_datasource_vault_test_test",
+  "description" : "",
+  "isVaultKey" : true,
+  "connectionEndpoint" : "52.66.124.250",
+  "port" : 5432,
+  "username" : "postgres-datasource-vault-test-USERNAME-de163004-9ecb-46f5-bf96-476277fbc133",
+  "password" : "postgres-datasource-vault-test-PASSWORD-65d21e2e-2c5d-4c47-9f5f-34f3b63cf0e5",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "vaultType" : "GLOBALVAULT",
+  "sourceType" : "POSTGRES"
+}

@@ -1,0 +1,14 @@
+{
+  "port" : 443,
+  "label" : "DreamIo15July",
+  "vaultId" : "88f1fe27-8a7d-4459-9f3f-e0315fcde8ee",
+  "password" : "DreamIo15July-PASSWORD-023d3925-c2c1-4419-83e5-57354f9c03ad",
+  "vaultType" : "GLOBALVAULT",
+  "isVaultKey" : false,
+  "sourceType" : "DREMIO",
+  "description" : "",
+  "cloudInstance" : true,
+  "testConnection" : false,
+  "connectionEndpoint" : "data.dremio.cloud",
+  "connectionQueryParams" : ""
+}
