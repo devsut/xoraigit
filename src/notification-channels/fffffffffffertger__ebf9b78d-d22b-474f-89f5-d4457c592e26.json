@@ -1,0 +1,12 @@
+{
+  "ssl" : false,
+  "tls" : false,
+  "from" : "fffffffffffertger-USERNAME-3b902764-b746-4942-8116-0c8b2f946eaf",
+  "host" : "smtp.gmail.com",
+  "port" : "587",
+  "apiKey" : null,
+  "region" : "",
+  "password" : "fffffffffffertger-PASSWORD-b99a06dc-134b-4bbc-b2d8-91ef1816f0c7",
+  "provider" : "SMTP",
+  "username" : "fffffffffffertger-USERNAME-3b902764-b746-4942-8116-0c8b2f946eaf"
+}

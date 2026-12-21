@@ -1,0 +1,12 @@
+{
+  "ssl" : false,
+  "tls" : true,
+  "from" : "hashTestTemplate-USERNAME-ad904e5d-1d4c-42a3-932b-7d8ec0351773",
+  "host" : "smtp.gmail.com",
+  "port" : "587",
+  "apiKey" : "",
+  "region" : "",
+  "password" : "hashTestTemplate-PASSWORD-6d20c870-2438-403d-833c-8212d7134396",
+  "provider" : "SMTP",
+  "username" : "hashTestTemplate-USERNAME-ad904e5d-1d4c-42a3-932b-7d8ec0351773"
+}

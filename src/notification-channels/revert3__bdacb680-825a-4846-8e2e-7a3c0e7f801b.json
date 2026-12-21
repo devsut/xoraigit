@@ -1,0 +1,12 @@
+{
+  "ssl" : false,
+  "tls" : true,
+  "from" : "revert3-USERNAME-d1756ac6-fdd4-4a66-a8e6-694608c82c7a",
+  "host" : "smtp.gmail.com",
+  "port" : "587",
+  "apiKey" : "",
+  "region" : "",
+  "password" : "revert3-PASSWORD-c3b76435-a188-46e1-b42b-edaae6ebe2d0",
+  "provider" : "SMTP",
+  "username" : "revert3-USERNAME-d1756ac6-fdd4-4a66-a8e6-694608c82c7a"
+}

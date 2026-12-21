@@ -1,0 +1,12 @@
+{
+  "ssl" : false,
+  "tls" : false,
+  "from" : "PR-DEP-CHECK-USERNAME-69b723e2-b25a-4538-a284-eda23b8e82c6",
+  "host" : "smtp.example.com",
+  "port" : "587",
+  "apiKey" : "",
+  "region" : "",
+  "password" : "env.END_SUBZ",
+  "provider" : "SMTP",
+  "username" : "PR-DEP-CHECK-USERNAME-69b723e2-b25a-4538-a284-eda23b8e82c6"
+}

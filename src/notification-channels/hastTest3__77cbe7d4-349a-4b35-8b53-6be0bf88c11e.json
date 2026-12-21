@@ -1,0 +1,12 @@
+{
+  "ssl" : false,
+  "tls" : true,
+  "from" : "hastTest3-USERNAME-f111ae73-b9d1-4077-bce2-54c100fd9ccd",
+  "host" : "smtp.gmail.com",
+  "port" : "587",
+  "apiKey" : "",
+  "region" : "",
+  "password" : "hastTest3-PASSWORD-43b12b44-2049-4717-bcbf-bf3fa433188c",
+  "provider" : "SMTP",
+  "username" : "hastTest3-USERNAME-f111ae73-b9d1-4077-bce2-54c100fd9ccd"
+}

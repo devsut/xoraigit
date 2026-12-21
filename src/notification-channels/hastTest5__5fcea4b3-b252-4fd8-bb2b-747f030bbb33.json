@@ -1,0 +1,12 @@
+{
+  "ssl" : false,
+  "tls" : true,
+  "from" : "hastTest5-USERNAME-d1128c8a-3096-4494-affc-92d39c553290",
+  "host" : "smtp.gmail.com",
+  "port" : "587",
+  "apiKey" : null,
+  "region" : "",
+  "password" : "hastTest5-PASSWORD-58d7eecb-4e01-4cc5-9a94-958d70b596c6",
+  "provider" : "SMTP",
+  "username" : "hastTest5-USERNAME-d1128c8a-3096-4494-affc-92d39c553290"
+}

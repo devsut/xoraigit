@@ -1,0 +1,12 @@
+{
+  "ssl" : false,
+  "tls" : true,
+  "from" : "SMTPCustom11June-USERNAME-c3b4550b-bf5f-43ea-b9e3-571661b30cb6",
+  "host" : "smtp.gmail.com",
+  "port" : "587",
+  "apiKey" : "",
+  "region" : "",
+  "password" : "SMTPCustom11June-PASSWORD-77c0fc1a-7f4b-4199-aed1-b9ce1b7f7c05",
+  "provider" : "SMTP",
+  "username" : "SMTPCustom11June-USERNAME-c3b4550b-bf5f-43ea-b9e3-571661b30cb6"
+}
