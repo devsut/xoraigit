@@ -1,0 +1,108 @@
+{
+  "tables" : [ ],
+  "basicInfo" : {
+    "schema" : "",
+    "entityName" : "BEMSSQLWithQuery08June",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "etl_demo",
+      "name" : "etl_demo"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "",
+    "joins" : [ ],
+    "select" : [
+      "Index",
+      "OrganizationId",
+      "Name",
+      "idx",
+      "customer_id",
+      "first_name",
+      "last_name",
+      "company",
+      "city",
+      "country",
+      "phone_1",
+      "phone_2",
+      "email",
+      "subscription_date",
+      "website"
+    ],
+    "columns" : [
+      {
+        "name" : "Index",
+        "type" : "integer"
+      },
+      {
+        "name" : "OrganizationId",
+        "type" : "string"
+      },
+      {
+        "name" : "Name",
+        "type" : "string"
+      },
+      {
+        "name" : "idx",
+        "type" : "integer"
+      },
+      {
+        "name" : "customer_id",
+        "type" : "string"
+      },
+      {
+        "name" : "first_name",
+        "type" : "string"
+      },
+      {
+        "name" : "last_name",
+        "type" : "string"
+      },
+      {
+        "name" : "company",
+        "type" : "string"
+      },
+      {
+        "name" : "city",
+        "type" : "string"
+      },
+      {
+        "name" : "country",
+        "type" : "string"
+      },
+      {
+        "name" : "phone_1",
+        "type" : "string"
+      },
+      {
+        "name" : "phone_2",
+        "type" : "string"
+      },
+      {
+        "name" : "email",
+        "type" : "string"
+      },
+      {
+        "name" : "subscription_date",
+        "type" : "string"
+      },
+      {
+        "name" : "website",
+        "type" : "string"
+      }
+    ],
+    "joinType" : "query",
+    "condition" : "",
+    "customQuery" : "SELECT [csv_leads].[Index], [csv_leads].[OrganizationId], [csv_leads].[Name], [customers].[idx], [customers].[customer_id], [customers].[first_name], [customers].[last_name], [customers].[company], [customers].[city], [customers].[country], [customers].[phone_1], [customers].[phone_2], [customers].[email], [customers].[subscription_date], [customers].[website] FROM [csv_leads] INNER JOIN [customers] ON [csv_leads].[Index] = [customers].[idx]",
+    "filterableColumns" : [ ]
+  },
+  "sourceType" : "MSSQL",
+  "connections" : [
+    {
+      "id" : "e18022cb-5b78-461d-9b6a-d60a80643c95",
+      "name" : "MssqlWithEnv08June"
+    }
+  ]
+}

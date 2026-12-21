@@ -1,0 +1,99 @@
+{
+  "tables" : [
+    {
+      "id" : "address",
+      "cid" : "6a99175d-d071-4ae9-b904-f7f013556f35",
+      "name" : "address",
+      "db_name" : "postgres"
+    },
+    {
+      "id" : "users",
+      "cid" : "6a99175d-d071-4ae9-b904-f7f013556f35",
+      "name" : "users",
+      "db_name" : "postgres"
+    }
+  ],
+  "basicInfo" : {
+    "entityName" : "BEPostgreswithVault",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "postgres",
+      "name" : "postgres"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "address",
+    "joins" : [ ],
+    "select" : [
+      "address.id as ids",
+      "address.addressline1",
+      "address.street",
+      "address.city",
+      "address.zipcode",
+      "address.user_id",
+      "users.id",
+      "users.name",
+      "users.email",
+      "users.phone_no",
+      "users.profile_pic"
+    ],
+    "columns" : [
+      {
+        "name" : "address.id",
+        "type" : "long",
+        "alias" : "ids"
+      },
+      {
+        "name" : "address.addressline1",
+        "type" : "string"
+      },
+      {
+        "name" : "address.street",
+        "type" : "string"
+      },
+      {
+        "name" : "address.city",
+        "type" : "string"
+      },
+      {
+        "name" : "address.zipcode",
+        "type" : "string"
+      },
+      {
+        "name" : "address.user_id",
+        "type" : "long"
+      },
+      {
+        "name" : "users.id",
+        "type" : "long"
+      },
+      {
+        "name" : "users.name",
+        "type" : "string"
+      },
+      {
+        "name" : "users.email",
+        "type" : "string"
+      },
+      {
+        "name" : "users.phone_no",
+        "type" : "string"
+      },
+      {
+        "name" : "users.profile_pic",
+        "type" : "string"
+      }
+    ],
+    "condition" : "",
+    "customQuery" : "SELECT \"address\".\"id\" AS ids, \"address\".\"addressline1\", \"address\".\"street\", \"address\".\"city\", \"address\".\"zipcode\", \"address\".\"user_id\", \"users\".\"id\", \"users\".\"name\", \"users\".\"email\", \"users\".\"phone_no\", \"users\".\"profile_pic\" FROM \"address\" RIGHT OUTER JOIN \"users\" ON \"address\".\"user_id\" = \"users\".\"id\""
+  },
+  "sourceType" : "POSTGRES",
+  "connections" : [
+    {
+      "id" : "6a99175d-d071-4ae9-b904-f7f013556f35",
+      "name" : "PostgresEnv20AprilVault"
+    }
+  ]
+}

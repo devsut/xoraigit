@@ -1,0 +1,71 @@
+{
+  "tables" : [
+    {
+      "id" : "csv_leads",
+      "cid" : "98ac3f9f-055a-4157-8d8b-32428db8a06a",
+      "name" : "csv_leads",
+      "db_name" : "etl_demo"
+    }
+  ],
+  "basicInfo" : {
+    "schema" : "",
+    "entityName" : "BEmssql24june",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "etl_demo",
+      "name" : "etl_demo"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "csv_leads",
+    "joins" : [ ],
+    "select" : [
+      "csv_leads.Index",
+      "csv_leads.OrganizationId",
+      "csv_leads.Name"
+    ],
+    "columns" : [
+      {
+        "name" : "csv_leads.Index",
+        "type" : "integer"
+      },
+      {
+        "name" : "csv_leads.OrganizationId",
+        "type" : "string"
+      },
+      {
+        "name" : "csv_leads.Name",
+        "type" : "string"
+      }
+    ],
+    "joinType" : "visual",
+    "condition" : "",
+    "customQuery" : "",
+    "filterableColumns" : [
+      {
+        "name" : "Index",
+        "dataType" : "integer",
+        "tableName" : "csv_leads"
+      },
+      {
+        "name" : "OrganizationId",
+        "dataType" : "string",
+        "tableName" : "csv_leads"
+      },
+      {
+        "name" : "Name",
+        "dataType" : "string",
+        "tableName" : "csv_leads"
+      }
+    ]
+  },
+  "sourceType" : "MSSQL",
+  "connections" : [
+    {
+      "id" : "98ac3f9f-055a-4157-8d8b-32428db8a06a",
+      "name" : "MssqlEnv24June"
+    }
+  ]
+}

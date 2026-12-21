@@ -1,0 +1,118 @@
+{
+  "tables" : [
+    {
+      "id" : "csv_leads",
+      "cid" : "2bf1ef91-91ab-49c0-9052-7a0adad910b0",
+      "name" : "csv_leads",
+      "db_name" : "etl_demo"
+    },
+    {
+      "id" : "customers",
+      "cid" : "2bf1ef91-91ab-49c0-9052-7a0adad910b0",
+      "name" : "customers",
+      "db_name" : "etl_demo"
+    }
+  ],
+  "basicInfo" : {
+    "entityName" : "BEmssql09AprilMultiple",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "etl_demo",
+      "name" : "etl_demo"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "csv_leads",
+    "joins" : [ ],
+    "select" : [
+      "csv_leads.Index",
+      "csv_leads.OrganizationId",
+      "csv_leads.Name",
+      "customers.idx",
+      "customers.customer_id",
+      "customers.first_name",
+      "customers.last_name",
+      "customers.company",
+      "customers.city",
+      "customers.country",
+      "customers.phone_1",
+      "customers.phone_2",
+      "customers.email",
+      "customers.subscription_date",
+      "customers.website"
+    ],
+    "columns" : [
+      {
+        "name" : "csv_leads.Index",
+        "type" : "integer"
+      },
+      {
+        "name" : "csv_leads.OrganizationId",
+        "type" : "string"
+      },
+      {
+        "name" : "csv_leads.Name",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.idx",
+        "type" : "integer"
+      },
+      {
+        "name" : "customers.customer_id",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.first_name",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.last_name",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.company",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.city",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.country",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.phone_1",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.phone_2",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.email",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.subscription_date",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.website",
+        "type" : "string"
+      }
+    ],
+    "condition" : "",
+    "customQuery" : "SELECT [csv_leads].[Index], [csv_leads].[OrganizationId], [csv_leads].[Name], [customers].[idx], [customers].[customer_id], [customers].[first_name], [customers].[last_name], [customers].[company], [customers].[city], [customers].[country], [customers].[phone_1], [customers].[phone_2], [customers].[email], [customers].[subscription_date], [customers].[website] FROM [csv_leads] INNER JOIN [customers] ON [csv_leads].[Index] = [customers].[idx]"
+  },
+  "sourceType" : "MSSQL",
+  "connections" : [
+    {
+      "id" : "2bf1ef91-91ab-49c0-9052-7a0adad910b0",
+      "name" : "MSSQl09April"
+    }
+  ]
+}

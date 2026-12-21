@@ -1,0 +1,52 @@
+{
+  "tables" : [
+    {
+      "id" : "csv_leads",
+      "cid" : "2bf1ef91-91ab-49c0-9052-7a0adad910b0",
+      "name" : "csv_leads",
+      "db_name" : "etl_demo"
+    }
+  ],
+  "basicInfo" : {
+    "entityName" : "BEmssql09April",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "etl_demo",
+      "name" : "etl_demo"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "csv_leads",
+    "joins" : [ ],
+    "select" : [
+      "csv_leads.Index",
+      "csv_leads.OrganizationId",
+      "csv_leads.Name"
+    ],
+    "columns" : [
+      {
+        "name" : "csv_leads.Index",
+        "type" : "integer"
+      },
+      {
+        "name" : "csv_leads.OrganizationId",
+        "type" : "string"
+      },
+      {
+        "name" : "csv_leads.Name",
+        "type" : "string"
+      }
+    ],
+    "condition" : "",
+    "customQuery" : ""
+  },
+  "sourceType" : "MSSQL",
+  "connections" : [
+    {
+      "id" : "2bf1ef91-91ab-49c0-9052-7a0adad910b0",
+      "name" : "MSSQl09April"
+    }
+  ]
+}

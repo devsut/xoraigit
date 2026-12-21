@@ -1,0 +1,28 @@
+{
+  "tables" : [ ],
+  "basicInfo" : {
+    "entityName" : "BEmongoDB10April",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "testdb",
+      "name" : "testdb"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "",
+    "joins" : [ ],
+    "select" : [ ],
+    "columns" : [ ],
+    "condition" : "",
+    "customQuery" : ""
+  },
+  "sourceType" : "MONGODB",
+  "connections" : [
+    {
+      "id" : "2feeebf2-7173-442e-a1e8-623b7c9a771e",
+      "name" : "MongoDB10April"
+    }
+  ]
+}

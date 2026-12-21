@@ -1,0 +1,138 @@
+{
+  "tables" : [
+    {
+      "id" : "address",
+      "cid" : "a8e6544a-d463-47c1-a26e-62f1a9f9aa7a",
+      "name" : "address",
+      "db_name" : "postgres"
+    },
+    {
+      "id" : "customers",
+      "cid" : "a8e6544a-d463-47c1-a26e-62f1a9f9aa7a",
+      "name" : "customers",
+      "db_name" : "postgres"
+    }
+  ],
+  "basicInfo" : {
+    "schema" : "public",
+    "entityName" : "BEPostgresEnvAddress",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "postgres",
+      "name" : "postgres"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "address",
+    "joins" : [ ],
+    "select" : [
+      "id",
+      "addressline1",
+      "street",
+      "city",
+      "zipcode",
+      "user_id",
+      "id",
+      "customer_id",
+      "customer_name"
+    ],
+    "columns" : [
+      {
+        "name" : "id",
+        "type" : "string",
+        "alias" : "ids"
+      },
+      {
+        "name" : "addressline1",
+        "type" : "string"
+      },
+      {
+        "name" : "street",
+        "type" : "string"
+      },
+      {
+        "name" : "city",
+        "type" : "string"
+      },
+      {
+        "name" : "zipcode",
+        "type" : "string"
+      },
+      {
+        "name" : "user_id",
+        "type" : "long"
+      },
+      {
+        "name" : "id",
+        "type" : "string"
+      },
+      {
+        "name" : "customer_id",
+        "type" : "string"
+      },
+      {
+        "name" : "customer_name",
+        "type" : "string"
+      }
+    ],
+    "joinType" : "query",
+    "condition" : "",
+    "customQuery" : "SELECT address.id as ids, address.addressline1, address.street, address.city, address.zipcode, address.user_id, customers.id, customers.customer_id, customers.customer_name FROM address INNER JOIN customers ON address.user_id::text = customers.id::text",
+    "filterableColumns" : [
+      {
+        "name" : "id",
+        "dataType" : "string",
+        "tableName" : "address"
+      },
+      {
+        "name" : "addressline1",
+        "dataType" : "string",
+        "tableName" : "address"
+      },
+      {
+        "name" : "street",
+        "dataType" : "string",
+        "tableName" : "address"
+      },
+      {
+        "name" : "city",
+        "dataType" : "string",
+        "tableName" : "address"
+      },
+      {
+        "name" : "zipcode",
+        "dataType" : "string",
+        "tableName" : "address"
+      },
+      {
+        "name" : "user_id",
+        "dataType" : "long",
+        "tableName" : "address"
+      },
+      {
+        "name" : "id",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "customer_id",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "customer_name",
+        "dataType" : "string",
+        "tableName" : "customers"
+      }
+    ]
+  },
+  "sourceType" : "POSTGRES",
+  "connections" : [
+    {
+      "id" : "a8e6544a-d463-47c1-a26e-62f1a9f9aa7a",
+      "name" : "PostgresEnv20AprilCustom"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "tables" : [
+    {
+      "id" : "products",
+      "cid" : "a5d867be-6f9b-4c14-ad66-8357e8702310",
+      "name" : "products",
+      "db_name" : "ecommerce"
+    }
+  ],
+  "basicInfo" : {
+    "entityName" : "BEPostgresCustom",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "ecommerce",
+      "name" : "ecommerce"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "products",
+    "joins" : [ ],
+    "select" : [
+      "products.product_id",
+      "products.product_name",
+      "products.description",
+      "products.category",
+      "products.price",
+      "products.currency",
+      "products.is_active",
+      "products.created_at",
+      "products.updated_at"
+    ],
+    "columns" : [
+      {
+        "name" : "products.product_id",
+        "type" : "string"
+      },
+      {
+        "name" : "products.product_name",
+        "type" : "string"
+      },
+      {
+        "name" : "products.description",
+        "type" : "string"
+      },
+      {
+        "name" : "products.category",
+        "type" : "string"
+      },
+      {
+        "name" : "products.price",
+        "type" : "double"
+      },
+      {
+        "name" : "products.currency",
+        "type" : "string"
+      },
+      {
+        "name" : "products.is_active",
+        "type" : "boolean"
+      },
+      {
+        "name" : "products.created_at",
+        "type" : "datetime"
+      },
+      {
+        "name" : "products.updated_at",
+        "type" : "datetime"
+      }
+    ],
+    "condition" : "",
+    "customQuery" : ""
+  },
+  "sourceType" : "POSTGRES",
+  "connections" : [
+    {
+      "id" : "a5d867be-6f9b-4c14-ad66-8357e8702310",
+      "name" : "PostgresCustom"
+    }
+  ]
+}

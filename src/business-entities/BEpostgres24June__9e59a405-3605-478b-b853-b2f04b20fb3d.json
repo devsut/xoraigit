@@ -1,0 +1,142 @@
+{
+  "tables" : [
+    {
+      "id" : "customers",
+      "cid" : "b68da7d9-671b-4277-bda1-566e3b28864f",
+      "name" : "customers",
+      "db_name" : "ecommerce"
+    }
+  ],
+  "basicInfo" : {
+    "schema" : "public",
+    "entityName" : "BEpostgres24June",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "ecommerce",
+      "name" : "ecommerce"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "customers",
+    "joins" : [ ],
+    "select" : [
+      "customers.customer_id",
+      "customers.user_id",
+      "customers.customer_name",
+      "customers.email",
+      "customers.phone",
+      "customers.membership",
+      "customers.city",
+      "customers.country",
+      "customers.status",
+      "customers.created_at"
+    ],
+    "columns" : [
+      {
+        "name" : "customers.customer_id",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.user_id",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.customer_name",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.email",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.phone",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.membership",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.city",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.country",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.status",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.created_at",
+        "type" : "datetime"
+      }
+    ],
+    "joinType" : "visual",
+    "condition" : "",
+    "customQuery" : "",
+    "filterableColumns" : [
+      {
+        "name" : "customer_id",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "user_id",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "customer_name",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "email",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "phone",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "membership",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "city",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "country",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "status",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "created_at",
+        "dataType" : "datetime",
+        "tableName" : "customers"
+      }
+    ]
+  },
+  "row-filter" : null,
+  "sourceType" : "POSTGRES",
+  "connections" : [
+    {
+      "id" : "b68da7d9-671b-4277-bda1-566e3b28864f",
+      "name" : "PostgresEnv24June"
+    }
+  ]
+}

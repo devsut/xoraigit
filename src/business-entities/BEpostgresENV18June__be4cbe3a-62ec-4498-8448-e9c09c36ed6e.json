@@ -1,0 +1,256 @@
+{
+  "tables" : [
+    {
+      "id" : "customers",
+      "cid" : "4f971492-9277-4eac-be2b-89c583a50148",
+      "name" : "customers",
+      "db_name" : "ecommerce"
+    },
+    {
+      "id" : "orders",
+      "cid" : "4f971492-9277-4eac-be2b-89c583a50148",
+      "name" : "orders",
+      "db_name" : "ecommerce"
+    }
+  ],
+  "basicInfo" : {
+    "schema" : "public",
+    "entityName" : "BEpostgresENV18June",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "ecommerce",
+      "name" : "ecommerce"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "customers",
+    "joins" : [
+      {
+        "on" : [
+          "customers.user_id = orders.user_id"
+        ],
+        "type" : "FULL OUTER",
+        "table" : "orders",
+        "visualJoin" : {
+          "table1" : "customers",
+          "table2" : "orders",
+          "column1" : "user_id",
+          "column2" : "user_id",
+          "joinType" : "FULL OUTER",
+          "operator" : "="
+        }
+      }
+    ],
+    "select" : [
+      "customers.customer_id",
+      "customers.user_id as uid",
+      "customers.customer_name",
+      "customers.email",
+      "customers.phone",
+      "customers.membership",
+      "customers.city",
+      "customers.country",
+      "customers.status as sta",
+      "customers.created_at as cat",
+      "orders.order_id",
+      "orders.user_id",
+      "orders.total_amount",
+      "orders.currency",
+      "orders.status",
+      "orders.payment_status",
+      "orders.address",
+      "orders.created_at",
+      "orders.updated_at"
+    ],
+    "columns" : [
+      {
+        "name" : "customers.customer_id",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.user_id",
+        "type" : "string",
+        "alias" : "uid"
+      },
+      {
+        "name" : "customers.customer_name",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.email",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.phone",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.membership",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.city",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.country",
+        "type" : "string"
+      },
+      {
+        "name" : "customers.status",
+        "type" : "string",
+        "alias" : "sta"
+      },
+      {
+        "name" : "customers.created_at",
+        "type" : "datetime",
+        "alias" : "cat"
+      },
+      {
+        "name" : "orders.order_id",
+        "type" : "string"
+      },
+      {
+        "name" : "orders.user_id",
+        "type" : "integer"
+      },
+      {
+        "name" : "orders.total_amount",
+        "type" : "double"
+      },
+      {
+        "name" : "orders.currency",
+        "type" : "string"
+      },
+      {
+        "name" : "orders.status",
+        "type" : "string"
+      },
+      {
+        "name" : "orders.payment_status",
+        "type" : "string"
+      },
+      {
+        "name" : "orders.address",
+        "type" : "string"
+      },
+      {
+        "name" : "orders.created_at",
+        "type" : "datetime"
+      },
+      {
+        "name" : "orders.updated_at",
+        "type" : "datetime"
+      }
+    ],
+    "joinType" : "visual",
+    "condition" : "",
+    "customQuery" : "SELECT customers.customer_id, customers.user_id as uid, customers.customer_name, customers.email, customers.phone, customers.membership, customers.city, customers.country, customers.status as sta, customers.created_at as cat, orders.order_id, orders.user_id, orders.total_amount, orders.currency, orders.status, orders.payment_status, orders.address, orders.created_at, orders.updated_at FROM customers FULL OUTER JOIN orders ON customers.user_id::text = orders.user_id::text",
+    "filterableColumns" : [
+      {
+        "name" : "customer_id",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "user_id",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "customer_name",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "email",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "phone",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "membership",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "city",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "country",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "status",
+        "dataType" : "string",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "created_at",
+        "dataType" : "datetime",
+        "tableName" : "customers"
+      },
+      {
+        "name" : "order_id",
+        "dataType" : "string",
+        "tableName" : "orders"
+      },
+      {
+        "name" : "user_id",
+        "dataType" : "integer",
+        "tableName" : "orders"
+      },
+      {
+        "name" : "total_amount",
+        "dataType" : "double",
+        "tableName" : "orders"
+      },
+      {
+        "name" : "currency",
+        "dataType" : "string",
+        "tableName" : "orders"
+      },
+      {
+        "name" : "status",
+        "dataType" : "string",
+        "tableName" : "orders"
+      },
+      {
+        "name" : "payment_status",
+        "dataType" : "string",
+        "tableName" : "orders"
+      },
+      {
+        "name" : "address",
+        "dataType" : "string",
+        "tableName" : "orders"
+      },
+      {
+        "name" : "created_at",
+        "dataType" : "datetime",
+        "tableName" : "orders"
+      },
+      {
+        "name" : "updated_at",
+        "dataType" : "datetime",
+        "tableName" : "orders"
+      }
+    ]
+  },
+  "sourceType" : "POSTGRES",
+  "connections" : [
+    {
+      "id" : "4f971492-9277-4eac-be2b-89c583a50148",
+      "name" : "PostgresENV18June"
+    }
+  ]
+}

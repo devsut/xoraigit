@@ -1,0 +1,31 @@
+{
+  "tables" : [ ],
+  "basicInfo" : {
+    "schema" : "",
+    "entityName" : "BEMongoDB08June",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "testdb",
+      "name" : "testdb"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "",
+    "joins" : [ ],
+    "select" : [ ],
+    "columns" : [ ],
+    "joinType" : "query",
+    "condition" : "",
+    "customQuery" : "",
+    "filterableColumns" : [ ]
+  },
+  "sourceType" : "MONGODB",
+  "connections" : [
+    {
+      "id" : "90331003-b881-4ffd-8aac-c24f299f8b19",
+      "name" : "MongoDBWithEnv08June"
+    }
+  ]
+}

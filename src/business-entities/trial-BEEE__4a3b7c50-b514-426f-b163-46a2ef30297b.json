@@ -1,0 +1,177 @@
+{
+  "tables" : [
+    {
+      "id" : "apipostdata",
+      "cid" : "4ab54dbe-0749-4a07-9182-c6acd13f0611",
+      "name" : "apipostdata",
+      "db_name" : "etl_demo"
+    }
+  ],
+  "basicInfo" : {
+    "entityName" : "trial-BEEE",
+    "description" : ""
+  },
+  "databases" : [
+    {
+      "id" : "etl_demo",
+      "name" : "etl_demo"
+    }
+  ],
+  "joinQuery" : {
+    "from" : "apipostdata",
+    "joins" : [ ],
+    "select" : [
+      "apipostdata.Id",
+      "apipostdata.Name",
+      "apipostdata.ProductCode",
+      "apipostdata.Description",
+      "apipostdata.IsActive",
+      "apipostdata.CreatedDate",
+      "apipostdata.CreatedById",
+      "apipostdata.LastModifiedDate",
+      "apipostdata.LastModifiedById",
+      "apipostdata.SystemModstamp",
+      "apipostdata.Family",
+      "apipostdata.IsDeleted",
+      "apipostdata.LastViewedDate",
+      "apipostdata.LastReferencedDate",
+      "apipostdata.Id1",
+      "apipostdata.Name1",
+      "apipostdata.ProductCode1",
+      "apipostdata.Description1",
+      "apipostdata.IsActive1",
+      "apipostdata.CreatedDate1",
+      "apipostdata.CreatedById1",
+      "apipostdata.LastModifiedDate1",
+      "apipostdata.LastModifiedById1",
+      "apipostdata.SystemModstamp1",
+      "apipostdata.Family1",
+      "apipostdata.IsDeleted1",
+      "apipostdata.LastViewedDate1",
+      "apipostdata.LastReferencedDate1"
+    ],
+    "columns" : [
+      {
+        "name" : "apipostdata.Id",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.Name",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.ProductCode",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.Description",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.IsActive",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.CreatedDate",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.CreatedById",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.LastModifiedDate",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.LastModifiedById",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.SystemModstamp",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.Family",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.IsDeleted",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.LastViewedDate",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.LastReferencedDate",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.Id1",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.Name1",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.ProductCode1",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.Description1",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.IsActive1",
+        "type" : "boolean"
+      },
+      {
+        "name" : "apipostdata.CreatedDate1",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.CreatedById1",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.LastModifiedDate1",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.LastModifiedById1",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.SystemModstamp1",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.Family1",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.IsDeleted1",
+        "type" : "boolean"
+      },
+      {
+        "name" : "apipostdata.LastViewedDate1",
+        "type" : "string"
+      },
+      {
+        "name" : "apipostdata.LastReferencedDate1",
+        "type" : "string"
+      }
+    ],
+    "condition" : "",
+    "customQuery" : ""
+  },
+  "sourceType" : "MSSQL",
+  "connections" : [
+    {
+      "id" : "4ab54dbe-0749-4a07-9182-c6acd13f0611",
+      "name" : "MSSQLWITHENV06April"
+    }
+  ]
+}
